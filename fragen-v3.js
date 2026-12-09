@@ -1,4 +1,4 @@
-/* Prüfstand – überarbeitete Fallfragen und plausible Antwortalternativen. */
+/* Prüfstand – überprüfte Fallfragen und plausible Antwortalternativen. */
 window.PS_TOPICS = [
   {
     "id": "erste-hilfe",
@@ -11544,21 +11544,22 @@ window.PS_EXTRAS = {
     },
     {
       "id": "escooter-v3-2",
-      "frage": "Ein Freund drängt dich, schneller zu fahren als sicher möglich. Was tust du?",
+      "frage": "Auf einem nassen Radweg fordert dich ein Freund auf, schneller zu fahren. Was bestimmt die sichere Geschwindigkeit?",
       "optionen": [
-        "Tempo an die Situation anpassen",
-        "Dem Druck folgen",
-        "Fußgänger zum Ausweichen zwingen"
+        "Verkehr, Sicht, Haftung und geltende Höchstgeschwindigkeit.",
+        "Die technisch mögliche Höchstgeschwindigkeit allein.",
+        "Die Geschwindigkeit des Freundes auf derselben Strecke."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Sicherheit geht vor Gruppendruck.",
+      "erklaerung": "Die Geschwindigkeit muss den tatsächlichen Verhältnissen angepasst sein.",
       "quelle": {
         "name": "Straßenverkehrs-Ordnung",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/"
       },
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "escooter-v3-3",
@@ -11581,16 +11582,16 @@ window.PS_EXTRAS = {
     },
     {
       "id": "escooter-v4-tf-0",
-      "frage": "Ein versicherter E-Scooter wird bei Nässe genutzt. Was folgt aus dem Versicherungsschutz?",
+      "frage": "Ein ordnungsgemäß versicherter Scooter rutscht auf nassem Untergrund weg. Welche Funktion hat der Versicherungsschutz?",
       "optionen": [
-        "Er ersetzt weder die Verkehrssicherheit des Fahrzeugs noch eine angepasste Fahrweise.",
-        "Er bestätigt, dass die Fahrt bei jeder Witterung sicher ist.",
-        "Er gilt zugleich als Nachweis einer aktuellen technischen Prüfung."
+        "Er kann Haftpflichtansprüche abdecken, verhindert aber keinen Unfall.",
+        "Er bestätigt, dass jede Fahrt mit zugelassenem Tempo ausreichend sicher ist.",
+        "Er ersetzt die regelmäßige Kontrolle sicherheitsrelevanter Bauteile."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Versicherung ersetzt kein sicheres Verhalten.",
+      "erklaerung": "Versicherungsschutz ersetzt weder Verkehrssicherheit noch angepasste Fahrweise.",
       "quelle": {
         "name": "Elektrokleinstfahrzeuge-Verordnung",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
@@ -11600,16 +11601,16 @@ window.PS_EXTRAS = {
     },
     {
       "id": "escooter-v4-tf-1",
-      "frage": "Bei der Bremsprobe eines Leihrollers fällt eine stark verminderte Bremswirkung auf. Was gilt?",
+      "frage": "Die Bremse eines Leihrollers reagiert deutlich verzögert. Was ist zu tun?",
       "optionen": [
-        "Mit geringer Geschwindigkeit bis zum Ziel fahren.",
-        "Den Roller nicht nutzen und den Mangel melden.",
-        "Nur die Beleuchtung prüfen und danach losfahren."
+        "Eine kurze Strecke langsam weiterfahren, um die Bremse zu testen.",
+        "Ausschließlich die zweite Bremse verwenden und den Mangel später melden.",
+        "Fahrt nicht beginnen beziehungsweise sicher beenden und Defekt melden."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "Ein verkehrssicheres Fahrzeug ist wichtig.",
+      "erklaerung": "Eine mangelhafte Bremsanlage beeinträchtigt die Verkehrssicherheit.",
       "quelle": {
         "name": "Elektrokleinstfahrzeuge-Verordnung",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
@@ -11623,16 +11624,16 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Ein Fußgänger tritt unvermittelt auf den Radweg. Welche Reaktion ist situationsgerecht?",
+      "frage": "Ein Fußgänger tritt plötzlich auf den Radweg, du hast noch Reaktionsraum. Welche Reaktion ist am sichersten?",
       "optionen": [
-        "Durch Klingeln Vorrang beanspruchen und gleich schnell weiterfahren.",
-        "Unmittelbar ausweichen, ohne den übrigen Verkehr zu beachten.",
-        "Tempo reduzieren, bremsbereit bleiben und ausreichend Abstand halten."
+        "Klingeln und Geschwindigkeit beibehalten, weil der Radweg freizuhalten ist.",
+        "Kontrolliert verzögern, Abstand vergrößern und nötigenfalls anhalten.",
+        "Ohne Verkehrsbeobachtung abrupt auf die Fahrbahn ausweichen."
       ],
       "richtig": [
-        2
+        1
       ],
-      "erklaerung": "Du reduzierst das Tempo und hältst ausreichend Abstand.",
+      "erklaerung": "Gefahrenvermeidung hat Vorrang vor der Durchsetzung des eigenen Vorrangs.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -11642,16 +11643,16 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Zwei Jugendliche wollen auf demselben zugelassenen E-Scooter fahren. Welche Regel gilt im öffentlichen Verkehr?",
+      "frage": "Eine Person möchte nur für wenige Meter auf einem E-Scooter mitfahren. Welche Regel gilt?",
       "optionen": [
-        "Personenbeförderung ist unabhängig vom Gewicht der Mitfahrenden unzulässig.",
-        "Sie ist erlaubt, wenn beide mindestens 14 Jahre alt sind.",
-        "Sie ist erlaubt, solange das zulässige Gesamtgewicht nicht überschritten wird."
+        "Auch auf kurzen Strecken ist Personenbeförderung untersagt.",
+        "Bei Schrittgeschwindigkeit ist sie zulässig.",
+        "Auf dem Radweg ist sie zulässig."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Personenbeförderung ist nicht erlaubt.",
+      "erklaerung": "Die Regel ist unabhängig von der Streckenlänge.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -11661,16 +11662,16 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Ein Bekannter bietet dir einen privaten E-Scooter an. Was prüfst du vor der Fahrt im öffentlichen Verkehr?",
+      "frage": "Du erhältst einen privaten E-Scooter zur Nutzung im öffentlichen Verkehr. Welche Nachweise prüfst du neben dem Zustand?",
       "optionen": [
-        "Ob der Roller laut Hersteller höchstens 25 km/h fährt.",
-        "Ob die erforderliche Betriebserlaubnis und der Versicherungsschutz vorliegen.",
-        "Ob der Eigentümer eine Fahrerlaubnis besitzt."
+        "Nur die Rechnung des ursprünglichen Käufers.",
+        "Die Anmeldung bei einer Leihroller-App.",
+        "Erforderliche Betriebserlaubnis und gültigen Versicherungsschutz."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "Zulassung und Versicherungsschutz prüfen.",
+      "erklaerung": "Zulässigkeit und Pflichtversicherung sind unabhängig vom Besitzverhältnis erforderlich.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -11680,16 +11681,16 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Eine für deine Fahrtrichtung geltende Ampel zeigt Rot. Neben dir erhalten Fußgänger Grün. Was gilt?",
+      "frage": "Eine Fahrradampel zeigt Rot, neben dir dürfen Fußgänger bereits gehen. Was gilt?",
       "optionen": [
-        "Das Fußgängersignal erlaubt unmittelbar die Weiterfahrt.",
-        "Mit Schrittgeschwindigkeit über die Kreuzung fahren.",
-        "Anhalten und das für dich geltende Signal beachten."
+        "Mit Schrittgeschwindigkeit neben den Fußgängern fahren.",
+        "Auf das für dich geltende Freigabesignal warten.",
+        "Das frühere Grünsignal der Fahrbahn übernehmen."
       ],
       "richtig": [
-        2
+        1
       ],
-      "erklaerung": "Du hältst an.",
+      "erklaerung": "Maßgeblich ist das für die benutzte Verkehrsfläche geltende Signal.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -11699,16 +11700,16 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Welche Abstellposition ist an einem Gebäudeeingang geeignet?",
+      "frage": "Vor einer Geschäftstür stehen mehrere Scooter. Welcher Bereich muss beim Abstellen eines weiteren freibleiben?",
       "optionen": [
-        "Eine Position, die Zugang und erforderliche Bewegungsflächen freilässt.",
-        "Quer vor dem Eingang, sofern die Tür nach innen aufgeht.",
-        "Auf einem Leitsystem, sofern daneben noch Gehweg vorhanden ist."
+        "Der Zugang und die tatsächlich erforderlichen Bewegungsflächen.",
+        "Nur die Fläche direkt unter dem Türblatt.",
+        "Nur eine markierte Parkfläche, unabhängig von Behinderungen."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Zugang und Bewegungsflächen freihalten.",
+      "erklaerung": "Andere dürfen nicht unnötig behindert werden.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -11737,16 +11738,16 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Was weist die gültige Versicherungsplakette eines Elektrokleinstfahrzeugs nach?",
+      "frage": "Was weist eine gültige Versicherungsplakette an einem E-Scooter nach?",
       "optionen": [
-        "Die persönliche Fahrerlaubnis des Nutzers",
-        "Den vorgeschriebenen Versicherungsschutz",
-        "Die aktuelle Funktionsfähigkeit sämtlicher Fahrzeugteile"
+        "Den vorgeschriebenen Versicherungsschutz, nicht sämtliche weiteren Zulassungsvoraussetzungen.",
+        "Eine vollständige technische Prüfung für jede Fahrt.",
+        "Eine persönliche Fahrerlaubnis des Fahrenden."
       ],
       "richtig": [
-        1
+        0
       ],
-      "erklaerung": "Sie weist den vorgeschriebenen Versicherungsschutz nach.",
+      "erklaerung": "Versicherungsplakette und Betriebserlaubnis haben unterschiedliche Funktionen.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -11756,16 +11757,16 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Nach einem Unfall ist eine Person verletzt. Was hat Vorrang?",
+      "frage": "Bei einem Zusammenstoß ist eine Person verletzt. Was hat Vorrang?",
       "optionen": [
-        "Zuerst die App-Buchung beenden und weiterfahren.",
-        "Den Schaden fotografieren, bevor irgendeine notwendige Hilfe organisiert wird.",
-        "Anhalten, Eigenschutz beachten und erforderliche Hilfe veranlassen."
+        "Zunächst den Scooter zur nächsten App-Parkzone bringen.",
+        "Ausschließlich die Schadensmeldung in der App öffnen.",
+        "Anhalten, Eigenschutz beachten, Unfallstelle soweit sicher sichern und Hilfe veranlassen."
       ],
       "richtig": [
         2
       ],
-      "erklaerung": "Du sicherst dich ab und veranlasst erforderliche Hilfe.",
+      "erklaerung": "Bei Unfällen gelten Anhalte- und Hilfeleistungspflichten.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -11775,16 +11776,16 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Du möchtest einen langsameren Radfahrer überholen, der verfügbare Abstand ist aber knapp. Was tust du?",
+      "frage": "Du möchtest einen langsameren Radfahrer auf einem schmalen Weg überholen. Wann ist das angemessen?",
       "optionen": [
-        "Auf eine sichere Gelegenheit mit ausreichendem Abstand warten.",
-        "Klingeln und im vorhandenen Zwischenraum überholen.",
-        "Mit höherer Geschwindigkeit möglichst kurz neben ihm fahren."
+        "Unmittelbar nach einem Klingelzeichen auch bei knappem Abstand.",
+        "Bei einer sicheren Gelegenheit mit ausreichendem Seitenabstand.",
+        "Mit erhöhtem Tempo, damit der geringe Abstand nur kurz besteht."
       ],
       "richtig": [
-        0
+        1
       ],
-      "erklaerung": "Du wartest auf eine sichere Gelegenheit mit ausreichendem Abstand.",
+      "erklaerung": "Überholen setzt ausreichenden Abstand und eine sichere Lage voraus.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -11794,16 +11795,16 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Warum sind funktionierende Leuchten am E-Scooter sicherheitsrelevant?",
+      "frage": "Bei Dämmerung funktioniert die Rückleuchte nicht, die Vorderleuchte schon. Was gilt?",
       "optionen": [
-        "Sie ersetzen bei Dunkelheit eine angepasste Geschwindigkeit.",
-        "Sie verbessern Sicht und Erkennbarkeit bei den entsprechenden Lichtverhältnissen.",
-        "Sie ermöglichen eine zuverlässige Beurteilung der Bremswirkung."
+        "Den Defekt vor der Fahrt beheben; vorgeschriebene Beleuchtung muss funktionsfähig sein.",
+        "Die Vorderleuchte ersetzt die Rückleuchte bei Stadtverkehr.",
+        "Eine helle Jacke ersetzt die vorgeschriebene Rückleuchte."
       ],
       "richtig": [
-        1
+        0
       ],
-      "erklaerung": "Sie erhöhen die Sichtbarkeit.",
+      "erklaerung": "Vorgeschriebene Leuchten dienen Sicht und Erkennbarkeit.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -11813,16 +11814,16 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Ein Radweg führt an einer schlecht einsehbaren Ausfahrt vorbei. Wie passt du deine Fahrt an?",
+      "frage": "Der Radweg führt an einer schlecht einsehbaren Ausfahrt vorbei. Wie wählst du dein Tempo?",
       "optionen": [
-        "Die Geschwindigkeit beibehalten, weil der Radweg Vorrang garantiert.",
-        "Nur klingeln und davon ausgehen, dass der Weg frei bleibt.",
-        "So fahren, dass du auf plötzlich auftauchende Personen reagieren kannst."
+        "Immer die technische Höchstgeschwindigkeit, solange der Weg frei erscheint.",
+        "Ausschließlich nach dem Tempo des vorausfahrenden Fahrrads.",
+        "So, dass du auf plötzlich auftauchende Gefahren reagieren kannst."
       ],
       "richtig": [
         2
       ],
-      "erklaerung": "Du reduzierst das Tempo und hältst ausreichend Abstand.",
+      "erklaerung": "Vorausschauende Fahrweise berücksichtigt verdeckte Gefahren.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -11887,52 +11888,54 @@ window.PS_EXTRAS = {
     },
     {
       "id": "jugendschutz-v3-2",
-      "frage": "Ist eine Alterskennzeichnung nur eine persönliche Filmempfehlung?",
+      "frage": "Ein Film trägt eine FSK-Freigabe ab 12. Was unterscheidet sie von einer individuellen pädagogischen Empfehlung?",
       "optionen": [
-        "Nein, sie hat jugendschutzrechtliche Bedeutung",
-        "Ja, immer",
-        "Nur bei Komödien"
+        "Die Freigabe hat rechtliche Bedeutung; persönliche Eignung ist gesondert zu beurteilen.",
+        "Sie bestätigt die pädagogische Eignung für jedes Kind der Altersgruppe.",
+        "Sie dient nur der Werbung, unabhängig von gesetzlichen Regeln."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Altersfreigaben sind Bestandteil des gesetzlichen Jugendmedienschutzes.",
+      "erklaerung": "Altersfreigaben und pädagogische Eignung sind unterschiedliche Fragen.",
       "quelle": {
         "name": "Jugendschutzgesetz",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "jugendschutz-v3-3",
-      "frage": "Darf man aus einer Erlaubnis für ein Produkt automatisch ableiten, dass alle anderen Produkte ebenfalls erlaubt sind?",
+      "frage": "Eine 16-jährige Person darf ohne Begleitung Bier bestellen. Darf sie daraus eine Erlaubnis zum Tabakkauf ableiten?",
       "optionen": [
-        "Nein",
-        "Ja",
-        "Nur am Wochenende"
+        "Ja, eine erreichte Altersgrenze gilt für sämtliche Genussmittel.",
+        "Ja, wenn beide Produkte im selben Betrieb angeboten werden.",
+        "Nein, die Produkte unterliegen unterschiedlichen Altersgrenzen."
       ],
       "richtig": [
-        0
+        2
       ],
-      "erklaerung": "Verschiedene Produkte und Situationen unterliegen unterschiedlichen Vorschriften.",
+      "erklaerung": "§§ 9 und 10 JuSchG regeln unterschiedliche Produkte.",
       "quelle": {
         "name": "Jugendschutzgesetz",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "jugendschutz-v4-tf-0",
-      "frage": "Mehrere Freunde drängen einen Verkäufer, eine gesetzliche Altersgrenze zu ignorieren. Welche Wirkung hat das?",
+      "frage": "Ein Veranstalter möchte per Abstimmung der Besucher eine gesetzliche Altersgrenze absenken. Was gilt?",
       "optionen": [
-        "Die Altersgrenze gilt weiterhin.",
-        "Eine Mehrheitsentscheidung ersetzt den Altersnachweis.",
-        "Die Verantwortung geht automatisch auf die Freunde über."
+        "Eine Mehrheitsentscheidung ersetzt die Altersbeschränkung.",
+        "Die gesetzlichen Anforderungen bleiben ohne wirksame Ausnahme bestehen.",
+        "Ein öffentlicher Hinweis des Veranstalters hebt sie auf."
       ],
       "richtig": [
-        0
+        1
       ],
-      "erklaerung": "Gesetzliche Altersgrenzen gelten unabhängig von Gruppendruck.",
+      "erklaerung": "Private Abstimmungen setzen Gesetze nicht außer Kraft.",
       "quelle": {
         "name": "Jugendschutzgesetz",
         "url": "https://www.gesetze-im-internet.de/juschg/"
@@ -11942,16 +11945,16 @@ window.PS_EXTRAS = {
     },
     {
       "id": "jugendschutz-v4-tf-1",
-      "frage": "Ein Kunde wirkt minderjährig, gibt aber an, volljährig zu sein. Welche Funktion hat der Altersnachweis?",
+      "frage": "Ein Käufer wirkt minderjährig, legt aber einen Altersnachweis vor. Welche Funktion erfüllt dieser?",
       "optionen": [
-        "Er erlaubt dem Personal eine freie Änderung der Altersgrenze.",
-        "Er ermöglicht bei Zweifeln die Prüfung der Altersvoraussetzung.",
-        "Er ersetzt die Prüfung, ob das Produkt altersbeschränkt ist."
+        "Er ermöglicht die Prüfung, ob die gesetzliche Altersgrenze erreicht ist.",
+        "Er ersetzt weitere gesetzliche Voraussetzungen der Abgabe.",
+        "Er berechtigt zum Erwerb aller altersbeschränkten Produkte."
       ],
       "richtig": [
-        1
+        0
       ],
-      "erklaerung": "Bei altersbeschränkten Angeboten kann eine Prüfung erforderlich sein.",
+      "erklaerung": "Altersnachweise dienen der Kontrolle, nicht der Aufhebung von Schutzvorschriften.",
       "quelle": {
         "name": "Jugendschutzgesetz",
         "url": "https://www.gesetze-im-internet.de/juschg/"
@@ -11965,16 +11968,16 @@ window.PS_EXTRAS = {
         "name": "Jugendschutzgesetz (JuSchG)",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "frage": "Ab welchem Alter gilt eine Person im Sinne des JuSchG grundsätzlich als Jugendliche oder Jugendlicher?",
+      "frage": "Eine Person feiert heute ihren 14. Geburtstag. Welche Einstufung gilt grundsätzlich nach § 1 JuSchG?",
       "optionen": [
-        "Ab 12 Jahren",
-        "Ab 16 Jahren",
-        "Ab 14 Jahren"
+        "Kind bis zum 16. Geburtstag.",
+        "Volljährige Person.",
+        "Jugendliche oder Jugendlicher."
       ],
       "richtig": [
         2
       ],
-      "erklaerung": "14 Jahre.",
+      "erklaerung": "Jugendliche sind 14, aber noch nicht 18 Jahre alt.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -11984,16 +11987,16 @@ window.PS_EXTRAS = {
         "name": "Jugendschutzgesetz (JuSchG)",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "frage": "Eine Person feiert heute ihren 18. Geburtstag. Welcher Status gilt nach dem JuSchG grundsätzlich?",
+      "frage": "Eine Person feiert ihren 18. Geburtstag. Wie ändert sich ihre Einordnung nach dem JuSchG?",
       "optionen": [
-        "Sie ist nicht mehr Jugendliche oder Jugendlicher.",
-        "Sie bleibt bis zum Ende des Kalenderjahres jugendlich.",
-        "Sie bleibt bis zur Ausstellung eines neuen Ausweises jugendlich."
+        "Sie bleibt bis zum 21. Geburtstag Jugendliche.",
+        "Sie zählt nicht mehr zu Kindern oder Jugendlichen.",
+        "Sie gilt bis zum Schulabschluss weiterhin als Jugendliche."
       ],
       "richtig": [
-        0
+        1
       ],
-      "erklaerung": "Bis unter 18 Jahre.",
+      "erklaerung": "Mit Volljährigkeit endet grundsätzlich die Einordnung als Jugendlicher im JuSchG.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12022,16 +12025,16 @@ window.PS_EXTRAS = {
         "name": "Jugendschutzgesetz (JuSchG)",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "frage": "Was besagt die USK-Kennzeichnung eines Spiels in erster Linie?",
+      "frage": "Eltern fragen, ob USK 12 die pädagogische Eignung für jedes zwölfjährige Kind bestätigt. Was stimmt?",
       "optionen": [
-        "Sie bewertet die pädagogische Qualität für jedes einzelne Kind.",
-        "Sie kennzeichnet die Altersfreigabe.",
-        "Sie gibt die durchschnittliche benötigte Spielzeit an."
+        "Sie bestätigt die pädagogische Eignung für alle ab zwölf.",
+        "Die Kennzeichnung betrifft die Altersfreigabe; individuelle Eignung ist gesondert zu beurteilen.",
+        "Sie gibt ausschließlich den technischen Schwierigkeitsgrad an."
       ],
       "richtig": [
         1
       ],
-      "erklaerung": "Sie informiert über die Altersfreigabe eines Spiels.",
+      "erklaerung": "Altersfreigabe ist keine allgemeine pädagogische Empfehlung.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12041,16 +12044,16 @@ window.PS_EXTRAS = {
         "name": "Jugendschutzgesetz (JuSchG)",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "frage": "Eine 17-jährige Person möchte im Laden Zigaretten kaufen. Welche Aussage trifft zu?",
+      "frage": "Eine 17-Jährige möchte Zigaretten kaufen und besitzt die schriftliche Erlaubnis ihrer Eltern. Was muss der Laden tun?",
       "optionen": [
-        "Die Abgabe ist mit schriftlicher Erlaubnis der Eltern zulässig.",
-        "Die Abgabe ist erlaubt, wenn sie das Produkt nicht im Laden nutzt.",
-        "Die Abgabe an sie ist verboten."
+        "Die Abgabe verweigern.",
+        "Die Abgabe nach Prüfung der Unterschrift gestatten.",
+        "Die Abgabe gestatten, wenn nur eine kleine Menge gekauft wird."
       ],
       "richtig": [
-        2
+        0
       ],
-      "erklaerung": "Sie ist verboten.",
+      "erklaerung": "§ 10 JuSchG sieht keine entsprechende Ausnahme durch Elternzustimmung vor.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12079,16 +12082,16 @@ window.PS_EXTRAS = {
         "name": "Jugendschutzgesetz (JuSchG)",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "frage": "Warum kann ein Verkäufer bei einer altersbeschränkten Ware einen geeigneten Altersnachweis verlangen?",
+      "frage": "Ein Verkäufer prüft bei einem sehr jung wirkenden Kunden das Alter. Welchen rechtlichen Zweck hat das?",
       "optionen": [
-        "Um zu prüfen, ob die gesetzliche Altersvoraussetzung erfüllt ist.",
-        "Um bei Minderjährigen die Altersgrenze nach eigenem Ermessen zu senken.",
-        "Um die Verantwortung für die Abgabe vollständig an den Kunden zu übertragen."
+        "Die Erfüllung der für das Produkt geltenden Altersgrenze feststellen.",
+        "Die elterliche Zustimmung unabhängig von der Altersgrenze feststellen.",
+        "Eine vollständige Kundendatei als Voraussetzung jeder Abgabe erheben."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Um eine gesetzliche Altersgrenze zu prüfen.",
+      "erklaerung": "Bei Zweifeln muss das Alter geeignet überprüft werden.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12117,16 +12120,16 @@ window.PS_EXTRAS = {
         "name": "Jugendschutzgesetz (JuSchG)",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "frage": "Eine Gruppe möchte durch eine Abstimmung die Altersgrenze eines öffentlichen Angebots ändern. Was ist rechtlich maßgeblich?",
+      "frage": "Ein Club wirbt damit, dass Gäste über 14 willkommen sind. Was gilt bei einer gewöhnlichen öffentlichen Tanzveranstaltung ohne Ausnahme?",
       "optionen": [
-        "Die Mehrheit der anwesenden Personen.",
-        "Die geltende gesetzliche Regelung.",
-        "Die Zustimmung des ältesten Gruppenmitglieds."
+        "Die gesetzlichen Alters- und Begleitregelungen gelten trotzdem.",
+        "Die Werbung ersetzt die gesetzliche Altersgrenze.",
+        "Die Veranstaltungsregeln haben Vorrang vor dem JuSchG."
       ],
       "richtig": [
-        1
+        0
       ],
-      "erklaerung": "Nein, eine private Abstimmung ändert keine gesetzlichen Altersgrenzen.",
+      "erklaerung": "Anbieter können Schutzvorschriften nicht durch Werbung aufheben.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12136,16 +12139,16 @@ window.PS_EXTRAS = {
         "name": "Jugendschutzgesetz (JuSchG)",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "frage": "Welche Einordnung gilt für eine 13-jährige Person nach dem JuSchG grundsätzlich?",
+      "frage": "Eine Person ist 13 Jahre und elf Monate alt. Wie wird sie nach dem JuSchG grundsätzlich eingeordnet?",
       "optionen": [
-        "Jugendliche oder Jugendlicher",
-        "Volljährige oder Volljähriger",
-        "Kind"
+        "Jugendliche Person, weil das 14. Lebensjahr begonnen hat.",
+        "Jugendliche Person, wenn ein Elternteil zustimmt.",
+        "Kind."
       ],
       "richtig": [
         2
       ],
-      "erklaerung": "14 Jahre.",
+      "erklaerung": "Kind ist, wer noch nicht 14 Jahre alt ist.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12155,16 +12158,16 @@ window.PS_EXTRAS = {
         "name": "Jugendschutzgesetz (JuSchG)",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "frage": "Welche Altersgruppe bezeichnet das JuSchG grundsätzlich als Jugendliche?",
+      "frage": "Welche zwei Personen gehören beide zur Altersgruppe der Jugendlichen?",
       "optionen": [
-        "14 bis unter 18 Jahre",
-        "12 bis unter 18 Jahre",
-        "16 bis unter 21 Jahre"
+        "Eine 13-jährige und eine 17-jährige Person.",
+        "Eine 14-jährige und eine 17-jährige Person.",
+        "Eine 16-jährige und eine 18-jährige Person."
       ],
       "richtig": [
-        0
+        1
       ],
-      "erklaerung": "Bis unter 18 Jahre.",
+      "erklaerung": "Jugendliche sind 14 bis unter 18 Jahre alt.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12174,16 +12177,16 @@ window.PS_EXTRAS = {
         "name": "Jugendschutzgesetz (JuSchG)",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "frage": "Eine 15-jährige Person möchte eine öffentliche FSK-16-Vorstellung besuchen. Welche Regel gilt grundsätzlich?",
+      "frage": "Ein 15-Jähriger möchte mit einem erziehungsbeauftragten Erwachsenen eine FSK-16-Vorstellung besuchen. Was gilt?",
       "optionen": [
-        "Begleitung durch irgendeinen Erwachsenen hebt jede FSK-Freigabe auf.",
-        "Die Altersfreigabe muss eingehalten werden.",
-        "Die Freigabe ist nur eine freiwillige Empfehlung."
+        "Die FSK-16-Freigabe bleibt maßgeblich.",
+        "Die Erziehungsbeauftragung senkt die Altersfreigabe auf 14.",
+        "Die Vorstellung ist zulässig, wenn sie vor 22 Uhr endet."
       ],
       "richtig": [
-        1
+        0
       ],
-      "erklaerung": "Die gesetzliche Altersfreigabe muss eingehalten werden.",
+      "erklaerung": "Begleit- und Zeitregelungen ersetzen die Filmfreigabe nicht.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12212,16 +12215,16 @@ window.PS_EXTRAS = {
         "name": "Jugendschutzgesetz (JuSchG)",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "frage": "Eine 16-jährige Person hat die Zustimmung ihrer Eltern zum Zigarettenkauf. Was gilt für den Laden?",
+      "frage": "Eine 16-Jährige möchte mit Zustimmung ihrer Eltern eine nikotinfreie E-Zigarette kaufen. Was gilt?",
       "optionen": [
-        "Die elterliche Zustimmung ersetzt die Altersvoraussetzung.",
-        "Die Zustimmung ist gültig, wenn sie schriftlich vorgelegt wird.",
-        "Das gesetzliche Abgabeverbot bleibt bestehen."
+        "Die Abgabe im Geschäft ist nicht zulässig.",
+        "Die Abgabe ist wegen fehlenden Nikotins zulässig.",
+        "Die Abgabe ist bei anwesenden Eltern zulässig."
       ],
       "richtig": [
-        2
+        0
       ],
-      "erklaerung": "Sie ist verboten.",
+      "erklaerung": "§ 10 JuSchG erfasst auch nikotinfreie E-Zigaretten.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     }
@@ -12267,34 +12270,35 @@ window.PS_EXTRAS = {
     },
     {
       "id": "drogen-v3-3",
-      "frage": "Ist eine unbekannte Zusammensetzung einer Substanz ein zusätzlicher Risikofaktor?",
+      "frage": "Eine unbekannte Substanz ähnelt optisch einem bekannten Produkt. Was folgt daraus?",
       "optionen": [
-        "Ja",
-        "Nein",
-        "Nur bei legalen Produkten"
+        "Gleiche Farbe und Form belegen eine identische Zusammensetzung.",
+        "Die Herkunft ist nur bei auffälligem Geruch relevant.",
+        "Aussehen allein erlaubt keine zuverlässige Bestimmung von Zusammensetzung oder Wirkstoffgehalt."
       ],
       "richtig": [
-        0
+        2
       ],
-      "erklaerung": "Unbekannte Bestandteile und Konzentrationen erschweren die Risikoeinschätzung.",
+      "erklaerung": "Äußerliche Ähnlichkeit beweist keine identische Zusammensetzung.",
       "quelle": {
         "name": "drugcom – Risiken des Konsums",
         "url": "https://www.drugcom.de/haeufig-gestellte-fragen/allgemeine-fragen/wie-reduziere-ich-die-risiken-beim-drogenkonsum/"
       },
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "drogen-v4-tf-0",
-      "frage": "Warum lässt sich das Risiko einer unbekannten Substanz schwer beurteilen?",
+      "frage": "Warum können äußerlich gleich aussehende psychoaktive Produkte unterschiedliche Risiken haben?",
       "optionen": [
-        "Zusammensetzung und Wirkstoffgehalt können unbekannt sein.",
-        "Die äußere Form erlaubt eine sichere Bestimmung der Wirkung.",
-        "Der Preis gibt zuverlässig Auskunft über die Reinheit."
+        "Gleiches Aussehen garantiert gleiche Wirkung bei ähnlicher Verpackung.",
+        "Zusammensetzung, Wirkstoffgehalt und mögliche Verunreinigungen können variieren.",
+        "Unterschiede betreffen ausschließlich die rechtliche Einordnung."
       ],
       "richtig": [
-        0
+        1
       ],
-      "erklaerung": "Unbekannte Inhaltsstoffe erschweren die Risikoeinschätzung.",
+      "erklaerung": "Unbekannte Stoffeigenschaften erschweren verlässliche Risikobewertung.",
       "quelle": {
         "name": "drugcom – Risiken des Konsums",
         "url": "https://www.drugcom.de/haeufig-gestellte-fragen/allgemeine-fragen/wie-reduziere-ich-die-risiken-beim-drogenkonsum/"
@@ -12304,16 +12308,16 @@ window.PS_EXTRAS = {
     },
     {
       "id": "drogen-v4-tf-1",
-      "frage": "Welche Aussage über Wechselwirkungen beim Mischkonsum ist richtig?",
+      "frage": "Eine Person kombiniert Substanzen, deren Einzelwirkungen sie bereits kennt. Was folgt daraus nicht automatisch?",
       "optionen": [
-        "Die Wirkungen entsprechen immer exakt der Summe der Einzelwirkungen.",
-        "Wirkungen und Risiken können sich verändern oder verstärken.",
-        "Die Risiken richten sich ausschließlich nach dem zuerst konsumierten Stoff."
+        "Dass sich Wirkung und Risiko des Mischkonsums zuverlässig vorhersagen lassen.",
+        "Dass Wechselwirkungen möglich sind.",
+        "Dass gesundheitliche Risiken sich verändern können."
       ],
       "richtig": [
-        1
+        0
       ],
-      "erklaerung": "Wechselwirkungen können Gefahren verstärken.",
+      "erklaerung": "Kenntnis der Einzelwirkungen reicht nicht zur sicheren Vorhersage von Wechselwirkungen aus.",
       "quelle": {
         "name": "drugcom – Risiken des Konsums",
         "url": "https://www.drugcom.de/haeufig-gestellte-fragen/allgemeine-fragen/wie-reduziere-ich-die-risiken-beim-drogenkonsum/"
@@ -12327,16 +12331,16 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Welche langfristige Folge kann regelmäßiger Konsum psychoaktiver Substanzen haben?",
+      "frage": "Eine Person konsumiert über längere Zeit regelmäßig eine psychoaktive Substanz. Welche Folgen sind möglich?",
       "optionen": [
-        "Ein sicherer Ausschluss späterer Entzugsbeschwerden",
-        "Eine grundsätzlich verringerte Empfindlichkeit gegenüber allen Gesundheitsrisiken",
-        "Abhängigkeit und gesundheitliche Schäden"
+        "Ausschließlich Gewöhnung ohne gesundheitliche Folgen.",
+        "Dauerhaft verbesserte Verträglichkeit aller anderen Substanzen.",
+        "Abhängigkeit und gesundheitliche Beeinträchtigungen."
       ],
       "richtig": [
         2
       ],
-      "erklaerung": "Er kann mit Abhängigkeit und gesundheitlichen Schäden verbunden sein.",
+      "erklaerung": "Regelmäßiger Konsum kann abhängig machen und gesundheitliche Risiken verursachen.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12365,16 +12369,16 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Zwei äußerlich ähnliche Substanzen stammen aus unbekannten Quellen. Was ist zu beachten?",
+      "frage": "Zwei äußerlich ähnliche Produkte stammen aus unterschiedlichen unbekannten Quellen. Welche Schlussfolgerung ist angemessen?",
       "optionen": [
-        "Inhaltsstoffe und Wirkstoffgehalt können sich unterscheiden.",
-        "Gleiches Aussehen belegt gleiche Zusammensetzung.",
-        "Gleiche Verpackung schließt Verunreinigungen aus."
+        "Identische Form garantiert einen gleichen Wirkstoffgehalt.",
+        "Unterschiedliche Herkunft beeinflusst nur den Preis, nicht das gesundheitliche Risiko.",
+        "Form und Farbe beweisen keine gleichen Inhaltsstoffe oder Wirkstoffmengen."
       ],
       "richtig": [
-        0
+        2
       ],
-      "erklaerung": "Zusammensetzung und Wirkstoffgehalt können unklar sein.",
+      "erklaerung": "Äußerliche Merkmale lassen keine verlässliche Beurteilung zu.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12405,14 +12409,14 @@ window.PS_EXTRAS = {
       },
       "frage": "Ein Freund äußert selbst Zweifel an seinem Konsum. Welche Unterstützung ist angemessen?",
       "optionen": [
-        "Eine Diagnose allein anhand seiner Aussage festlegen.",
-        "Respektvoll nachfragen und geeignete Beratung anbieten.",
-        "Seine Entscheidung über jede weitere Hilfe ohne Rücksprache übernehmen."
+        "Ihn anhand einzelner Angaben selbst abschließend diagnostizieren.",
+        "Seine Bedenken erst ernst nehmen, wenn er Entzugssymptome nachweist.",
+        "Offen zuhören, Sorgen ernst nehmen und geeignete Beratung anbieten."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "Respektvoll ansprechen und Beratung anbieten.",
+      "erklaerung": "Respektvolle Unterstützung kann den Zugang zu fachlicher Hilfe erleichtern.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12422,16 +12426,16 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Eine Person fühlt sich nach Alkoholkonsum subjektiv noch fit. Was kann trotzdem beeinträchtigt sein?",
+      "frage": "Eine Person fühlt sich nach Alkoholkonsum subjektiv leistungsfähig. Was gilt?",
       "optionen": [
-        "Ausschließlich die Fähigkeit, Geschmack zu beurteilen",
-        "Nur das Langzeitgedächtnis ohne Einfluss auf Reaktionen",
-        "Wahrnehmung, Aufmerksamkeit und Reaktionsfähigkeit"
+        "Das subjektive Gefühl zeigt zuverlässig normale Fähigkeiten.",
+        "Aufmerksamkeit, Wahrnehmung und Reaktion können trotzdem beeinträchtigt sein.",
+        "Beeinträchtigung tritt nur bei starker Müdigkeit auf."
       ],
       "richtig": [
-        2
+        1
       ],
-      "erklaerung": "Er kann Wahrnehmung und Reaktionsfähigkeit beeinträchtigen.",
+      "erklaerung": "Subjektives Empfinden ist kein zuverlässiger Maßstab der Fahrtüchtigkeit.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12441,16 +12445,16 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Warum kann eine Fahrt nach Substanzkonsum gefährlich sein, obwohl man sich wach fühlt?",
+      "frage": "Eine Person fühlt sich nach Substanzkonsum wach und will ein Fahrzeug führen. Warum genügt Wachheit nicht?",
       "optionen": [
-        "Aufmerksamkeit und Reaktion können trotzdem beeinträchtigt sein.",
-        "Das subjektive Wachheitsgefühl bestätigt die Fahrtüchtigkeit.",
-        "Eine Beeinträchtigung tritt nur bei gleichzeitigem Konsum mehrerer Stoffe auf."
+        "Reaktion, Wahrnehmung und Urteilsfähigkeit können trotz Wachheit beeinträchtigt sein.",
+        "Wachheit beweist normale Reaktionsfähigkeit bei verständlicher Sprache.",
+        "Fahrtüchtigkeit hängt ausschließlich vom Vorliegen von Müdigkeit ab."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Aufmerksamkeit und Reaktion können beeinträchtigt sein.",
+      "erklaerung": "Verschiedene Fähigkeiten können unabhängig vom Wachheitsgefühl beeinträchtigt sein.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12460,16 +12464,16 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Wofür kann eine Suchtberatungsstelle genutzt werden?",
+      "frage": "Jemand möchte seinen Konsum verändern, weiß aber nicht, ob eine Abhängigkeit vorliegt. Was kann Suchtberatung leisten?",
       "optionen": [
-        "Ausschließlich die Bestätigung einer bereits feststehenden Diagnose",
-        "Beratung und Unterstützung bei Konsumproblemen sowie Vermittlung weiterer Hilfe",
-        "Nur die Durchführung gerichtlicher Abstinenznachweise"
+        "Durch ein Gespräch jede medizinische Diagnose ersetzen.",
+        "Nur Personen mit bereits bestätigter Abhängigkeit beraten.",
+        "Konsum und Risiken besprechen, Unterstützung anbieten und weitere Hilfen vermitteln."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "Beratung und Unterstützung bei Problemen mit Konsum.",
+      "erklaerung": "Beratung ist auch bei Unsicherheit und frühen Problemen möglich.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12479,16 +12483,16 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Eine psychoaktive Substanz ist legal erhältlich. Welche Folgerung ist möglich?",
+      "frage": "Ein psychoaktiver Stoff ist legal erhältlich. Welche Schlussfolgerung zur Gesundheit ist richtig?",
       "optionen": [
-        "Legale Substanzen haben kein Abhängigkeitspotenzial.",
-        "Gesundheitsrisiken bestehen erst nach einem gesetzlichen Verbot.",
-        "Die Legalität allein belegt keine gesundheitliche Unbedenklichkeit."
+        "Legalität garantiert, dass jede Verwendungsform geprüft und sicher ist.",
+        "Legalität ist kein Nachweis gesundheitlicher Unbedenklichkeit.",
+        "Risiken sind ausschließlich bei illegalen Stoffen relevant."
       ],
       "richtig": [
-        2
+        1
       ],
-      "erklaerung": "Nein, auch legale Substanzen können schaden.",
+      "erklaerung": "Rechtlicher Status und gesundheitliche Risiken sind unterschiedliche Kriterien.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12498,16 +12502,16 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Welche Aussage über regelmäßigen Konsum und Abhängigkeit trifft zu?",
+      "frage": "Welche Information ist für die Einschätzung problematischen Substanzkonsums besonders relevant?",
       "optionen": [
-        "Regelmäßiger Konsum kann das Risiko einer Abhängigkeit erhöhen.",
-        "Regelmäßiger Konsum beweist bereits allein eine Abhängigkeit.",
-        "Abhängigkeit ist ausschließlich bei illegalen Substanzen möglich."
+        "Ob der Konsum wiederholt zu Kontrollverlust oder negativen Folgen führt.",
+        "Nur, ob der Stoff im Handel erhältlich ist.",
+        "Nur, ob andere Personen denselben Stoff konsumieren."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Er kann mit Abhängigkeit und gesundheitlichen Schäden verbunden sein.",
+      "erklaerung": "Konsumfolgen und Kontrollfähigkeit sind wichtige Aspekte der fachlichen Einschätzung.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12517,16 +12521,16 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Dieselbe Menge wirkt nach wiederholtem Konsum schwächer. Welche Erklärung kommt infrage?",
+      "frage": "Dieselbe Substanzmenge wirkt nach wiederholtem Konsum schwächer. Welcher Begriff passt?",
       "optionen": [
-        "Nachweislich vollständige Entgiftung",
-        "Toleranzentwicklung",
-        "Ausschluss körperlicher Gewöhnung"
+        "Entzugserscheinung während einer Konsumpause",
+        "Akute Überempfindlichkeit",
+        "Toleranzentwicklung"
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "Die Wirkung einer gleichen Menge kann bei wiederholtem Konsum abnehmen.",
+      "erklaerung": "Toleranz beschreibt abnehmende Wirkung bei wiederholter Exposition.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12536,16 +12540,16 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Eine unbekannte Substanz wird als besonders rein angepriesen. Was kann aus dieser Behauptung allein geschlossen werden?",
+      "frage": "Ein Produkt unbekannter Herkunft wird als besonders rein angepriesen. Was ist gerechtfertigt?",
       "optionen": [
-        "Die Aussage genügt als Nachweis der Reinheit.",
-        "Ein hoher Preis bestätigt die angegebene Zusammensetzung.",
-        "Reinheit und Wirkstoffgehalt bleiben ohne verlässliche Prüfung unklar."
+        "Der Werbehinweis ist ein ausreichender Nachweis geprüfter Reinheit.",
+        "Die Behauptung allein erlaubt keine verlässliche Aussage über Reinheit oder Wirkstoffgehalt.",
+        "Eine bekannte Produktbezeichnung schließt Verunreinigungen aus."
       ],
       "richtig": [
-        2
+        1
       ],
-      "erklaerung": "Zusammensetzung und Wirkstoffgehalt können unklar sein.",
+      "erklaerung": "Ungeprüfte Angaben belegen keine Zusammensetzung.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
