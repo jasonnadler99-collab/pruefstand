@@ -1,4 +1,3 @@
-/* Prüfstand – redaktionell überarbeiteter Fragenkatalog. */
 window.PRUEFUNG = {
   "id": "verkehrszeichen",
   "titel": "Verkehrszeichen",
@@ -25,7 +24,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "Zeichen 206 StVO",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "vz02",
@@ -48,7 +47,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "Zeichen 205 StVO",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "vz03",
@@ -71,7 +70,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "Zeichen 306 StVO",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "vz04",
@@ -94,7 +93,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "Zeichen 267 StVO",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "vz05",
@@ -140,7 +139,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "Zeichen 250 StVO",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "vz07",
@@ -186,7 +185,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "Zeichen 286 StVO",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "vz09",
@@ -209,7 +208,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "Zeichen 220 StVO",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "vz10",
@@ -232,7 +231,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "Zeichen 101 StVO",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "vz11",
@@ -253,7 +252,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "StVO Anlage 1",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "vz12",
@@ -295,7 +294,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 8 StVO",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "vz14",
@@ -316,7 +315,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§§ 36, 37, 41, 8 StVO",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "vz15",
@@ -337,7 +336,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 37 StVO",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "vz16",
@@ -379,7 +378,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 38 StVO",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "vz18",
@@ -415,7 +414,7 @@ window.PRUEFUNG = {
       "richtig": [
         1
       ],
-      "erklaerung": "Zeichen 209 in der dargestellten Variante schreibt Geradeausfahrt vor.",
+      "erklaerung": "Das dargestellte Gebotszeichen schreibt die Fahrtrichtung geradeaus vor.",
       "quelle": {
         "name": "StVO Anlage 2 (Vorschriftzeichen), gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
@@ -444,7 +443,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 37 Abs. 2 StVO",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     }
   ]
 };
