@@ -1,4 +1,4 @@
-/* Prüfstand – geprüfte Struktur und überarbeitete Kontextfragen. */
+/* Prüfstand – Fragenkatalog mit überarbeiteten Fallfragen und plausiblen Antwortalternativen. */
 window.PS_TOPICS = [
   {
     "id": "erste-hilfe",
@@ -26,57 +26,60 @@ window.PS_TOPICS = [
       },
       {
         "id": "erste-hilfe-v3-2",
-        "frage": "Ein bewusstloser Erwachsener atmet normal. Was ist angemessen?",
+        "frage": "Eine erwachsene Person reagiert nicht, atmet nach dem Freimachen der Atemwege aber regelmäßig. Welche Maßnahme ist jetzt angezeigt?",
         "optionen": [
-          "Stabile Seitenlage, Notruf und Atmung kontrollieren",
-          "Allein lassen",
-          "Wasser einflößen"
+          "Stabile Seitenlage, 112 und wiederholte Atemkontrolle",
+          "Rückenlage, 112 und Puls am Handgelenk beobachten",
+          "Oberkörper aufrichten, 116117 und Atemkontrolle"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Die Atemwege sollen frei bleiben; die Atmung muss weiter beobachtet werden.",
+        "erklaerung": "Bei Bewusstlosigkeit mit normaler Atmung schützt die Seitenlage die Atemwege. Die Atmung muss weiter kontrolliert werden.",
         "quelle": {
           "name": "DRK – Bewusstlosigkeit und Erste Hilfe",
           "url": "https://www.kv-nr.drk.de/angebote/erste-hilfe/kleiner-lebensretter/bewusstlosigkeit.html"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v3-3",
-        "frage": "Ein bewusstloser Erwachsener atmet nicht normal. Was ist nötig?",
+        "frage": "Nach einem Zusammenbruch reagiert ein Erwachsener nicht und schnappt vereinzelt nach Luft. Wie handelst du?",
         "optionen": [
-          "112 veranlassen und Wiederbelebung beginnen",
-          "Auf das Erwachen warten",
-          "In einen Stuhl setzen"
+          "112 alarmieren lassen und auf regelmäßige Atmung warten",
+          "112 alarmieren lassen und sofort mit der Wiederbelebung beginnen",
+          "112 alarmieren lassen und zunächst die Seitenlage herstellen"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Fehlende normale Atmung ist ein lebensbedrohlicher Notfall.",
+        "erklaerung": "Schnappatmung ist keine normale Atmung. Beginne die Wiederbelebung und befolge die Leitstellenanweisungen.",
         "quelle": {
           "name": "DRK – Bewusstlosigkeit und Erste Hilfe",
           "url": "https://www.kv-nr.drk.de/angebote/erste-hilfe/kleiner-lebensretter/bewusstlosigkeit.html"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v3-4",
-        "frage": "Weshalb solltest du andere Umstehende gezielt ansprechen?",
+        "frage": "Du leistest Erste Hilfe. Mehrere Passanten stehen daneben, noch niemand hat den Rettungsdienst gerufen. Was ist am wirksamsten?",
         "optionen": [
-          "Damit Aufgaben wie der Notruf übernommen werden",
-          "Damit niemand eingreift",
-          "Damit alle die Szene filmen"
+          "Die gesamte Gruppe gleichzeitig um einen Anruf bitten",
+          "Alle Passanten zunächst nach ihrer Erste-Hilfe-Erfahrung fragen",
+          "Eine bestimmte Person mit dem Notruf beauftragen und eine Rückmeldung verlangen"
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Konkrete Aufgaben können die Hilfe beschleunigen.",
+        "erklaerung": "Ein konkreter Auftrag verringert die Gefahr, dass sich niemand verantwortlich fühlt.",
         "quelle": {
           "name": "DRK – Bewusstlosigkeit und Erste Hilfe",
           "url": "https://www.kv-nr.drk.de/angebote/erste-hilfe/kleiner-lebensretter/bewusstlosigkeit.html"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v3-5",
@@ -98,21 +101,22 @@ window.PS_TOPICS = [
       },
       {
         "id": "erste-hilfe-v3-6",
-        "frage": "Ersetzt ein Online-Quiz einen praktischen Erste-Hilfe-Kurs?",
+        "frage": "Welche Fähigkeit lässt sich durch einen schriftlichen Erste-Hilfe-Test am wenigsten zuverlässig überprüfen?",
         "optionen": [
-          "Nein",
-          "Ja, grundsätzlich",
-          "Ja, bei voller Punktzahl"
+          "Eine Herzdruckmassage mit passender Tiefe und Frequenz ausführen",
+          "Die Rufnummer für einen Rettungsdiensteinsatz benennen",
+          "Schnappatmung anhand einer Beschreibung einordnen"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Praktische Übungen und fachliche Anleitung sind wichtig.",
+        "erklaerung": "Praktische Fertigkeiten brauchen praktische Übung und Rückmeldung.",
         "quelle": {
           "name": "DRK – Bewusstlosigkeit und Erste Hilfe",
           "url": "https://www.kv-nr.drk.de/angebote/erste-hilfe/kleiner-lebensretter/bewusstlosigkeit.html"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v4-tf-0",
@@ -156,18 +160,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Was meldest du zuerst bei einem Notruf, wenn danach gefragt wird?",
+        "frage": "Du rufst nach einem Unfall in einer unbekannten Straße die 112. Die Leitstelle fragt nach dem Einsatzort. Welche Angabe ist am hilfreichsten?",
         "optionen": [
-          "Den Ort des Notfalls möglichst genau.",
-          "Nur deinen Lieblingsnamen."
+          "Name der verletzten Person, Alter und vermutete Ursache",
+          "Straße, nächstgelegene Hausnummer und erkennbare Orientierungspunkte",
+          "Stadtbezirk, ungefährer Unfallzeitpunkt und dein Wohnort"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Den Ort des Notfalls möglichst genau.",
+        "erklaerung": "Mit einer möglichst genauen Ortsangabe kann die Leitstelle Hilfe gezielt entsenden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-02",
@@ -776,75 +780,79 @@ window.PS_TOPICS = [
     "fragen": [
       {
         "id": "finanzen-v3-1",
-        "frage": "Du erhältst 900 € und hast feste Ausgaben von 620 €. Wie viel bleibt zunächst?",
+        "frage": "Dir stehen monatlich 900 € zur Verfügung. 620 € sind Fixkosten, 180 € sind für Lebensmittel eingeplant. Eine Jahresrechnung von 240 € soll durch monatliche Rücklagen gedeckt werden. Wie viel bleibt frei?",
         "optionen": [
-          "280 €",
-          "380 €",
-          "620 €"
+          "100 €",
+          "60 €",
+          "80 €"
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "900 minus 620 ergibt 280.",
+        "erklaerung": "240 € geteilt durch zwölf ergeben 20 €. 900 − 620 − 180 − 20 = 80 €.",
         "quelle": {
           "name": "Verbraucherzentrale – Haushaltsbuch",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "finanzen-v3-2",
-        "frage": "Was gehört typischerweise zu den festen monatlichen Ausgaben?",
+        "frage": "Welche Ausgabe ist in einem Monatsbudget am ehesten als vertraglich gebundene Fixausgabe einzuordnen?",
         "optionen": [
-          "Miete",
-          "Ein einmaliger Kinobesuch",
-          "Ein spontaner Snack"
+          "Ein monatlicher Mobilfunktarif von 15 €",
+          "Ein monatlich schwankender Lebensmitteleinkauf",
+          "Ein freiwillig eingeplanter Freizeitbetrag von 15 €"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Miete fällt regelmäßig an und sollte eingeplant werden.",
+        "erklaerung": "Ein vereinbarter monatlicher Tarif wird regelmäßig fällig; ein selbst gesetztes Ausgabenlimit ist keine vertragliche Verpflichtung.",
         "quelle": {
           "name": "Verbraucherzentrale – Haushaltsbuch",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "finanzen-v3-3",
-        "frage": "Wozu dient ein Haushaltsbuch?",
+        "frage": "Dein Kontostand beträgt 260 €. Morgen werden 190 € Miete abgebucht; außerdem sind 40 € für eine bereits bestellte Lieferung fällig. Wie viel ist ohne weitere Einnahmen noch frei verfügbar?",
         "optionen": [
-          "Einnahmen und Ausgaben überblicken",
-          "Schulden automatisch löschen",
-          "Preise von außen ändern"
+          "110 €",
+          "30 €",
+          "70 €"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Die Übersicht hilft, finanzielle Entscheidungen zu planen.",
+        "erklaerung": "Beide offenen Zahlungen müssen berücksichtigt werden: 260 − 190 − 40 = 30 €.",
         "quelle": {
           "name": "Verbraucherzentrale – Haushaltsbuch",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "finanzen-v3-4",
-        "frage": "Du möchtest etwas kaufen, das nicht ins Budget passt. Was ist sinnvoll?",
+        "frage": "Ein Gerät kostet sofort 480 €. Alternativ sind zwölf Raten zu 43 € und einmalig 12 € Gebühr möglich. Wie hoch sind die zusätzlichen Kosten der Ratenzahlung?",
         "optionen": [
-          "Kauf verschieben und sparen",
-          "Rechnungen ignorieren",
-          "Jeden Monat unüberlegt mehr ausgeben"
+          "36 €",
+          "60 €",
+          "48 €"
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Ein Kauf sollte die Finanzierung wichtiger Ausgaben nicht gefährden.",
+        "erklaerung": "12 × 43 € + 12 € = 528 €. Gegenüber 480 € sind das 48 € mehr.",
         "quelle": {
           "name": "Verbraucherzentrale – Haushaltsbuch",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "finanzen-v3-5",
@@ -1475,18 +1483,18 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "Bei Ratenkäufen entscheidet ausschließlich die niedrigste Monatsrate darüber, welches Angebot insgesamt am günstigsten ist.",
+        "frage": "Angebot A kostet 18 Raten zu 28 €, Angebot B zwölf Raten zu 39 € plus 25 € Gebühr. Welches Angebot ist insgesamt günstiger?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "B, um 11 €",
+          "A, um 11 €",
+          "B, um 36 €"
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Zinsen und Gebühren können den Kauf verteuern.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "A kostet 504 €, B kostet 493 €. Die Differenz beträgt 11 €.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "finanzen-v5-16",
@@ -1610,57 +1618,60 @@ window.PS_TOPICS = [
       },
       {
         "id": "wohnung-v3-3",
-        "frage": "Wie hoch darf eine vereinbarte Geldkaution bei Wohnraum grundsätzlich höchstens sein?",
+        "frage": "Eine Wohnung hat 480 € Nettokaltmiete, 110 € Betriebskostenvorauszahlung und 70 € Heizkostenvorauszahlung. Welche maximale Geldkaution gilt grundsätzlich nach § 551 BGB?",
         "optionen": [
-          "Drei Monatsmieten ohne ausgewiesene Betriebskosten",
-          "Sechs Warmmieten",
-          "Beliebig hoch"
+          "1.980 €",
+          "1.440 €",
+          "1.770 €"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "§ 551 BGB begrenzt die Sicherheit auf drei entsprechende Monatsmieten.",
+        "erklaerung": "Die Grenze beträgt drei Monatsmieten ohne ausgewiesene Betriebskosten: 3 × 480 €.",
         "quelle": {
-          "name": "BGB § 551",
+          "name": "§ 551 BGB",
           "url": "https://www.gesetze-im-internet.de/bgb/__551.html"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v3-4",
-        "frage": "Wie darf eine vereinbarte Geldkaution grundsätzlich bezahlt werden?",
+        "frage": "Die vereinbarte Geldkaution beträgt 900 €. Der Vermieter verlangt den gesamten Betrag vor der Schlüsselübergabe. Welche gesetzliche Teilzahlungsmöglichkeit besteht grundsätzlich?",
         "optionen": [
-          "In drei gleichen monatlichen Teilzahlungen",
-          "Nur komplett vor der Besichtigung",
-          "Ausschließlich bar"
+          "450 € zu Mietbeginn und 450 € bei der nächsten Mietzahlung",
+          "900 € spätestens am Ende des ersten Mietmonats",
+          "300 € zu Mietbeginn, je 300 € mit den zwei folgenden Mietzahlungen"
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "§ 551 BGB gewährt das Recht auf drei Teilzahlungen.",
+        "erklaerung": "§ 551 BGB erlaubt drei gleiche monatliche Teilzahlungen; die erste ist zu Beginn des Mietverhältnisses fällig.",
         "quelle": {
-          "name": "BGB § 551",
+          "name": "§ 551 BGB",
           "url": "https://www.gesetze-im-internet.de/bgb/__551.html"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v3-5",
-        "frage": "Du hast 450 € Kaltmiete und 120 € Vorauszahlung für Betriebskosten. Wie hoch ist diese Summe?",
+        "frage": "Die Nettokaltmiete beträgt 450 €, die Betriebskostenvorauszahlung 120 € und die Heizkostenvorauszahlung 65 €. Strom kostet separat 45 €. Welche monatlichen Gesamtkosten ergeben sich für diese vier Posten?",
         "optionen": [
-          "570 €",
-          "450 €",
-          "330 €"
+          "680 €",
+          "635 €",
+          "570 €"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "450 plus 120 ergibt 570; weitere Kosten können hinzukommen.",
+        "erklaerung": "450 + 120 + 65 + 45 = 680 €. Separat gezahlter Strom gehört zur persönlichen Wohnkostenplanung.",
         "quelle": {
           "name": "Verbraucherzentrale – Haushaltsbuch",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v3-6",
@@ -1741,18 +1752,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Warum notierst du Zählerstände beim Einzug?",
+        "frage": "Im Übergabeprotokoll stehen 1.480 kWh, auf der ersten Stromrechnung beginnt die Abrechnung bei 1.390 kWh. Was solltest du zuerst tun?",
         "optionen": [
-          "Um den Ausgangsstand für Abrechnungen zu dokumentieren.",
-          "Um Energie ohne Vertrag kostenlos zu erhalten."
+          "Den Abschlag ändern, ohne den Anfangszählerstand zu prüfen",
+          "Den dokumentierten Anfangszählerstand mit dem Versorger klären",
+          "Die Differenz als Grundpreis der Stromversorgung akzeptieren"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Um den Ausgangsstand für Abrechnungen zu dokumentieren.",
+        "erklaerung": "Der Anfangszählerstand beeinflusst den abgerechneten Verbrauch. Ein Übergabeprotokoll kann die Klärung erleichtern.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-03",
@@ -2218,19 +2229,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Was kann die Betriebskostenabrechnung ergeben, wenn Vorauszahlungen zu niedrig waren?",
+        "frage": "Du zahlst monatlich 125 € Betriebskostenvorauszahlung. Die ordnungsgemäße Jahresabrechnung weist für deinen Zeitraum 1.740 € umlagefähige Betriebskosten aus. Wie hoch ist der Saldo?",
         "optionen": [
-          "Eine Nachzahlung.",
-          "Automatisch eine Mietbefreiung.",
-          "Immer eine Rückzahlung."
+          "240 € Guthaben",
+          "125 € Nachzahlung",
+          "240 € Nachzahlung"
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Eine Nachzahlung.",
+        "erklaerung": "12 × 125 € sind 1.500 €. 1.740 − 1.500 = 240 € Nachzahlung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-28",
@@ -2342,21 +2352,22 @@ window.PS_TOPICS = [
     "fragen": [
       {
         "id": "rechte-v3-1",
-        "frage": "Wann tritt in Deutschland die Volljährigkeit ein?",
+        "frage": "Eine Person wird am 10. Mai 18 Jahre alt. Ab wann ist sie nach § 2 BGB volljährig?",
         "optionen": [
-          "Mit Vollendung des 18. Lebensjahres",
-          "Mit 16",
-          "Mit 21"
+          "Ab Beginn des 10. Mai",
+          "Ab dem Zeitpunkt ihrer Geburt am 10. Mai",
+          "Ab Beginn des 11. Mai"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Das steht in § 2 BGB.",
+        "erklaerung": "Die Volljährigkeit tritt mit Vollendung des 18. Lebensjahres ein, also zu Beginn des 18. Geburtstags.",
         "quelle": {
           "name": "Bürgerliches Gesetzbuch",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "rechte-v3-2",
@@ -2378,21 +2389,22 @@ window.PS_TOPICS = [
       },
       {
         "id": "rechte-v3-3",
-        "frage": "Was bedeutet Rechtsfähigkeit eines Menschen?",
+        "frage": "Ein fünfjähriges Kind erbt Geld. Welche Einordnung unterscheidet Rechtsfähigkeit und Geschäftsfähigkeit korrekt?",
         "optionen": [
-          "Rechte und Pflichten haben können",
-          "Immer jeden Vertrag allein schließen dürfen",
-          "Immer strafrechtlich verantwortlich sein"
+          "Durch das Erbe wird es für Vermögensgeschäfte beschränkt geschäftsfähig.",
+          "Es kann Rechte haben, obwohl es selbst grundsätzlich keine wirksamen Verträge schließen kann.",
+          "Es kann erst mit sieben Jahren Träger von Vermögensrechten werden."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Rechtsfähigkeit ist nicht dasselbe wie Geschäftsfähigkeit.",
+        "erklaerung": "Rechtsfähigkeit beginnt mit vollendeter Geburt. Kinder unter sieben Jahren sind grundsätzlich geschäftsunfähig.",
         "quelle": {
           "name": "Bürgerliches Gesetzbuch",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "rechte-v3-4",
@@ -2432,21 +2444,22 @@ window.PS_TOPICS = [
       },
       {
         "id": "rechte-v3-6",
-        "frage": "Kann ein Lernquiz eine verbindliche Rechtsberatung im Einzelfall ersetzen?",
+        "frage": "Zwei Ratgeber kommen bei einer Vertragsfrage zu unterschiedlichen Ergebnissen. Was ist für die rechtliche Einordnung besonders entscheidend?",
         "optionen": [
-          "Nein",
-          "Ja, bei 100 Prozent",
-          "Ja, wenn es online ist"
+          "Veröffentlichungsdatum und Zahl der Aufrufe der beiden Ratgeber",
+          "Die häufigste Antwort in einem allgemeinen Rechtsquiz",
+          "Aktueller Gesetzeswortlaut, Vertragsinhalt und konkreter Sachverhalt"
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Einzelfälle können rechtlich komplex sein.",
+        "erklaerung": "Rechtsfragen hängen oft von Voraussetzungen, Ausnahmen und dem Einzelfall ab.",
         "quelle": {
           "name": "Bürgerliches Gesetzbuch",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "rechte-v4-tf-0",
@@ -2966,19 +2979,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Welche Aussage beschreibt Besitz an einer geliehenen Sache?",
+        "frage": "Du leihst dir ein Fahrrad für ein Wochenende und hast es in deiner Wohnung. Welche Stellung hast du während der Leihe grundsätzlich?",
         "optionen": [
-          "Der Entleiher kann die tatsächliche Sachherrschaft haben, ohne Eigentümer zu sein.",
-          "Der Entleiher wird immer automatisch Eigentümer.",
-          "Geliehene Sachen können niemals in Besitz genommen werden."
+          "Besitzer, aber nicht Eigentümer",
+          "Eigentümer, aber nicht Besitzer",
+          "Besitzer und Eigentümer bis zur Rückgabe"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Der Entleiher kann die tatsächliche Sachherrschaft haben, ohne Eigentümer zu sein.",
+        "erklaerung": "Besitz ist die tatsächliche Sachherrschaft; Eigentum ist die rechtliche Zuordnung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-27",
@@ -3046,19 +3058,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Was bedeutet ein Mietvertrag im Unterschied zum Kauf einer Sache?",
+        "frage": "Du mietest für einen Monat eine Waschmaschine. Welche Hauptwirkung unterscheidet die Miete vom Kauf?",
         "optionen": [
-          "Er räumt grundsätzlich Gebrauch gegen vereinbartes Entgelt ein, ohne das Eigentum zu übertragen.",
-          "Er überträgt immer das Eigentum.",
-          "Er enthält grundsätzlich keine Pflichten."
+          "Du erwirbst einen Anspruch auf Eigentumsübertragung nach der letzten Mietzahlung.",
+          "Du erhältst zeitlich begrenzten Gebrauch gegen Entgelt, ohne dadurch Eigentümer zu werden.",
+          "Du erhältst Eigentum bis zum Ablauf des Mietmonats."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Er räumt grundsätzlich Gebrauch gegen vereinbartes Entgelt ein, ohne das Eigentum zu übertragen.",
+        "erklaerung": "Ein Mietvertrag ermöglicht Gebrauch, ein Kaufvertrag verpflichtet grundsätzlich zur Eigentumsübertragung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-31",
@@ -3146,57 +3157,60 @@ window.PS_TOPICS = [
       },
       {
         "id": "medien-v3-3",
-        "frage": "Eine Nachricht fordert dich auf, ein Passwort einzugeben. Was ist sicherer?",
+        "frage": "Eine Nachricht wirkt wie eine echte Bankmitteilung und fordert eine erneute Anmeldung. Die angezeigte Absenderadresse sieht korrekt aus. Wie prüfst du sie am sichersten?",
         "optionen": [
-          "Den Dienst über einen bekannten offiziellen Weg öffnen",
-          "Den Link blind öffnen",
-          "Das Passwort zurückschicken"
+          "Den Link öffnen und nur bei fehlendem Schlosssymbol abbrechen",
+          "Auf die Nachricht antworten und um eine Bestätigung bitten",
+          "Die Bank-App unabhängig von der Nachricht öffnen und dort nachsehen"
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Unerwartete Nachrichten können Phishing sein.",
+        "erklaerung": "Absender und Webseiten können täuschend echt aussehen. Ein unabhängiger Zugang ist sicherer.",
         "quelle": {
           "name": "BSI – Verbraucherschutz",
           "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "medien-v3-4",
-        "frage": "Was ist eine sinnvolle Reaktion auf eine sensationelle unbelegte Nachricht?",
+        "frage": "Drei Portale verbreiten dieselbe Meldung. Alle beziehen sich auf einen nicht überprüften Social-Media-Beitrag. Wie viele unabhängig voneinander bestätigte Quellen liegen damit vor?",
         "optionen": [
-          "Unabhängige Quellen vergleichen",
-          "Sofort teilen",
-          "Nur die Zahl der Likes prüfen"
+          "Keine bestätigte unabhängige Quelle",
+          "Eine bestätigte unabhängige Quelle",
+          "Drei bestätigte unabhängige Quellen"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Mehrere verlässliche Quellen helfen bei der Einordnung.",
+        "erklaerung": "Mehrere Wiederholungen derselben ungeprüften Behauptung sind keine unabhängigen Bestätigungen.",
         "quelle": {
           "name": "BSI – Verbraucherschutz",
           "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "medien-v3-5",
-        "frage": "Ein KI-Text klingt überzeugend. Ist er automatisch korrekt?",
+        "frage": "Ein KI-Text nennt eine Studie mit Titel und Jahreszahl. Wie überprüfst du die zentrale Behauptung?",
         "optionen": [
-          "Nein",
-          "Ja",
-          "Nur wenn er lang ist"
+          "Eine zweite KI nach derselben Studie fragen und übereinstimmende Antworten übernehmen",
+          "Die Studie suchen und prüfen, ob ihre Ergebnisse die Aussage tatsächlich stützen",
+          "Dieselbe KI bitten, ihre Antwort mit größerer Sicherheit zu wiederholen"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "KI kann Fehler erzeugen; wichtige Aussagen müssen überprüft werden.",
+        "erklaerung": "Auch überzeugend formulierte KI-Antworten können Quellen erfinden oder falsch wiedergeben.",
         "quelle": {
           "name": "BSI – Verbraucherschutz",
           "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "medien-v3-6",
@@ -3775,19 +3789,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Eine Aufnahme wurde Jahre vor dem behaupteten Ereignis veröffentlicht. Was ist daraus zu schließen?",
+        "frage": "Ein Video soll eine Demonstration von gestern zeigen. Die Rückwärtssuche findet eine identische Aufnahme aus 2022. Was kannst du sicher folgern?",
         "optionen": [
-          "Sie belegt das behauptete neue Ereignis nicht ohne weiteren Kontext.",
-          "Das Veröffentlichungsdatum ist immer ohne Bedeutung.",
-          "Die Aufnahme ist deshalb zwingend künstlich erzeugt."
+          "Das gestrige Ereignis kann deshalb nicht stattgefunden haben.",
+          "Das Video muss technisch manipuliert worden sein.",
+          "Die Aufnahme allein belegt das behauptete Ereignis von gestern nicht."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Sie belegt das behauptete neue Ereignis nicht ohne weiteren Kontext.",
+        "erklaerung": "Ein älterer Fund widerlegt die behauptete Aktualität des Materials, nicht zwangsläufig das Ereignis selbst.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-28",
@@ -3835,19 +3848,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Was ist bei einem Screenshot eines angeblichen Zitats hilfreich?",
+        "frage": "Ein Screenshot zeigt ein angebliches Zitat einer Person ohne Datum und Link. Welcher Nachweis wäre am aussagekräftigsten?",
         "optionen": [
-          "Den ursprünglichen Beitrag und seinen Kontext suchen.",
-          "Den Screenshot als sicheren Originalbeleg ansehen.",
-          "Den Text allein anhand der Schriftart beurteilen."
+          "Eine überprüfbare Originalaufnahme oder Originalveröffentlichung mit Kontext",
+          "Drei weitere Screenshots desselben Bildes",
+          "Eine Zusammenfassung des Zitats durch einen populären Account"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Den ursprünglichen Beitrag und seinen Kontext suchen.",
+        "erklaerung": "Ein Original mit Kontext lässt erkennen, ob die Aussage authentisch und vollständig ist.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-31",
@@ -3879,21 +3891,22 @@ window.PS_TOPICS = [
     "fragen": [
       {
         "id": "psyche-v3-1",
-        "frage": "Ist eine Depression lediglich mangelnde Willenskraft?",
+        "frage": "Eine Person kann wegen depressiver Beschwerden ihren Alltag kaum bewältigen, wirkt bei kurzen Treffen aber fröhlich. Was lässt sich daraus ableiten?",
         "optionen": [
-          "Nein, sie ist eine Erkrankung",
-          "Ja, immer",
-          "Nur bei Jugendlichen"
+          "Eine Depression kann nur bei durchgehend sichtbarer Traurigkeit vorliegen.",
+          "Einzelne positive Momente schließen eine Depression nicht aus.",
+          "Ein fröhlicher Moment spricht grundsätzlich gegen eine Depression."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Depressionen sind gesundheitliche Erkrankungen und behandelbar.",
+        "erklaerung": "Depressive Beschwerden können schwanken und sind von außen nicht immer erkennbar.",
         "quelle": {
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "psyche-v3-2",
@@ -3933,21 +3946,22 @@ window.PS_TOPICS = [
       },
       {
         "id": "psyche-v3-4",
-        "frage": "Kann ein einzelner schlechter Tag eine Depression sicher nachweisen?",
+        "frage": "Eine Person ist nach einer schlechten Nachricht zwei Tage traurig. Welche Aussage ist fachlich angemessen?",
         "optionen": [
-          "Nein",
-          "Ja",
-          "Nur am Wochenende"
+          "Die Dauer von zwei Tagen genügt zur sicheren Diagnose einer Depression.",
+          "Eine erkennbare äußere Ursache schließt eine Depression grundsätzlich aus.",
+          "Dauer, weitere Symptome und Alltagsbeeinträchtigung müssen bei der Abklärung berücksichtigt werden."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Eine Diagnose erfordert eine fachliche Beurteilung verschiedener Symptome.",
+        "erklaerung": "Eine einzelne Reaktion reicht für eine fachliche Diagnose nicht aus.",
         "quelle": {
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "psyche-v3-5",
@@ -4483,19 +4497,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Eine Freundin hat wenig Energie und sagt Treffen ab. Wie reagierst du unterstützend?",
+        "frage": "Eine Freundin sagt mehrere Treffen ab und erzählt, dass sie sich erschöpft fühlt. Welche Antwort unterstützt sie am besten, ohne ihre Entscheidung zu übernehmen?",
         "optionen": [
-          "Kontakt anbieten und nach ihren Bedürfnissen fragen.",
-          "Sie zum Treffen zwingen.",
-          "Ihre Beschwerden ohne Untersuchung diagnostizieren."
+          "Ich bin erreichbar. Möchtest du reden oder lieber Unterstützung bei etwas Konkretem?",
+          "Ich plane trotzdem ein Treffen, damit du wieder unter Menschen kommst.",
+          "Ich lasse dich in Ruhe, bis du wieder von allein regelmäßig zu Treffen kommst."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Kontakt anbieten und nach ihren Bedürfnissen fragen.",
+        "erklaerung": "Unterstützung kann angeboten werden, ohne Druck aufzubauen oder die Person allein zu lassen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-26",
@@ -4563,19 +4576,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Wie kannst du deine eigene Belastung beim Unterstützen anderer begrenzen?",
+        "frage": "Du unterstützt einen belasteten Freund, bist aber selbst zunehmend erschöpft. Was ist langfristig sinnvoll?",
         "optionen": [
-          "Eigene Grenzen beachten und weitere Hilfe einbeziehen.",
-          "Alle Verantwortung allein übernehmen.",
-          "Jede eigene Erholung einstellen."
+          "Die Unterstützung vollständig übernehmen, bis alle Beschwerden verschwunden sind",
+          "Gemeinsam weitere Unterstützung organisieren und eigene Erholungszeiten einhalten",
+          "Den Kontakt ausschließlich auf die schweren Krisen beschränken"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Eigene Grenzen beachten und weitere Hilfe einbeziehen.",
+        "erklaerung": "Eigene Grenzen und ein tragfähiges Hilfenetz können beide Personen entlasten.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-30",
@@ -4603,19 +4615,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Welche Aussage über den Verlauf einer Depression stimmt?",
+        "frage": "Zwei Menschen haben dieselbe Depressionsdiagnose, zeigen aber unterschiedliche Beschwerden. Was erklärt das am besten?",
         "optionen": [
-          "Beschwerden und Verlauf können individuell unterschiedlich sein.",
-          "Alle Betroffenen haben exakt denselben Verlauf.",
-          "Die Erkrankung endet immer nach einem Tag."
+          "Eine der Diagnosen muss deshalb falsch sein.",
+          "Unterschiedliche Beschwerden entstehen nur durch unterschiedliche Medikamente.",
+          "Symptome, Schweregrad und Verlauf können individuell variieren."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Beschwerden und Verlauf können individuell unterschiedlich sein.",
+        "erklaerung": "Eine Diagnose bedeutet nicht, dass alle Betroffenen identische Symptome zeigen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-32",
@@ -4647,21 +4658,22 @@ window.PS_TOPICS = [
     "fragen": [
       {
         "id": "beziehungen-v3-1",
-        "frage": "Jemand möchte eine intime Handlung nicht. Was gilt?",
+        "frage": "Eine Person stimmt einem Kuss zu, weicht bei einer weiteren intimen Handlung aber zurück. Was ist angemessen?",
         "optionen": [
-          "Das Nein respektieren",
-          "Weiter drängen",
-          "Ein Nein als Zustimmung behandeln"
+          "Anhalten und ohne Druck klären, was die Person möchte.",
+          "Von der Zustimmung zum Kuss auf Zustimmung zur weiteren Handlung schließen.",
+          "Erst anhalten, wenn ausdrücklich das Wort Nein gesagt wird."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Intimität erfordert freiwilliges Einverständnis.",
+        "erklaerung": "Zustimmung bezieht sich auf die konkrete Handlung und muss freiwillig sein.",
         "quelle": {
           "name": "LIEBESLEBEN – Schutz und Grenzen",
           "url": "https://www.liebesleben.de/fuer-alle/safer-sex-und-schutz/sexpraktiken-und-schutz/"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v3-2",
@@ -4683,39 +4695,41 @@ window.PS_TOPICS = [
       },
       {
         "id": "beziehungen-v3-3",
-        "frage": "Welche Methode kann sowohl vor Schwangerschaft als auch vor vielen sexuell übertragbaren Infektionen schützen?",
+        "frage": "Ein Paar möchte sowohl das Schwangerschaftsrisiko als auch das Risiko vieler sexuell übertragbarer Infektionen verringern. Welche einzelne Methode kann beides leisten?",
         "optionen": [
-          "Kondom bei korrekter Anwendung",
-          "Die Pille allein",
-          "Ein Schwangerschaftstest"
+          "Eine korrekt eingesetzte Hormonspirale",
+          "Ein korrekt angewendetes Kondom",
+          "Eine korrekt eingenommene Antibabypille"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Kondome bieten Schutz in beiden Bereichen, aber keinen absoluten Schutz.",
+        "erklaerung": "Kondome bieten Schutz vor Schwangerschaft und vielen Infektionen, jedoch keinen absoluten Schutz.",
         "quelle": {
           "name": "LIEBESLEBEN – Schutz und Grenzen",
           "url": "https://www.liebesleben.de/fuer-alle/safer-sex-und-schutz/sexpraktiken-und-schutz/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v3-4",
-        "frage": "Ist Druck durch den Partner ein Zeichen freiwilliger Zustimmung?",
+        "frage": "Eine Person sagt Ja, nachdem ihr Partner wiederholt mit einer Trennung gedroht hat. Wie ist das einzuordnen?",
         "optionen": [
-          "Nein",
-          "Ja",
-          "Immer in einer Beziehung"
+          "Ein ausgesprochenes Ja ist unabhängig vom vorherigen Druck freiwillig.",
+          "Die Zustimmung gilt als freiwillig, solange keine körperliche Gewalt angewendet wird.",
+          "Der ausgeübte Druck stellt die Freiwilligkeit der Zustimmung infrage."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Freiwilligkeit und Respekt sind zentral.",
+        "erklaerung": "Freiwillige Zustimmung setzt voraus, dass eine Person ohne Druck entscheiden kann.",
         "quelle": {
           "name": "LIEBESLEBEN – Schutz und Grenzen",
           "url": "https://www.liebesleben.de/fuer-alle/safer-sex-und-schutz/sexpraktiken-und-schutz/"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v3-5",
@@ -5311,19 +5325,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Eine Person hat keine Symptome, möchte aber eine mögliche STI abklären. Was ist sinnvoll?",
+        "frage": "Eine Person hatte möglicherweise Kontakt mit einer STI, bemerkt aber keine Beschwerden. Was ist sinnvoll?",
         "optionen": [
-          "Fachliche Beratung über passende Tests einholen.",
-          "Eine Infektion allein wegen fehlender Symptome ausschließen.",
-          "Den Verdacht in sozialen Medien veröffentlichen."
+          "Eine Beratungsstelle oder Arztpraxis nach geeigneten Tests und Testzeitpunkten fragen.",
+          "Nur testen lassen, sobald Beschwerden auftreten.",
+          "Sich allein auf einen unmittelbar durchgeführten Test für sämtliche Infektionen verlassen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Fachliche Beratung über passende Tests einholen.",
+        "erklaerung": "Infektionen können symptomlos sein. Geeigneter Test und Zeitpunkt hängen vom Erreger ab.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v5-29",
@@ -5371,19 +5384,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Was ist bei Unsicherheit über eine Verhütungspanne besonders wichtig?",
+        "frage": "Ein Kondom ist gerissen. Eine Schwangerschaft ist möglich. Welche Reaktion berücksichtigt die zeitliche Dringlichkeit am besten?",
         "optionen": [
-          "Zeitnah qualifizierte Beratung, da manche Maßnahmen zeitabhängig sind.",
-          "Grundsätzlich mehrere Wochen warten.",
-          "Die Zeit seit der Panne absichtlich ignorieren."
+          "Zunächst einen Schwangerschaftstest direkt nach dem Vorfall abwarten.",
+          "Zeitnah in einer Apotheke oder Arztpraxis zu Notfallverhütung beraten lassen.",
+          "Erst nach Ausbleiben der nächsten Periode nach Notfallverhütung fragen."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Zeitnah qualifizierte Beratung, da manche Maßnahmen zeitabhängig sind.",
+        "erklaerung": "Notfallverhütung ist zeitabhängig; ein sofortiger Schwangerschaftstest kann eine gerade entstandene Schwangerschaft nicht nachweisen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v5-32",
@@ -5415,21 +5427,22 @@ window.PS_TOPICS = [
     "fragen": [
       {
         "id": "arbeitswelt-v3-1",
-        "frage": "Wozu dient ein Ausbildungsvertrag?",
+        "frage": "In einer dualen Berufsausbildung nach dem BBiG vereinbart der Betrieb eine Tätigkeit, die dauerhaft keine Ausbildungsinhalte vermittelt. Woran sollte die Aufgabe gemessen werden?",
         "optionen": [
-          "Wesentliche Ausbildungsbedingungen festhalten",
-          "Nur die Freizeit planen",
-          "Alle Lernziele abschaffen"
+          "Ausschließlich an der üblichen Tätigkeit anderer Beschäftigter",
+          "Ausschließlich an der Höhe der Ausbildungsvergütung",
+          "Am Ausbildungsziel und an den vorgesehenen beruflichen Fertigkeiten"
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Der Vertrag dokumentiert die Bedingungen der Berufsausbildung.",
+        "erklaerung": "Ausbildung dient dem Erwerb beruflicher Handlungsfähigkeit. Aufgaben müssen dem Ausbildungszweck dienen.",
         "quelle": {
           "name": "Bundesagentur für Arbeit – Ausbildungsvertrag",
           "url": "https://www.arbeitsagentur.de/bildung/ausbildung/ausbildungsvertrag"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v3-2",
@@ -5451,21 +5464,22 @@ window.PS_TOPICS = [
       },
       {
         "id": "arbeitswelt-v3-3",
-        "frage": "Du verstehst eine Vertragsklausel nicht. Was ist sinnvoll?",
+        "frage": "Du findest im Ausbildungsvertrag eine Klausel, die von einer gesetzlichen Regelung abweicht. Was ist vor der Unterschrift sinnvoll?",
         "optionen": [
-          "Vor der Unterschrift nachfragen",
-          "Ungeprüft zustimmen",
-          "Den Vertrag vernichten"
+          "Die konkrete Klausel mit der anwendbaren Rechtsgrundlage und einer Beratungsstelle prüfen.",
+          "Nur andere Verträge desselben Betriebs als rechtlichen Maßstab verwenden.",
+          "Davon ausgehen, dass eine unterschriebene Klausel jede gesetzliche Regelung verdrängt."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Unklare Vertragsbedingungen sollten geklärt werden.",
+        "erklaerung": "Vertragliche Vereinbarungen können durch zwingende Vorschriften begrenzt sein.",
         "quelle": {
           "name": "Bundesagentur für Arbeit – Ausbildungsvertrag",
           "url": "https://www.arbeitsagentur.de/bildung/ausbildung/ausbildungsvertrag"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v3-4",
@@ -5560,40 +5574,40 @@ window.PS_TOPICS = [
       {
         "id": "arbeitswelt-v5-01",
         "quelle": {
-          "name": "Berufsbildungsgesetz (BBiG)",
-          "url": "https://www.gesetze-im-internet.de/bbig_2005/"
+          "name": "§ 20 BBiG",
+          "url": "https://www.gesetze-im-internet.de/bbig_2005/__20.html"
         },
-        "frage": "Welche Mindestdauer hat die Probezeit bei einem BBiG-Ausbildungsverhältnis grundsätzlich?",
+        "frage": "Welche der folgenden Probezeiten ist bei einer Berufsausbildung nach § 20 BBiG grundsätzlich zulässig?",
         "optionen": [
-          "Einen Monat.",
-          "Einen Tag."
+          "Fünf Monate",
+          "Drei Monate",
+          "Zwei Wochen"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Einen Monat.",
+        "erklaerung": "Die Probezeit muss mindestens einen und darf höchstens vier Monate betragen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-02",
         "quelle": {
-          "name": "Berufsbildungsgesetz (BBiG)",
-          "url": "https://www.gesetze-im-internet.de/bbig_2005/"
+          "name": "§ 20 BBiG",
+          "url": "https://www.gesetze-im-internet.de/bbig_2005/__20.html"
         },
-        "frage": "Wie lange darf die Probezeit bei einer Berufsausbildung nach dem BBiG grundsätzlich höchstens dauern?",
+        "frage": "Ein Betrieb will für eine BBiG-Berufsausbildung sechs Monate Probezeit festlegen. Welcher Zeitraum ist gesetzlich grundsätzlich höchstens zulässig?",
         "optionen": [
-          "Vier Monate.",
-          "Zwölf Monate."
+          "Drei Monate",
+          "Sechs Monate",
+          "Vier Monate"
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Vier Monate.",
+        "erklaerung": "§ 20 BBiG begrenzt die Probezeit grundsätzlich auf vier Monate.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-03",
@@ -6159,19 +6173,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Warum sollte man die Rechtsgrundlagen der eigenen Ausbildung kennen?",
+        "frage": "Eine schulische Ausbildung und eine duale BBiG-Ausbildung haben unterschiedliche Vertragsbedingungen. Was solltest du bei einem rechtlichen Vergleich zuerst klären?",
         "optionen": [
-          "Schulische und duale Ausbildungen können unterschiedlichen Regeln folgen.",
-          "Alle Ausbildungsformen haben ausnahmslos dieselben Vorschriften.",
-          "Verträge sind bei Ausbildungen immer bedeutungslos."
+          "Welche Rechtsgrundlagen für die jeweilige Ausbildungsform gelten",
+          "Welche Ausbildung mehr Wochenstunden hat",
+          "Welche Einrichtung den längeren Vertrag verwendet"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Schulische und duale Ausbildungen können unterschiedlichen Regeln folgen.",
+        "erklaerung": "Schulische und duale Ausbildungen können unterschiedlichen Rechtsvorschriften unterliegen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       }
     ]
   },
@@ -6201,21 +6214,22 @@ window.PS_TOPICS = [
       },
       {
         "id": "fahrrad-v3-2",
-        "frage": "Was solltest du vor dem Abbiegen tun?",
+        "frage": "Du willst mit dem Fahrrad aus dem fließenden Verkehr nach links abbiegen. Welche Vorbereitung passt zur Verkehrssituation?",
         "optionen": [
-          "Verkehr beobachten und die Richtung rechtzeitig anzeigen",
-          "Ohne Blick abbiegen",
-          "Nur auf das Vorderrad schauen"
+          "Zunächst zur Fahrbahnmitte fahren und danach die Richtung anzeigen",
+          "Verkehr nach hinten beobachten, Richtung anzeigen und sicher einordnen",
+          "Richtung anzeigen und ohne erneute Verkehrsbeobachtung einordnen"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Andere müssen die beabsichtigte Richtungsänderung erkennen können.",
+        "erklaerung": "Rechtzeitige Verkehrsbeobachtung und eindeutige Ankündigung helfen, das Abbiegen sicher vorzubereiten.",
         "quelle": {
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v3-3",
@@ -6255,21 +6269,22 @@ window.PS_TOPICS = [
       },
       {
         "id": "fahrrad-v3-5",
-        "frage": "Warum solltest du ausreichenden Abstand zu parkenden Autos halten?",
+        "frage": "Du fährst an parkenden Fahrzeugen vorbei. Ein Fahrer sitzt noch in seinem Auto. Welche Gefahr bestimmt deinen Seitenabstand besonders?",
         "optionen": [
-          "Türen können sich plötzlich öffnen",
-          "Damit die Klingel lauter wird",
-          "Damit Verkehrsregeln nicht gelten"
+          "Die Länge des parkenden Fahrzeugs allein",
+          "Der Abstand des parkenden Autos zum Vordermann",
+          "Eine plötzlich in deinen Fahrweg geöffnete Fahrzeugtür"
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Ein ausreichender Abstand verringert Kollisionsrisiken.",
+        "erklaerung": "Eine Autotür kann sich unvermittelt öffnen. Der Abstand muss der konkreten Situation angepasst sein.",
         "quelle": {
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v3-6",
@@ -6787,19 +6802,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Ein Auto blinkt rechts, du fährst daneben auf dem Radweg. Was ist vorausschauend?",
+        "frage": "Ein rechts blinkender Lkw fährt neben dir. Du hast auf dem Radweg grundsätzlich Vorrang, bist aber möglicherweise im toten Winkel. Was ist vorausschauend?",
         "optionen": [
-          "Nicht darauf vertrauen, dass du gesehen wirst, und die Situation sicher beobachten.",
-          "Dicht neben dem Fahrzeug beschleunigen.",
-          "Grundsätzlich im toten Winkel bleiben."
+          "Geschwindigkeit reduzieren und das Abbiegen nötigenfalls abwarten.",
+          "Mit gleichbleibendem Tempo auf den Vorrang vertrauen.",
+          "Dicht neben dem Fahrerhaus weiterfahren, um den Lkw zu passieren."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Nicht darauf vertrauen, dass du gesehen wirst, und die Situation sicher beobachten.",
+        "erklaerung": "Vorrang schützt nicht vor Unfällen. Große Fahrzeuge können Personen im toten Winkel übersehen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-26",
@@ -6867,19 +6881,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Welche Gefahr entsteht durch nasse Straßenmarkierungen?",
+        "frage": "Du näherst dich einer Kurve mit nassen Straßenmarkierungen. Welche Anpassung verringert die Rutschgefahr?",
         "optionen": [
-          "Die Haftung kann insbesondere beim Bremsen und Lenken schlechter sein.",
-          "Die Bremswirkung verbessert sich garantiert.",
-          "Die Beleuchtung wird automatisch überflüssig."
+          "Die Markierung mit starkem Lenkeinschlag möglichst schnell überqueren.",
+          "Vor der Markierung Geschwindigkeit reduzieren und abrupte Lenkbewegungen vermeiden.",
+          "Erst auf der Markierung kräftig bremsen und anschließend einlenken."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Die Haftung kann insbesondere beim Bremsen und Lenken schlechter sein.",
+        "erklaerung": "Nasse Markierungen können weniger Haftung bieten. Sanfte Fahrbewegungen vermindern das Risiko.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-30",
@@ -6927,19 +6940,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Was gilt bei einer Fahrt mit Kopfhörern im Straßenverkehr?",
+        "frage": "Du nutzt beim Radfahren Kopfhörer. Wann ist die Nutzung aus Sicht der Verkehrssicherheit problematisch?",
         "optionen": [
-          "Das Gehör darf durch Geräte nicht verkehrsgefährdend beeinträchtigt werden.",
-          "Warnsignale müssen absichtlich vollständig übertönt werden.",
-          "Kopfhörer ersetzen die Beobachtung des Verkehrs."
+          "Sobald beide Ohren bedeckt sind, unabhängig von der Wahrnehmbarkeit.",
+          "Nur wenn zusätzlich ein Telefonat geführt wird.",
+          "Wenn Warnsignale und andere Verkehrsgeräusche nicht mehr ausreichend wahrgenommen werden."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Das Gehör darf durch Geräte nicht verkehrsgefährdend beeinträchtigt werden.",
+        "erklaerung": "Nach § 23 StVO darf das Gehör durch Geräte nicht beeinträchtigt werden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       }
     ]
   },
@@ -6969,39 +6981,41 @@ window.PS_TOPICS = [
       },
       {
         "id": "demokratie-v3-2",
-        "frage": "Von wem geht nach Art. 20 GG alle Staatsgewalt aus?",
+        "frage": "Welche Aussage beschreibt das Demokratieprinzip in Art. 20 Abs. 2 GG am genauesten?",
         "optionen": [
-          "Vom Volk",
-          "Von einem einzelnen Unternehmen",
-          "Von einer Erbmonarchie"
+          "Die Staatsgewalt geht vom Volk aus und wird durch Wahlen, Abstimmungen und besondere Organe ausgeübt.",
+          "Die Staatsgewalt geht vom Bundestag aus und wird an das Volk weitergegeben.",
+          "Die Staatsgewalt geht vom Bundesrat aus und wird von den Landesregierungen ausgeübt."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Die Volkssouveränität ist ein Grundprinzip der Demokratie.",
+        "erklaerung": "Art. 20 Abs. 2 GG bestimmt das Volk als Ursprung der Staatsgewalt.",
         "quelle": {
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v3-3",
-        "frage": "Was bedeutet eine geheime Wahl?",
+        "frage": "Ein Wahlhelfer möchte erkennen können, welche Partei eine bestimmte Person angekreuzt hat. Welcher Wahlgrundsatz wäre dadurch unmittelbar gefährdet?",
         "optionen": [
-          "Die eigene Wahlentscheidung bleibt privat",
-          "Die Ergebnisse dürfen nie veröffentlicht werden",
-          "Niemand darf wählen"
+          "Unmittelbarkeit der Wahl",
+          "Geheimheit der Wahl",
+          "Allgemeinheit der Wahl"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Geheimheit schützt die freie Wahlentscheidung.",
+        "erklaerung": "Die geheime Wahl schützt die individuelle Wahlentscheidung vor Kenntnisnahme durch andere.",
         "quelle": {
           "name": "bpb – Wahlen und Demokratie",
           "url": "https://www.bpb.de/themen/politisches-system/wahlen-in-deutschland/336001/wahlen-und-demokratie/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v3-4",
@@ -7023,21 +7037,22 @@ window.PS_TOPICS = [
       },
       {
         "id": "demokratie-v3-5",
-        "frage": "Wozu dient die Gewaltenteilung?",
+        "frage": "Das Parlament verabschiedet ein Gesetz, die Regierung setzt es um und ein Gericht überprüft einen konkreten Rechtsstreit. Welches Prinzip wird hier deutlich?",
         "optionen": [
-          "Staatliche Macht begrenzen und kontrollieren",
-          "Alle Macht bei einer Person bündeln",
-          "Wahlen abschaffen"
+          "Föderalismus",
+          "Repräsentationsprinzip",
+          "Gewaltenteilung"
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Die Trennung staatlicher Funktionen schützt vor Machtkonzentration.",
+        "erklaerung": "Gesetzgebung, vollziehende Gewalt und Rechtsprechung sind unterschiedliche staatliche Funktionen.",
         "quelle": {
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v3-6",
@@ -7555,19 +7570,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Was schützt Artikel 17 des Grundgesetzes?",
+        "frage": "Eine Bürgerin richtet eine schriftliche Beschwerde an eine zuständige Behörde. Auf welches Grundrecht kann sie sich für das Einreichen berufen?",
         "optionen": [
-          "Das Recht, sich mit Bitten oder Beschwerden an zuständige Stellen und Volksvertretungen zu wenden.",
-          "Das Recht, selbst ein Gerichtsurteil aufzuheben.",
-          "Das Recht auf automatische Erfüllung jeder Bitte."
+          "Art. 17 GG: Petitionsrecht",
+          "Art. 8 GG: Versammlungsfreiheit",
+          "Art. 19 Abs. 4 GG: Rechtsschutz gegen öffentliche Gewalt"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Das Recht, sich mit Bitten oder Beschwerden an zuständige Stellen und Volksvertretungen zu wenden.",
+        "erklaerung": "Art. 17 GG schützt das Recht, Bitten und Beschwerden an zuständige Stellen und Volksvertretungen zu richten.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-26",
@@ -7675,19 +7689,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Welche Aufgabe hat der Bundestag gegenüber der Bundesregierung?",
+        "frage": "Abgeordnete stellen der Bundesregierung Fragen zu einem umstrittenen Verwaltungsvorgang. Welche parlamentarische Funktion steht dabei im Vordergrund?",
         "optionen": [
-          "Parlamentarische Kontrolle.",
-          "Die Leitung jeder örtlichen Polizeiwache.",
-          "Die Festsetzung jedes Gerichtsurteils."
+          "Rechtsprechung über Verwaltungshandeln",
+          "Kontrolle der Regierung",
+          "Ausführung von Verwaltungsvorschriften"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Parlamentarische Kontrolle.",
+        "erklaerung": "Parlamentarische Kontrolle umfasst unter anderem Fragen an die Regierung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-32",
@@ -7737,21 +7750,22 @@ window.PS_TOPICS = [
       },
       {
         "id": "haushalt-v3-2",
-        "frage": "Warum sollte rohes Fleisch getrennt von verzehrfertigem Salat bearbeitet werden?",
+        "frage": "Du schneidest rohes Geflügel und möchtest anschließend ungegarten Salat zubereiten. Warum reicht es nicht, sichtbare Fleischreste vom Brett zu entfernen?",
         "optionen": [
-          "Um Keimübertragung zu vermeiden",
-          "Damit der Salat schneller wächst",
-          "Nur aus optischen Gründen"
+          "Der Salat nimmt grundsätzlich mehr Wasser auf, wenn das Brett feucht ist.",
+          "Die Kühlung des Salats wird durch das zuvor verwendete Brett beeinträchtigt.",
+          "Unsichtbare Krankheitserreger können auf den Salat übertragen werden."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Kreuzkontamination kann Lebensmittelinfektionen auslösen.",
+        "erklaerung": "Krankheitserreger können trotz sauberem Aussehen auf Arbeitsmitteln verbleiben.",
         "quelle": {
           "name": "BfR – Lebensmittelinfektionen",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v3-3",
@@ -7809,21 +7823,22 @@ window.PS_TOPICS = [
       },
       {
         "id": "haushalt-v3-6",
-        "frage": "Was ist Kreuzkontamination?",
+        "frage": "Auf einem Brett wurde rohes Fleisch geschnitten. Mit demselben ungereinigten Messer wird Brot geschnitten. Welcher Vorgang ist das hauptsächlich?",
         "optionen": [
-          "Übertragung von Keimen zwischen Lebensmitteln oder Oberflächen",
-          "Ein Kochverfahren",
-          "Eine Gemüseart"
+          "Kreuzkontamination",
+          "Vermehrung durch unterbrochene Kühlkette",
+          "Verderb durch Oxidation"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Keime können über Hände, Bretter und Geräte auf andere Lebensmittel gelangen.",
+        "erklaerung": "Keime können über das Messer von rohen auf verzehrfertige Lebensmittel gelangen.",
         "quelle": {
           "name": "BfR – Lebensmittelinfektionen",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v4-tf-0",
@@ -8383,19 +8398,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Was ist bei einer abgelaufenen Verbrauchsfrist von leicht verderblichem Fleisch richtig?",
+        "frage": "Eine Packung frisches Hackfleisch ist seit gestern über dem Verbrauchsdatum, riecht aber unauffällig. Welche Bewertung ist zutreffend?",
         "optionen": [
-          "Nicht mehr verzehren.",
-          "Durch bloßes Riechen sicher freigeben.",
-          "Das Datum ignorieren, wenn die Verpackung schön aussieht."
+          "Durch Einfrieren nach Fristablauf wird das Produkt wieder sicher.",
+          "Nicht mehr verzehren, da Geruch allein die Sicherheit nicht belegt.",
+          "Bei unauffälligem Geruch kann das Verbrauchsdatum wie ein Mindesthaltbarkeitsdatum behandelt werden."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Nicht mehr verzehren.",
+        "erklaerung": "Nach Ablauf des Verbrauchsdatums sollte das Lebensmittel nicht mehr gegessen werden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-29",
@@ -8423,19 +8437,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Was hilft, die Kühlkette beim Einkaufen einzuhalten?",
+        "frage": "Du kaufst im Sommer Tiefkühlware und trockene Lebensmittel. Welche Reihenfolge schützt die Kühlkette am besten?",
         "optionen": [
-          "Kühlpflichtige Lebensmittel zuletzt auswählen und zügig nach Hause bringen.",
-          "Sie lange in einem aufgeheizten Auto lassen.",
-          "Sie grundsätzlich ohne Kühlung lagern."
+          "Tiefkühlware zuerst einpacken, damit sie den übrigen Einkauf kühlt.",
+          "Tiefkühlware zuletzt einpacken und anschließend weitere Einkäufe ohne Kühlung erledigen.",
+          "Tiefkühlware zuletzt einpacken, isoliert transportieren und zügig einlagern."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Kühlpflichtige Lebensmittel zuletzt auswählen und zügig nach Hause bringen.",
+        "erklaerung": "Kurze Transportdauer und geeignete Kühlung helfen, einen Temperaturanstieg zu begrenzen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-31",
@@ -8443,19 +8456,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Warum solltest du Herstellerangaben auf Tiefkühlprodukten beachten?",
+        "frage": "Eine Tiefkühlpackung trägt den Hinweis, das Produkt vor dem Verzehr vollständig zu erhitzen. Was folgt daraus?",
         "optionen": [
-          "Einige Produkte müssen vor dem Verzehr ausreichend erhitzt werden.",
-          "Tiefkühlung macht jedes Lebensmittel steril.",
-          "Alle Angaben beziehen sich ausschließlich auf die Verpackungsfarbe."
+          "Auftauen allein genügt nicht; die Zubereitungsanweisung ist zu beachten.",
+          "Nach dem vollständigen Auftauen gilt das Produkt als verzehrfertig.",
+          "Kurzes Erwärmen genügt grundsätzlich, wenn das Produkt zuvor tiefgekühlt war."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Einige Produkte müssen vor dem Verzehr ausreichend erhitzt werden.",
+        "erklaerung": "Tiefkühlung tötet nicht zuverlässig alle Krankheitserreger. Hinweise zur Erhitzung sind wichtig.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-32",
@@ -8487,39 +8499,41 @@ window.PS_TOPICS = [
     "fragen": [
       {
         "id": "brandschutz-v3-1",
-        "frage": "Ein Fettbrand entsteht in der Küche. Was darfst du keinesfalls tun?",
+        "frage": "In einer Pfanne brennt Fett. Welche Maßnahme kann die Situation durch eine Fettexplosion besonders verschlimmern?",
         "optionen": [
-          "Wasser darauf gießen",
-          "Den Rettungsdienst alarmieren",
-          "Andere warnen"
+          "Die Küche verlassen und die Tür schließen",
+          "Wasser in die brennende Pfanne geben",
+          "Die Energiezufuhr ausschalten, wenn gefahrlos möglich"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Wasser kann bei brennendem Fett eine gefährliche Fettexplosion verursachen.",
+        "erklaerung": "Wasser verdampft schlagartig im heißen Fett. Das kann brennendes Fett großflächig verteilen.",
         "quelle": {
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v3-2",
-        "frage": "Warum sollst du bei einem Gebäudebrand keinen Aufzug nutzen?",
+        "frage": "Bei einem Brand ist der normale Aufzug noch in Betrieb. Warum ist er trotzdem kein geeigneter Fluchtweg?",
         "optionen": [
-          "Er kann ausfallen oder in einen gefährlichen Bereich führen",
-          "Er fährt immer langsamer als die Treppe",
-          "Weil Aufzüge generell verboten sind"
+          "Der Aufzug darf nur bei einem Brand im Erdgeschoss benutzt werden.",
+          "Aufzüge sind nur ungeeignet, wenn bereits Rauch in der Kabine sichtbar ist.",
+          "Stromausfall, Rauch oder ein Halt in einem gefährdeten Geschoss können Menschen einschließen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Ein Aufzug ist im Brandfall kein sicherer Fluchtweg.",
+        "erklaerung": "Ein normaler Aufzug ist bei Gebäudebränden kein sicherer Fluchtweg.",
         "quelle": {
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v3-3",
@@ -9111,19 +9125,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Ein Treppenhaus ist dicht verraucht. Was ist eine sichere Alternative zum Durchqueren?",
+        "frage": "Du öffnest die Wohnungstür und bemerkst dichten Rauch im Treppenhaus. Deine Wohnung ist noch rauchfrei. Wie handelst du?",
         "optionen": [
-          "In einem möglichst sicheren Bereich bleiben, 112 rufen und die eigene Position melden.",
-          "Den Rauch ohne Prüfung durchqueren.",
-          "Den Aufzug grundsätzlich als Fluchtweg nehmen."
+          "Tür schließen, in der Wohnung bleiben, 112 rufen und Standort mitteilen.",
+          "Im Treppenhaus möglichst tief gebückt zum Ausgang laufen.",
+          "Die Wohnungstür offen halten und auf eine Verbesserung der Sicht warten."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "In einem möglichst sicheren Bereich bleiben, 112 rufen und die eigene Position melden.",
+        "erklaerung": "Dichten Brandrauch nicht durchqueren. Die geschlossene Tür kann vor Rauch schützen; die Feuerwehr muss den Aufenthaltsort kennen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-27",
@@ -9151,19 +9164,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Was teilst du der Feuerwehr mit, wenn du in einer Wohnung eingeschlossen bist?",
+        "frage": "Die Leitstelle weiß bereits, in welchem Gebäude es brennt. Du bist in einer Wohnung eingeschlossen. Welche zusätzliche Angabe hilft der Feuerwehr besonders?",
         "optionen": [
-          "Adresse, Etage, Aufenthaltsort und Gefahrensituation.",
-          "Nur die Farbe deiner Kleidung.",
-          "Keine Angaben zu deinem Standort."
+          "Geschätzter Sachschaden und Ursache des Brandes",
+          "Etage, genaue Lage der Wohnung und erreichbares Fenster",
+          "Name des Vermieters und Datum des Einzugs"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Adresse, Etage, Aufenthaltsort und Gefahrensituation.",
+        "erklaerung": "Genaue Angaben zum eigenen Aufenthaltsort unterstützen die Rettung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-29",
@@ -9191,19 +9203,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Was ist bei Fluchtwegen im Wohnhaus wichtig?",
+        "frage": "Im Treppenhaus stehen ein Kinderwagen und Kartons, die den Durchgang deutlich verengen. Welches Risiko ist im Brandfall besonders relevant?",
         "optionen": [
-          "Sie müssen nutzbar und möglichst frei von Hindernissen bleiben.",
-          "Sie sind grundsätzlich geeignete Lagerflächen für brennbare Gegenstände.",
-          "Sie werden nur bei Stromausfall benötigt."
+          "Die Gegenstände beeinflussen nur die Reinigung des Treppenhauses.",
+          "Die Gegenstände erschweren nur die Brandbekämpfung, nicht die Flucht.",
+          "Der Fluchtweg wird behindert und brennbare Gegenstände können zusätzliche Brandlast bilden."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Sie müssen nutzbar und möglichst frei von Hindernissen bleiben.",
+        "erklaerung": "Freie Flucht- und Rettungswege sind entscheidend; brennbare Lagerung kann zusätzliche Gefahren schaffen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-31",
@@ -9273,21 +9284,22 @@ window.PS_TOPICS = [
       },
       {
         "id": "sozial-v3-2",
-        "frage": "Was ist bei einem Streit ohne akute Gefahr sinnvoll?",
+        "frage": "Zwei Teammitglieder streiten über eine Aufgabenverteilung. Beide wollen ihre Sicht erklären. Was eignet sich als erster Schritt?",
         "optionen": [
-          "Zuhören und respektvoll sprechen",
-          "Drohungen aussprechen",
-          "Beleidigungen steigern"
+          "Beide Sichtweisen getrennt von persönlichen Vorwürfen erfassen",
+          "Sofort einen Kompromiss bestimmen, bevor beide ihre Interessen erklären",
+          "Zunächst die Person mit längerer Teamerfahrung entscheiden lassen"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Respektvolle Kommunikation kann Konflikte entschärfen.",
+        "erklaerung": "Eine sachliche Klärung der Interessen erleichtert eine faire Lösung.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "sozial-v3-3",
@@ -9309,21 +9321,22 @@ window.PS_TOPICS = [
       },
       {
         "id": "sozial-v3-4",
-        "frage": "Warum kann eine Ich-Botschaft im Streit helfen?",
+        "frage": "Welche Formulierung ist am ehesten eine Ich-Botschaft ohne versteckten persönlichen Vorwurf?",
         "optionen": [
-          "Sie beschreibt das eigene Erleben ohne pauschale Vorwürfe",
-          "Sie beweist automatisch, wer recht hat",
-          "Sie beendet jede Diskussion"
+          "Ich habe das Gefühl, dass du grundsätzlich nie richtig zuhörst.",
+          "Ich verliere den Faden, wenn ich unterbrochen werde, und möchte ausreden.",
+          "Ich finde, dass du immer rücksichtslos bist."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Eigene Wahrnehmung kann ohne Angriff formuliert werden.",
+        "erklaerung": "Eine hilfreiche Ich-Botschaft beschreibt eigene Wahrnehmung, Wirkung und Bedürfnis.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "sozial-v3-5",
@@ -9900,19 +9913,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Wie kannst du prüfen, ob du jemanden richtig verstanden hast?",
+        "frage": "Dein Gesprächspartner sagt: „Ich werde bei Entscheidungen übergangen.“ Welche Antwort zeigt aktives Zuhören am besten?",
         "optionen": [
-          "Seine Aussage mit eigenen Worten wiedergeben und nachfragen.",
-          "Eine nicht geäußerte Absicht unterstellen.",
-          "Die Person nicht ausreden lassen."
+          "Du möchtest also unbedingt jede Entscheidung selbst treffen.",
+          "Du solltest einfach bei der nächsten Entscheidung lauter sprechen.",
+          "Du hast den Eindruck, dass deine Meinung nicht einbezogen wird. Habe ich dich richtig verstanden?"
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Seine Aussage mit eigenen Worten wiedergeben und nachfragen.",
+        "erklaerung": "Aktives Zuhören spiegelt das Gehörte und überprüft das eigene Verständnis.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-27",
@@ -9960,19 +9972,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Was hilft bei einer unbeabsichtigten Grenzüberschreitung?",
+        "frage": "Du hast versehentlich eine Grenze überschritten. Dein Gegenüber nimmt deine Entschuldigung noch nicht an. Was ist angemessen?",
         "optionen": [
-          "Verantwortung übernehmen und das Verhalten ändern.",
-          "Die Grenze als unwichtig darstellen.",
-          "Sofort eine Gegenleistung verlangen."
+          "Die Grenze künftig beachten und dem Gegenüber Zeit lassen.",
+          "Die Entschuldigung wiederholen, bis das Gegenüber sie annimmt.",
+          "Die weitere Beachtung der Grenze von einer Aussöhnung abhängig machen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Verantwortung übernehmen und das Verhalten ändern.",
+        "erklaerung": "Eine Entschuldigung verpflichtet niemanden zur sofortigen Vergebung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-30",
@@ -9980,19 +9991,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Was ist der Unterschied zwischen Verständnis und Zustimmung?",
+        "frage": "Du verstehst, warum jemand eine Entscheidung getroffen hat, hältst sie aber weiterhin für falsch. Was zeigt das?",
         "optionen": [
-          "Man kann eine Sichtweise nachvollziehen, ohne ihr zuzustimmen.",
-          "Verständnis verpflichtet immer zur Zustimmung.",
-          "Wer anderer Meinung ist, kann niemals zuhören."
+          "Eine abweichende Meinung macht gegenseitiges Verständnis unmöglich.",
+          "Verständnis für eine Perspektive ist auch ohne Zustimmung möglich.",
+          "Verständnis setzt voraus, dass du deine eigene Meinung änderst."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Man kann eine Sichtweise nachvollziehen, ohne ihr zuzustimmen.",
+        "erklaerung": "Nachvollziehen und Zustimmen sind unterschiedliche Dinge.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-31",
@@ -10024,21 +10034,22 @@ window.PS_TOPICS = [
     "fragen": [
       {
         "id": "paedagogik-v3-1",
-        "frage": "Entwickeln sich alle Kinder exakt im gleichen Tempo?",
+        "frage": "Zwei gleichaltrige Kinder lösen dieselbe motorische Aufgabe unterschiedlich schnell. Welche pädagogische Schlussfolgerung ist angemessen?",
         "optionen": [
-          "Nein, es gibt individuelle Unterschiede",
-          "Ja, immer",
-          "Nur bis zum zweiten Geburtstag"
+          "Das langsamere Kind allein anhand dieses Vergleichs als entwicklungsverzögert einstufen.",
+          "Beide Kinder nach einem einheitlichen Tempo fördern, bis der Unterschied verschwindet.",
+          "Die Unterschiede in weiteren Situationen beobachten, bevor Entwicklungsbedarf beurteilt wird."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Entwicklung verläuft individuell.",
+        "erklaerung": "Entwicklung verläuft individuell. Eine einzelne Beobachtung genügt nicht für eine fachliche Beurteilung.",
         "quelle": {
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/entwicklungsgrundlagen/"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v3-2",
@@ -10096,21 +10107,22 @@ window.PS_TOPICS = [
       },
       {
         "id": "paedagogik-v3-5",
-        "frage": "Ein Kind benötigt Hilfe bei einer Aufgabe. Was ist sinnvoll?",
+        "frage": "Ein Kind versucht, seine Jacke zu schließen. Es schafft den Reißverschluss fast, bittet aber um Hilfe. Welche Begleitung fördert Selbstständigkeit am ehesten?",
         "optionen": [
-          "An seinem Bedarf orientiert unterstützen",
-          "Es für seine Unsicherheit auslachen",
-          "Es grundsätzlich ignorieren"
+          "Den Einstieg des Reißverschlusses unterstützen und das Kind den Rest versuchen lassen.",
+          "Die Jacke vollständig schließen, um ihm einen Erfolg zu ermöglichen.",
+          "Die Hilfe bis zum nächsten vollständigen selbstständigen Versuch verweigern."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Passende Unterstützung kann eigenständiges Lernen erleichtern.",
+        "erklaerung": "Bedarfsgerechte Unterstützung hilft dort, wo sie nötig ist, und ermöglicht eigene Handlungsschritte.",
         "quelle": {
           "name": "BIÖG – Entwicklung begleiten",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/entwicklungsfoerderung/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v3-6",
@@ -10648,19 +10660,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Welche Aussage trennt Beobachtung und Interpretation?",
+        "frage": "Welche Notiz ist eine möglichst wertfreie pädagogische Beobachtung?",
         "optionen": [
-          "Das Kind sprach heute wenig; warum, ist noch offen.",
-          "Das Kind ist grundsätzlich desinteressiert.",
-          "Das Kind hat sicher eine Entwicklungsstörung."
+          "Mila verlor wegen mangelnder Ausdauer das Interesse am Malen.",
+          "Mila legte den Stift ab und verließ nach drei Minuten den Maltisch.",
+          "Mila hatte keine Lust, sich länger zu konzentrieren."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Das Kind sprach heute wenig; warum, ist noch offen.",
+        "erklaerung": "Die erste Notiz beschreibt sichtbares Verhalten. Die anderen deuten Ursachen oder Eigenschaften.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-27",
@@ -10708,19 +10719,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Was bedeutet Partizipation bei der Auswahl eines Spiels?",
+        "frage": "Die Gruppe soll über ein Spiel entscheiden. Ein Kind kommuniziert noch überwiegend nonverbal. Wie lässt sich Partizipation ermöglichen?",
         "optionen": [
-          "Kinder können entsprechend ihrem Entwicklungsstand mitentscheiden.",
-          "Nur Erwachsene dürfen Wünsche äußern.",
-          "Jede Entscheidung muss immer allein beim jüngsten Kind liegen."
+          "Nur Kinder abstimmen lassen, die ihre Wahl sprachlich begründen können.",
+          "Die Entscheidung des Kindes automatisch durch die Fachkraft ersetzen.",
+          "Spieloptionen sichtbar machen und auch nonverbale Entscheidungen berücksichtigen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Kinder können entsprechend ihrem Entwicklungsstand mitentscheiden.",
+        "erklaerung": "Partizipation sollte an Fähigkeiten und Kommunikationsmöglichkeiten angepasst werden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-30",
@@ -10728,19 +10738,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Warum werden Beobachtungen über mehrere Situationen hinweg gesammelt?",
+        "frage": "Ein Kind zieht sich einmal im Morgenkreis zurück, spielt später aber lebhaft mit anderen. Welche Dokumentation ist am sinnvollsten?",
         "optionen": [
-          "Sie können ein differenzierteres Bild des Verhaltens ermöglichen.",
-          "Eine einzige Situation zeigt immer alle Fähigkeiten.",
-          "Damit jede Vermutung zur Diagnose wird."
+          "Beide Situationen mit ihrem Kontext dokumentieren und weitere Beobachtungen sammeln.",
+          "Nur den Rückzug dokumentieren, da er vom erwarteten Verhalten abweicht.",
+          "Beide Situationen zu einer allgemeinen Bewertung des Kindes zusammenfassen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Sie können ein differenzierteres Bild des Verhaltens ermöglichen.",
+        "erklaerung": "Situationsbezogene Beobachtungen helfen, vorschnelle und einseitige Schlussfolgerungen zu vermeiden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-31",
@@ -10792,21 +10801,22 @@ window.PS_TOPICS = [
     "fragen": [
       {
         "id": "selbstschutz-v3-1",
-        "frage": "Du beobachtest eine gewalttätige Auseinandersetzung. Was ist sinnvoll?",
+        "frage": "Du beobachtest eine gewalttätige Auseinandersetzung. Du bist in sicherer Entfernung und hast dein Telefon dabei. Welche Handlung ist am sinnvollsten?",
         "optionen": [
-          "Sicher Abstand halten und Polizei alarmieren",
-          "Dich unüberlegt dazwischenwerfen",
-          "Andere zum Kampf anstiften"
+          "Erst weitere Zeugen sammeln und anschließend gemeinsam über den Notruf entscheiden.",
+          "Polizei alarmieren, Ort und Lage beschreiben und auf Abstand bleiben.",
+          "Zunächst näher herangehen, um jede beteiligte Person sicher zu identifizieren."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Sichere Hilfe schützt dich und andere.",
+        "erklaerung": "Bei akuter Gefahr kann ein schneller Notruf aus sicherer Position helfen.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v3-2",
@@ -10828,21 +10838,22 @@ window.PS_TOPICS = [
       },
       {
         "id": "selbstschutz-v3-3",
-        "frage": "Wie bittest du in einer Gefahrensituation am besten Umstehende um Hilfe?",
+        "frage": "In einer Menschenmenge braucht jemand Hilfe. Mehrere Personen schauen zu, aber niemand handelt. Wie formulierst du einen wirksamen Auftrag?",
         "optionen": [
-          "Eine Person konkret ansprechen und eine Aufgabe nennen",
-          "Nur leise hoffen, dass jemand hilft",
-          "Alle wegschicken"
+          "Kann vielleicht jemand hier irgendwann die Polizei verständigen?",
+          "Wer von Ihnen kennt sich am besten mit gefährlichen Situationen aus?",
+          "Sie mit der blauen Jacke, bitte rufen Sie die Polizei und geben Sie mir Bescheid."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Direkte Ansprache verringert Unklarheiten.",
+        "erklaerung": "Eine gezielte Ansprache mit konkretem Auftrag erleichtert es, Verantwortung zu übernehmen.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v3-4",
@@ -11436,19 +11447,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Was ist nach einem beobachteten Vorfall für eine Zeugenaussage hilfreich?",
+        "frage": "Du hast Schläge selbst gesehen, erfährst aber erst später von einem früheren Vorfall. Wie hältst du das für eine Zeugenaussage fest?",
         "optionen": [
-          "Zeitnah eigene Beobachtungen möglichst genau festhalten.",
-          "Andere Personen um erfundene Einzelheiten bitten.",
-          "Vermutungen als Tatsachen notieren."
+          "Eigene Wahrnehmung und später erhaltene Schilderung getrennt dokumentieren.",
+          "Beide Ereignisse in einem Bericht als selbst beobachtete Tatsachen darstellen.",
+          "Den später geschilderten Vorfall als eigene Erinnerung ergänzen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Zeitnah eigene Beobachtungen möglichst genau festhalten.",
+        "erklaerung": "Zeugenaussagen sollten eigene Beobachtungen klar von Informationen Dritter unterscheiden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-28",
@@ -11476,19 +11486,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Was ist bei einer akuten Gefahr wichtig, wenn du den genauen Ort nicht kennst?",
+        "frage": "Du musst die Polizei rufen, kennst aber den Straßennamen nicht. Welche Angabe hilft am meisten?",
         "optionen": [
-          "Erkennbare Orientierungspunkte nennen und Rückfragen beantworten.",
-          "Eine erfundene Adresse nennen.",
-          "Den Notruf deshalb grundsätzlich unterlassen."
+          "Eine vermutete Adresse ohne Hinweis auf die Unsicherheit",
+          "Erkennbare Geschäfte, Kreuzungen oder andere markante Orte sowie eine mögliche Kartenposition",
+          "Deine eigene Wohnadresse und die ungefähre Entfernung zum Vorfall"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Erkennbare Orientierungspunkte nennen und Rückfragen beantworten.",
+        "erklaerung": "Konkrete Orientierungspunkte und eine ehrliche Angabe der Unsicherheit helfen bei der Standortbestimmung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-30",
@@ -11516,19 +11525,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Was ist bei wiederholten Drohnachrichten hilfreich?",
+        "frage": "Du erhältst wiederholt Drohnachrichten. Welche Vorgehensweise verbindet Beweissicherung und Eigenschutz am besten?",
         "optionen": [
-          "Soweit sicher möglich Belege sichern und geeignete Hilfe suchen.",
-          "Drohungen aus Spaß weiterverbreiten.",
-          "Private Daten des Absenders öffentlich veröffentlichen."
+          "Nur den Absendernamen notieren und sämtliche Nachrichten sofort löschen.",
+          "Die Nachrichten öffentlich posten, um möglichst viele Reaktionen zu erhalten.",
+          "Nachrichten mit Datum sichern, nicht provozieren und bei Bedarf geeignete Hilfe einschalten."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Soweit sicher möglich Belege sichern und geeignete Hilfe suchen.",
+        "erklaerung": "Belege können für Beratungsstellen oder Polizei hilfreich sein; vermeide eine unnötige Eskalation.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-32",
@@ -11557,21 +11565,22 @@ window.PS_EXTRAS = {
   "escooter": [
     {
       "id": "escooter-v3-1",
-      "frage": "Vor der Fahrt bemerkst du eine defekte Bremse. Was ist sinnvoll?",
+      "frage": "Ein Leihroller lässt sich per App entsperren, aber eine Bremse reagiert kaum. Was folgt aus der Freischaltung?",
       "optionen": [
-        "Nicht losfahren, bis der Mangel behoben ist",
-        "Nur bergauf fahren",
-        "Schneller fahren"
+        "Sie ersetzt keine Prüfung des verkehrssicheren Zustands.",
+        "Sie bestätigt die Funktionsfähigkeit der Bremsen für die gesamte Fahrt.",
+        "Sie erlaubt die Nutzung mit einer nicht funktionierenden Bremse auf kurzen Strecken."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Ein verkehrssicheres Fahrzeug ist Voraussetzung für sichere Teilnahme.",
+      "erklaerung": "Eine App-Freigabe ersetzt keine Verkehrssicherheit. Den beschädigten Roller nicht nutzen.",
       "quelle": {
         "name": "Elektrokleinstfahrzeuge-Verordnung",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "schwierigkeit": "grundlagen"
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "escooter-v3-2",
@@ -11593,21 +11602,22 @@ window.PS_EXTRAS = {
     },
     {
       "id": "escooter-v3-3",
-      "frage": "Warum sollte ein E-Scooter nicht im Blindenleitsystem abgestellt werden?",
+      "frage": "Beim Abstellen bleiben 1,5 m Gehweg frei, der Roller steht jedoch quer auf einem Blindenleitsystem. Was ist zu berücksichtigen?",
       "optionen": [
-        "Er kann Menschen mit Sehbehinderung behindern",
-        "Er lädt dort langsamer",
-        "Die Farbe verändert sich"
+        "Die Abstellfläche ist zulässig, wenn der Roller innerhalb der App-Parkzone liegt.",
+        "Auch ein freier Streifen neben dem Roller beseitigt die Behinderung des Leitsystems nicht.",
+        "Die freie Gehwegbreite macht den Standort unabhängig vom Leitsystem geeignet."
       ],
       "richtig": [
-        0
+        1
       ],
-      "erklaerung": "Abgestellte Fahrzeuge dürfen andere nicht unnötig behindern.",
+      "erklaerung": "Blindenleitsysteme müssen nutzbar bleiben. App-Parkzonen ersetzen keine Rücksichtnahme.",
       "quelle": {
         "name": "Straßenverkehrs-Ordnung",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/"
       },
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "escooter-v4-tf-0",
@@ -11746,18 +11756,18 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Wie fährst du bei nassem Laub?",
+      "frage": "Du näherst dich mit einem E-Scooter einer Kurve, in der nasses Laub liegt. Welche Fahrweise ist am sichersten?",
       "optionen": [
-        "Langsamer und mit mehr Sicherheitsreserve.",
-        "Starkes Bremsen in jeder Kurve verbessert den Halt."
+        "In der Kurve kräftig abbremsen, damit die Geschwindigkeit erst dort sinkt.",
+        "Mit gleichbleibender Geschwindigkeit und stärkerem Lenkeinschlag fahren.",
+        "Vor der Kurve abbremsen, ruhig lenken und abrupte Bremsungen vermeiden."
       ],
       "richtig": [
-        0
+        2
       ],
-      "erklaerung": "Langsamer und mit mehr Sicherheitsreserve.",
+      "erklaerung": "Nasses Laub kann die Haftung vermindern; gleichmäßige Fahrbewegungen verringern die Sturzgefahr.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "escooter-v5-07",
@@ -11860,18 +11870,18 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Die Personenbeförderung auf Elektrokleinstfahrzeugen ist nicht gestattet.",
+      "frage": "Ein zugelassener E-Scooter hat ein großes Trittbrett. Zwei Personen möchten gemeinsam auf einem öffentlichen Radweg fahren. Welche Regel gilt?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Personenbeförderung ist unabhängig von der Größe des Trittbretts nicht erlaubt.",
+        "Eine zweite Person ist erlaubt, sofern das zulässige Gesamtgewicht eingehalten wird.",
+        "Eine zweite Person ist erlaubt, wenn beide mindestens 14 Jahre alt sind."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Personenbeförderung ist nicht erlaubt.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "erklaerung": "Die eKFV erlaubt keine Personenbeförderung auf Elektrokleinstfahrzeugen.",
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "escooter-v5-13",
@@ -11879,38 +11889,39 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Eine Freischaltung per App ersetzt die Kontrolle der Verkehrssicherheit eines geliehenen E-Scooters.",
+      "frage": "Vor der Fahrt zeigt der E-Scooter einen Reifendefekt. Die App bestätigt dennoch einen gültigen Mietvorgang. Wie ist das zu bewerten?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Ein Reifendefekt ist nur bei privaten E-Scootern relevant.",
+        "Mietberechtigung und tatsächliche Verkehrssicherheit sind getrennt zu beurteilen.",
+        "Der gültige Mietvorgang genügt für die Nutzung bis zur nächsten Abstellzone."
       ],
       "richtig": [
         1
       ],
-      "erklaerung": "Zulassung und Versicherungsschutz prüfen.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "erklaerung": "Eine gültige Buchung ersetzt nicht die Pflicht, ein verkehrssicheres Fahrzeug zu nutzen.",
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     }
   ],
   "jugendschutz": [
     {
       "id": "jugendschutz-v3-1",
-      "frage": "Ein Laden verlangt vor einer altersbeschränkten Abgabe einen Altersnachweis. Was ist der Zweck?",
+      "frage": "Eine 19-jährige Person möchte im Geschäft ein altersbeschränktes Produkt erwerben, kann ihr Alter aber nicht nachweisen. Wie ist eine verweigerte Abgabe zu erklären?",
       "optionen": [
-        "Prüfen, ob die Altersvoraussetzung erfüllt ist",
-        "Die Käufer grundsätzlich beleidigen",
-        "Die Ware teurer machen"
+        "Die Altersgrenze erhöht sich ohne Ausweis automatisch auf 21 Jahre.",
+        "Bei Volljährigen entfällt die Altersprüfung unabhängig von bestehenden Zweifeln.",
+        "Das Personal muss bei Zweifeln die Altersvoraussetzung prüfen können."
       ],
       "richtig": [
-        0
+        2
       ],
-      "erklaerung": "Der Jugendschutz setzt bei bestimmten Waren Altersgrenzen.",
+      "erklaerung": "Nach § 2 JuSchG ist das Lebensalter in Zweifelsfällen in geeigneter Weise nachzuweisen.",
       "quelle": {
         "name": "Jugendschutzgesetz",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "schwierigkeit": "grundlagen"
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "jugendschutz-v3-2",
@@ -12025,21 +12036,21 @@ window.PS_EXTRAS = {
     {
       "id": "jugendschutz-v5-03",
       "quelle": {
-        "name": "Jugendschutzgesetz (JuSchG)",
-        "url": "https://www.gesetze-im-internet.de/juschg/"
+        "name": "§ 11 JuSchG",
+        "url": "https://www.gesetze-im-internet.de/juschg/__11.html"
       },
-      "frage": "Was bedeutet eine FSK-Freigabe ab 16 im öffentlichen Kino grundsätzlich?",
+      "frage": "Eine 15-jährige Person möchte mit ihrer Mutter eine öffentliche Kinovorstellung mit FSK 16 besuchen. Welche Regel gilt grundsätzlich?",
       "optionen": [
-        "Die gesetzliche Altersfreigabe muss eingehalten werden.",
-        "Die Freigabe ist nur Werbung."
+        "Die Begleitung hebt die Altersfreigabe ab 16 nicht auf.",
+        "Die Begleitung erlaubt den Zutritt, wie bei FSK 12 für Kinder ab sechs Jahren.",
+        "Der Zutritt ist möglich, wenn die Vorstellung vor 20 Uhr endet."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Die gesetzliche Altersfreigabe muss eingehalten werden.",
+      "erklaerung": "Die Begleitregelung des § 11 JuSchG für FSK 12 gilt nicht für FSK 16.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "jugendschutz-v5-04",
@@ -12082,21 +12093,21 @@ window.PS_EXTRAS = {
     {
       "id": "jugendschutz-v5-06",
       "quelle": {
-        "name": "Jugendschutzgesetz (JuSchG)",
-        "url": "https://www.gesetze-im-internet.de/juschg/"
+        "name": "§ 10 JuSchG",
+        "url": "https://www.gesetze-im-internet.de/juschg/__10.html"
       },
-      "frage": "Gilt das Abgabeverbot auch für nikotinfreie E-Zigaretten?",
+      "frage": "Ein 17-Jähriger möchte in einem Laden eine als nikotinfrei gekennzeichnete E-Zigarette kaufen. Was gilt nach § 10 JuSchG?",
       "optionen": [
-        "Ja, auch diese fallen unter § 10 JuSchG.",
-        "Nein, nikotinfreie Produkte sind vom Jugendschutz grundsätzlich ausgenommen."
+        "Die Abgabe ist mit Zustimmung einer personensorgeberechtigten Person erlaubt.",
+        "Auch nikotinfreie E-Zigaretten fallen unter das Abgabeverbot an Minderjährige.",
+        "Die Abgabe ist wegen der fehlenden Nikotinwirkung ab 16 erlaubt."
       ],
       "richtig": [
-        0
+        1
       ],
-      "erklaerung": "Ja, auch diese fallen unter § 10 JuSchG.",
+      "erklaerung": "§ 10 Abs. 4 JuSchG erfasst auch nikotinfreie elektronische Zigaretten und entsprechende Behältnisse.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "jugendschutz-v5-07",
@@ -12120,21 +12131,21 @@ window.PS_EXTRAS = {
     {
       "id": "jugendschutz-v5-08",
       "quelle": {
-        "name": "Jugendschutzgesetz (JuSchG)",
-        "url": "https://www.gesetze-im-internet.de/juschg/"
+        "name": "§ 9 JuSchG",
+        "url": "https://www.gesetze-im-internet.de/juschg/__9.html"
       },
-      "frage": "Was gilt für Spirituosen bei der öffentlichen Abgabe an Minderjährige?",
+      "frage": "Eine 17-jährige Person möchte in Begleitung eines Elternteils in einer Gaststätte einen Schnaps bestellen. Was gilt?",
       "optionen": [
-        "Die Abgabe ist nicht erlaubt.",
-        "Spirituosen sind für Minderjährige ab 16 grundsätzlich frei erhältlich."
+        "Spirituosen dürfen in Begleitung eines Elternteils ab 16 abgegeben werden.",
+        "Spirituosen dürfen bei einer Mahlzeit in Begleitung eines Elternteils ab 16 abgegeben werden.",
+        "Spirituosen dürfen auch in dieser Begleitung nicht abgegeben werden."
       ],
       "richtig": [
-        0
+        2
       ],
-      "erklaerung": "Die Abgabe ist nicht erlaubt.",
+      "erklaerung": "Die Ausnahme für begleitete Jugendliche betrifft bestimmte andere alkoholische Getränke, nicht Spirituosen.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "jugendschutz-v5-09",
@@ -12218,18 +12229,18 @@ window.PS_EXTRAS = {
         "name": "Jugendschutzgesetz (JuSchG)",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "frage": "Eine USK-Kennzeichnung garantiert, dass ein Spiel pädagogisch wertvoll ist.",
+      "frage": "Ein Spiel ist mit USK 12 gekennzeichnet. Eine pädagogische Fachkraft beurteilt, ob es für eine bestimmte Gruppe geeignet ist. Was sagt die Kennzeichnung aus?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Sie ist eine Altersfreigabe, keine Garantie der pädagogischen Eignung.",
+        "Sie bestätigt die pädagogische Eignung für alle Kinder ab zwölf Jahren.",
+        "Sie ersetzt die individuelle Bewertung, sofern das Spiel im Handel erhältlich ist."
       ],
       "richtig": [
-        1
+        0
       ],
-      "erklaerung": "Sie informiert über die Altersfreigabe eines Spiels.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "erklaerung": "Altersfreigaben und pädagogische Empfehlungen verfolgen unterschiedliche Zwecke.",
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "jugendschutz-v5-14",
@@ -12254,39 +12265,41 @@ window.PS_EXTRAS = {
   "drogen": [
     {
       "id": "drogen-v3-1",
-      "frage": "Warum ist Mischkonsum schwer einzuschätzen?",
+      "frage": "Zwei psychoaktive Substanzen werden gemeinsam konsumiert. Warum ist die Wirkung schwerer vorherzusagen als bei einer einzelnen Substanz?",
       "optionen": [
-        "Substanzen können sich in ihrer Wirkung beeinflussen",
-        "Substanzen heben sich immer vollständig auf",
-        "Er ist grundsätzlich risikolos"
+        "Die zuerst eingenommene Substanz bestimmt allein die Wirkung.",
+        "Wirkungen und Nebenwirkungen können sich gegenseitig verändern oder verstärken.",
+        "Die kombinierte Wirkung entspricht immer der Summe der Einzelwirkungen."
       ],
       "richtig": [
-        0
+        1
       ],
-      "erklaerung": "Wechselwirkungen können Risiken verstärken.",
+      "erklaerung": "Wechselwirkungen können Risiken erhöhen und sind nicht zuverlässig vorhersehbar.",
       "quelle": {
         "name": "drugcom – Risiken des Konsums",
         "url": "https://www.drugcom.de/haeufig-gestellte-fragen/allgemeine-fragen/wie-reduziere-ich-die-risiken-beim-drogenkonsum/"
       },
-      "schwierigkeit": "grundlagen"
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "drogen-v3-2",
-      "frage": "Jemand ist nach Substanzkonsum bewusstlos und atmet nicht normal. Was ist richtig?",
+      "frage": "Nach Substanzkonsum reagiert eine Person nicht mehr und atmet nur vereinzelt schnappend. Welche Maßnahme hat Vorrang?",
       "optionen": [
-        "112 veranlassen und Wiederbelebung beginnen",
-        "Schlafen lassen",
-        "Einen weiteren Stoff geben"
+        "112 alarmieren und zunächst die stabile Seitenlage herstellen.",
+        "112 alarmieren und bis zur fachlichen Beurteilung nur den Puls kontrollieren.",
+        "112 alarmieren und Wiederbelebung beginnen."
       ],
       "richtig": [
-        0
+        2
       ],
-      "erklaerung": "Fehlende normale Atmung erfordert sofortige Notfallhilfe.",
+      "erklaerung": "Schnappatmung ist keine normale Atmung. Notruf und sofortige Wiederbelebung sind erforderlich.",
       "quelle": {
         "name": "DRK – Bewusstlosigkeit und Erste Hilfe",
         "url": "https://www.kv-nr.drk.de/angebote/erste-hilfe/kleiner-lebensretter/bewusstlosigkeit.html"
       },
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "drogen-v3-3",
@@ -12367,18 +12380,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Was bedeutet Toleranzentwicklung?",
+      "frage": "Eine Person bemerkt, dass dieselbe Substanzmenge nach wiederholtem Konsum weniger stark wirkt. Welcher Begriff beschreibt dieses Phänomen?",
       "optionen": [
-        "Die Wirkung einer gleichen Menge kann bei wiederholtem Konsum abnehmen.",
-        "Toleranz garantiert Schutz vor Vergiftung."
+        "Toleranzentwicklung",
+        "Entzug",
+        "Akute Vergiftung"
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Die Wirkung einer gleichen Menge kann bei wiederholtem Konsum abnehmen.",
+      "erklaerung": "Toleranz bedeutet, dass die Wirkung einer gleichbleibenden Menge nach wiederholtem Konsum abnehmen kann.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "drogen-v5-03",
@@ -12405,18 +12418,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Was kann ein Anzeichen für problematischen Konsum sein?",
+      "frage": "Eine Person nimmt sich regelmäßig vor, weniger zu konsumieren, kann die selbst gesetzten Grenzen aber wiederholt nicht einhalten. Welches Merkmal zeigt das möglicherweise?",
       "optionen": [
-        "Wiederholte Schwierigkeiten, den Konsum zu kontrollieren.",
-        "Jeder gelegentliche Gedanke an ein Getränk beweist eine Abhängigkeit."
+        "Eine nachgewiesene Toleranzentwicklung",
+        "Verminderte Kontrolle über den Konsum",
+        "Eine sicher nachgewiesene körperliche Entzugsreaktion"
       ],
       "richtig": [
-        0
+        1
       ],
-      "erklaerung": "Wiederholte Schwierigkeiten, den Konsum zu kontrollieren.",
+      "erklaerung": "Wiederholt nicht eingehaltene Konsumgrenzen können auf Kontrollverlust hinweisen, begründen allein aber keine Diagnose.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "drogen-v5-05",
@@ -12576,38 +12589,39 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Jeder gelegentliche Gedanke an ein alkoholisches Getränk beweist eine Abhängigkeit.",
+      "frage": "Eine Person denkt gelegentlich an Alkohol. Welche weitere Information wäre für eine mögliche Abhängigkeit besonders relevant?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Ob sie eher Wein oder Bier bevorzugt.",
+        "Ob sie alkoholhaltige Getränke geschmacklich unterscheiden kann.",
+        "Ob sie die Kontrolle über ihren Konsum verliert und trotz Schäden weiter konsumiert."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "Wiederholte Schwierigkeiten, den Konsum zu kontrollieren.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "erklaerung": "Eine Abhängigkeit wird anhand mehrerer Merkmale beurteilt; ein gelegentlicher Gedanke allein reicht nicht.",
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     }
   ],
   "vapes": [
     {
       "id": "vapes-v3-1",
-      "frage": "Ist ein süßer Geschmack ein Beweis für gesundheitliche Unbedenklichkeit?",
+      "frage": "Ein Liquid schmeckt nach Früchten und verursacht beim Inhalieren kein Kratzen. Was lässt sich daraus über Gesundheitsrisiken schließen?",
       "optionen": [
-        "Nein",
-        "Ja",
-        "Nur bei Fruchtgeschmack"
+        "Geschmack und fehlendes Kratzen erlauben keine verlässliche Risikobewertung.",
+        "Fehlendes Kratzen zeigt, dass die Atemwege nicht belastet werden.",
+        "Ein fruchtiger Geschmack weist auf ausschließlich lebensmittelechte Inhalationsstoffe hin."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Aromatisierung sagt nichts über gesundheitliche Sicherheit aus.",
+      "erklaerung": "Geschmack und unmittelbares Empfinden sind keine zuverlässigen Sicherheitsnachweise.",
       "quelle": {
         "name": "rauchfrei-info – Vapes",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "schwierigkeit": "grundlagen"
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "vapes-v3-2",
@@ -12687,18 +12701,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Was unterscheidet Aerosol einer E-Zigarette von reinem Wasserdampf?",
+      "frage": "Warum ist die Bezeichnung Wasserdampf für das Aerosol einer E-Zigarette ungenau?",
       "optionen": [
-        "Es kann Inhaltsstoffe und beim Erhitzen entstandene Stoffe enthalten.",
-        "Es besteht garantiert ausschließlich aus Wasser."
+        "Die sichtbare Wolke besteht nur aus gasförmigem Nikotin.",
+        "Das Aerosol kann Tröpfchen und weitere chemische Stoffe enthalten.",
+        "Es handelt sich ausschließlich um gasförmiges Wasser mit zugesetztem Sauerstoff."
       ],
       "richtig": [
-        0
+        1
       ],
-      "erklaerung": "Es kann Inhaltsstoffe und beim Erhitzen entstandene Stoffe enthalten.",
+      "erklaerung": "E-Zigaretten erzeugen ein Aerosol, das je nach Produkt verschiedene Stoffe enthalten kann.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "vapes-v5-02",
@@ -12744,18 +12758,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Wie entsorgst du eine ausgediente E-Zigarette sachgerecht?",
+      "frage": "Eine Einweg-E-Zigarette ist leer und enthält einen fest eingebauten Akku. Wo gehört sie hin?",
       "optionen": [
-        "Über geeignete Sammelstellen für Elektroaltgeräte.",
-        "Über die Toilette."
+        "In die Wertstofftonne für gewöhnliche Kunststoffverpackungen",
+        "In den Restmüll, sofern der Akku vollständig entladen ist",
+        "Zu einer geeigneten Rückgabe- oder Sammelstelle für Elektroaltgeräte"
       ],
       "richtig": [
-        0
+        2
       ],
-      "erklaerung": "Über geeignete Sammelstellen für Elektroaltgeräte.",
+      "erklaerung": "E-Zigaretten sind Elektroaltgeräte; eingebaute Akkus erfordern eine sachgerechte Entsorgung.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "vapes-v5-05",
@@ -12763,18 +12777,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Was gilt bei einer beschädigten oder auffällig heißen E-Zigarette?",
+      "frage": "Eine E-Zigarette wird beim Laden ungewöhnlich heiß. Welche erste Reaktion ist angemessen, sofern gefahrlos möglich?",
       "optionen": [
-        "Nicht weiter benutzen und fachgerecht behandeln lassen.",
-        "Mit zusätzlichen Gegenständen abdecken und weiter laden."
+        "Ladevorgang beenden und das Gerät nicht weiter verwenden.",
+        "Auf eine niedrigere Ladeleistung wechseln und das Laden fortsetzen.",
+        "Das Gerät zunächst weiterladen und erst bei sichtbarem Rauch abschalten."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Nicht weiter benutzen und fachgerecht behandeln lassen.",
+      "erklaerung": "Ungewöhnliche Hitze kann auf einen Akkudefekt hinweisen. Bei Rauch oder Feuer Abstand halten und Hilfe rufen.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "vapes-v5-06",
@@ -12953,74 +12967,77 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Eine Inhaltsstoffliste beweist, dass ein E-Zigaretten-Liquid gesundheitlich unbedenklich ist.",
+      "frage": "Ein Hersteller nennt sämtliche Bestandteile eines Liquids. Welche Schlussfolgerung lässt sich daraus ziehen?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Die Angabe aller Zutaten ersetzt eine gesundheitliche Bewertung des Aerosols.",
+        "Die Liste ermöglicht eine bessere Information, beweist aber keine Unbedenklichkeit beim Inhalieren.",
+        "Die vollständige Liste bestätigt, dass beim Erhitzen keine weiteren Stoffe entstehen."
       ],
       "richtig": [
         1
       ],
-      "erklaerung": "Sie hilft bei der Einschätzung möglicher Risiken.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "erklaerung": "Inhaltsstoffe und entstehende Stoffe müssen im Zusammenhang mit der Inhalation bewertet werden.",
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     }
   ],
   "datenschutz": [
     {
       "id": "datenschutz-v3-1",
-      "frage": "Eine andere Person bittet dich um einen Einmalcode für dein Konto. Was ist sicher?",
+      "frage": "Ein Anrufer kennt deinen Namen und meldet angeblich einen verdächtigen Login. Er verlangt den gerade eingegangenen Bestätigungscode. Was ist sicherer?",
       "optionen": [
-        "Code nicht weitergeben",
-        "Code sofort schicken",
-        "Code öffentlich posten"
+        "Den Code nennen, sofern der Anrufer persönliche Daten korrekt wiedergibt.",
+        "Den Code nennen, nachdem der Anrufer die Login-Uhrzeit bestätigt hat.",
+        "Gespräch beenden, Anbieter über einen unabhängigen Kontaktweg prüfen und Code geheim halten."
       ],
       "richtig": [
-        0
+        2
       ],
-      "erklaerung": "Einmalcodes können Zugang zu deinem Konto ermöglichen.",
+      "erklaerung": "Einmalcodes können zur Kontoübernahme verwendet werden. Bekannte persönliche Daten beweisen keine Identität.",
       "quelle": {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "schwierigkeit": "grundlagen"
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "datenschutz-v3-2",
-      "frage": "Was solltest du bei nicht mehr benötigten App-Berechtigungen tun?",
+      "frage": "Eine Taschenlampen-App hat dauerhaft Zugriff auf Standort und Kontakte, benötigt diese Funktionen aber nicht. Welche Maßnahme setzt Datensparsamkeit um?",
       "optionen": [
-        "Prüfen und unnötige Berechtigungen entziehen",
-        "Weitere Rechte freigeben",
-        "Alle Passwörter teilen"
+        "Nicht erforderliche Berechtigungen entziehen oder eine passende Alternative nutzen.",
+        "Nur den Standortverlauf löschen und alle Berechtigungen bestehen lassen.",
+        "Die App vom Startbildschirm entfernen, ohne ihre Berechtigungen zu ändern."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Weniger Berechtigungen begrenzen unnötigen Datenzugriff.",
+      "erklaerung": "Datensparsamkeit bedeutet, unnötigen Zugriff auf personenbezogene Daten zu vermeiden.",
       "quelle": {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "datenschutz-v3-3",
-      "frage": "Warum sind unterschiedliche Passwörter für verschiedene Dienste sinnvoll?",
+      "frage": "Dein Passwort für einen Onlineshop wurde bei einem Datenleck veröffentlicht. Dasselbe Passwort nutzt du für dein E-Mail-Konto. Welche Gefahr entsteht besonders?",
       "optionen": [
-        "Ein Datenleck gefährdet nicht sofort alle Konten",
-        "Alle Konten werden öffentlich",
-        "Man braucht keine Updates mehr"
+        "Die E-Mail-Adresse verhindert die Nutzung desselben Passworts bei anderen Diensten.",
+        "Angreifer können die veröffentlichten Zugangsdaten bei weiteren Diensten ausprobieren.",
+        "Nur das ursprünglich betroffene Shopkonto kann mit den Daten angegriffen werden."
       ],
       "richtig": [
-        0
+        1
       ],
-      "erklaerung": "Wiederverwendete Passwörter können bei einem Datenleck mehrere Konten gefährden.",
+      "erklaerung": "Wiederverwendete Passwörter ermöglichen Angriffe mit bereits bekannten Zugangsdaten.",
       "quelle": {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "datenschutz-v4-tf-0",
@@ -13123,18 +13140,18 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Was ist ein Backup?",
+      "frage": "Eine Datei wird versehentlich gelöscht; der Cloud-Synchronisierungsdienst übernimmt die Löschung. Welche Sicherung schützt besonders vor diesem Problem?",
       "optionen": [
-        "Eine zusätzliche Kopie wichtiger Daten.",
-        "Das dauerhafte Löschen aller Dateien."
+        "Ein weiterer Ordner im selben synchronisierten Speicher ohne Versionsverlauf",
+        "Ein zusätzliches Gerät mit identischer automatischer Synchronisierung",
+        "Eine getrennte, wiederherstellbare Sicherung mit früheren Dateiversionen"
       ],
       "richtig": [
-        0
+        2
       ],
-      "erklaerung": "Eine zusätzliche Kopie wichtiger Daten.",
+      "erklaerung": "Synchronisierung kann auch Löschungen übertragen. Unabhängige Sicherungen oder geeignete Versionierung ermöglichen Wiederherstellung.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "datenschutz-v5-04",
@@ -13161,18 +13178,18 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Was bringt ein zweiter Anmeldefaktor?",
+      "frage": "Ein Angreifer kennt dein Passwort, hat aber keinen Zugriff auf deinen zusätzlichen Anmeldefaktor. Welchen Vorteil bietet dieser Faktor?",
       "optionen": [
-        "Eine zusätzliche Schutzschicht für den Kontozugang.",
-        "Die Pflicht, den Code an fremde Personen zu senden."
+        "Er erschwert die Anmeldung allein mit dem gestohlenen Passwort.",
+        "Er verhindert jede Form von Phishing und Kontodiebstahl.",
+        "Er macht Passwortänderungen bei bekannten Datenlecks überflüssig."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Eine zusätzliche Schutzschicht für den Kontozugang.",
+      "erklaerung": "Ein zusätzlicher Faktor bietet eine weitere Schutzschicht, aber keinen vollständigen Schutz.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "datenschutz-v5-06",
@@ -13311,21 +13328,22 @@ window.PS_EXTRAS = {
   "verkehrszeichen": [
     {
       "id": "verkehrszeichen-v3-1",
-      "frage": "Ein rundes Verkehrszeichen mit rotem Rand und der Zahl 50 steht vor dir. Was bedeutet es grundsätzlich?",
+      "frage": "Du fährst auf einer Straße mit Zeichen 274 und der Zahl 50. Bei starkem Regen ist die Sicht erheblich eingeschränkt. Welche Aussage stimmt?",
       "optionen": [
-        "Zulässige Höchstgeschwindigkeit 50 km/h",
-        "Mindestens 50 km/h",
-        "Empfohlene Parkdauer 50 Minuten"
+        "50 km/h gelten erst, wenn kein Fahrzeug vorausfährt.",
+        "50 km/h sind die ausgeschilderte Obergrenze; die Situation kann eine niedrigere Geschwindigkeit erfordern.",
+        "50 km/h sind unabhängig von der Sicht die vorgeschriebene Fahrgeschwindigkeit."
       ],
       "richtig": [
-        0
+        1
       ],
-      "erklaerung": "Zeichen 274 begrenzt die Geschwindigkeit.",
+      "erklaerung": "Eine Höchstgeschwindigkeit ist keine Mindestgeschwindigkeit. Die Geschwindigkeit muss den Verhältnissen angepasst sein.",
       "quelle": {
         "name": "StVO – Anlagen zu Verkehrszeichen",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "schwierigkeit": "grundlagen"
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "verkehrszeichen-v3-2",
@@ -13443,18 +13461,18 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Was bedeutet ein rundes Schild mit rotem Rand und weißer Mitte ohne Symbol?",
+      "frage": "Vor einer Straße steht Zeichen 250, ein weißes rundes Schild mit rotem Rand ohne Symbol. Welcher Unterschied zu Zeichen 267 besteht grundsätzlich?",
       "optionen": [
-        "Verbot für Fahrzeuge aller Art.",
-        "Parkplatz für alle Fahrzeuge."
+        "Zeichen 250 verbietet nur Kraftfahrzeuge, Zeichen 267 nur Fahrräder.",
+        "Zeichen 250 schreibt eine Einbahnstraße vor, Zeichen 267 ein Überholverbot.",
+        "Zeichen 250 verbietet den Fahrzeugverkehr, Zeichen 267 die Einfahrt aus der gekennzeichneten Richtung."
       ],
       "richtig": [
-        0
+        2
       ],
-      "erklaerung": "Verbot für Fahrzeuge aller Art.",
+      "erklaerung": "Zeichen 250 ist ein Verbot für Fahrzeuge aller Art; Zeichen 267 ist ein Verbot der Einfahrt.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "verkehrszeichen-v5-04",
@@ -13462,18 +13480,18 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Was bedeutet ein blaues rundes Schild mit rotem Rand und rotem Kreuz?",
+      "frage": "Am Fahrbahnrand steht Zeichen 283: blaues rundes Schild mit rotem Rand und rotem Kreuz. Du möchtest freiwillig kurz halten, um jemanden aussteigen zu lassen. Was gilt ohne Ausnahme?",
       "optionen": [
-        "Absolutes Haltverbot.",
-        "Kostenloses Parken."
+        "Auch dieses freiwillige Halten ist dort untersagt.",
+        "Halten bis drei Minuten ist wie beim eingeschränkten Haltverbot erlaubt.",
+        "Halten ist erlaubt, sofern der Fahrer das Fahrzeug nicht verlässt."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Absolutes Haltverbot.",
+      "erklaerung": "Zeichen 283 ordnet ein absolutes Haltverbot an.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "verkehrszeichen-v5-05",
@@ -13481,18 +13499,18 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Was bedeutet ein blaues rundes Schild mit rotem Rand und einem roten Schrägstrich?",
+      "frage": "Zeichen 286 hat einen roten Schrägstrich. Du möchtest vier Minuten im Fahrzeug auf jemanden warten, ohne ein- oder auszuladen. Was gilt?",
       "optionen": [
-        "Eingeschränktes Haltverbot.",
-        "Vorfahrt gewähren."
+        "Das ist erlaubt, weil das Fahrzeug nicht verlassen wird.",
+        "Das ist Parken und grundsätzlich untersagt.",
+        "Das ist Halten, solange du im Fahrzeug sitzt."
       ],
       "richtig": [
-        0
+        1
       ],
-      "erklaerung": "Eingeschränktes Haltverbot.",
+      "erklaerung": "Wer länger als drei Minuten hält, parkt. Ausnahmen bestehen insbesondere beim Ein- und Aussteigen sowie Be- und Entladen.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "verkehrszeichen-v5-06",
@@ -13500,18 +13518,18 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Was bedeutet das rote achteckige STOP-Schild?",
+      "frage": "An einem STOP-Schild gibt es eine Haltlinie, die Kreuzung ist von dort noch schlecht einsehbar. Wie verhältst du dich?",
       "optionen": [
-        "Anhalten und Vorfahrt gewähren.",
-        "Nur bei schlechtem Wetter anhalten."
+        "Erst an der Sichtlinie anhalten und die Haltlinie ohne Stopp überfahren.",
+        "An der Haltlinie nur abbremsen, wenn kein anderer Verkehr sichtbar ist.",
+        "An der Haltlinie anhalten, danach vorsichtig bis zur Sichtlinie vortasten."
       ],
       "richtig": [
-        0
+        2
       ],
-      "erklaerung": "Anhalten und Vorfahrt gewähren.",
+      "erklaerung": "Zeichen 206 verlangt Anhalten und Vorfahrtgewähren. Die vorhandene Haltlinie ist zu beachten.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "verkehrszeichen-v5-07",
