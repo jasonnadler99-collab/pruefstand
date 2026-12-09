@@ -1,4 +1,3 @@
-/* Prüfstand – redaktionell überarbeiteter Fragenkatalog. */
 window.PRUEFUNG = {
   "id": "jugendschutz",
   "titel": "Jugendschutz allgemein",
@@ -23,7 +22,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 1 JuSchG",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "js02",
@@ -44,7 +43,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 9 Abs. 1 JuSchG",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "js03",
@@ -65,7 +64,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 9 Abs. 2 JuSchG",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "js04",
@@ -86,7 +85,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 9 Abs. 1 JuSchG",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "js05",
@@ -107,7 +106,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 9 Abs. 1 Nr. 1 JuSchG",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "js06",
@@ -128,7 +127,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 9 JuSchG",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "js07",
@@ -149,7 +148,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 10 Abs. 1 JuSchG",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "js08",
@@ -170,7 +169,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 10 JuSchG",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "js09",
@@ -191,7 +190,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 10 JuSchG",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "js10",
@@ -212,7 +211,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 5 JuSchG",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "js11",
@@ -233,7 +232,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 5 Abs. 1 JuSchG",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "js12",
@@ -254,7 +253,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 1 Abs. 1 Nr. 4 JuSchG",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "js13",
@@ -275,7 +274,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 6 JuSchG",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "js14",
@@ -296,7 +295,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§§ 11, 12, 14 JuSchG",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "js15",
@@ -359,7 +358,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 11 JuSchG",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "js18",
