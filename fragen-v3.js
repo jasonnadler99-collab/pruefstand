@@ -1,4 +1,4 @@
-/* Prüfstand – überarbeitete Fallfragen und plausible Antwortalternativen. */
+/* Prüfstand – überprüfte Fallfragen und plausible Antwortalternativen. */
 window.PS_TOPICS = [
   {
     "id": "erste-hilfe",
@@ -5403,21 +5403,22 @@ window.PS_TOPICS = [
       },
       {
         "id": "arbeitswelt-v3-2",
-        "frage": "Welche Angabe gehört typischerweise zum Ausbildungsvertrag?",
+        "frage": "Ein Vertrag für eine duale Ausbildung soll abgeschlossen werden. Welche Information gehört zu den wesentlichen Vertragsbedingungen?",
         "optionen": [
-          "Ausbildungsvergütung",
-          "Lieblingsfilm",
-          "Private Social-Media-Passwörter"
+          "Geplantes Gehalt nach einer möglichen späteren Übernahme.",
+          "Höhe und Zusammensetzung der Ausbildungsvergütung.",
+          "Durchschnittliches Einkommen aller Beschäftigten des Betriebs."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Die Vergütung ist ein wesentlicher Vertragsinhalt.",
+        "erklaerung": "Die vereinbarte Ausbildungsvergütung ist Vertragsinhalt.",
         "quelle": {
           "name": "Bundesagentur für Arbeit – Ausbildungsvertrag",
           "url": "https://www.arbeitsagentur.de/bildung/ausbildung/ausbildungsvertrag"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v3-3",
@@ -5440,70 +5441,73 @@ window.PS_TOPICS = [
       },
       {
         "id": "arbeitswelt-v3-4",
-        "frage": "Wie gehst du mit bereitgestellten Arbeitsmitteln um?",
+        "frage": "Du erhältst Werkzeug für deine Ausbildung und entdeckst einen Defekt. Wie erfüllst du deine Sorgfaltspflicht?",
         "optionen": [
-          "Sorgfältig",
-          "Absichtlich beschädigen",
-          "Ohne Erlaubnis verkaufen"
+          "Das Werkzeug ohne Freigabe selbst reparieren und anschließend weiterverwenden.",
+          "Nicht weiter damit arbeiten und den Defekt der zuständigen Person melden.",
+          "Es durch ein privates Werkzeug ersetzen und den Defekt nicht melden."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Der sorgfältige Umgang gehört zu den Ausbildungspflichten.",
+        "erklaerung": "Sorgfältiger Umgang umfasst auch den sicheren Umgang mit Mängeln.",
         "quelle": {
           "name": "Bundesagentur für Arbeit – Rechte und Pflichten",
           "url": "https://web.arbeitsagentur.de/bildung/einfach-erklaert/rechte-pflichten-ausbildung-einfach"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v3-5",
-        "frage": "Du bist krank und kannst nicht zur Ausbildung erscheinen. Was ist sinnvoll?",
+        "frage": "Du bist am Morgen arbeitsunfähig und hast erst am Nachmittag einen Arzttermin. Was ist grundsätzlich zu tun?",
         "optionen": [
-          "Betrieb bzw. Schule unverzüglich nach geltenden Regeln informieren",
-          "Erst Wochen später Bescheid sagen",
-          "Alle Nachrichten ignorieren"
+          "Die Abwesenheit unverzüglich über den geltenden Meldeweg mitteilen und erforderliche Nachweise beachten.",
+          "Erst nach dem Arzttermin melden, wenn die genaue Diagnose feststeht.",
+          "Nur der Berufsschule Bescheid geben, auch wenn der Betrieb dich erwartet."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Eine rechtzeitige Krankmeldung ist wichtig.",
+        "erklaerung": "Die Meldung darf nicht unnötig bis zur ärztlichen Abklärung verzögert werden.",
         "quelle": {
           "name": "Bundesagentur für Arbeit – Rechte und Pflichten",
           "url": "https://web.arbeitsagentur.de/bildung/einfach-erklaert/rechte-pflichten-ausbildung-einfach"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v3-6",
-        "frage": "Was ist der Zweck einer Berufsausbildung?",
+        "frage": "Ein Betrieb plant für Auszubildende fast ausschließlich dieselbe einfache Hilfstätigkeit. Welches Ausbildungsziel wird dadurch möglicherweise verfehlt?",
         "optionen": [
-          "Berufliche Fähigkeiten und Kenntnisse erwerben",
-          "Nur ungelernte Aufgaben ohne Lernziel ausführen",
-          "Keine Anleitung erhalten"
+          "Erreichen einer identischen Arbeitsgeschwindigkeit wie erfahrene Mitarbeiter.",
+          "Spezialisierung auf eine einzige Tätigkeit unabhängig von der Ausbildungsordnung.",
+          "Erwerb der für den Ausbildungsberuf notwendigen beruflichen Handlungsfähigkeit."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Die Ausbildung soll berufliche Handlungsfähigkeit vermitteln.",
+        "erklaerung": "Berufsausbildung vermittelt umfassende berufliche Handlungsfähigkeit.",
         "quelle": {
           "name": "Bundesagentur für Arbeit – Ausbildungsvertrag",
           "url": "https://www.arbeitsagentur.de/bildung/ausbildung/ausbildungsvertrag"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v4-tf-0",
-        "frage": "Eine Arbeitsanweisung lässt offen, wie eine Aufgabe sicher durchgeführt wird. Was ist sinnvoll?",
+        "frage": "Zwei Anweisungen zur Bedienung einer Maschine widersprechen sich. Was ist vor Arbeitsbeginn angemessen?",
         "optionen": [
-          "Vor der Ausführung die Anweisung und Schutzmaßnahmen klären.",
-          "Die schnellste eigene Methode ausprobieren.",
-          "Die Frage erst nach der Ausführung stellen."
+          "Die jüngere Anweisung unabhängig von ihrer Herkunft verwenden.",
+          "Die sichere Vorgehensweise mit der zuständigen Person klären.",
+          "Die Anweisung wählen, die weniger Zeit beansprucht."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Nachfragen unterstützt sicheres Arbeiten.",
+        "erklaerung": "Unklare oder widersprüchliche Sicherheitsanweisungen müssen geklärt werden.",
         "quelle": {
           "name": "Bundesagentur für Arbeit – Ausbildungsvertrag",
           "url": "https://www.arbeitsagentur.de/bildung/ausbildung/ausbildungsvertrag"
@@ -5513,16 +5517,16 @@ window.PS_TOPICS = [
       },
       {
         "id": "arbeitswelt-v4-tf-1",
-        "frage": "Du wirst morgens krank und kannst nicht in den Ausbildungsbetrieb. Was ist wichtig?",
+        "frage": "Du merkst vor Schichtbeginn, dass du krankheitsbedingt nicht arbeiten kannst. Wann meldest du dich grundsätzlich?",
         "optionen": [
-          "Die Meldung erst nach der Genesung abgeben.",
-          "Die zuständige Stelle rechtzeitig nach geltenden Meldewegen informieren.",
-          "Nur einen anderen Azubi informieren, unabhängig von den betrieblichen Regeln."
+          "Unverzüglich, möglichst vor dem vorgesehenen Arbeitsbeginn.",
+          "Erst nachdem die Dauer der Erkrankung ärztlich bestätigt wurde.",
+          "Am Ende des Arbeitstags zusammen mit einer vollständigen Krankheitsbeschreibung."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Die zuständige Stelle sollte rechtzeitig nach den geltenden Regeln informiert werden.",
+        "erklaerung": "Eine frühzeitige Krankmeldung ermöglicht Planung; die Diagnose ist grundsätzlich nicht erforderlich.",
         "quelle": {
           "name": "Bundesagentur für Arbeit – Ausbildungsvertrag",
           "url": "https://www.arbeitsagentur.de/bildung/ausbildung/ausbildungsvertrag"
@@ -5574,16 +5578,16 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Was ist das übergeordnete Ziel einer Berufsausbildung nach dem BBiG?",
+        "frage": "Eine Auszubildende kann ein Verfahren erklären, aber noch nicht eigenständig anwenden. Welches Ziel ist noch nicht vollständig erreicht?",
         "optionen": [
-          "Ausschließlich das Erledigen wiederkehrender Hilfsarbeiten",
-          "Ausschließlich das Ablegen schriftlicher Prüfungen",
-          "Erwerb beruflicher Handlungsfähigkeit"
+          "Ausschließlich die theoretische Kenntnis der Arbeitsschritte.",
+          "Berufliche Handlungsfähigkeit einschließlich praktischer Fertigkeiten.",
+          "Die spätere vertragliche Beschäftigung im Ausbildungsbetrieb."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Berufliche Handlungsfähigkeit erwerben.",
+        "erklaerung": "Ausbildung verbindet Kenntnisse, Fertigkeiten und Fähigkeiten.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5593,16 +5597,16 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Eine vorgesehene Fertigkeit wird im Betrieb nicht vermittelt. Welche Aufgabe der Ausbildenden ist betroffen?",
+        "frage": "Ein Auszubildender soll eine neue berufstypische Aufgabe erlernen. Was muss der Betrieb im Rahmen der Ausbildung gewährleisten?",
         "optionen": [
-          "Die planmäßige Vermittlung der beruflichen Handlungsfähigkeit",
-          "Die Wahl der Freizeitbeschäftigung des Azubis",
-          "Die ausschließliche Vorbereitung auf die theoretische Abschlussprüfung"
+          "Geeignete Vermittlung und Anleitung entsprechend dem Ausbildungsziel.",
+          "Ausschließlich die Bereitstellung eines Arbeitsplatzes ohne Anleitung.",
+          "Die vollständige Durchführung aller Aufgaben durch andere Beschäftigte."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Die beruflichen Fähigkeiten entsprechend dem Ausbildungsziel vermitteln.",
+        "erklaerung": "§ 14 BBiG verlangt die Vermittlung beruflicher Handlungsfähigkeit.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5612,16 +5616,16 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Welche Funktion erfüllt ein Ausbildungsnachweis?",
+        "frage": "Du dokumentierst wöchentlich absolvierte Ausbildungsaufgaben. Welche Funktion erfüllt dieser Nachweis?",
         "optionen": [
-          "Er ersetzt den Ausbildungsvertrag.",
-          "Er dokumentiert Ausbildungsinhalte und Verlauf.",
-          "Er ersetzt jede praktische Überprüfung der Fertigkeiten."
+          "Er ersetzt die fachliche Bewertung praktischer Leistungen.",
+          "Er dient hauptsächlich zur Abrechnung zusätzlicher Vergütung.",
+          "Er macht die vermittelten Inhalte und den Ausbildungsverlauf nachvollziehbar."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Er dokumentiert Ausbildungsinhalte und Verlauf.",
+        "erklaerung": "Ein Ausbildungsnachweis dokumentiert den Verlauf und die Inhalte.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5631,16 +5635,16 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Welche Werkzeuge muss ein BBiG-Ausbildender grundsätzlich kostenlos bereitstellen?",
+        "frage": "Für eine betriebliche Ausbildungsaufgabe wird spezielles Werkzeug benötigt. Wer stellt notwendige Ausbildungsmittel nach § 14 BBiG grundsätzlich bereit?",
         "optionen": [
-          "Sämtliche privat gewünschten Werkzeuge",
-          "Nur Werkzeuge, die der Auszubildende bei Vertragsbeginn bereits besitzt",
-          "Die für die Ausbildung und Prüfungen erforderlichen Ausbildungsmittel"
+          "Der Auszubildende auf eigene Kosten gegen spätere freiwillige Erstattung.",
+          "Der Ausbildende kostenlos.",
+          "Die Berufsschule unabhängig davon, wo das Werkzeug benötigt wird."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Ausbildende stellen sie kostenlos bereit.",
+        "erklaerung": "Erforderliche Ausbildungsmittel sind grundsätzlich kostenlos zur Verfügung zu stellen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5650,16 +5654,16 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Ein Azubi soll vertrauliche Kundeninformationen für eine Präsentation verwenden. Was ist vorher zu klären?",
+        "frage": "Du möchtest ein Foto deines Arbeitsplatzes posten, darauf sind vertrauliche Kundeninformationen erkennbar. Was ist angemessen?",
         "optionen": [
-          "Berechtigung, Zweck und notwendiger Umfang",
-          "Nur ob die Präsentation im Betrieb stattfindet",
-          "Nur ob die Daten mündlich oder schriftlich weitergegeben werden"
+          "Veröffentlichung unterlassen oder die vertraulichen Angaben vollständig entfernen und betriebliche Regeln beachten.",
+          "Das Foto posten, wenn dein Profil nur für Freunde sichtbar ist.",
+          "Den Firmennamen entfernen und die übrigen vertraulichen Angaben belassen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Vertrauliche Informationen schützen.",
+        "erklaerung": "Ein eingeschränkter Empfängerkreis rechtfertigt keine unberechtigte Offenlegung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5669,16 +5673,16 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Du kennst eine gefährliche Tätigkeit noch nicht. Welche Voraussetzung ist vor Arbeitsbeginn besonders wichtig?",
+        "frage": "Du sollst erstmals ein gefährliches Arbeitsgerät verwenden. Welche Maßnahme ist erforderlich?",
         "optionen": [
-          "Ein kurzer Blick auf das Ergebnis anderer",
-          "Geeignete Anleitung und Sicherheitsunterweisung",
-          "Eine möglichst schnelle selbstständige Durchführung"
+          "Nur die Bedienungsanleitung lesen und unabhängig von Vorgaben allein beginnen.",
+          "Das Gerät zunächst mit niedriger Leistung ausprobieren und später fragen.",
+          "Vorher geeignete Unterweisung und gegebenenfalls Aufsicht sicherstellen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Anleitung und Sicherheitsinformationen einholen.",
+        "erklaerung": "Sicherheitsanforderungen und Unterweisung müssen vor gefährlicher Tätigkeit geklärt sein.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5688,16 +5692,16 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Welche Rolle hat die Berufsschule in einer dualen Ausbildung?",
+        "frage": "Warum ergänzen sich Betrieb und Berufsschule in einer dualen Berufsausbildung?",
         "optionen": [
-          "Sie ersetzt sämtliche praktische Ausbildung.",
-          "Sie vermittelt ausschließlich allgemeine Kenntnisse ohne Berufsbezug.",
-          "Sie vermittelt ergänzende berufliche und allgemeine Kenntnisse."
+          "Beide Lernorte übernehmen grundsätzlich identische Aufgaben ohne eigene Schwerpunkte.",
+          "Betriebliche Praxis und schulische berufliche sowie allgemeine Bildung wirken zusammen.",
+          "Die Berufsschule ersetzt alle betrieblichen Ausbildungspflichten."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Er vermittelt ergänzende berufliche und allgemeine Kenntnisse.",
+        "erklaerung": "Die Lernorte erfüllen unterschiedliche, aufeinander bezogene Bildungsaufgaben.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5707,16 +5711,16 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Welche Vorbereitung macht ein Feedbackgespräch besonders nützlich?",
+        "frage": "Du hast bei einer Aufgabe Schwierigkeiten und möchtest im Feedbackgespräch Fortschritte erreichen. Wie bereitest du dich vor?",
         "optionen": [
-          "Konkrete Erfahrungen, Fragen und eigene Lernziele notieren.",
-          "Nur die bisher erhaltenen Noten zusammenzählen.",
-          "Ausschließlich die Meinung anderer Azubis sammeln."
+          "Konkrete Beispiele, eigene Fragen und mögliche nächste Lernschritte notieren.",
+          "Nur die positiven Ergebnisse auswählen und Schwierigkeiten auslassen.",
+          "Ausschließlich allgemeine Bewertungen anderer Auszubildender sammeln."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Konkrete Erfahrungen und Fragen notieren.",
+        "erklaerung": "Konkrete Situationen ermöglichen gezielte Rückmeldung und Lernplanung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5726,16 +5730,16 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Zwei Betriebe bieten dieselbe Ausbildung an. Welche Vertragsbedingungen sollten verglichen werden?",
+        "frage": "Zwei Ausbildungsangebote unterscheiden sich bei Arbeitszeit, Vergütung und Ausbildungsdauer. Was solltest du vergleichen?",
         "optionen": [
-          "Nur die Vertragslänge in Seiten",
-          "Dauer, Vergütung, Arbeitszeit und weitere Bedingungen",
-          "Nur der erste Arbeitstag"
+          "Nur die monatliche Vergütung ohne Betrachtung der Ausbildungszeit.",
+          "Nur die Wochenstunden, unabhängig von den übrigen Verpflichtungen.",
+          "Die tatsächlichen Bedingungen einschließlich Dauer, Vergütung und Arbeitszeit."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Ausbildungsdauer, Vergütung und Bedingungen prüfen.",
+        "erklaerung": "Ein sinnvoller Vergleich berücksichtigt mehrere Vertragsbedingungen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5745,16 +5749,16 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Welche Aussage über schulische Berufsausbildungen ist richtig?",
+        "frage": "Eine schulische Ausbildung enthält ein verpflichtendes Praktikum. Welche Aussage zur Rechtslage ist angemessen?",
         "optionen": [
-          "Jede schulische Ausbildung unterliegt ausnahmslos dem BBiG.",
-          "Schulische Ausbildungen haben grundsätzlich keine rechtlichen Vorgaben.",
-          "Je nach Ausbildung können andere Rechtsvorschriften als im BBiG gelten."
+          "Alle Regelungen des BBiG gelten unverändert, sobald ein Praktikum vorgesehen ist.",
+          "Die jeweils anwendbaren schul- und praktikumsspezifischen Vorschriften müssen geprüft werden.",
+          "Schulische Ausbildungen haben grundsätzlich keine verbindlichen Vertragsbedingungen."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Je nach Ausbildung können andere Vorschriften gelten.",
+        "erklaerung": "Je nach Ausbildungsform gelten unterschiedliche Rechtsgrundlagen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5764,7 +5768,7 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Eine BBiG-Ausbildung soll mit zwei Wochen Probezeit beginnen. Welche gesetzliche Mindestdauer ist zu beachten?",
+        "frage": "Ein Betrieb legt für eine Berufsausbildung nach BBiG zwei Wochen Probezeit fest. Welche gesetzliche Mindestdauer gilt grundsätzlich?",
         "optionen": [
           "Ein Monat",
           "Zwei Wochen",
@@ -5773,7 +5777,7 @@ window.PS_TOPICS = [
         "richtig": [
           0
         ],
-        "erklaerung": "Einen Monat.",
+        "erklaerung": "§ 20 BBiG schreibt mindestens einen Monat vor.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5783,16 +5787,16 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Eine BBiG-Ausbildung enthält eine Probezeit von fünf Monaten. Welche Höchstgrenze gilt grundsätzlich?",
+        "frage": "Eine BBiG-Ausbildung beginnt am 1. September mit vier Monaten Probezeit. Wann endet diese regulär ohne besondere Unterbrechung?",
         "optionen": [
-          "Fünf Monate",
-          "Vier Monate",
-          "Sechs Monate"
+          "Am 30. November",
+          "Am 31. Januar",
+          "Am 31. Dezember"
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Vier Monate.",
+        "erklaerung": "Vier Kalendermonate ab September enden mit Ablauf des Dezembers.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5802,16 +5806,16 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Ein BBiG-Azubi soll regelmäßig Aufgaben ohne Bezug zum Beruf erledigen. Woran ist das zu messen?",
+        "frage": "Eine Auszubildende wird täglich für private Besorgungen des Vorgesetzten eingesetzt. Welcher Maßstab ist besonders relevant?",
         "optionen": [
-          "An der Zahl der Beschäftigten mit denselben Aufgaben",
-          "Am Ausbildungszweck und den körperlichen Kräften des Azubis",
-          "An der Geschwindigkeit der Ausführung"
+          "Ob die Besorgungen während der vereinbarten Arbeitszeit stattfinden.",
+          "Ob die übertragenen Aufgaben dem Ausbildungszweck dienen.",
+          "Ob die Aufgaben auch von anderen Mitarbeitern erledigt werden könnten."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "§ 14 BBiG begrenzt die übertragbaren Aufgaben.",
+        "erklaerung": "§ 14 BBiG begrenzt Aufgaben auf solche, die dem Ausbildungszweck dienen und den Kräften angemessen sind.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5821,16 +5825,16 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Eine neue berufliche Fertigkeit soll vermittelt werden. Welche Aufgabe hat der Ausbildende?",
+        "frage": "Ein Betrieb überträgt neue Ausbildungsinhalte ohne fachliche Anleitung, obwohl selbstständiges Arbeiten noch nicht möglich ist. Was ist die relevante Pflicht?",
         "optionen": [
-          "Die Fertigkeit ausschließlich am Ausbildungsende abprüfen.",
-          "Die Vermittlung grundsätzlich dem Azubi selbst überlassen.",
-          "Planmäßige Vermittlung und geeignete Anleitung ermöglichen."
+          "Eine geeignete planmäßige Vermittlung der Ausbildungsinhalte sicherzustellen.",
+          "Erst am Ausbildungsende sämtliche Fehler zu besprechen.",
+          "Die Verantwortung für das Erlernen vollständig an die Berufsschule zu übertragen."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Ausbildende sollen berufliche Handlungsfähigkeit vermitteln.",
+        "erklaerung": "Ausbildende müssen für die planmäßige Vermittlung sorgen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5840,16 +5844,16 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Der Ausbildungsnachweis ist vollständig, die dokumentierte Tätigkeit wurde aber nie ausgeführt. Was gilt?",
+        "frage": "Ein Auszubildender schreibt lückenlose Berichtshefte, hat bestimmte praktische Fertigkeiten aber noch nie geübt. Was ist richtig?",
         "optionen": [
-          "Der Nachweis ersetzt die tatsächliche Vermittlung nicht.",
-          "Die Unterschrift ersetzt die praktische Ausbildung.",
-          "Ein vollständiges Berichtsheft genügt für alle Lernziele."
+          "Ein lückenloser Nachweis gilt als ausreichende praktische Ausbildung.",
+          "Eine theoretische Beschreibung ersetzt jede erforderliche praktische Fertigkeit.",
+          "Der Nachweis ersetzt die tatsächliche Vermittlung und Übung dieser Fertigkeiten nicht."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Dokumentation und tatsächliche Ausbildung erfüllen verschiedene Zwecke.",
+        "erklaerung": "Dokumentation und tatsächliche Ausbildung erfüllen unterschiedliche Funktionen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5859,16 +5863,16 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Wer stellt erforderliche Werkzeuge einer BBiG-Ausbildung grundsätzlich kostenlos bereit?",
+        "frage": "Ein Betrieb verlangt, dass ein Auszubildender notwendige Werkstoffe für betriebliche Ausbildungsaufgaben bezahlt. Welche Regel ist einschlägig?",
         "optionen": [
-          "Die Berufsschule unabhängig vom Einsatzort",
-          "Der Ausbildende",
-          "Der Azubi durch Abzug von der Vergütung"
+          "Werkstoffe müssen grundsätzlich von Auszubildenden bezahlt werden, Werkzeug nicht.",
+          "Erforderliche Ausbildungsmittel sind nach BBiG grundsätzlich kostenlos bereitzustellen.",
+          "Nur bei höherer Ausbildungsvergütung ist die Bereitstellung kostenlos."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "§ 14 BBiG regelt die kostenlose Bereitstellung erforderlicher Ausbildungsmittel.",
+        "erklaerung": "§ 14 BBiG erfasst unter anderem Werkzeug und Werkstoffe.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5878,16 +5882,16 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Ein Bekannter fragt nach vertraulichen Kundendaten deines Betriebs. Welche Antwort ist richtig?",
+        "frage": "Ein Bekannter fragt nach einer internen Kundenliste deines Ausbildungsbetriebs. Wie reagierst du?",
         "optionen": [
-          "Mündliche Weitergabe ist grundsätzlich erlaubt.",
-          "Eine unentgeltliche Weitergabe ist grundsätzlich erlaubt.",
-          "Ohne Berechtigung dürfen sie nicht weitergegeben werden."
+          "Die Liste nur bei entsprechender Berechtigung und zulässigem Zweck weitergeben.",
+          "Die Liste weitergeben, wenn er verspricht, sie nicht zu veröffentlichen.",
+          "Nur die Telefonnummern entfernen und alle übrigen Daten weitergeben."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Vertraulichkeits- und Datenschutzpflichten gelten auch privat.",
+        "erklaerung": "Vertrauliche Informationen dürfen nicht ohne Berechtigung offengelegt werden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5897,16 +5901,16 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Du sollst erstmals eine gefährliche Maschine bedienen. Was muss vor der Nutzung geklärt sein?",
+        "frage": "Du bekommst für eine neue Tätigkeit lediglich eine kurze Zeitvorgabe, kennst aber ihre Gefährdungen nicht. Welche Reaktion ist richtig?",
         "optionen": [
-          "Erforderliche Unterweisung und Freigabe",
-          "Ob Kollegen ähnliche Maschinen bedienen",
-          "Ob die Maschine beim Einschalten ruhig läuft"
+          "Die Aufgabe zunächst selbst ausprobieren und bei Schwierigkeiten abbrechen.",
+          "Die Aufgabe allein wegen der Zeitvorgabe für ausreichend sicher halten.",
+          "Vor Beginn die notwendige Unterweisung einfordern."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Geeignete Unterweisung dient der Arbeitssicherheit.",
+        "erklaerung": "Zeitdruck ersetzt keine sicherheitsbezogene Anleitung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5916,16 +5920,16 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Ein Betrieb will während der verpflichtenden Berufsschulzeit normale Arbeitsaufgaben übertragen. Was ist zu beachten?",
+        "frage": "In der Berufsschule wird ein theoretisches Verfahren erläutert, das im Betrieb praktisch angewandt wird. Was zeigt dieses Beispiel?",
         "optionen": [
-          "Freistellung nur bei fehlendem Arbeitsbedarf",
-          "Freistellung für den Unterricht nach geltenden Vorschriften",
-          "Ersatz des Unterrichts durch privates Nachlesen"
+          "Eine unzulässige Wiederholung betrieblicher Tätigkeiten.",
+          "Die Verzahnung unterschiedlicher Lernorte.",
+          "Die Ersetzung der praktischen Ausbildung durch Schulunterricht."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Das BBiG enthält Freistellungspflichten für Berufsschulunterricht.",
+        "erklaerung": "Schule und Betrieb können sich bei der Vermittlung ergänzen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5935,16 +5939,16 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Eine Rückmeldung lautet, deine Arbeit sei unvollständig. Wie nutzt du sie am besten?",
+        "frage": "Deine Anleitung kritisiert eine konkrete Arbeitssituation, die du anders erlebt hast. Wie reagierst du konstruktiv?",
         "optionen": [
-          "Nur die abschließende Bewertung erfragen.",
-          "Die Aufgabe unverändert wiederholen, ohne nachzufragen.",
-          "Nach konkreten Beobachtungen und nächsten Lernschritten fragen."
+          "Nach Beispielen fragen, eigene Sicht schildern und Verbesserungen vereinbaren.",
+          "Die Rückmeldung vollständig übernehmen, ohne den Sachverhalt zu klären.",
+          "Die gesamte Rückmeldung ablehnen, weil eure Wahrnehmung abweicht."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Konkrete Rückmeldung hilft bei gezielter Verbesserung.",
+        "erklaerung": "Ein konstruktives Gespräch erlaubt unterschiedliche Sichtweisen und konkrete Lernziele.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5954,16 +5958,16 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Welche Angaben sind beim Vergleich von BBiG-Ausbildungsverträgen relevant?",
+        "frage": "Ein Ausbildungsangebot nennt eine hohe Vergütung, enthält aber eine unklare Arbeitszeitregelung. Was ist sinnvoll?",
         "optionen": [
-          "Dauer, Vergütung, Ausbildungszeit und Ausbildungsziel",
-          "Unternehmensgröße und Schriftart des Vertrags",
-          "Nur Abteilung und Entfernung zur Berufsschule"
+          "Die Vergütung allein als ausreichendes Entscheidungskriterium behandeln.",
+          "Die Arbeitszeit erst nach Beginn prüfen, weil sie nicht Teil der Bedingungen ist.",
+          "Die Arbeitszeitregelung und übrigen Bedingungen vor Abschluss klären."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Vertragsinhalte beeinflussen Rechte, Pflichten und Ausbildungsbedingungen.",
+        "erklaerung": "Vergütung und Arbeitsbedingungen sind gemeinsam zu bewerten.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5973,16 +5977,16 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Warum können schulische und duale Ausbildungen unterschiedliche Probezeitregeln haben?",
+        "frage": "Zwei Bildungsgänge heißen beide Ausbildung, einer ist rein schulisch, der andere dual. Warum ist eine pauschale rechtliche Gleichbehandlung problematisch?",
         "optionen": [
-          "Schulische Ausbildungen sind grundsätzlich rechtsfrei.",
-          "Die jeweils anwendbaren Rechtsgrundlagen können unterschiedlich sein.",
-          "Jeder Betrieb darf ohne gesetzliche Grenze eigene Regeln festlegen."
+          "Die Rechtsgrundlage richtet sich ausschließlich nach dem Alter der Auszubildenden.",
+          "Die anwendbaren Vorschriften können je nach Ausbildungsform unterschiedlich sein.",
+          "Alle Bildungsgänge gelten unabhängig vom Abschluss als Arbeitsverhältnisse."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Nicht jede schulische Ausbildung unterliegt dem BBiG.",
+        "erklaerung": "Die Ausbildungsform und einschlägigen Regelungen bestimmen die Rechtslage.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5992,19 +5996,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Du erhältst eine Aufgabe, deren Sicherheitsregeln du nicht kennst. Was tust du?",
+        "frage": "Ein Arbeitsgerät ist neu für dich, ein Kollege drängt auf schnellen Beginn. Was ist angemessen?",
         "optionen": [
-          "Vor Beginn um eine Einweisung bitten.",
-          "Ohne Einweisung ausprobieren.",
-          "Die Sicherheitsregeln bewusst umgehen."
+          "Eine geeignete Einweisung abwarten und erst danach entsprechend den Sicherheitsvorgaben arbeiten.",
+          "Die Vorgehensweise des Kollegen aus der Ferne nachahmen.",
+          "Eine mündliche Freigabe des Kollegen als Ersatz jeder Unterweisung betrachten."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Vor Beginn um eine Einweisung bitten.",
+        "erklaerung": "Sicherheitsrelevante Tätigkeiten erfordern ausreichende Anleitung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-26",
@@ -6012,19 +6015,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Was solltest du bei einer Abwesenheit wegen Krankheit in der Ausbildung beachten?",
+        "frage": "Du bist während eines betrieblichen und schulischen Ausbildungstags krank. Was solltest du klären?",
         "optionen": [
-          "Die geltenden Meldewege und Nachweispflichten.",
-          "Nur die Meinung anderer Auszubildender.",
-          "Eine Meldung ist grundsätzlich unnötig."
+          "Nur den Meldeweg der Stelle, bei der du zuletzt anwesend warst.",
+          "Nur die spätere Entschuldigung, unabhängig von der sofortigen Meldung.",
+          "Welche Stellen nach den geltenden Regeln unverzüglich informiert werden müssen und welcher Nachweis nötig ist."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Die geltenden Meldewege und Nachweispflichten.",
+        "erklaerung": "Meldepflichten können mehrere Lernorte betreffen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-27",
@@ -6032,19 +6034,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Warum ist ein Ausbildungsplan sinnvoll?",
+        "frage": "Ein Ausbildungsplan sieht einen Lernbereich vor, den du bisher kaum kennengelernt hast. Wie nutzt du den Plan?",
         "optionen": [
-          "Er macht vorgesehene Lerninhalte und den Verlauf nachvollziehbar.",
-          "Er ersetzt den Ausbildungsvertrag vollständig.",
-          "Er macht Rückmeldungen überflüssig."
+          "Den Plan nachträglich ausschließlich an bereits ausgeführte Tätigkeiten anpassen.",
+          "Soll-Inhalte mit dem bisherigen Verlauf vergleichen und fehlende Lerngelegenheiten ansprechen.",
+          "Den Plan erst nach Abschluss als reine Zeitübersicht verwenden."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Er macht vorgesehene Lerninhalte und den Verlauf nachvollziehbar.",
+        "erklaerung": "Der Ausbildungsplan unterstützt planmäßige Vermittlung und Fortschrittskontrolle.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-28",
@@ -6052,19 +6053,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Welche Information ist beim Vergleich zweier Ausbildungsverträge besonders relevant?",
+        "frage": "Ausbildung A zahlt monatlich 100 € mehr, hat aber andere Arbeitszeit- und Fahrtbedingungen. Welche Angaben sind für einen Vergleich sinnvoll?",
         "optionen": [
-          "Ausbildungsdauer, Vergütung und Arbeitszeit.",
-          "Nur die Größe des Firmenlogos.",
-          "Nur die Farbe der Arbeitskleidung."
+          "Vergütung, Arbeitszeit, Fahrtaufwand und sonstige Vertragsbedingungen gemeinsam betrachten.",
+          "Nur die Vergütung vergleichen, da übrige Bedingungen finanziell bedeutungslos sind.",
+          "Nur die Entfernung vergleichen, da Ausbildungsbedingungen gesetzlich identisch sind."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Ausbildungsdauer, Vergütung und Arbeitszeit.",
+        "erklaerung": "Die tatsächliche Belastung hängt von mehreren Faktoren ab.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-29",
@@ -6072,19 +6072,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Wie reagierst du auf konstruktive Rückmeldung einer Praxisanleitung?",
+        "frage": "Deine Praxisanleitung sagt, du sollst eine Aufgabe selbstständiger übernehmen. Wie machst du die Rückmeldung umsetzbar?",
         "optionen": [
-          "Nach konkreten Beispielen und Verbesserungsmöglichkeiten fragen.",
-          "Jede Rückmeldung grundsätzlich abweisen.",
-          "Die Person öffentlich beleidigen."
+          "Die gesamte Aufgabe künftig ohne jede Rückfrage übernehmen.",
+          "Nur nach einer besseren Bewertung fragen, ohne konkrete Änderungen zu besprechen.",
+          "Nach konkreten Situationen und gewünschten nächsten Handlungsschritten fragen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Nach konkreten Beispielen und Verbesserungsmöglichkeiten fragen.",
+        "erklaerung": "Konkrete Beispiele helfen, aus Rückmeldung erreichbare Lernziele zu machen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-30",
@@ -6092,19 +6091,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Wozu dient die Probezeit in einer BBiG-Ausbildung?",
+        "frage": "Eine Auszubildende und ihr Betrieb stellen während der Probezeit fest, dass die Ausbildung nicht passt. Welche Aussage zur Funktion der Probezeit stimmt?",
         "optionen": [
-          "Beide Seiten können prüfen, ob das Ausbildungsverhältnis passt.",
-          "Sie hebt sämtliche Arbeitsschutzpflichten auf.",
-          "Sie macht jede Vergütung freiwillig."
+          "Sie dient allein der Bewertung des Betriebs durch die Auszubildende.",
+          "Sie ermöglicht beiden Seiten, die Eignung des Ausbildungsverhältnisses zu überprüfen.",
+          "Sie hat ausschließlich Bedeutung für die Höhe der Vergütung."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Beide Seiten können prüfen, ob das Ausbildungsverhältnis passt.",
+        "erklaerung": "Die Probezeit ermöglicht gegenseitiges Kennenlernen und Prüfung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-31",
@@ -6112,19 +6110,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Was ist bei vertraulichen Informationen über Kunden oder betreute Personen wichtig?",
+        "frage": "Du arbeitest mit vertraulichen personenbezogenen Informationen. Welche Zugriffsregel passt?",
         "optionen": [
-          "Nur berechtigten Personen den erforderlichen Zugriff ermöglichen.",
-          "Informationen als Unterhaltung weiterleiten.",
-          "Alle Daten öffentlich speichern."
+          "Nur berechtigte Personen erhalten Zugriff auf die für ihre Aufgabe notwendigen Informationen.",
+          "Alle Teammitglieder erhalten unabhängig von ihren Aufgaben sämtliche Daten.",
+          "Jede Information darf privat gespeichert werden, solange sie nicht öffentlich erscheint."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Nur berechtigten Personen den erforderlichen Zugriff ermöglichen.",
+        "erklaerung": "Zugriff soll auf berechtigte Zwecke und erforderliche Daten begrenzt bleiben.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-32",
@@ -6155,21 +6152,22 @@ window.PS_TOPICS = [
     "fragen": [
       {
         "id": "fahrrad-v3-1",
-        "frage": "Welche Grundregel gilt auch für Radfahrende?",
+        "frage": "Du hast auf dem Radweg Vorrang, erkennst aber, dass ein anderer Verkehrsteilnehmer dich möglicherweise übersieht. Welche Grundregel ist weiterhin maßgeblich?",
         "optionen": [
-          "Ständige Vorsicht und gegenseitige Rücksicht",
-          "Vorfahrt grundsätzlich erzwingen",
-          "Verkehrszeichen ignorieren"
+          "Vorrang ersetzt die Pflicht zur Gefahrenbeobachtung.",
+          "Rücksicht ist ausschließlich gegenüber Fußgängern erforderlich.",
+          "Ständige Vorsicht und gegenseitige Rücksicht."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "§ 1 StVO gilt für alle Verkehrsteilnehmenden.",
+        "erklaerung": "§ 1 StVO gilt auch bei bestehendem Vorrang.",
         "quelle": {
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v3-2",
@@ -6192,39 +6190,41 @@ window.PS_TOPICS = [
       },
       {
         "id": "fahrrad-v3-3",
-        "frage": "Eine Ampel für deine Fahrtrichtung zeigt Rot. Was ist grundsätzlich nötig?",
+        "frage": "Die für deinen Radfahrstreifen geltende Ampel zeigt Rot, obwohl die Kreuzung frei erscheint. Was gilt ohne besondere Freigabe?",
         "optionen": [
-          "Anhalten",
-          "Beschleunigen",
-          "Auf den Gehweg ausweichen, um Rot zu umgehen"
+          "Bei freier Kreuzung nach kurzer Kontrolle weiterfahren.",
+          "Langsam weiterfahren, sofern niemand gefährdet wird.",
+          "Anhalten und auf das Freigabesignal warten."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Rot ordnet grundsätzlich Halt an.",
+        "erklaerung": "Ein rotes Lichtsignal verlangt grundsätzlich Halt.",
         "quelle": {
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v3-4",
-        "frage": "Was gilt für erwachsene Radfahrende auf einem reinen Gehweg ohne Freigabe?",
+        "frage": "Ein erwachsener Radfahrer möchte einen reinen Gehweg ohne Radverkehrsfreigabe benutzen. Welche Alternative ist grundsätzlich erlaubt?",
         "optionen": [
-          "Dort grundsätzlich nicht fahren",
-          "Immer fahren",
-          "Nur bei Gegenverkehr fahren"
+          "Mit Schrittgeschwindigkeit auf dem Gehweg fahren.",
+          "Absteigen und das Fahrrad als Fußgänger schieben.",
+          "Mit eingeschalteter Beleuchtung auf dem Gehweg fahren."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Gehwege sind grundsätzlich dem Fußverkehr vorbehalten.",
+        "erklaerung": "Erwachsene dürfen reine Gehwege grundsätzlich nicht befahren.",
         "quelle": {
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v3-5",
@@ -6247,34 +6247,35 @@ window.PS_TOPICS = [
       },
       {
         "id": "fahrrad-v3-6",
-        "frage": "Was ist bei schlechter Sicht sinnvoll?",
+        "frage": "Bei Dämmerung wird die Sicht durch Regen stark eingeschränkt. Welche Kombination ist richtig?",
         "optionen": [
-          "Tempo anpassen und vorgeschriebene Beleuchtung nutzen",
-          "Möglichst schnell fahren",
-          "Licht absichtlich ausschalten"
+          "Beleuchtung benutzen und unabhängig von der Sicht das übliche Tempo halten.",
+          "Vorgeschriebene Beleuchtung benutzen und Geschwindigkeit der Sicht anpassen.",
+          "Nur langsamer fahren, wenn Straßenlaternen vorhanden sind."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Sichtbarkeit und angepasste Geschwindigkeit erhöhen die Sicherheit.",
+        "erklaerung": "Beleuchtung und angepasste Geschwindigkeit erfüllen unterschiedliche Sicherheitsfunktionen.",
         "quelle": {
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v4-tf-0",
-        "frage": "Du hast Grün, die Kreuzung ist jedoch blockiert. Welche Bedeutung hat das Signal?",
+        "frage": "Eine grüne Ampel gibt deine Richtung frei, in der Kreuzung befindet sich aber noch ein Fußgänger. Was folgt?",
         "optionen": [
-          "Grün verpflichtet immer zum sofortigen Einfahren.",
-          "Grün setzt andere Regeln zur Kreuzung außer Kraft.",
-          "Grün erlaubt grundsätzlich die Fahrt, entbindet aber nicht von Rücksicht und den übrigen Regeln."
+          "Rücksicht nehmen und nötigenfalls warten.",
+          "Mit dem Freigabesignal endet jede Pflicht zum Warten.",
+          "Der Fußgänger muss unabhängig von seiner Lage sofort ausweichen."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Auch bei Grün gilt die Pflicht zur Rücksichtnahme.",
+        "erklaerung": "Auch bei Grün dürfen andere nicht gefährdet werden.",
         "quelle": {
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
@@ -6284,16 +6285,16 @@ window.PS_TOPICS = [
       },
       {
         "id": "fahrrad-v4-tf-1",
-        "frage": "Ein Auto steht am Fahrbahnrand, eine Person sitzt darin. Welche Gefahr solltest du berücksichtigen?",
+        "frage": "Am Fahrbahnrand stehen Autos, in einem sitzt eine Person auf dem Fahrersitz. Welche Gefahr solltest du beim Vorbeifahren berücksichtigen?",
         "optionen": [
-          "Eine Tür kann plötzlich in den Fahrweg geöffnet werden.",
-          "Die Gefahr besteht nur bei laufendem Motor.",
-          "Die Gefahr besteht nur, wenn das Auto rückwärts fährt."
+          "Die Gefahr besteht erst, wenn die Person bereits aussteigt.",
+          "Ein eingeschalteter Blinker schließt das Öffnen einer Tür aus.",
+          "Eine Tür kann plötzlich in den Fahrbereich geöffnet werden."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Ausreichender Abstand zu parkenden Fahrzeugen hilft.",
+        "erklaerung": "Auch noch geschlossene Türen können eine Gefahr darstellen.",
         "quelle": {
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
@@ -6307,16 +6308,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Bei einer Bremsprobe reagiert die Bremse erst sehr spät. Welche Folgerung ist richtig?",
+        "frage": "Eine Fahrradbremsanlage reagiert auf einen Bremshebel nicht mehr zuverlässig. Was bedeutet das für die Fahrt?",
         "optionen": [
-          "Die Beleuchtung gleicht die verringerte Bremswirkung aus.",
-          "Die Verkehrssicherheit ist zu prüfen und der Mangel vor der Fahrt zu beheben.",
-          "Die Bremse ist nur bei Bergabfahrten relevant."
+          "Die zweite Bremse macht eine defekte Bremse unabhängig von der Situation unproblematisch.",
+          "Die Verkehrssicherheit ist beeinträchtigt; den Defekt vor der Fahrt beheben lassen.",
+          "Der Defekt spielt nur auf abschüssigen Straßen eine Rolle."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Zum sicheren Verzögern und Anhalten.",
+        "erklaerung": "Fahrräder benötigen funktionierende vorgeschriebene Bremsen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6326,16 +6327,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Du willst vom Fahrbahnrand in den Verkehr einfahren. Was ist vorher erforderlich?",
+        "frage": "Du willst vom rechten Fahrbahnrand in den fließenden Verkehr anfahren. Welche Handlung ist erforderlich?",
         "optionen": [
-          "Nur die Richtung anzeigen und sofort anfahren.",
-          "Erst in die Fahrbahn einfahren und dann zurückblicken.",
-          "Verkehr beobachten und Gefährdungen beim Anfahren ausschließen."
+          "Rückwärtigen Verkehr beobachten, Absicht anzeigen und ohne Gefährdung anfahren.",
+          "Absicht anzeigen und den rückwärtigen Verkehr zum Abbremsen verpflichten.",
+          "Zunächst anfahren und erst danach den Schulterblick durchführen."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Verkehr beobachten und Gefährdungen vermeiden.",
+        "erklaerung": "Beim Anfahren dürfen andere Verkehrsteilnehmer nicht gefährdet werden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6345,16 +6346,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Bei Dämmerung wird die Sicht schlechter. Welche Anpassung ist sinnvoll?",
+        "frage": "Du fährst nachts auf einer beleuchteten Stadtstraße. Welche Anforderung gilt für die Fahrradbeleuchtung?",
         "optionen": [
-          "Beleuchtung benutzen und Geschwindigkeit der Sicht anpassen.",
-          "Nur auffällige Kleidung tragen und das Licht ausgeschaltet lassen.",
-          "Licht einschalten und unabhängig von der Sicht gleich schnell fahren."
+          "Straßenbeleuchtung ersetzt die eigene Front- und Rückbeleuchtung.",
+          "Die Rückleuchte ist nur außerhalb geschlossener Ortschaften erforderlich.",
+          "Die vorgeschriebene Beleuchtung muss bei Dunkelheit auch auf beleuchteten Straßen benutzt werden."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Beleuchtung benutzen und Tempo anpassen.",
+        "erklaerung": "Straßenlaternen ersetzen die vorgeschriebene Fahrzeugbeleuchtung nicht.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6364,16 +6365,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Welche Handlung gehört zum sicheren direkten Linksabbiegen?",
+        "frage": "Beim direkten Linksabbiegen mit dem Fahrrad nähert sich Gegenverkehr. Was musst du berücksichtigen?",
         "optionen": [
-          "Zuerst einordnen und erst dann den rückwärtigen Verkehr beobachten.",
-          "Verkehr beobachten, Absicht anzeigen und sicher einordnen.",
-          "Nur ein Handzeichen geben, da dieses Vorrang begründet."
+          "Mit Handzeichen sofort vor dem Gegenverkehr abbiegen.",
+          "Rechtzeitig beobachten und anzeigen, sicher einordnen und den bevorrechtigten Gegenverkehr durchlassen.",
+          "Erst in die Gegenfahrbahn einfahren und dort die Vorfahrt klären."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Verkehr beobachten, Absicht anzeigen und Vorfahrt beachten.",
+        "erklaerung": "Abbiegen erfordert Verkehrsbeobachtung und Beachtung des Vorrangs.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6383,16 +6384,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Warum sollte an einer schlecht einsehbaren Engstelle das Tempo angepasst werden?",
+        "frage": "An einer Engstelle kommt dir ein Fahrzeug entgegen, ein sicheres Passieren nebeneinander ist nicht möglich. Was ist sinnvoll?",
         "optionen": [
-          "Damit der zuerst Einfahrende automatisch Vorfahrt erhält.",
-          "Damit ein ausreichender Seitenabstand nicht mehr erforderlich ist.",
-          "Damit bei Gegenverkehr rechtzeitig reagiert werden kann."
+          "Tempo verringern und nötigenfalls vor der Engstelle warten.",
+          "Mit höherem Tempo die Engstelle zuerst erreichen.",
+          "Den verbleibenden Abstand ausschließlich anhand deiner eigenen Fahrradbreite beurteilen."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Vorausschauend und mit angemessenem Tempo.",
+        "erklaerung": "Sicherheit und ausreichender Abstand sind wichtiger als Durchfahrt um jeden Preis.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6402,16 +6403,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Deine Fahrradampel zeigt Rot, die Fußgängerampel Grün. Welches Signal ist für dich maßgeblich?",
+        "frage": "Eine Fahrradampel zeigt Rot, die danebenliegende Ampel für Autos Grün. Welche Signalgebung gilt für den Radfahrer auf dem zugehörigen Radweg?",
         "optionen": [
-          "Das für den Radverkehr geltende rote Signal",
-          "Das grüne Fußgängersignal",
-          "Das Signal, das kürzer Rot zeigt"
+          "Die Fahrzeugampel, sobald sie Grün zeigt.",
+          "Das Signal, das zuerst auf Grün gewechselt hat.",
+          "Die speziell für ihn geltende Fahrradampel."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Halt.",
+        "erklaerung": "Besondere Lichtzeichen für den Radverkehr sind für diesen maßgeblich.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6421,16 +6422,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Auf einem gemeinsamen Weg geht eine Person langsam vor dir. Was gilt beim Überholen?",
+        "frage": "Auf einem gemeinsamen Geh- und Radweg gehen mehrere Menschen nebeneinander. Wie überholst du angemessen?",
         "optionen": [
-          "Nach einem Klingelzeichen besteht unabhängig vom Abstand Vorrang.",
-          "Rücksicht nehmen, gegebenenfalls warnen und sicher mit Abstand vorbeifahren.",
-          "Fußgänger müssen dem Fahrrad grundsätzlich sofort Platz machen."
+          "Durch Klingeln einen Anspruch auf sofortiges Freimachen des Wegs begründen.",
+          "Tempo reduzieren, ausreichend Abstand halten und gegebenenfalls warten.",
+          "Mit gleichbleibendem Tempo möglichst dicht vorbeifahren."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Rücksicht nehmen und nötigenfalls langsam fahren.",
+        "erklaerung": "Auf gemeinsamen Wegen ist besondere Rücksicht erforderlich.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6440,16 +6441,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Warum ist ein rechts abbiegender Lkw trotz Spiegeln für Radfahrende gefährlich?",
+        "frage": "Ein Lkw steht neben dir vor einer Kreuzung und kann rechts abbiegen. Welche Position ist sicherheitlich besonders kritisch?",
         "optionen": [
-          "Die Gefahr besteht nur bei einem geparkten Lkw.",
-          "Spiegel gewährleisten jederzeit vollständige Sicht auf beide Fahrzeugseiten.",
-          "Der Fahrer kann Radfahrende in bestimmten Sichtbereichen übersehen."
+          "Seitlich neben dem Fahrzeug in einem möglicherweise nicht einsehbaren Bereich.",
+          "Mit ausreichendem Abstand hinter dem Fahrzeug außerhalb seines unmittelbaren Abbiegebereichs.",
+          "Abseits der Fahrbahn an einem sicheren Wartepunkt."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Fahrende können dich übersehen, besonders beim Abbiegen.",
+        "erklaerung": "Tote Winkel und der Abbiegebereich großer Fahrzeuge bergen Gefahren.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6459,16 +6460,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Welche Mängel solltest du vor der Fahrt besonders beachten?",
+        "frage": "Vor einer längeren Fahrt möchtest du die sicherheitsrelevanten Teile prüfen. Welche Kombination ist am wichtigsten?",
         "optionen": [
-          "Schwache Bremswirkung, beschädigte Reifen und defektes Licht",
-          "Nur eine verschmutzte Fahrradkette",
-          "Nur eine schlecht lesbare Herstellerkennzeichnung"
+          "Sattelfarbe, Gepäckträger und Rahmenbeschriftung.",
+          "Nur Schaltung und Kettengeräusch unabhängig von den Bremsen.",
+          "Bremsen, Reifen und vorgeschriebene Beleuchtung."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Bremsen, Reifen und Licht kontrollieren.",
+        "erklaerung": "Bremsen, Reifen und Beleuchtung sind zentrale Sicherheitskomponenten.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6478,16 +6479,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Welche Aussage zur Schutzwirkung eines Fahrradhelms ist richtig?",
+        "frage": "Welche Aussage beschreibt die Wirkung eines passenden Fahrradhelms richtig?",
         "optionen": [
-          "Ein Helm verhindert automatisch das Wegrutschen des Fahrrads.",
-          "Ein passender Helm kann Kopfverletzungen bei einem Sturz mindern.",
-          "Mit einem Helm ist ein geringerer Sicherheitsabstand ausreichend."
+          "Er verhindert das Entstehen von Stürzen durch besseren Reifengrip.",
+          "Er kann die Folgen eines Kopfaufpralls bei einem Sturz vermindern.",
+          "Er ersetzt die Pflicht zu angepasster Geschwindigkeit."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Er kann bei einem Sturz das Risiko von Kopfverletzungen reduzieren.",
+        "erklaerung": "Ein Helm kann Verletzungsrisiken verringern, verhindert aber nicht jeden Unfall.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6497,16 +6498,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Ein Schlagloch liegt kurz vor einer Kreuzung. Wie reagierst du vorausschauend?",
+        "frage": "Vor dir liegt ein Schlagloch; von hinten nähert sich ein Auto. Wie reagierst du?",
         "optionen": [
-          "Das Hindernis ohne Verkehrsbeobachtung umfahren.",
-          "Erst unmittelbar am Schlagloch stark lenken.",
-          "Frühzeitig Tempo anpassen und nur sicher ausweichen."
+          "Rechtzeitig abbremsen, Verkehr beobachten und nur bei sicherer Möglichkeit ausweichen.",
+          "Ohne Schulterblick in Richtung Fahrbahnmitte ausweichen.",
+          "Erst unmittelbar am Schlagloch stark lenken und bremsen."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Rechtzeitig Tempo anpassen und sicher ausweichen, wenn möglich.",
+        "erklaerung": "Ausweichbewegungen müssen mit dem übrigen Verkehr abgestimmt werden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6516,16 +6517,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Nach einer Kollision mit einem Fahrrad ist noch unklar, ob jemand verletzt ist. Was ist zu tun?",
+        "frage": "Du stößt mit einem anderen Fahrrad zusammen, eine Person klagt über Schmerzen. Was ist grundsätzlich erforderlich?",
         "optionen": [
-          "Anhalten, Lage prüfen und erforderliche Hilfe leisten.",
-          "Weiterfahren, wenn das eigene Rad funktionsfähig bleibt.",
-          "Nur dann anhalten, wenn ein Fahrzeugteil beschädigt wurde."
+          "Nur dann anhalten, wenn der Sachschaden sichtbar hoch ist.",
+          "Zunächst weiterfahren und später über die Ursache sprechen.",
+          "Anhalten, Lage sichern und notwendige Hilfe sowie weitere Unfallpflichten beachten."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Anhalten und notwendige Hilfe sowie weitere Schritte veranlassen.",
+        "erklaerung": "Unfallbeteiligte müssen anhalten und erforderliche Hilfe leisten.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6535,16 +6536,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Welche Aufgabe erfüllen funktionsfähige Bremsen beim Annähern an ein Hindernis?",
+        "frage": "Vor der Fahrt bemerkst du, dass ein Bremshebel bis zum Lenker durchgezogen werden kann. Was ist angemessen?",
         "optionen": [
-          "Automatisches Ausweichen ohne Lenkbewegung",
-          "Kontrolliertes Verzögern und Anhalten",
-          "Verkürzung jeder Reaktionszeit auf null"
+          "Die Bremse nur bei der nächsten Bergabfahrt testen.",
+          "Die Bremse prüfen und instand setzen lassen, bevor du weiterfährst.",
+          "Das Fahrrad wie gewohnt nutzen, solange die Schaltung funktioniert."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Zum sicheren Verzögern und Anhalten.",
+        "erklaerung": "Ein ungewöhnlicher Bremshebelweg kann auf einen sicherheitsrelevanten Defekt hinweisen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6554,16 +6555,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Du willst zwischen geparkten Autos vom Fahrbahnrand anfahren. Welche Gefahr ist zu berücksichtigen?",
+        "frage": "Du setzt vom Fahrbahnrand zum Anfahren an. Ein Auto hinter dir muss dafür stark bremsen. Welche Aussage stimmt?",
         "optionen": [
-          "Geparkte Autos begründen automatisch Vorrang beim Anfahren.",
-          "Andere Verkehrsteilnehmer müssen allein auf dein Anfahren achten.",
-          "Fließender Verkehr kann sich außerhalb des ersten Blickfeldes nähern."
+          "Beim Anfahren muss eine Gefährdung des übrigen Verkehrs ausgeschlossen werden.",
+          "Ein Handzeichen überträgt die Verantwortung vollständig auf das Auto.",
+          "Der Verkehr auf der Fahrbahn muss grundsätzlich jedem anfahrenden Fahrrad Vorrang geben."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Verkehr beobachten und Gefährdungen vermeiden.",
+        "erklaerung": "§ 10 StVO verlangt besondere Sorgfalt beim Anfahren.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6573,16 +6574,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Du fährst tagsüber bei starkem Nebel. Was ist sinnvoll?",
+        "frage": "Bei Nebel ist die Sicht auf einer Landstraße stark eingeschränkt. Welche Reaktion ist richtig?",
         "optionen": [
-          "Nur die Geschwindigkeit anpassen, da es Tag ist.",
-          "Beleuchtung einschalten und unverändert schnell fahren.",
-          "Beleuchtung einschalten und Geschwindigkeit anpassen."
+          "Licht erst bei einsetzender Dunkelheit einschalten, unabhängig vom Nebel.",
+          "Die Geschwindigkeit nur an die Leistungsfähigkeit des Fahrrads anpassen.",
+          "Licht nutzen und Geschwindigkeit der erkennbaren Strecke anpassen."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Sichtbarkeit und angepasste Geschwindigkeit sind bei schlechter Sicht wichtig.",
+        "erklaerung": "Sichtverhältnisse bestimmen die sichere Fahrweise.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6592,16 +6593,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Wie funktioniert indirektes Linksabbiegen mit dem Fahrrad?",
+        "frage": "Du möchtest eine breite Kreuzung indirekt links abbiegen, indem du zunächst geradeaus fährst. Welche Voraussetzung bleibt wichtig?",
         "optionen": [
-          "Zunächst geradeaus über die Kreuzung, danach die Straße von dort unter Beachtung des Verkehrs queren.",
-          "Diagonal über die Kreuzung fahren, ohne Verkehr zu beachten.",
-          "Entgegen der Fahrtrichtung zur gegenüberliegenden Ecke fahren."
+          "Nach dem ersten Geradeausfahren besteht automatisch Vorrang in jede Richtung.",
+          "Beim anschließenden Queren den dort geltenden Verkehr und die Signale beachten.",
+          "Die zweite Fahrtrichtung darf ohne Verkehrsbeobachtung gewählt werden."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Auch indirektes Abbiegen erfordert Verkehrsbeobachtung.",
+        "erklaerung": "Indirektes Linksabbiegen entbindet nicht von den übrigen Verkehrsregeln.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6611,16 +6612,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Eine Engstelle lässt zwei Fahrräder nicht gleichzeitig sicher passieren. Was tust du?",
+        "frage": "Eine Fahrbahnverengung zwingt zwei Radfahrer im Gegenverkehr zum Nacheinanderfahren. Wie entscheidest du situationsgerecht?",
         "optionen": [
-          "Mit gleicher Geschwindigkeit weiterfahren, sofern du zuerst dort bist.",
-          "Tempo reduzieren und nötigenfalls an geeigneter Stelle warten.",
-          "Eng nebeneinander passieren, wenn beide geradeaus lenken."
+          "Vorausschauend kommunizieren, Tempo anpassen und bei fehlendem Platz warten.",
+          "Der schnellere Radfahrer fährt grundsätzlich zuerst.",
+          "Der Radfahrer auf dem größeren Fahrrad hat Vorrang."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Rücksicht und ausreichender Abstand gehen vor.",
+        "erklaerung": "Engstellen erfordern gegenseitige Rücksicht und sichere Abstände.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6630,16 +6631,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Die zugeordnete Fahrradampel zeigt Rot, die Kfz-Ampel daneben Grün. Welches Signal gilt für dich?",
+        "frage": "An einer Kreuzung gibt eine eigene Fahrradampel deine Fahrtrichtung noch nicht frei. Ein anderer Radfahrer fährt trotzdem los. Was gilt für dich?",
         "optionen": [
-          "Die grüne Kfz-Ampel",
-          "Das zuletzt umgeschaltete Signal",
-          "Die rote Fahrradampel"
+          "Die Entscheidung des anderen Radfahrers als Freigabesignal übernehmen.",
+          "Bei fehlendem Autoverkehr ohne eigenes Freigabesignal losfahren.",
+          "Die für dich geltende Ampel beachten und warten."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Besondere Lichtzeichen für den Radverkehr sind zu beachten.",
+        "erklaerung": "Das Verhalten anderer ersetzt die Geltung eines Lichtzeichens nicht.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6649,16 +6650,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Auf einem gemeinsamen Geh- und Radweg gehen Menschen nebeneinander. Was ist beim Passieren nötig?",
+        "frage": "Ein Fußgänger auf einem gemeinsamen Weg reagiert nicht auf deine Klingel. Welche Reaktion ist sicher?",
         "optionen": [
-          "Tempo anpassen und nur mit ausreichendem Abstand passieren.",
-          "Klingeln und danach mit unveränderter Geschwindigkeit passieren.",
-          "Eine enge Lücke nutzen, bevor die Personen reagieren."
+          "Das Vorbeifahren erzwingen, da vorher geklingelt wurde.",
+          "Geschwindigkeit anpassen und warten, bis gefahrloses Vorbeifahren möglich ist.",
+          "Den Fußgänger mit geringem Abstand überholen, um ihn auf dich aufmerksam zu machen."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Gemeinsame Wege erfordern Rücksicht auf Fußgänger.",
+        "erklaerung": "Klingeln verschafft keinen Anspruch auf eine gefährliche Überholung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6668,16 +6669,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Ein Lkw besitzt Spiegel und Kameras. Was bedeutet das für Radfahrende?",
+        "frage": "Warum solltest du nicht davon ausgehen, vom Lkw-Fahrer gesehen worden zu sein, nur weil du seine Spiegel sehen kannst?",
         "optionen": [
-          "Die Technik garantiert durchgehende Sicht auf alle Radfahrenden.",
-          "Sichtbereiche können besser sein, gefährliche tote Winkel können bleiben.",
-          "Gefährlich ist nur der Bereich direkt hinter dem Lkw."
+          "Sichtbereiche, Fahrzeugstellung und Aufmerksamkeit können sich unterscheiden.",
+          "Der Fahrer darf seine Spiegel während des Abbiegevorgangs nicht benutzen.",
+          "Spiegel zeigen grundsätzlich nur den Bereich unmittelbar vor dem Fahrzeug."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Sichtassistenz beseitigt das Risiko nicht vollständig.",
+        "erklaerung": "Eine sichtbare Spiegelfläche garantiert keine gegenseitige Wahrnehmung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6687,16 +6688,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Welche Kontrolle ist vor einer längeren Radfahrt besonders sicherheitsrelevant?",
+        "frage": "Du prüfst Reifen und stellst fest, dass einer deutlich zu wenig Luft hat. Welche Folge ist möglich?",
         "optionen": [
-          "Nur Gangschaltung und Sattelhöhe",
-          "Nur Gepäckträger und Flaschenhalter",
-          "Bremsen, Reifen und vorgeschriebene Beleuchtung"
+          "Die Bremswirkung verbessert sich unabhängig von den Fahrbedingungen.",
+          "Die vorgeschriebene Beleuchtung wird dadurch unzuverlässig.",
+          "Fahrverhalten und Pannengefahr können sich verschlechtern."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Bremsen, Reifen und Licht sind wesentliche Sicherheitsmerkmale.",
+        "erklaerung": "Der Reifendruck beeinflusst Fahrverhalten und Belastung des Reifens.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6706,16 +6707,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Welche Wirkung kann ein Fahrradhelm bei einem Sturz haben?",
+        "frage": "Nach einem stärkeren Aufprall ist am Helm äußerlich kein Riss erkennbar. Welche Bewertung ist sinnvoll?",
         "optionen": [
-          "Er kann das Risiko schwerer Kopfverletzungen reduzieren.",
-          "Er verhindert einen Sturz durch nasse Straßenmarkierungen.",
-          "Er ersetzt den erforderlichen Seitenabstand."
+          "Ohne sichtbare Risse ist die Schutzwirkung stets unverändert.",
+          "Herstellerhinweise beachten; ein Helm kann auch ohne sichtbaren Schaden beeinträchtigt sein.",
+          "Nur das Gurtsystem austauschen, unabhängig vom Aufprall."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Ein Helm kann Verletzungen mindern, nicht jede Unfallursache verhindern.",
+        "erklaerung": "Aufpralle können das Schutzmaterial unsichtbar beschädigen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6725,16 +6726,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Vor dir liegt ein Schlagloch; links nähert sich ein Fahrzeug. Wie handelst du?",
+        "frage": "Du erkennst eine längere Reihe Schlaglöcher und kannst den Abschnitt nicht sicher umfahren. Was ist angemessen?",
         "optionen": [
-          "Sofort nach links ausweichen, weil das Hindernis Vorrang begründet.",
-          "Geschwindigkeit reduzieren und nur sicher ausweichen.",
-          "Mit höherem Tempo über das Hindernis fahren."
+          "Tempo stark reduzieren oder nötigenfalls anhalten und sicher weiterkommen.",
+          "Mit hoher Geschwindigkeit über die Schäden fahren, um Lenkbewegungen zu vermeiden.",
+          "Den Gegenverkehr durch Handzeichen zum sofortigen Ausweichen verpflichten."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Andere dürfen beim Ausweichen nicht gefährdet werden.",
+        "erklaerung": "Die Geschwindigkeit muss so gewählt werden, dass Gefahren beherrschbar bleiben.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6744,16 +6745,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Nach einer Kollision klagt die andere Person über Schmerzen. Was tust du?",
+        "frage": "Nach einer Kollision mit einem geparkten Auto ist niemand anwesend, am Auto ist ein Schaden sichtbar. Was ist grundsätzlich zu beachten?",
         "optionen": [
-          "Weiterfahren, wenn dein Fahrrad unbeschädigt ist.",
-          "Nur deine Telefonnummer hinterlassen und sofort weiterfahren.",
-          "Anhalten, Hilfe leisten und erforderliche Feststellungen ermöglichen."
+          "Nur einen Zettel hinterlassen und unabhängig von der Lage sofort weiterfahren.",
+          "Nur bei Personenschaden besteht eine Pflicht anzuhalten.",
+          "Anhalten und die gesetzlichen Unfallpflichten zur Feststellung der Beteiligung erfüllen."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Unfallbeteiligte müssen anhalten und notwendige Hilfe ermöglichen.",
+        "erklaerung": "Auch Sachschäden können Unfallpflichten auslösen; § 34 StVO ist zu beachten.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6782,19 +6783,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Ein Radweg ist durch einen Gegenstand blockiert. Was solltest du vor dem Ausweichen tun?",
+        "frage": "Ein Hindernis blockiert deinen Radweg, links verläuft eine befahrene Spur. Was prüfst du vor dem Ausweichen?",
         "optionen": [
-          "Den übrigen Verkehr prüfen und nur sicher ausweichen.",
-          "Ohne Blick zur Seite abrupt ausweichen.",
-          "Andere Verkehrsteilnehmer zum Ausweichen zwingen."
+          "Ob du noch vor dem nächsten Auto die Spur erreichen kannst.",
+          "Ob das Hindernis breiter als dein Fahrrad ist, ohne den übrigen Verkehr zu prüfen.",
+          "Ob ein gefahrloser Wechsel möglich ist und andere Verkehrsteilnehmer nicht gefährdet werden."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Den übrigen Verkehr prüfen und nur sicher ausweichen.",
+        "erklaerung": "Ausweichen darf keine zusätzliche Gefahr schaffen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-27",
@@ -6802,19 +6802,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Warum ist ein ausreichender Abstand zum vorausfahrenden Fahrrad wichtig?",
+        "frage": "Ein vorausfahrendes Fahrrad bremst plötzlich. Welche Funktion hat dein Sicherheitsabstand?",
         "optionen": [
-          "Damit du bei plötzlichem Bremsen reagieren kannst.",
-          "Damit Bremsen nicht mehr benötigt werden.",
-          "Damit Vorfahrtsregeln entfallen."
+          "Er erlaubt eine höhere Geschwindigkeit unabhängig vom Bremsweg.",
+          "Er schafft Reaktions- und Bremsraum.",
+          "Er ersetzt die eigene Aufmerksamkeit bei gleichmäßigem Verkehr."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Damit du bei plötzlichem Bremsen reagieren kannst.",
+        "erklaerung": "Der Abstand muss ein rechtzeitiges Reagieren ermöglichen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-28",
@@ -6822,19 +6821,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Du willst nach rechts abbiegen. Warum zeigst du die Richtung rechtzeitig an?",
+        "frage": "Du möchtest an einer Kreuzung rechts abbiegen. Was bedeutet ein rechtzeitig gegebenes Handzeichen?",
         "optionen": [
-          "Damit andere deine beabsichtigte Bewegung erkennen können.",
-          "Damit sie automatisch jede Vorfahrt verlieren.",
-          "Damit du nicht mehr auf Fußgänger achten musst."
+          "Es kündigt die beabsichtigte Richtungsänderung an, ersetzt aber keine Rücksichtspflicht.",
+          "Es verschafft grundsätzlich Vorrang gegenüber sämtlichem Querverkehr.",
+          "Es genügt als alleinige Prüfung der Abbiegesituation."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Damit andere deine beabsichtigte Bewegung erkennen können.",
+        "erklaerung": "Ein Richtungszeichen dient der Verständigung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-29",
@@ -6861,19 +6859,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Was hilft einem Radfahrer bei Dunkelheit besonders?",
+        "frage": "Du fährst im Dunkeln und trägst helle Kleidung. Welche Aussage zur Sichtbarkeit stimmt?",
         "optionen": [
-          "Funktionierende vorgeschriebene Beleuchtung und geeignete Sichtbarkeit.",
-          "Eine ausgeschaltete Frontleuchte.",
-          "Das alleinige Vertrauen auf Straßenbeleuchtung."
+          "Helle Kleidung kann ergänzen, ersetzt aber nicht die vorgeschriebene Fahrradbeleuchtung.",
+          "Helle Kleidung ersetzt eine Rückleuchte auf beleuchteten Straßen.",
+          "Ein Reflektor ersetzt grundsätzlich jede aktive Beleuchtung."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Funktionierende vorgeschriebene Beleuchtung und geeignete Sichtbarkeit.",
+        "erklaerung": "Vorgeschriebene Beleuchtung bleibt erforderlich.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-31",
@@ -6881,19 +6878,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Warum solltest du den Reifendruck regelmäßig prüfen?",
+        "frage": "Zwei Fahrradreifen haben unterschiedliche Größen und Herstellerangaben. Wie bestimmst du geeigneten Reifendruck?",
         "optionen": [
-          "Ein geeigneter Druck beeinflusst Fahrverhalten und Pannengefahr.",
-          "Reifendruck ersetzt die Bremsenprüfung.",
-          "Jeder Reifen muss unabhängig vom Modell denselben Druck haben."
+          "Für beide grundsätzlich denselben Druck unabhängig von Bauart und Last wählen.",
+          "Immer den höchsten verfügbaren Pumpendruck verwenden.",
+          "Nach den jeweiligen Reifenangaben und den Einsatzbedingungen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Ein geeigneter Druck beeinflusst Fahrverhalten und Pannengefahr.",
+        "erklaerung": "Geeigneter Druck hängt von Reifen und Nutzung ab.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-32",
@@ -6924,21 +6920,22 @@ window.PS_TOPICS = [
     "fragen": [
       {
         "id": "demokratie-v3-1",
-        "frage": "Wie heißt die deutsche Verfassung?",
+        "frage": "Ein Gericht prüft ein Bundesgesetz auf Vereinbarkeit mit der deutschen Verfassung. Welcher Text ist dabei der zentrale Maßstab?",
         "optionen": [
+          "Bundeswahlgesetz",
           "Grundgesetz",
-          "Straßenverkehrsordnung",
-          "Mietgesetz"
+          "Geschäftsordnung des Bundestages"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Das Grundgesetz ist die Verfassung der Bundesrepublik.",
+        "erklaerung": "Das Grundgesetz ist die deutsche Verfassung.",
         "quelle": {
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v3-2",
@@ -6980,21 +6977,22 @@ window.PS_TOPICS = [
       },
       {
         "id": "demokratie-v3-4",
-        "frage": "Welcher Grundsatz steht in Artikel 1 GG?",
+        "frage": "Welche Formulierung gibt den zentralen Satz aus Art. 1 Abs. 1 GG wieder?",
         "optionen": [
-          "Die Menschenwürde ist unantastbar",
-          "Nur Mehrheiten haben Rechte",
-          "Grundrechte gelten nur bei Wahlen"
+          "Alle Menschen sind vor dem Gesetz gleich.",
+          "Jeder hat das Recht auf die freie Entfaltung seiner Persönlichkeit.",
+          "Die Würde des Menschen ist unantastbar."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Die Würde jedes Menschen ist zu achten und zu schützen.",
+        "erklaerung": "Die beiden anderen Aussagen stammen aus Art. 3 bzw. Art. 2 GG.",
         "quelle": {
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v3-5",
@@ -7017,34 +7015,35 @@ window.PS_TOPICS = [
       },
       {
         "id": "demokratie-v3-6",
-        "frage": "Was bedeutet Gleichheit vor dem Gesetz?",
+        "frage": "Eine Behörde behandelt zwei vergleichbare Anträge unterschiedlich, ohne sachlichen Grund. Welcher Verfassungsgrundsatz ist besonders berührt?",
         "optionen": [
-          "Menschen sind vor dem Gesetz gleich",
-          "Gesetze gelten nur für einzelne Gruppen",
-          "Jeder darf eigene Gesetze erzwingen"
+          "Geheimheit der Wahl",
+          "Föderale Zuständigkeitsverteilung",
+          "Gleichheit vor dem Gesetz"
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Artikel 3 GG verankert den Gleichheitsgrundsatz.",
+        "erklaerung": "Art. 3 Abs. 1 GG schützt die Gleichheit vor dem Gesetz.",
         "quelle": {
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v4-tf-0",
-        "frage": "Welche Staatsstrukturmerkmale nennt Art. 20 Abs. 1 GG ausdrücklich?",
+        "frage": "Der Bund und die Länder üben jeweils eigene staatliche Befugnisse aus. Welches Staatsstrukturprinzip wird dadurch sichtbar?",
         "optionen": [
-          "Demokratischer und sozialer Bundesstaat",
-          "Demokratischer Zentralstaat ohne Länder",
-          "Sozialer Staatenbund ohne gemeinsame Staatsgewalt"
+          "Sozialstaatsprinzip",
+          "Bundesstaatsprinzip",
+          "Republikprinzip"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Artikel 20 des Grundgesetzes legt das fest.",
+        "erklaerung": "Das Bundesstaatsprinzip verteilt staatliche Zuständigkeiten zwischen Bund und Ländern.",
         "quelle": {
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
@@ -7054,16 +7053,16 @@ window.PS_TOPICS = [
       },
       {
         "id": "demokratie-v4-tf-1",
-        "frage": "Warum dürfen Wahlergebnisse öffentlich bekanntgegeben werden, obwohl die Wahl geheim ist?",
+        "frage": "Die individuelle Stimmabgabe bleibt geheim, das Gesamtergebnis einer Wahl wird veröffentlicht. Welche Aussage ist richtig?",
         "optionen": [
-          "Die Geheimheit endet für jede einzelne Stimme mit der Auszählung.",
-          "Geheim bleibt die individuelle Stimmabgabe, nicht das Gesamtergebnis.",
-          "Das Wahlgeheimnis gilt ausschließlich während des Wahlkampfs."
+          "Beides ist mit der Geheimheit der Wahl vereinbar.",
+          "Die Veröffentlichung des Gesamtergebnisses verletzt die Geheimheit der Wahl.",
+          "Nur die Wahlentscheidung einer Mehrheit muss geheim bleiben."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Geheim ist die individuelle Wahlentscheidung.",
+        "erklaerung": "Geheim ist die individuelle Wahlentscheidung, nicht das Gesamtergebnis.",
         "quelle": {
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
@@ -7077,16 +7076,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Welches Grundrecht ist bei der öffentlichen Äußerung einer politischen Meinung besonders relevant?",
+        "frage": "Eine Person äußert öffentlich eine kritische Meinung über eine politische Entscheidung. Welches Grundrecht ist besonders betroffen?",
         "optionen": [
           "Petitionsrecht nach Art. 17 GG",
-          "Freizügigkeit nach Art. 11 GG",
+          "Eigentumsgarantie nach Art. 14 GG",
           "Meinungsfreiheit nach Art. 5 GG"
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Meinungsfreiheit.",
+        "erklaerung": "Art. 5 GG schützt insbesondere die Meinungsfreiheit innerhalb ihrer Schranken.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7096,16 +7095,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Eine Person möchte ihren Glauben wechseln und nach ihrem Gewissen handeln. Welcher Artikel ist besonders relevant?",
+        "frage": "Eine Person entscheidet sich aus Gewissensgründen gegen eine bestimmte Handlung. Welches Grundrecht ist besonders einschlägig?",
         "optionen": [
-          "Art. 4 GG",
-          "Art. 8 GG",
-          "Art. 12 GG"
+          "Versammlungsfreiheit nach Art. 8 GG",
+          "Glaubens- und Gewissensfreiheit nach Art. 4 GG",
+          "Vereinigungsfreiheit nach Art. 9 GG"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Glaubens- und Gewissensfreiheit.",
+        "erklaerung": "Art. 4 GG schützt Glauben und Gewissen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7115,16 +7114,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Was ist mit der Volkssouveränität im Demokratieprinzip gemeint?",
+        "frage": "Bei einer Bundestagswahl wählen Bürger Abgeordnete, die staatliche Aufgaben wahrnehmen. Was verdeutlicht das?",
         "optionen": [
-          "Staatsgewalt entsteht ausschließlich durch die Regierung.",
-          "Staatsgewalt geht vom Volk aus.",
-          "Staatsgewalt wird unabhängig vom Volk durch die Länder übertragen."
+          "Demokratische Legitimation der Staatsgewalt durch das Volk.",
+          "Unmittelbare Ausübung aller Staatsaufgaben durch einzelne Wähler.",
+          "Ausschließliche Legitimation der Staatsgewalt durch Gerichte."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Staatsgewalt geht vom Volk aus.",
+        "erklaerung": "Art. 20 Abs. 2 GG beschreibt die demokratische Ausübung der Staatsgewalt.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7134,16 +7133,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Welche Wahl unterliegt unmittelbar den Grundsätzen des Art. 38 GG?",
+        "frage": "Welche Wahl unterliegt unmittelbar den Wahlgrundsätzen des Art. 38 Abs. 1 GG?",
         "optionen": [
-          "Wahl des Bundeskanzlers durch den Bundestag",
-          "Wahl des Bundespräsidenten durch die Bundesversammlung",
-          "Wahl der Abgeordneten des Deutschen Bundestages"
+          "Wahl eines privaten Vereinsvorstands.",
+          "Wahl der Minister durch die Bundesregierung.",
+          "Wahl der Abgeordneten des Deutschen Bundestages."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Die Wahl der Abgeordneten des Deutschen Bundestages.",
+        "erklaerung": "Art. 38 GG betrifft die Bundestagswahl.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7153,16 +7152,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Welche Kombination entspricht den Wahlgrundsätzen des Art. 38 GG?",
+        "frage": "Welche Kombination nennt die fünf Wahlgrundsätze des Art. 38 Abs. 1 GG vollständig?",
         "optionen": [
-          "Allgemein, unmittelbar, frei, gleich und geheim",
-          "Allgemein, mittelbar, frei, gleich und öffentlich",
-          "Allgemein, unmittelbar, frei, gewichtet und geheim"
+          "Allgemein, öffentlich, frei, gleich und geheim.",
+          "Allgemein, unmittelbar, frei, gleich und geheim.",
+          "Allgemein, mittelbar, frei, gleich und geheim."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Allgemein, unmittelbar, frei, gleich und geheim.",
+        "erklaerung": "Die fünf Grundsätze stehen ausdrücklich in Art. 38 Abs. 1 GG.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7172,16 +7171,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Welcher Vorgang gehört zur Gesetzgebungsaufgabe des Bundestages?",
+        "frage": "Ein Gesetzentwurf wird in Ausschüssen beraten und anschließend im Plenum beschlossen. Welches Bundesorgan erfüllt diese Aufgabe?",
         "optionen": [
-          "Gerichtsurteile in einzelnen Strafverfahren fällen.",
-          "Gesetzentwürfe beraten und Gesetze beschließen.",
-          "Landesbehörden im täglichen Verwaltungsvollzug leiten."
+          "Deutscher Bundestag",
+          "Bundesverfassungsgericht",
+          "Bundespräsident allein"
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Gesetze beraten und beschließen.",
+        "erklaerung": "Der Bundestag ist ein zentrales Gesetzgebungsorgan.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7191,16 +7190,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Wie können die Länder auf Bundesgesetzgebung Einfluss nehmen?",
+        "frage": "Die Landesregierungen wirken an einer bundesgesetzlichen Regelung mit. Über welches Organ geschieht das insbesondere?",
         "optionen": [
-          "Über das Bundesverfassungsgericht als Gesetzgebungsorgan",
-          "Über die unmittelbare Wahl der Bundesminister",
-          "Über den Bundesrat"
+          "Bundestagspräsidium",
+          "Bundesversammlung",
+          "Bundesrat"
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Mitwirkung der Länder an Bundesgesetzgebung und Verwaltung.",
+        "erklaerung": "Der Bundesrat ermöglicht die Mitwirkung der Länder an Bundesgesetzgebung und Verwaltung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7210,16 +7209,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Welche Anforderung ergibt sich aus dem Rechtsstaatsprinzip?",
+        "frage": "Eine Behörde möchte eine Maßnahme ohne ausreichende gesetzliche Grundlage durchführen. Welches Prinzip begrenzt sie insbesondere?",
         "optionen": [
-          "Staatliches Handeln ist an Recht und Gesetz gebunden.",
-          "Behördliche Entscheidungen sind unabhängig von gesetzlichen Grundlagen.",
-          "Die Regierung kann gerichtliche Urteile nach politischen Mehrheiten ersetzen."
+          "Mehrheitsprinzip unabhängig von gesetzlichen Befugnissen.",
+          "Rechtsstaatsprinzip und Bindung an Recht und Gesetz.",
+          "Bundesstaatsprinzip unabhängig von der Rechtsgrundlage."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Staatliches Handeln ist an Recht und Gesetz gebunden.",
+        "erklaerung": "Art. 20 Abs. 3 GG bindet die vollziehende Gewalt an Gesetz und Recht.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7229,16 +7228,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Eine Bürgerin richtet eine schriftliche Beschwerde an eine zuständige Behörde. Welches Instrument nutzt sie?",
+        "frage": "Eine Bürgerinitiative reicht eine schriftliche Bitte an eine zuständige Volksvertretung ein. Wie wird dieses Instrument bezeichnet?",
         "optionen": [
-          "Gesetzesinitiative des Bundestages",
           "Petition",
-          "Verfassungsänderung"
+          "Misstrauensvotum",
+          "Volksentscheid"
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Eine Bitte oder Beschwerde an zuständige Stellen oder Volksvertretungen.",
+        "erklaerung": "Eine Petition ist eine Bitte oder Beschwerde an zuständige Stellen oder Volksvertretungen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7248,16 +7247,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Welche Versammlung wird vom Wortlaut des Art. 8 Abs. 1 GG für Deutsche erfasst?",
+        "frage": "Eine Gruppe deutscher Staatsangehöriger versammelt sich friedlich und ohne Waffen, um öffentlich ein Anliegen zu vertreten. Welches Grundrecht schützt dies besonders?",
         "optionen": [
-          "Eine gewaltsame Versammlung mit Waffen",
-          "Eine Versammlung unabhängig von Bewaffnung und Friedlichkeit",
-          "Eine friedliche Versammlung ohne Waffen"
+          "Berufsfreiheit nach Art. 12 GG",
+          "Briefgeheimnis nach Art. 10 GG",
+          "Versammlungsfreiheit nach Art. 8 GG"
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Das Recht, sich friedlich und ohne Waffen zu versammeln.",
+        "erklaerung": "Art. 8 GG schützt friedliche Versammlungen ohne Waffen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7267,16 +7266,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Welche Tätigkeit gehört zur rechtsprechenden Gewalt?",
+        "frage": "Ein Gericht entscheidet einen Rechtsstreit zwischen zwei Personen. Welche staatliche Funktion übt es aus?",
         "optionen": [
-          "Über einen konkreten Rechtsstreit entscheiden.",
-          "Ein Bundesgesetz politisch aushandeln.",
-          "Eine Behörde bei ihrer täglichen Arbeit anweisen."
+          "Gesetzgebung",
+          "Rechtsprechung",
+          "Vollziehende Verwaltung"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Rechtsprechung.",
+        "erklaerung": "Gerichte üben die rechtsprechende Gewalt aus.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7286,16 +7285,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Bund und Länder haben jeweils eigene staatliche Zuständigkeiten. Welches Prinzip beschreibt das?",
+        "frage": "Schulrecht wird in Deutschland wesentlich durch die Länder geregelt. Welches Prinzip erklärt diese Aufgabenverteilung besonders?",
         "optionen": [
-          "Unmittelbare Demokratie",
           "Föderalismus",
-          "Wahlgleichheit"
+          "Gewaltenteilung allein",
+          "Wahlgeheimnis"
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Staatliche Zuständigkeiten sind zwischen Bund und Ländern verteilt.",
+        "erklaerung": "Föderalismus verteilt staatliche Zuständigkeiten auf Bund und Länder.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7305,16 +7304,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Welche Äußerung fällt grundsätzlich in den Bereich der Meinungsfreiheit?",
+        "frage": "Eine Zeitung veröffentlicht eine kritische politische Bewertung. Welches Grundrecht ist unmittelbar relevant?",
         "optionen": [
-          "Die Abgabe einer Wahlstimme als alleinige Form politischer Äußerung",
-          "Die gerichtliche Feststellung eines Sachverhalts als Gesetzgebungsakt",
-          "Eine wertende Kritik an einer politischen Entscheidung"
+          "Art. 4 GG, ausschließlich Glaubensfreiheit.",
+          "Art. 14 GG, ausschließlich Eigentumsgarantie.",
+          "Art. 5 GG, insbesondere Meinungs- und Pressefreiheit."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Meinungsfreiheit.",
+        "erklaerung": "Art. 5 GG schützt Meinungs- und Pressefreiheit.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7324,16 +7323,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Eine Person möchte ihre religiöse Überzeugung selbst bestimmen. Welches Grundrecht ist zentral?",
+        "frage": "Eine Person möchte ihren religiösen Glauben ohne staatlichen Zwang ausüben. Welches Grundrecht steht im Mittelpunkt?",
         "optionen": [
-          "Glaubens- und Gewissensfreiheit",
-          "Berufsfreiheit",
-          "Freizügigkeit"
+          "Art. 3 Abs. 1 GG allein",
+          "Art. 4 GG",
+          "Art. 17 GG"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Glaubens- und Gewissensfreiheit.",
+        "erklaerung": "Art. 4 GG schützt insbesondere Glaubensfreiheit und Religionsausübung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7343,16 +7342,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Welches Prinzip beschreibt, dass staatliche Herrschaft vom Volk legitimiert wird?",
+        "frage": "Ein politisches Amt wird durch eine Wahl besetzt statt durch erbliche Nachfolge. Welche Aussage passt zur demokratischen Legitimation?",
         "optionen": [
-          "Volkssouveränität",
-          "Richterliche Unabhängigkeit",
-          "Ressortprinzip"
+          "Die Amtsausübung kann auf einer Entscheidung des Volkes beruhen.",
+          "Die Legitimation ergibt sich ausschließlich aus der Amtsdauer.",
+          "Die Legitimation entsteht unabhängig von Wahlen allein durch Verwandtschaft."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Art. 20 GG bestimmt das Volk als Ursprung der Staatsgewalt.",
+        "erklaerung": "Demokratische Staatsgewalt geht vom Volk aus.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7362,16 +7361,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Welche Wahl regelt Art. 38 GG unmittelbar?",
+        "frage": "Ein Verein wählt intern seinen Vorstand. Welche Aussage zu Art. 38 GG ist korrekt?",
         "optionen": [
-          "Wahl der Mitglieder des Bundesrates durch das Volk",
-          "Wahl der Bundestagsabgeordneten",
-          "Direktwahl des Bundespräsidenten"
+          "Art. 38 GG regelt unmittelbar alle privaten Vereinswahlen.",
+          "Art. 38 GG gilt ausschließlich für Landtagswahlen.",
+          "Art. 38 GG regelt unmittelbar die Bundestagswahl, nicht die Vereinsvorstandswahl."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Art. 38 GG betrifft die Bundestagswahl.",
+        "erklaerung": "Der Anwendungsbereich des Artikels ist die Wahl der Bundestagsabgeordneten.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7381,16 +7380,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Jede gültige Stimme soll grundsätzlich den gleichen Zählwert haben. Welcher Wahlgrundsatz ist betroffen?",
+        "frage": "Bei einer Bundestagswahl würden Stimmen abhängig vom Einkommen unterschiedlich stark zählen. Welcher Wahlgrundsatz wäre unmittelbar betroffen?",
         "optionen": [
-          "Geheimheit",
-          "Unmittelbarkeit",
-          "Gleichheit"
+          "Geheimheit der Wahl",
+          "Gleichheit der Wahl",
+          "Unmittelbarkeit der Wahl"
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Die Gleichheit der Wahl schützt die gleichmäßige Berücksichtigung der Stimmen.",
+        "erklaerung": "Die Wahlgleichheit schützt grundsätzlich die Gleichwertigkeit der Stimmen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7400,16 +7399,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Wer entscheidet einen konkreten Rechtsstreit verbindlich durch ein Urteil?",
+        "frage": "Der Bundestag verabschiedet ein Gesetz. Anschließend entscheidet ein Gericht über seine Anwendung in einem Streitfall. Welche Zuordnung stimmt?",
         "optionen": [
-          "Das zuständige unabhängige Gericht",
-          "Der Bundestag durch Abstimmung",
-          "Die Bundesregierung durch Beschluss"
+          "Bundestag: Gesetzgebung; Gericht: Rechtsprechung.",
+          "Bundestag: Rechtsprechung; Gericht: Gesetzgebung.",
+          "Bundestag und Gericht: ausschließlich vollziehende Gewalt."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Die Rechtsprechung ist den Richtern anvertraut.",
+        "erklaerung": "Die Staatsfunktionen sind institutionell unterschieden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7419,16 +7418,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Wer bildet nach Art. 51 GG den Bundesrat?",
+        "frage": "Der Bundesrat stimmt über ein Bundesgesetz ab, ein Landesparlament verabschiedet ein Landesgesetz. Was folgt daraus?",
         "optionen": [
-          "Direkt gewählte Landtagsabgeordnete",
-          "Mitglieder der Landesregierungen",
-          "Mitglieder der Bundesregierung"
+          "Der Bundesrat übernimmt automatisch sämtliche Aufgaben der Landesparlamente.",
+          "Landesparlamente sind Unterausschüsse des Bundesrates.",
+          "Beide erfüllen unterschiedliche verfassungsrechtliche Aufgaben."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Die Landesregierungen entsenden ihre Mitglieder in den Bundesrat.",
+        "erklaerung": "Der Bundesrat ist ein Bundesorgan, Landesparlamente sind Organe der Länder.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7438,16 +7437,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Eine Behörde greift in Rechte ein. Was kennzeichnet einen Rechtsstaat?",
+        "frage": "Eine staatliche Stelle begründet eine Entscheidung ausschließlich mit persönlichen Vorlieben eines Beamten. Welches Prinzip ist besonders relevant?",
         "optionen": [
-          "Eine parlamentarische Mehrheit ersetzt jede gerichtliche Kontrolle.",
-          "Die Behörde darf unabhängig von Gesetzen entscheiden.",
-          "Staatliches Handeln ist an Recht und Gesetz gebunden."
+          "Freie Wahlentscheidung des Beamten als Ersatz gesetzlicher Vorgaben.",
+          "Bindung staatlichen Handelns an Recht und Gesetz.",
+          "Sozialstaatsprinzip als Erlaubnis für beliebige Entscheidungen."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Rechtsstaatlichkeit umfasst rechtliche Bindung und Rechtsschutz.",
+        "erklaerung": "Rechtsstaatlichkeit begrenzt staatliche Willkür.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7457,16 +7456,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Eine Petition fordert eine Gesetzesänderung. Was bewirkt ihre Einreichung allein?",
+        "frage": "Eine Bürgergruppe reicht eine Petition zur Änderung eines Gesetzes ein. Welche Rechtswirkung hat das Einreichen grundsätzlich?",
         "optionen": [
-          "Sie ermöglicht die Befassung der zuständigen Stelle, ändert aber nicht das Gesetz.",
-          "Sie ändert das Gesetz bei genügend Unterschriften automatisch.",
-          "Sie verpflichtet das Parlament zur Annahme der Forderung."
+          "Die Petition kann geprüft und behandelt werden; sie ändert das Gesetz nicht automatisch.",
+          "Das Gesetz wird mit Eingang der Petition unmittelbar geändert.",
+          "Die Petition ersetzt einen parlamentarischen Gesetzesbeschluss."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Das Petitionsrecht garantiert keine automatische Umsetzung.",
+        "erklaerung": "Das Petitionsrecht garantiert keine automatische Erfüllung der Bitte.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7476,16 +7475,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Welche Versammlung erfasst der Wortlaut von Art. 8 Abs. 1 GG?",
+        "frage": "Eine Versammlung soll nach ihrer Planung gewaltsam durchgeführt werden. Welche Aussage zu Art. 8 GG trifft zu?",
         "optionen": [
-          "Eine gewaltsame Versammlung mit Waffen",
-          "Eine friedliche Versammlung ohne Waffen",
-          "Jede Versammlung unabhängig von Friedlichkeit und Bewaffnung"
+          "Jede Versammlung ist unabhängig von Gewalt durch Art. 8 GG geschützt.",
+          "Der Schutz richtet sich ausschließlich nach der Teilnehmerzahl.",
+          "Der Schutz des Art. 8 GG setzt Friedlichkeit und Waffenlosigkeit voraus."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Art. 8 GG schützt nach seinem Wortlaut friedliche Versammlungen ohne Waffen.",
+        "erklaerung": "Art. 8 GG schützt friedliche Versammlungen ohne Waffen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7495,16 +7494,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Ein Minister verlangt von einem Richter ein bestimmtes Urteil. Welches Prinzip steht dem entgegen?",
+        "frage": "Ein Minister verlangt von einem Richter ein bestimmtes Urteil in einem laufenden Verfahren. Welcher Grundsatz ist betroffen?",
         "optionen": [
-          "Ministerielle Ressortverantwortung",
-          "Das parlamentarische Petitionsrecht",
-          "Richterliche Unabhängigkeit"
+          "Parlamentarisches Mehrheitsprinzip",
+          "Richterliche Unabhängigkeit",
+          "Allgemeinheit der Wahl"
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Art. 97 GG schützt die Unabhängigkeit der Richter.",
+        "erklaerung": "Richter sind nach Art. 97 GG unabhängig und nur dem Gesetz unterworfen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7514,16 +7513,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Ein Bundesland gestaltet seine Schulpolitik innerhalb des verfassungsrechtlichen Rahmens. Welches Prinzip zeigt sich?",
+        "frage": "Ein Landtag entscheidet über eine landesrechtliche Angelegenheit, der Bundestag über eine Bundesangelegenheit. Welche Struktur zeigt das?",
         "optionen": [
-          "Föderalismus",
-          "Unmittelbare Demokratie",
-          "Wahlgeheimnis"
+          "Verteilung von Zuständigkeiten im Bundesstaat.",
+          "Vollständige Unterordnung aller Landesparlamente unter den Bundestag.",
+          "Ausschließliche Zuständigkeit der Kommunen für Gesetzgebung."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Staatliche Zuständigkeiten werden zwischen Bund und Ländern verteilt.",
+        "erklaerung": "Bund und Länder haben verfassungsrechtlich bestimmte Kompetenzen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7552,19 +7551,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Was bedeutet eine freie Wahl?",
+        "frage": "Eine Person wird mit Nachteilen bedroht, wenn sie nicht eine bestimmte Partei wählt. Welcher Wahlgrundsatz ist besonders gefährdet?",
         "optionen": [
-          "Die Wahlentscheidung darf nicht durch Zwang bestimmt werden.",
-          "Jeder muss dieselbe Partei wählen.",
-          "Die Stimmabgabe muss öffentlich begründet werden."
+          "Freiheit der Wahl",
+          "Unmittelbarkeit der Wahl",
+          "Allgemeinheit der Wahl"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Die Wahlentscheidung darf nicht durch Zwang bestimmt werden.",
+        "erklaerung": "Wähler müssen ihre Wahlentscheidung ohne Zwang treffen können.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-27",
@@ -7572,19 +7570,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Was ist eine Funktion parlamentarischer Opposition?",
+        "frage": "Eine Oppositionsfraktion beantragt eine parlamentarische Untersuchung von Regierungshandeln. Welcher Funktion dient das?",
         "optionen": [
-          "Regierungspolitik kritisch begleiten und kontrollieren.",
-          "Gerichtsurteile verbindlich ersetzen.",
-          "Die Grundrechte von Mehrheiten abschaffen."
+          "Übernahme der Rechtsprechung durch die Opposition.",
+          "Ausführung von Regierungserlassen durch die Opposition.",
+          "Kontrolle und kritische Begleitung der Regierung."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Regierungspolitik kritisch begleiten und kontrollieren.",
+        "erklaerung": "Opposition trägt zur parlamentarischen Kontrolle bei.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-28",
@@ -7592,19 +7589,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Was ist der Unterschied zwischen Bund und Ländern?",
+        "frage": "Ein Bundesgesetz und ein Landesgesetz betreffen unterschiedliche gesetzgeberische Zuständigkeiten. Was ist maßgeblich?",
         "optionen": [
-          "Sie haben unterschiedliche verfassungsrechtlich geregelte Aufgaben.",
-          "Länder sind private Unternehmen.",
-          "Der Bund ist eine einzelne Gemeinde."
+          "Die Einwohnerzahl des jeweiligen Landes allein.",
+          "Die Kompetenzverteilung des Grundgesetzes.",
+          "Die Reihenfolge der Veröffentlichung als alleiniger Zuständigkeitsmaßstab."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Sie haben unterschiedliche verfassungsrechtlich geregelte Aufgaben.",
+        "erklaerung": "Die Verfassung regelt, wer für welche Gesetzgebung zuständig ist.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-29",
@@ -7612,19 +7608,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Warum ist die Unabhängigkeit von Richtern wichtig?",
+        "frage": "Ein Gericht entscheidet entgegen dem Wunsch einer Regierungsmehrheit. Welche Eigenschaft schützt diese Entscheidungsfreiheit?",
         "optionen": [
-          "Urteile sollen nach Recht und Gesetz statt politischen Weisungen ergehen.",
-          "Richter sollen Wahlprogramme umsetzen.",
-          "Gerichte dürfen niemals Gesetze anwenden."
+          "Richterliche Unabhängigkeit und Bindung an das Gesetz.",
+          "Politische Weisungsbefugnis der Mehrheit.",
+          "Automatische Vorrangstellung aller Gerichte gegenüber dem Gesetzgeber."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Urteile sollen nach Recht und Gesetz statt politischen Weisungen ergehen.",
+        "erklaerung": "Richterliche Unabhängigkeit schützt vor politischen Einzelweisungen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-30",
@@ -7632,19 +7627,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Was gewährleistet Artikel 3 Absatz 1 GG?",
+        "frage": "Zwei Personen befinden sich rechtlich in einer vergleichbaren Situation. Welcher Maßstab folgt aus Art. 3 Abs. 1 GG?",
         "optionen": [
-          "Gleichheit aller Menschen vor dem Gesetz.",
-          "Automatisch gleiche Einkommen.",
-          "Das Recht auf beliebige Ungleichbehandlung."
+          "Identische Ergebnisse auch bei wesentlich unterschiedlichen Sachverhalten.",
+          "Unterschiedliche Behandlung allein nach persönlicher Sympathie.",
+          "Gleichbehandlung, soweit keine sachliche Rechtfertigung für Unterschiede besteht."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Gleichheit aller Menschen vor dem Gesetz.",
+        "erklaerung": "Der Gleichheitssatz verlangt sachlich begründete Differenzierungen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-31",
@@ -7671,19 +7665,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Was bedeutet das Sozialstaatsprinzip als Staatsstrukturprinzip?",
+        "frage": "Ein Staat gestaltet Sozialversicherungen und Unterstützungsleistungen zur sozialen Absicherung. Welches Staatsstrukturprinzip steht dabei besonders im Vordergrund?",
         "optionen": [
-          "Der Staat trägt Verantwortung für soziale Sicherheit und soziale Gerechtigkeit.",
-          "Jede Person erhält automatisch dasselbe Einkommen.",
-          "Der Staat darf keinerlei Sozialleistungen vorsehen."
+          "Republikprinzip",
+          "Geheimheit der Wahl",
+          "Sozialstaatsprinzip"
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Der Staat trägt Verantwortung für soziale Sicherheit und soziale Gerechtigkeit.",
+        "erklaerung": "Das Sozialstaatsprinzip verpflichtet den Staat zu sozialer Verantwortung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       }
     ]
   },
@@ -7695,21 +7688,22 @@ window.PS_TOPICS = [
     "fragen": [
       {
         "id": "haushalt-v3-1",
-        "frage": "Was solltest du nach dem Umgang mit rohem Fleisch tun?",
+        "frage": "Du hast rohes Fleisch verarbeitet und möchtest direkt danach Brot schneiden. Welche Hygienemaßnahme ist vor dem Wechsel nötig?",
         "optionen": [
-          "Hände gründlich mit Seife waschen",
-          "Nur an der Hose abwischen",
-          "Direkt den Salat anfassen"
+          "Hände mit Seife waschen und verunreinigte Arbeitsmittel reinigen.",
+          "Nur die Hände mit einem trockenen Tuch abwischen.",
+          "Nur das Brot in einer sauberen Verpackung bereitlegen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Händehygiene verhindert die Übertragung von Krankheitserregern.",
+        "erklaerung": "Hände und Arbeitsmittel können Keime übertragen.",
         "quelle": {
           "name": "BfR – Küchenhygiene",
           "url": "https://www.bfr.bund.de/presse/infografiken/kuechenhygiene/"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v3-2",
@@ -7732,57 +7726,60 @@ window.PS_TOPICS = [
       },
       {
         "id": "haushalt-v3-3",
-        "frage": "Wie reinigst du frisches Obst und Gemüse normalerweise?",
+        "frage": "Ein Apfel ist sichtbar sauber, wurde aber unverpackt gekauft. Wie bereitest du ihn normalerweise hygienisch zum Verzehr vor?",
         "optionen": [
-          "Unter fließendem Wasser abwaschen",
-          "Mit Spülmittel einreiben",
-          "Gar nicht"
+          "Unter fließendem Trinkwasser abwaschen.",
+          "Ausschließlich mit einem trockenen Tuch abreiben.",
+          "Mit gewöhnlichem Spülmittel einreiben und kurz abspülen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Waschen entfernt einen Teil der Verunreinigungen.",
+        "erklaerung": "Obst und Gemüse werden normalerweise mit sauberem Wasser gewaschen, nicht mit Spülmittel.",
         "quelle": {
           "name": "BfR – Küchenhygiene",
           "url": "https://www.bfr.bund.de/presse/infografiken/kuechenhygiene/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v3-4",
-        "frage": "Was ist bei stark abgenutzten Schneidebrettern sinnvoll?",
+        "frage": "Ein Schneidebrett hat tiefe Rillen, aus denen sich Speisereste kaum entfernen lassen. Was ist angemessen?",
         "optionen": [
-          "Regelmäßig ersetzen",
-          "Nie reinigen",
-          "Mit rohen Fleischresten lagern"
+          "Die Rillen mit Speiseöl füllen und unverändert weiterverwenden.",
+          "Es ausschließlich für rohe und verzehrfertige Lebensmittel gemeinsam verwenden.",
+          "Es ersetzen, wenn eine hygienische Reinigung nicht mehr möglich ist."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Beschädigte Oberflächen lassen sich schlechter reinigen.",
+        "erklaerung": "Tiefe Beschädigungen können die Reinigung erschweren.",
         "quelle": {
           "name": "BfR – Küchenhygiene",
           "url": "https://www.bfr.bund.de/presse/infografiken/kuechenhygiene/"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v3-5",
-        "frage": "Warum sollten Küchentücher und Schwämme regelmäßig gewechselt werden?",
+        "frage": "Ein feuchter Küchenschwamm bleibt nach der Benutzung mehrere Tage bei Zimmertemperatur liegen. Welches Risiko entsteht?",
         "optionen": [
-          "Dort können sich Mikroorganismen vermehren",
-          "Damit Lebensmittel süßer werden",
-          "Nur wegen der Farbe"
+          "Die Reinigungswirkung verbessert sich durch längere Feuchtigkeit.",
+          "Mikroorganismen können sich im feuchten Material vermehren.",
+          "Mikroorganismen werden durch Zimmertemperatur zuverlässig abgetötet."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Regelmäßiges Reinigen und Ersetzen verbessert die Küchenhygiene.",
+        "erklaerung": "Feuchtigkeit und Nährstoffreste können Keimwachstum begünstigen.",
         "quelle": {
           "name": "BfR – Küchenhygiene",
           "url": "https://www.bfr.bund.de/presse/infografiken/kuechenhygiene/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v3-6",
@@ -7805,16 +7802,16 @@ window.PS_TOPICS = [
       },
       {
         "id": "haushalt-v4-tf-0",
-        "frage": "Ein Schneidebrett sieht sauber aus, wurde aber für rohes Fleisch benutzt. Was ist zu beachten?",
+        "frage": "Ein Brett sieht nach dem Schneiden von rohem Fleisch sauber aus. Was lässt sich daraus schließen?",
         "optionen": [
-          "Ein sauberer Eindruck beweist ausreichende Hygiene.",
-          "Unsichtbare Keime können weiterhin vorhanden sein.",
-          "Nur sichtbare Fleischreste können Keime übertragen."
+          "Sichtbare Sauberkeit genügt für die Verarbeitung ungegarter Lebensmittel.",
+          "Das Aussehen allein belegt keine hygienische Sauberkeit.",
+          "Ohne sichtbare Reste sind keine Krankheitserreger mehr vorhanden."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Keime sind meist nicht sichtbar.",
+        "erklaerung": "Keime sind mit bloßem Auge nicht erkennbar.",
         "quelle": {
           "name": "BfR – Küchenhygiene",
           "url": "https://www.bfr.bund.de/presse/infografiken/kuechenhygiene/"
@@ -7824,16 +7821,16 @@ window.PS_TOPICS = [
       },
       {
         "id": "haushalt-v4-tf-1",
-        "frage": "Warum sind getrennte Schneidebretter für rohes Fleisch und verzehrfertigen Salat sinnvoll?",
+        "frage": "In einer Küche werden rohe Fleischprodukte und verzehrfertige Lebensmittel mit getrennten Arbeitsmitteln verarbeitet. Warum?",
         "optionen": [
-          "Sie machen die anschließende Reinigung grundsätzlich unnötig.",
-          "Sie ersetzen die richtige Lagerung im Kühlschrank.",
-          "Sie vermindern die Übertragung von Krankheitserregern."
+          "Die direkte und indirekte Übertragung von Krankheitserregern wird vermindert.",
+          "Die Trennung macht die Reinigung der Arbeitsmittel grundsätzlich unnötig.",
+          "Die Trennung verhindert jede Keimvermehrung bei falscher Kühlung."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Getrennte Arbeitsmittel helfen Kreuzkontamination zu vermeiden.",
+        "erklaerung": "Getrennte Utensilien reduzieren Kreuzkontamination.",
         "quelle": {
           "name": "BfR – Küchenhygiene",
           "url": "https://www.bfr.bund.de/presse/infografiken/kuechenhygiene/"
@@ -7847,16 +7844,16 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Wo sollte rohes Fleisch im Kühlschrank gelagert werden?",
+        "frage": "Du lagerst rohes Geflügel zusammen mit fertigem Salat im Kühlschrank. Wie ordnest du die Produkte sinnvoll an?",
         "optionen": [
-          "Abgedeckt, getrennt von verzehrfertigen Speisen und so, dass nichts darauf tropft.",
-          "Offen oberhalb von verzehrfertigem Salat.",
-          "Zusammen mit gegarten Speisen in derselben offenen Schale."
+          "Geflügel offen oberhalb des Salats, damit es schneller abkühlt.",
+          "Beide nebeneinander in derselben offenen Schale.",
+          "Geflügel abgedeckt in einem geeigneten unteren Kühlbereich, Salat getrennt davon."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Abgedeckt und getrennt von verzehrfertigen Lebensmitteln.",
+        "erklaerung": "Austretender Fleischsaft darf verzehrfertige Lebensmittel nicht verunreinigen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7866,16 +7863,16 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Was kann eine längere Unterbrechung der Kühlkette bei leicht verderblichen Lebensmitteln bewirken?",
+        "frage": "Ein kühlpflichtiges Lebensmittel bleibt längere Zeit in einem warmen Auto. Warum kann das problematisch sein?",
         "optionen": [
-          "Alle bereits vorhandenen Keime werden beim erneuten Kühlen abgetötet.",
-          "Das Wachstum vieler Keime kann begünstigt werden.",
-          "Die Haltbarkeit bleibt unabhängig von der Dauer unverändert."
+          "Wärme wirkt bei jedem kühlpflichtigen Lebensmittel wie eine sichere Pasteurisierung.",
+          "Bei höheren Temperaturen können sich bestimmte Keime schneller vermehren.",
+          "Eine erneute Kühlung beseitigt bereits entstandene Risiken vollständig."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Um die Vermehrung vieler Keime zu begrenzen.",
+        "erklaerung": "Kühlung begrenzt die Vermehrung vieler Erreger, macht Lebensmittel aber nicht steril.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7885,16 +7882,16 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Frisches Hackfleisch hat sein Verbrauchsdatum überschritten, riecht aber normal. Was gilt?",
+        "frage": "Ein leicht verderbliches Lebensmittel trägt den Hinweis „zu verbrauchen bis“. Das Datum ist überschritten. Wie ist es zu behandeln?",
         "optionen": [
-          "Nach einer Geruchsprüfung bedenkenlos verwenden.",
-          "Einfrieren und dadurch das Verbrauchsdatum zurücksetzen.",
-          "Nicht mehr verzehren."
+          "Nicht mehr verzehren, auch wenn es noch unauffällig riecht.",
+          "Wie ein Mindesthaltbarkeitsdatum behandeln und allein nach Geruch entscheiden.",
+          "Durch erneutes Kühlen das Verbrauchsdatum verlängern."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Nach Ablauf sollte das betreffende leicht verderbliche Lebensmittel nicht mehr verzehrt werden.",
+        "erklaerung": "Das Verbrauchsdatum kennzeichnet eine sicherheitsbezogene Frist.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7904,16 +7901,16 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Ungeöffnete, richtig gelagerte Nudeln haben das MHD überschritten. Was gilt grundsätzlich?",
+        "frage": "Eine ungeöffnete, korrekt gelagerte Packung Nudeln hat das Mindesthaltbarkeitsdatum überschritten. Welche Aussage stimmt?",
         "optionen": [
-          "Das Datum allein bedeutet nicht, dass sie verdorben sind.",
-          "Sie sind wie Ware nach dem Verbrauchsdatum grundsätzlich zu entsorgen.",
-          "Ihre Genießbarkeit ist unabhängig von Zustand und Lagerung garantiert."
+          "Sie muss wie Ware nach dem Verbrauchsdatum grundsätzlich sofort entsorgt werden.",
+          "Das Datum garantiert unbegrenzte Haltbarkeit bei jeder Lagerung.",
+          "Sie ist nicht allein deshalb verdorben; Zustand und Verpackung prüfen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Es ist kein automatisches Wegwerfdatum bei ungeöffneten richtig gelagerten Produkten.",
+        "erklaerung": "Das Mindesthaltbarkeitsdatum ist kein automatisches Wegwerfdatum.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7923,16 +7920,16 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Fleischsaft gelangt auf eine Arbeitsfläche. Welche Maßnahme verhindert die Weiterverteilung am besten?",
+        "frage": "Rohes Fleisch hat die Arbeitsplatte berührt. Wie bereitest du die Fläche vor der Salatzubereitung vor?",
         "optionen": [
-          "Nur sichtbare Tropfen mit dem weiterverwendeten Küchentuch abwischen.",
-          "Fläche gründlich reinigen und Hände waschen.",
-          "Erst die nächsten Speisen zubereiten und danach reinigen."
+          "Nur trockene Rückstände entfernen, da Feuchtigkeit Keime verteilt.",
+          "Rückstände entfernen, die Fläche gründlich reinigen und Hände waschen.",
+          "Die Fläche mit einem bereits für rohes Fleisch verwendeten Tuch abwischen."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Flächen gründlich reinigen und Hände waschen.",
+        "erklaerung": "Reinigung und Händehygiene vermindern Übertragung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7942,16 +7939,16 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Ein Küchenhandtuch ist stark verschmutzt und feucht. Was ist sinnvoll?",
+        "frage": "Ein Küchentuch wurde zum Aufwischen von Fleischsaft verwendet. Was ist danach sinnvoll?",
         "optionen": [
-          "Trocknen lassen und unverändert weiterverwenden.",
-          "Mit einem sauberen Handtuch gemeinsam ohne Waschgang lagern.",
-          "Wechseln und gemäß Material ausreichend heiß waschen."
+          "Wechseln und gemäß Material und Hygieneanforderungen ausreichend heiß waschen.",
+          "Zum Trocknen aufhängen und anschließend für Geschirr nutzen.",
+          "Nur mit kaltem Wasser ausspülen und für alle Flächen weiterverwenden."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Es wechseln und ausreichend heiß waschen.",
+        "erklaerung": "Verunreinigte Tücher können Keime auf weitere Gegenstände übertragen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7961,16 +7958,16 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Eine große Portion gegarter Speisen steht noch warm in der Küche. Warum soll sie zügig abgekühlt werden?",
+        "frage": "Nach dem Kochen bleibt ein großer Topf Reis übrig. Was ist zur Aufbewahrung sinnvoll?",
         "optionen": [
-          "Lange lauwarme Lagerung kann Keimvermehrung begünstigen.",
-          "Abkühlen bei Raumtemperatur über Nacht tötet Krankheitserreger.",
-          "Kühlung ist erst nach vollständiger Austrocknung nötig."
+          "Den Topf über Nacht bei Raumtemperatur abkühlen lassen.",
+          "Den Reis mehrere Stunden lauwarm halten, bevor er gekühlt wird.",
+          "In kleinere geeignete Behälter geben, zügig abkühlen und gekühlt lagern."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Lange lauwarme Lagerung kann Keimvermehrung begünstigen.",
+        "erklaerung": "Lange lauwarme Lagerung kann Keimvermehrung fördern.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7980,16 +7977,16 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Warum sollte rohes Geflügel vor dem Garen nicht abgewaschen werden?",
+        "frage": "Beim Abwaschen von rohem Geflügel spritzt Wasser in die Umgebung. Welches Risiko entsteht?",
         "optionen": [
-          "Das Wasser verhindert das spätere Durchgaren grundsätzlich.",
-          "Spritzwasser kann Krankheitserreger auf andere Flächen verteilen.",
-          "Geflügel wird allein durch Abwaschen sicher verzehrfertig."
+          "Die Keime werden durch das Abspülen zuverlässig vollständig entfernt.",
+          "Krankheitserreger können auf Spüle und benachbarte Flächen verteilt werden.",
+          "Die Gefahr betrifft nur das Geflügel, nicht die Umgebung."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Abwaschen, weil Spritzwasser Keime verteilen kann.",
+        "erklaerung": "Rohes Geflügel sollte wegen möglicher Keimverteilung nicht abgewaschen werden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7999,16 +7996,16 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Du legst gegartes Fleisch auf einen ungewaschenen Teller, auf dem zuvor rohes Fleisch lag. Welches Risiko entsteht?",
+        "frage": "Du legst gegartes Fleisch auf den Teller, auf dem zuvor rohes Fleisch lag. Was ist daran problematisch?",
         "optionen": [
-          "Verlängerung der Haltbarkeit durch Kontakt",
-          "Ausschließlich eine optische Veränderung",
-          "Erneute Verunreinigung durch Keimübertragung"
+          "Das gegarte Lebensmittel kann erneut durch Keime verunreinigt werden.",
+          "Gegartes Fleisch kann durch erneuten Kontakt keine Keime mehr aufnehmen.",
+          "Der Teller beeinflusst nur die Temperatur, nicht die Hygiene."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Um erneute Verunreinigung gegarter Speisen zu verhindern.",
+        "erklaerung": "Auch nach dem Garen ist Kreuzkontamination möglich.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8018,16 +8015,16 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Auf einem Tiefkühlprodukt steht „vor Verzehr durcherhitzen“. Welche Information ist maßgeblich?",
+        "frage": "Ein tiefgekühltes Produkt ist als „vor Verzehr durcherhitzen“ gekennzeichnet. Was bedeutet das?",
         "optionen": [
-          "Die Zubereitungshinweise des Herstellers.",
-          "Nur die Dauer der Lagerung im Tiefkühler.",
-          "Nur die Tatsache, dass das Produkt aufgetaut ist."
+          "Das Produkt ist direkt nach dem Auftauen grundsätzlich verzehrfertig.",
+          "Ein kurzes Anwärmen ersetzt jede erforderliche Erhitzung.",
+          "Die Zubereitungsvorgabe beachten; bloßes Auftauen reicht nicht."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Die Herstellerhinweise beachten.",
+        "erklaerung": "Tiefkühlung beseitigt nicht zuverlässig sämtliche Krankheitserreger.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8037,16 +8034,16 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Wann ist Händewaschen bei der Küchenarbeit besonders wichtig?",
+        "frage": "Beim Kochen wechselst du zwischen Abfallentsorgung, rohem Fleisch und Salat. Wann ist Händewaschen erforderlich?",
         "optionen": [
-          "Nur nach dem vollständigen Kochen.",
-          "Vor der Zubereitung und nach Kontakt mit rohem Fleisch oder anderen kritischen Stoffen.",
-          "Nur wenn sichtbare Rückstände an den Händen haften."
+          "Nur einmal vor Beginn, unabhängig von weiteren Kontakten.",
+          "Vor der Zubereitung und nach kritischen Kontakten, insbesondere vor verzehrfertigen Speisen.",
+          "Erst wenn sichtbarer Schmutz an den Händen haftet."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Hände vor der Zubereitung und nach kritischen Kontakten waschen.",
+        "erklaerung": "Auch unsichtbare Verunreinigungen können übertragen werden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8056,16 +8053,16 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Ein Lebensmittel weist verdächtige Verderbsanzeichen auf. Welche Entscheidung ist sicherer?",
+        "frage": "Ein Lebensmittel riecht auffällig und die Verpackung ist ungewöhnlich aufgebläht. Was ist sinnvoll?",
         "optionen": [
-          "Durch eine kleine Kostprobe seine Sicherheit bestimmen.",
-          "Alle Verderbsrisiken durch kurzes Erwärmen ausschließen.",
-          "Im Zweifel nicht verzehren."
+          "Nicht verzehren und bei Unsicherheit entsorgen.",
+          "Eine kleine Menge probieren, um das Risiko zu überprüfen.",
+          "Durch längeres Erhitzen grundsätzlich jedes mögliche Risiko beseitigen."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Im Zweifel nicht verzehren.",
+        "erklaerung": "Verdachtszeichen sollten ernst genommen werden; Probieren kann riskant sein.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8075,16 +8072,16 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Warum sollte rohes Fleisch im Kühlschrank nicht über offenem verzehrfertigem Salat stehen?",
+        "frage": "Im Kühlschrank tropft Flüssigkeit aus einer Packung rohen Fleisches auf ein verzehrfertiges Lebensmittel. Was ist das hauptsächliche Risiko?",
         "optionen": [
-          "Flüssigkeit könnte Keime auf den Salat übertragen.",
-          "Die Temperatur des Salats würde grundsätzlich steigen.",
-          "Das Fleisch verliert dadurch seine gesamte Kühlung."
+          "Eine geringere Haltbarkeit ausschließlich durch veränderten Geschmack.",
+          "Eine Unterbrechung der Kühlkette allein durch das Austreten der Flüssigkeit.",
+          "Kreuzkontamination mit möglicherweise krankmachenden Keimen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Abgedeckt und getrennt von verzehrfertigen Lebensmitteln.",
+        "erklaerung": "Fleischsaft kann Krankheitserreger übertragen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8094,16 +8091,16 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Welche Wirkung hat durchgehende geeignete Kühlung?",
+        "frage": "Du transportierst kühlpflichtige Ware bei hohen Außentemperaturen. Welche Maßnahme hilft besonders?",
         "optionen": [
-          "Sie tötet unabhängig von der Temperatur sämtliche Keime.",
-          "Sie kann die Vermehrung vieler Keime begrenzen.",
-          "Sie ersetzt bei allen Lebensmitteln die Hygieneanforderungen."
+          "Die Ware gemeinsam mit warmen Speisen verpacken.",
+          "Transportzeit kurz halten und geeignete Kühltasche verwenden.",
+          "Erst nach längeren weiteren Erledigungen mit der Kühlung beginnen."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Um die Vermehrung vieler Keime zu begrenzen.",
+        "erklaerung": "Kurze und kühle Transporte helfen, Temperaturanstiege zu begrenzen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8113,16 +8110,16 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Was unterscheidet ein Verbrauchsdatum von einem Mindesthaltbarkeitsdatum?",
+        "frage": "Zwei Packungen tragen verschiedene Datumsangaben: Mindesthaltbarkeit und Verbrauchsdatum. Welche ist sicherheitsbezogen besonders strikt?",
         "optionen": [
-          "Beide Daten haben dieselbe Bedeutung für die Qualität.",
-          "Nach dem Verbrauchsdatum sollte das Produkt nicht mehr verzehrt werden.",
-          "Das Verbrauchsdatum kann bei gutem Geruch verlängert werden."
+          "Das Verbrauchsdatum.",
+          "Das Mindesthaltbarkeitsdatum bei jedem Produkt.",
+          "Beide Daten haben unabhängig von der Lebensmittelart dieselbe Bedeutung."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Das Verbrauchsdatum betrifft die Sicherheit leicht verderblicher Lebensmittel.",
+        "erklaerung": "Nach dem Verbrauchsdatum sollte ein leicht verderbliches Produkt nicht mehr gegessen werden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8132,16 +8129,16 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Ein ungeöffnetes trockenes Lebensmittel hat sein MHD überschritten. Was gilt grundsätzlich?",
+        "frage": "Ein korrekt gelagerter ungeöffneter Joghurt liegt knapp über dem Mindesthaltbarkeitsdatum. Welche Bewertung ist angemessen?",
         "optionen": [
-          "Es ist wie nach dem Verbrauchsdatum grundsätzlich unsicher.",
-          "Es ist aufgrund der Verpackung unbegrenzt haltbar.",
-          "Es kann bei geeigneter Lagerung noch genießbar sein und muss beurteilt werden."
+          "Jeder Joghurt wird unmittelbar mit Datumsablauf ungenießbar.",
+          "Ungeöffnete Ware kann nach dem Datum grundsätzlich unbegrenzt gelagert werden.",
+          "Das Datum allein bedeutet nicht automatisch Verderb; Zustand und Lagerung prüfen."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Ein MHD ist kein automatisches Wegwerfdatum.",
+        "erklaerung": "Das MHD beschreibt garantierte Eigenschaften bei richtiger Lagerung, nicht absolute Verderbgrenzen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8151,16 +8148,16 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Ein Tuch wurde zum Aufwischen von Fleischsaft verwendet. Was ist bei weiterer Verwendung problematisch?",
+        "frage": "Ein Tuch wurde nach der Verarbeitung von rohem Fleisch nicht gewechselt. Warum ist seine Nutzung am Esstisch problematisch?",
         "optionen": [
-          "Keime können auf andere Arbeitsflächen gelangen.",
-          "Das Tuch verändert hauptsächlich die Raumtemperatur.",
-          "Es gibt nur eine optische Beeinträchtigung."
+          "Trockene Tischflächen töten sämtliche übertragenen Keime sofort ab.",
+          "Es kann vorhandene Keime auf eine weitere Fläche übertragen.",
+          "Nur sichtbare Fleischreste könnten die Fläche verunreinigen."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Verunreinigte Tücher können Krankheitserreger übertragen.",
+        "erklaerung": "Auch unsichtbare Erreger können über Tücher übertragen werden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8170,16 +8167,16 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Welche Bedingungen im Küchenschwamm fördern Keimwachstum?",
+        "frage": "Ein Küchenschwamm ist seit mehreren Tagen feucht und verschmutzt. Welche Maßnahme ist sinnvoll?",
         "optionen": [
-          "Trockenheit und niedrige Temperaturen",
-          "Feuchtigkeit und Speisereste",
-          "Kurze Nutzung und anschließendes Trocknen"
+          "Wechseln und künftig regelmäßig hygienisch behandeln.",
+          "Mit sauberem Wasser befeuchten und dauerhaft weiterverwenden.",
+          "Nur bei einem sichtbaren Farbwechsel des Schwamms reagieren."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Feuchtigkeit und Nährstoffe fördern das Wachstum vieler Mikroorganismen.",
+        "erklaerung": "Feuchte verschmutzte Schwämme können Keimreservoire sein.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8189,16 +8186,16 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Eine große Portion gegarter Speisen soll später gegessen werden. Was ist geeignet?",
+        "frage": "Gekochte Nudeln werden mehrere Stunden bei lauwarmer Temperatur aufbewahrt. Welche Gefahr ist besonders relevant?",
         "optionen": [
-          "Mehrere Stunden im warmen Topf lassen.",
-          "Über Nacht abgedeckt bei Raumtemperatur aufbewahren.",
-          "Zügig in kleineren Portionen abkühlen und gekühlt lagern."
+          "Lauwarmes Lagern wirkt bei Nudeln grundsätzlich konservierend.",
+          "Ein späterer Temperaturwechsel macht jede vorherige Lagerung unbedenklich.",
+          "Keimvermehrung kann begünstigt werden."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Rasche Abkühlung und Kühlung vermindern Keimwachstum.",
+        "erklaerung": "Lange lauwarme Aufbewahrung kann gesundheitliche Risiken erhöhen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8208,16 +8205,16 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Ein Messer wurde für rohes Geflügel verwendet. Was ist vor der Verarbeitung verzehrfertiger Speisen nötig?",
+        "frage": "Du bereitest rohes Geflügel und einen Salat vor, der nicht erhitzt wird. Welche Arbeitsweise ist geeignet?",
         "optionen": [
-          "Gründlich reinigen oder geeignete getrennte Utensilien verwenden.",
-          "Das Messer mit einem trockenen Tuch abwischen.",
-          "Nur die verzehrfertigen Speisen kurz kühlen."
+          "Mit demselben Messer zuerst Geflügel und danach unmittelbar Salat schneiden.",
+          "Getrennte oder gründlich gereinigte Arbeitsmittel verwenden und Händehygiene beachten.",
+          "Nur das sichtbare Fleisch vom Brett entfernen und direkt weiterarbeiten."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Reinigung und getrennte Arbeitsmittel vermindern Kreuzkontamination.",
+        "erklaerung": "Getrennte oder gereinigte Arbeitsmittel reduzieren Übertragung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8227,16 +8224,16 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Warum muss ungegarter Salat besonders vor Keimübertragung geschützt werden?",
+        "frage": "Nach dem Garen verwendest du dieselbe Zange, die zuvor rohes Fleisch berührt hat. Welches Problem entsteht?",
         "optionen": [
-          "Salat ist grundsätzlich gegen alle Keime resistent.",
-          "Ein späterer Erhitzungsschritt zur Keimreduktion fehlt.",
-          "Rohes Gemüse kann nach Kontakt mit Fleisch unbegrenzt lagern."
+          "Das gegarte Fleisch kann erneut verunreinigt werden.",
+          "Die frühere Erhitzung des Fleisches sterilisiert automatisch auch die Zange.",
+          "Die Gefahr besteht nur bei direktem Kontakt zweier roher Lebensmittel."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Verzehrfertige Speisen brauchen Schutz vor Verunreinigung.",
+        "erklaerung": "Keime können über ungeeignete Utensilien übertragen werden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8246,16 +8243,16 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Auf einer Tiefkühlware steht, dass sie vor dem Verzehr durcherhitzt werden muss. Was gilt nach dem Auftauen?",
+        "frage": "Eine Tiefkühlverpackung enthält ungegartes Geflügel. Welche Aussage gilt für die Zubereitung?",
         "optionen": [
-          "Aufgetaut gilt sie unabhängig vom Hinweis als verzehrfertig.",
-          "Erneutes Einfrieren ersetzt die Erhitzung.",
-          "Zubereitungsanweisung beachten und ausreichend erhitzen."
+          "Vollständiges Auftauen genügt zur sicheren Zubereitung.",
+          "Tiefkühlung ersetzt die erforderliche Garung.",
+          "Ausreichende Erhitzung und hygienische Verarbeitung sind erforderlich."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Tiefkühlung macht Lebensmittel nicht automatisch keimfrei.",
+        "erklaerung": "Tiefkühlen macht rohes Geflügel nicht verzehrfertig.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8265,16 +8262,16 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Du hast rohes Fleisch berührt und möchtest Gewürze aus dem Glas nehmen. Was ist vorher sinnvoll?",
+        "frage": "Du fasst nach der Reinigung eines Mülleimers erneut Lebensmittel an. Was ist zuerst erforderlich?",
         "optionen": [
-          "Hände gründlich mit Seife waschen.",
-          "Nur die Finger an einem benutzten Tuch abwischen.",
-          "Erst nach dem Würzen die Hände waschen."
+          "Die Hände nur mit einem Küchentuch abtrocknen.",
+          "Hände gründlich waschen.",
+          "Die Lebensmittel nach dem Anfassen ausschließlich optisch kontrollieren."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Hygiene verhindert Keimübertragung auf weitere Gegenstände.",
+        "erklaerung": "Abfälle können Mikroorganismen auf Hände übertragen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8284,16 +8281,16 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Ein Lebensmittel weist eindeutige Verderbsanzeichen auf. Was ist angemessen?",
+        "frage": "Ein Lebensmittel zeigt unklare Verderbsanzeichen. Welche Prüfung ist aus Sicherheitsgründen ungeeignet?",
         "optionen": [
-          "Mit einer kleinen Kostprobe die Sicherheit prüfen.",
-          "Nicht probieren und sachgerecht entsorgen.",
-          "Durch kurzes Erwärmen unabhängig von der Art wieder sicher machen."
+          "Durch Probieren feststellen wollen, ob es gesundheitlich unbedenklich ist.",
+          "Verpackung, Lagerbedingungen und Datumskennzeichnung betrachten.",
+          "Bei begründetem Zweifel auf den Verzehr verzichten."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Verdorbene Lebensmittel können trotz Erhitzen gesundheitsschädlich bleiben.",
+        "erklaerung": "Geschmack ist kein zuverlässiger Sicherheitsnachweis.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8303,19 +8300,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Warum ist ein separates Schneidebrett für Salat sinnvoll, wenn zuvor Geflügel verarbeitet wurde?",
+        "frage": "Ein Salat wird ungegart gegessen, während Fleisch später durchgegart wird. Warum sind getrennte Schneidebretter besonders wichtig?",
         "optionen": [
-          "Der Salat wird ohne Erhitzen gegessen; getrennte Bretter vermindern Keimübertragung.",
-          "Ein separates Brett ersetzt das Händewaschen.",
-          "Der Salat wird dadurch garantiert steril."
+          "Der Salat würde auf einem gemeinsamen Brett grundsätzlich schneller gefrieren.",
+          "Die spätere Garung des Fleisches beseitigt automatisch auch Keime auf dem Salat.",
+          "Keime vom rohen Fleisch könnten ohne anschließende Erhitzung auf dem Salat verbleiben."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Der Salat wird ohne Erhitzen gegessen; getrennte Bretter vermindern Keimübertragung.",
+        "erklaerung": "Die fehlende Erhitzung des Salats erhöht die Bedeutung der Trennung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-26",
@@ -8323,19 +8319,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Was solltest du mit gegarten Speiseresten tun, die du später essen möchtest?",
+        "frage": "Nach dem Abendessen sollen gegarte Speisereste am nächsten Tag verwendet werden. Wie lagerst du sie?",
         "optionen": [
-          "Zügig abkühlen, gekühlt lagern und hygienisch behandeln.",
-          "Über Nacht lauwarm stehen lassen.",
-          "Mit rohem Fleisch vermischen."
+          "Bis zum Morgen bei Raumtemperatur stehen lassen.",
+          "Zügig abkühlen, abgedeckt kühlen und hygienisch weiterverarbeiten.",
+          "Warm in einem ausgeschalteten Backofen bis zum nächsten Tag lagern."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Zügig abkühlen, gekühlt lagern und hygienisch behandeln.",
+        "erklaerung": "Rasche Kühlung und hygienische Lagerung vermindern Risiken.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-27",
@@ -8343,19 +8338,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Warum sollte rohes Geflügel im Kühlschrank unten und abgedeckt gelagert werden?",
+        "frage": "Warum ist es ungünstig, eine undichte Packung rohes Geflügel oberhalb offener Lebensmittel zu lagern?",
         "optionen": [
-          "Damit austretender Fleischsaft andere Lebensmittel nicht verunreinigt.",
-          "Damit der Kühlschrank ausgeschaltet werden kann.",
-          "Damit Kühlung überflüssig wird."
+          "Austretende Flüssigkeit kann darunterliegende Lebensmittel verunreinigen.",
+          "Kalte Luft kann nur von oben nach unten zirkulieren, wenn Geflügel offen ist.",
+          "Die Gefahr hängt ausschließlich von der Verpackungsfarbe ab."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Damit austretender Fleischsaft andere Lebensmittel nicht verunreinigt.",
+        "erklaerung": "Abgedeckte Lagerung in einem geeigneten unteren Bereich schützt andere Produkte.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-28",
@@ -8382,19 +8376,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Welche Maßnahme hilft gegen Keimübertragung beim Wechsel von rohem Fleisch zu fertigen Speisen?",
+        "frage": "Du wechselst von der Verarbeitung rohen Hackfleisches zu einem fertigen Gericht. Welche Maßnahmen sind entscheidend?",
         "optionen": [
-          "Hände und verwendete Arbeitsmittel gründlich reinigen.",
-          "Nur das Licht in der Küche einschalten.",
-          "Das gleiche ungereinigte Messer nutzen."
+          "Hände waschen und benutzte Arbeitsmittel gründlich reinigen oder wechseln.",
+          "Nur die Arbeitsfläche trocken abwischen, wenn sie sauber aussieht.",
+          "Lediglich das fertige Gericht abdecken und die benutzten Utensilien weiterverwenden."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Hände und verwendete Arbeitsmittel gründlich reinigen.",
+        "erklaerung": "Mehrere Übertragungswege müssen unterbrochen werden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-30",
@@ -8440,19 +8433,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Wie solltest du ein Schneidebrett mit tiefen Rissen behandeln?",
+        "frage": "Ein Schneidebrett lässt sich trotz gründlicher Reinigung nicht mehr von Rückständen befreien. Was ist sinnvoll?",
         "optionen": [
-          "Prüfen, ob es noch hygienisch gereinigt werden kann, und gegebenenfalls ersetzen.",
-          "Keime absichtlich in den Rissen belassen.",
-          "Es nie reinigen, solange es nicht sichtbar schmutzig ist."
+          "Das alte Brett nur noch für verzehrfertige Lebensmittel verwenden.",
+          "Ein hygienisch nutzbares Ersatzbrett verwenden.",
+          "Die Risse dauerhaft mit einem feuchten Tuch abdecken."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Prüfen, ob es noch hygienisch gereinigt werden kann, und gegebenenfalls ersetzen.",
+        "erklaerung": "Nicht ausreichend reinigbare Arbeitsmittel sollten ersetzt werden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       }
     ]
   },
