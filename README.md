@@ -7,3 +7,6 @@ Alle 21 Themen haben 40 Fragen. Der erweiterte Pool enthält eigenständige Wiss
 
 ## Version 5.0
 Lernwelt, Lernkarten, Tageschallenge, individuelle Tests, Spielmodi, lokale Merkliste und manuelle Prüfungsentwürfe, XP und Lernstatistik, Darstellungseinstellungen, Service Worker. PWA-Installation und Offline-Cache abhängig von Browserunterstützung. Keine Benutzerkonten oder Synchronisierung.
+
+### 5.0.1
+Korrigierte Kontexte, ausgewogenere Richtig/Falsch-Aufgaben, sofort sichtbare Einstellungen, konsistenter Offline-Cache, Prüfung gespeicherter Versuche bei Katalogänderung. Alte Entwürfe können verworfen werden, Ergebnisse und Merkliste bleiben erhalten.

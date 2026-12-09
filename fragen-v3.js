@@ -1,4 +1,4 @@
-/* Prüfstand – Fragenpool mit redaktionell überarbeiteten Kontext- und Anwendungsfragen. */
+/* Prüfstand – geprüfte Struktur und überarbeitete Kontextfragen. */
 window.PS_TOPICS = [
   {
     "id": "erste-hilfe",
@@ -384,13 +384,13 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Bei einem Notruf reicht es aus, nur den eigenen Vornamen zu nennen.",
+        "frage": "Bei einem Notruf ist es wichtig, den Ort des Notfalls möglichst genau anzugeben.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Den Ort des Notfalls möglichst genau.",
         "schwierigkeit": "grundlagen",
@@ -403,13 +403,13 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Ein Notrufgespräch sollte unmittelbar nach dem Nennen der eigenen Telefonnummer beendet werden.",
+        "frage": "Ein Notrufgespräch sollte erst beendet werden, wenn die Leitstelle dazu auffordert.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Wenn die Leitstelle das Gespräch beendet oder es dir sagt.",
         "schwierigkeit": "grundlagen",
@@ -1418,13 +1418,13 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "Eine Rücklastschrift ist ein automatisch verbuchtes Geldgeschenk.",
+        "frage": "Bei einer Rücklastschrift wird eine Lastschrift zurückgegeben.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Eine Lastschrift wurde zurückgegeben.",
         "schwierigkeit": "grundlagen",
@@ -1437,13 +1437,13 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "Ein Dauerauftrag löscht automatisch bestehende Verträge.",
+        "frage": "Ein Dauerauftrag kann eine Überweisung regelmäßig automatisch ausführen.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Ein regelmäßig ausgeführter Überweisungsauftrag.",
         "schwierigkeit": "grundlagen",
@@ -1950,13 +1950,13 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Ein Wohnungsübergabeprotokoll setzt die Miete automatisch auf null.",
+        "frage": "Ein Wohnungsübergabeprotokoll kann den Zustand der Wohnung bei Übergabe dokumentieren.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Den Zustand bei Übergabe festhalten.",
         "schwierigkeit": "grundlagen",
@@ -1969,13 +1969,13 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Das Notieren der Zählerstände beim Einzug ermöglicht automatisch kostenlosen Energiebezug.",
+        "frage": "Zählerstände beim Einzug können als Ausgangspunkt für spätere Abrechnungen dienen.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Um den Ausgangsstand für Abrechnungen zu dokumentieren.",
         "schwierigkeit": "grundlagen",
@@ -2718,13 +2718,13 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Eine Willenserklärung hat grundsätzlich keinen Bezug zu einer beabsichtigten Rechtswirkung.",
+        "frage": "Eine Willenserklärung ist auf eine Rechtswirkung gerichtet.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Eine Erklärung, die auf eine rechtliche Wirkung gerichtet ist.",
         "schwierigkeit": "grundlagen",
@@ -2737,13 +2737,13 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Kinder unter sieben Jahren sind nach dem BGB uneingeschränkt geschäftsfähig.",
+        "frage": "Kinder unter sieben Jahren sind nach dem BGB grundsätzlich geschäftsunfähig.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Geschäftsunfähig.",
         "schwierigkeit": "grundlagen",
@@ -3507,13 +3507,13 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Ein journalistischer Kommentar enthält grundsätzlich keine Meinung.",
+        "frage": "Ein journalistischer Kommentar kann eine persönliche Bewertung enthalten.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Eine Nachricht berichtet, ein Kommentar bewertet.",
         "schwierigkeit": "grundlagen",
@@ -3526,13 +3526,13 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Zur Überprüfung des Zusammenhangs eines alten Fotos genügt es, seine Helligkeit zu betrachten.",
+        "frage": "Datum und Zusammenhang eines Fotos können bei der Quellenprüfung wichtig sein.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Ob Datum und Kontext zur Behauptung passen.",
         "schwierigkeit": "grundlagen",
@@ -4255,13 +4255,13 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Eine bestimmte Augenfarbe ist ein typisches diagnostisches Merkmal einer Depression.",
+        "frage": "Anhaltende Niedergeschlagenheit kann zu den Beschwerden einer Depression gehören.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Anhaltende Niedergeschlagenheit.",
         "schwierigkeit": "grundlagen",
@@ -4274,13 +4274,13 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Eine beliebige Person im Internet kann ohne fachliche Untersuchung eine sichere Diagnose psychischer Beschwerden stellen.",
+        "frage": "Bei psychischen Beschwerden kann eine Hausarztpraxis ein erster professioneller Ansprechpartner sein.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Eine Hausarztpraxis oder psychotherapeutische Sprechstunde.",
         "schwierigkeit": "grundlagen",
@@ -5023,13 +5023,13 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Ein Nein zu einer intimen Handlung sollte durch wiederholten Druck überwunden werden.",
+        "frage": "Ein Nein zu einer intimen Handlung muss respektiert werden.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Ein Nein ohne Druck akzeptieren.",
         "schwierigkeit": "grundlagen",
@@ -5042,13 +5042,13 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "In einer Partnerschaft müssen beide Personen sämtliche Passwörter offenlegen.",
+        "frage": "Auch in einer Partnerschaft haben Menschen ein Recht auf Privatsphäre.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Beide behalten ein Recht auf persönliche Bereiche.",
         "schwierigkeit": "grundlagen",
@@ -5791,13 +5791,13 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Bei einer Berufsausbildung nach dem BBiG beträgt die gesetzliche Mindestprobezeit einen Tag.",
+        "frage": "Die Probezeit einer Berufsausbildung nach dem BBiG muss grundsätzlich mindestens einen Monat betragen.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Einen Monat.",
         "schwierigkeit": "grundlagen",
@@ -5810,13 +5810,13 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Die gesetzliche Höchstdauer der Probezeit bei einer Berufsausbildung nach dem BBiG beträgt zwölf Monate.",
+        "frage": "Die Probezeit einer Berufsausbildung nach dem BBiG darf grundsätzlich höchstens vier Monate betragen.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Vier Monate.",
         "schwierigkeit": "grundlagen",
@@ -6559,13 +6559,13 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Fahrradbremsen dienen zum Beschleunigen des Fahrrads.",
+        "frage": "Funktionierende Fahrradbremsen dienen dem sicheren Verzögern und Anhalten.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Zum sicheren Verzögern und Anhalten.",
         "schwierigkeit": "grundlagen",
@@ -6578,13 +6578,13 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Beim Anfahren vom Fahrbahnrand muss man den übrigen Verkehr nicht beobachten.",
+        "frage": "Vor dem Anfahren vom Fahrbahnrand muss man auf den übrigen Verkehr achten.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Verkehr beobachten und Gefährdungen vermeiden.",
         "schwierigkeit": "grundlagen",
@@ -7327,13 +7327,13 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Artikel 5 des Grundgesetzes garantiert das Recht auf beliebige Gewalt.",
+        "frage": "Artikel 5 des Grundgesetzes schützt unter anderem die Meinungsfreiheit.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Meinungsfreiheit.",
         "schwierigkeit": "grundlagen",
@@ -7346,13 +7346,13 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Artikel 4 des Grundgesetzes verpflichtet Menschen zur Mitgliedschaft in einer Religion.",
+        "frage": "Artikel 4 des Grundgesetzes schützt unter anderem die Glaubens- und Gewissensfreiheit.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Glaubens- und Gewissensfreiheit.",
         "schwierigkeit": "grundlagen",
@@ -8095,13 +8095,13 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Rohes Fleisch sollte im Kühlschrank offen über verzehrfertigem Salat gelagert werden.",
+        "frage": "Rohes Fleisch sollte von verzehrfertigen Lebensmitteln getrennt gelagert werden.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Abgedeckt und getrennt von verzehrfertigen Lebensmitteln.",
         "schwierigkeit": "grundlagen",
@@ -8114,13 +8114,13 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Die Einhaltung der Kühlkette macht jede Speise unabhängig von der Lagerdauer sicher.",
+        "frage": "Die Einhaltung der Kühlkette kann die Vermehrung vieler Keime begrenzen.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Um die Vermehrung vieler Keime zu begrenzen.",
         "schwierigkeit": "grundlagen",
@@ -8863,13 +8863,13 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Ein Rauchmelder löscht jeden Brand selbstständig.",
+        "frage": "Rauchmelder können frühzeitig vor Rauch warnen.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Frühzeitig vor Rauch warnen.",
         "schwierigkeit": "grundlagen",
@@ -8882,13 +8882,13 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Beim Verlassen der Wohnung dürfen Kerzen grundsätzlich unbeaufsichtigt weiterbrennen.",
+        "frage": "Vor dem Verlassen einer Wohnung sollten brennende Kerzen gelöscht werden.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Kerzen löschen.",
         "schwierigkeit": "grundlagen",
@@ -9652,13 +9652,13 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Beim aktiven Zuhören sollte man die andere Person ständig unterbrechen.",
+        "frage": "Beim aktiven Zuhören kann man die Aussage des anderen in eigenen Worten zusammenfassen.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "In eigenen Worten zusammenfassen, was man verstanden hat.",
         "schwierigkeit": "grundlagen",
@@ -9671,13 +9671,13 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Respektvolle Rückmeldungen bestehen darin, die gesamte Persönlichkeit eines Menschen abzuwerten.",
+        "frage": "Respektvolle Rückmeldungen können konkretes Verhalten und eigene Wahrnehmungen beschreiben.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Konkretes Verhalten und eigene Wahrnehmung beschreiben.",
         "schwierigkeit": "grundlagen",
@@ -10400,13 +10400,13 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Die Bezeichnung eines Kindes als grundsätzlich unbegabt ist eine sachliche Beobachtung.",
+        "frage": "Die Anzahl übereinandergestapelter Bausteine kann eine sachliche Beobachtung sein.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Das Kind legte vier Bausteine übereinander.",
         "schwierigkeit": "grundlagen",
@@ -10419,13 +10419,13 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Die Sprachentwicklung eines Kindes wird gefördert, indem man jeden Sprechversuch unterbricht.",
+        "frage": "Zuhören und Zeit zum Antworten geben können die Sprachentwicklung eines Kindes unterstützen.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Mit dem Kind sprechen, zuhören und Zeit zum Antworten geben.",
         "schwierigkeit": "grundlagen",
@@ -11168,13 +11168,13 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Bei einer bedrohlichen Situation sollte man die Gefahr absichtlich vergrößern.",
+        "frage": "Bei einer bedrohlichen Situation kann es sinnvoll sein, Abstand zu schaffen und einen sicheren Ort zu suchen.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Abstand schaffen und einen sicheren Ort suchen.",
         "schwierigkeit": "grundlagen",
@@ -11187,13 +11187,13 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Bei einem Notfall ist es am sinnvollsten, alle Umstehenden gleichzeitig unverständlich anzuschreien.",
+        "frage": "Bei einem Notfall kann die konkrete Ansprache einzelner Umstehender das Organisieren von Hilfe erleichtern.",
         "optionen": [
           "Richtig",
           "Falsch"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Eine konkrete Person um eine konkrete Hilfe bitten.",
         "schwierigkeit": "grundlagen",
@@ -11841,13 +11841,13 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Wenn Fußgänger plötzlich vor einem E-Scooter auftauchen, sollte man unverändert weiterfahren.",
+      "frage": "Bei plötzlich auftauchenden Fußgängern muss die Fahrweise auf die Situation angepasst werden.",
       "optionen": [
         "Richtig",
         "Falsch"
       ],
       "richtig": [
-        1
+        0
       ],
       "erklaerung": "Du reduzierst das Tempo und hältst ausreichend Abstand.",
       "schwierigkeit": "grundlagen",
@@ -11860,13 +11860,13 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Auf einem E-Scooter darf man bei langsamer Fahrt eine zweite Person mitnehmen.",
+      "frage": "Die Personenbeförderung auf Elektrokleinstfahrzeugen ist nicht gestattet.",
       "optionen": [
         "Richtig",
         "Falsch"
       ],
       "richtig": [
-        1
+        0
       ],
       "erklaerung": "Personenbeförderung ist nicht erlaubt.",
       "schwierigkeit": "grundlagen",
@@ -12161,13 +12161,13 @@ window.PS_EXTRAS = {
         "name": "Jugendschutzgesetz (JuSchG)",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "frage": "Nach dem Jugendschutzgesetz gelten 12-Jährige bereits als Jugendliche.",
+      "frage": "Nach dem Jugendschutzgesetz ist ein Kind grundsätzlich unter 14 Jahre alt.",
       "optionen": [
         "Richtig",
         "Falsch"
       ],
       "richtig": [
-        1
+        0
       ],
       "erklaerung": "14 Jahre.",
       "schwierigkeit": "grundlagen",
@@ -12180,13 +12180,13 @@ window.PS_EXTRAS = {
         "name": "Jugendschutzgesetz (JuSchG)",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "frage": "Das Jugendschutzgesetz definiert auch 20-Jährige noch als Jugendliche.",
+      "frage": "Jugendliche im Sinne des Jugendschutzgesetzes sind grundsätzlich 14 bis unter 18 Jahre alt.",
       "optionen": [
         "Richtig",
         "Falsch"
       ],
       "richtig": [
-        1
+        0
       ],
       "erklaerung": "Bis unter 18 Jahre.",
       "schwierigkeit": "grundlagen",
@@ -12519,13 +12519,13 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Regelmäßiger Konsum macht jede psychoaktive Substanz gesundheitlich unbedenklich.",
+      "frage": "Regelmäßiger Konsum psychoaktiver Substanzen kann zu Abhängigkeit führen.",
       "optionen": [
         "Richtig",
         "Falsch"
       ],
       "richtig": [
-        1
+        0
       ],
       "erklaerung": "Er kann mit Abhängigkeit und gesundheitlichen Schäden verbunden sein.",
       "schwierigkeit": "grundlagen",
@@ -12538,13 +12538,13 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Eine entwickelte Toleranz gegenüber einer Substanz schützt zuverlässig vor einer Vergiftung.",
+      "frage": "Toleranzentwicklung kann bedeuten, dass dieselbe Menge bei wiederholtem Konsum schwächer wirkt.",
       "optionen": [
         "Richtig",
         "Falsch"
       ],
       "richtig": [
-        1
+        0
       ],
       "erklaerung": "Die Wirkung einer gleichen Menge kann bei wiederholtem Konsum abnehmen.",
       "schwierigkeit": "grundlagen",
@@ -12858,13 +12858,13 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Das Aerosol einer E-Zigarette besteht ausschließlich aus Wasser.",
+      "frage": "Das Aerosol einer E-Zigarette kann neben Wasser weitere Stoffe enthalten.",
       "optionen": [
         "Richtig",
         "Falsch"
       ],
       "richtig": [
-        1
+        0
       ],
       "erklaerung": "Es kann Inhaltsstoffe und beim Erhitzen entstandene Stoffe enthalten.",
       "schwierigkeit": "grundlagen",
@@ -12877,13 +12877,13 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Nikotinhaltiges Liquid ist bei versehentlicher Aufnahme durch Kinder grundsätzlich ungefährlich.",
+      "frage": "Nikotinhaltiges Liquid kann bei versehentlicher Aufnahme durch Kinder eine Vergiftung verursachen.",
       "optionen": [
         "Richtig",
         "Falsch"
       ],
       "richtig": [
-        1
+        0
       ],
       "erklaerung": "Nikotin kann bei Aufnahme eine Vergiftung verursachen.",
       "schwierigkeit": "grundlagen",
@@ -13256,13 +13256,13 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Ein Passwortmanager ist dazu gedacht, Zugangsdaten öffentlich zu verbreiten.",
+      "frage": "Ein Passwortmanager kann helfen, Zugangsdaten zu verwalten.",
       "optionen": [
         "Richtig",
         "Falsch"
       ],
       "richtig": [
-        1
+        0
       ],
       "erklaerung": "Ein Werkzeug zum sicheren Verwalten von Zugangsdaten.",
       "schwierigkeit": "grundlagen",
@@ -13275,13 +13275,13 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Ein Softwareupdate schließt garantiert auch alle zukünftigen Sicherheitslücken.",
+      "frage": "Softwareupdates können bekannte Sicherheitslücken schließen.",
       "optionen": [
         "Richtig",
         "Falsch"
       ],
       "richtig": [
-        1
+        0
       ],
       "erklaerung": "Sie können bekannte Sicherheitslücken schließen.",
       "schwierigkeit": "grundlagen",
@@ -13595,13 +13595,13 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Ein rundes Schild mit rotem Rand und der Zahl 70 schreibt eine Mindestgeschwindigkeit von 70 km/h vor.",
+      "frage": "Ein rundes Schild mit rotem Rand und der Zahl 70 kennzeichnet grundsätzlich eine zulässige Höchstgeschwindigkeit von 70 km/h.",
       "optionen": [
         "Richtig",
         "Falsch"
       ],
       "richtig": [
-        1
+        0
       ],
       "erklaerung": "Zulässige Höchstgeschwindigkeit 70 km/h.",
       "schwierigkeit": "grundlagen",
@@ -13614,13 +13614,13 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Ein rundes blaues Schild mit weißem Pfeil nach rechts verbietet das Rechtsabbiegen.",
+      "frage": "Ein rundes blaues Schild mit weißem Pfeil nach rechts schreibt die Fahrtrichtung rechts vor.",
       "optionen": [
         "Richtig",
         "Falsch"
       ],
       "richtig": [
-        1
+        0
       ],
       "erklaerung": "Vorgeschriebene Fahrtrichtung rechts.",
       "schwierigkeit": "grundlagen",
