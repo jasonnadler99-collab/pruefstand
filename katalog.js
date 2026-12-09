@@ -23,6 +23,7 @@
   }
   search.addEventListener('input', filter);
   category.addEventListener('change', filter);
+  var pre=new URLSearchParams(location.search).get('kategorie'); if(pre&&Array.from(category.options).some(function(o){return o.value===pre;}))category.value=pre;
   bar.hidden = false;
   filter();
 }());

@@ -1,4 +1,4 @@
-/* Prüfstand 3.0 – neue, eigenständig formulierte Fragen; Quellen pro Frage. */
+/* Prüfstand – Fragenkatalog */
 window.PS_TOPICS = [
   {
     "id": "erste-hilfe",
@@ -113,6 +113,42 @@ window.PS_TOPICS = [
           "url": "https://www.kv-nr.drk.de/angebote/erste-hilfe/kleiner-lebensretter/bewusstlosigkeit.html"
         },
         "schwierigkeit": "anwendung"
+      },
+      {
+        "id": "erste-hilfe-v4-tf-0",
+        "frage": "Schnappatmung bei einem bewusstlosen Erwachsenen gilt als normale Atmung.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          1
+        ],
+        "erklaerung": "Schnappatmung ist keine normale Atmung. Notruf und Wiederbelebung sind erforderlich.",
+        "quelle": {
+          "name": "DRK – Bewusstlosigkeit und Erste Hilfe",
+          "url": "https://www.kv-nr.drk.de/angebote/erste-hilfe/kleiner-lebensretter/bewusstlosigkeit.html"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
+      },
+      {
+        "id": "erste-hilfe-v4-tf-1",
+        "frage": "Ein AED gibt Anweisungen zur Anwendung.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          0
+        ],
+        "erklaerung": "Befolge die Anweisungen des Geräts und der Leitstelle.",
+        "quelle": {
+          "name": "DRK – Bewusstlosigkeit und Erste Hilfe",
+          "url": "https://www.kv-nr.drk.de/angebote/erste-hilfe/kleiner-lebensretter/bewusstlosigkeit.html"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
       }
     ]
   },
@@ -229,6 +265,327 @@ window.PS_TOPICS = [
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179"
         },
         "schwierigkeit": "anwendung"
+      },
+      {
+        "id": "finanzen-v4-tf-0",
+        "frage": "Ein positiver Kontostand bedeutet immer, dass alle künftigen Rechnungen bezahlt werden können.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          1
+        ],
+        "erklaerung": "Anstehende Kosten müssen eingeplant werden.",
+        "quelle": {
+          "name": "Verbraucherzentrale – Haushaltsbuch",
+          "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
+      },
+      {
+        "id": "finanzen-v4-tf-1",
+        "frage": "Auch kleine regelmäßige Ausgaben gehören ins Haushaltsbuch.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          0
+        ],
+        "erklaerung": "Viele kleine Beträge können sich summieren.",
+        "quelle": {
+          "name": "Verbraucherzentrale – Haushaltsbuch",
+          "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
+      },
+      {
+        "id": "finanzen-v4-gap-0",
+        "frage": "Ein Jahresabo kostet 120 €. Welche monatliche Rücklage deckt es? (Betrag in Euro)",
+        "optionen": [
+          "10 €",
+          "20 €"
+        ],
+        "richtig": [
+          0
+        ],
+        "akzeptiert": [
+          "10",
+          "10 €"
+        ],
+        "erklaerung": "120 / 12 = 10 €.",
+        "quelle": {
+          "name": "Verbraucherzentrale – Budgetplaner",
+          "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
+        },
+        "typ": "gap",
+        "schwierigkeit": "anwendung"
+      },
+      {
+        "id": "finanzen-v4-gap-1",
+        "frage": "Du hast 350 € Rücklage und bezahlst 85 € Reparatur. Was bleibt? (Betrag in Euro)",
+        "optionen": [
+          "265 €",
+          "275 €"
+        ],
+        "richtig": [
+          0
+        ],
+        "akzeptiert": [
+          "265",
+          "265 €"
+        ],
+        "erklaerung": "350 − 85 = 265 €.",
+        "quelle": {
+          "name": "Verbraucherzentrale – Budgetplaner",
+          "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
+        },
+        "typ": "gap",
+        "schwierigkeit": "anwendung"
+      },
+      {
+        "id": "finanzen-v4-gap-2",
+        "frage": "Du sparst sechs Monate je 35 €. Wie viel hast du? (Betrag in Euro)",
+        "optionen": [
+          "210 €",
+          "220 €"
+        ],
+        "richtig": [
+          0
+        ],
+        "akzeptiert": [
+          "210",
+          "210 €"
+        ],
+        "erklaerung": "6 × 35 = 210 €.",
+        "quelle": {
+          "name": "Verbraucherzentrale – Budgetplaner",
+          "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
+        },
+        "typ": "gap",
+        "schwierigkeit": "anwendung"
+      },
+      {
+        "id": "finanzen-v4-gap-3",
+        "frage": "Ein Produkt kostet 80 €, Rabatt 25 %. Was zahlst du? (Betrag in Euro)",
+        "optionen": [
+          "60 €",
+          "70 €"
+        ],
+        "richtig": [
+          0
+        ],
+        "akzeptiert": [
+          "60",
+          "60 €"
+        ],
+        "erklaerung": "80 − 20 = 60 €.",
+        "quelle": {
+          "name": "Verbraucherzentrale – Budgetplaner",
+          "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
+        },
+        "typ": "gap",
+        "schwierigkeit": "anwendung"
+      },
+      {
+        "id": "finanzen-v4-gap-4",
+        "frage": "Ein Gerät kostet bar 300 €, in Raten insgesamt 336 €. Wie hoch sind die Mehrkosten? (Betrag in Euro)",
+        "optionen": [
+          "36 €",
+          "46 €"
+        ],
+        "richtig": [
+          0
+        ],
+        "akzeptiert": [
+          "36",
+          "36 €"
+        ],
+        "erklaerung": "336 − 300 = 36 €.",
+        "quelle": {
+          "name": "Verbraucherzentrale – Budgetplaner",
+          "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
+        },
+        "typ": "gap",
+        "schwierigkeit": "anwendung"
+      },
+      {
+        "id": "finanzen-v4-gap-5",
+        "frage": "Ein Vertrag kostet 18 € monatlich und einmalig 24 € Anschlusskosten. Wie viel kostet das erste Jahr? (Betrag in Euro)",
+        "optionen": [
+          "240 €",
+          "250 €"
+        ],
+        "richtig": [
+          0
+        ],
+        "akzeptiert": [
+          "240",
+          "240 €"
+        ],
+        "erklaerung": "12 × 18 + 24 = 240 €.",
+        "quelle": {
+          "name": "Verbraucherzentrale – Budgetplaner",
+          "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
+        },
+        "typ": "gap",
+        "schwierigkeit": "vertiefung"
+      },
+      {
+        "id": "finanzen-v4-gap-6",
+        "frage": "Einnahmen 760 €, Fixkosten 590 €, notwendige weitere Ausgaben 190 €. Wie groß ist das Defizit? (Betrag in Euro)",
+        "optionen": [
+          "20 €",
+          "30 €"
+        ],
+        "richtig": [
+          0
+        ],
+        "akzeptiert": [
+          "20",
+          "20 €"
+        ],
+        "erklaerung": "590 + 190 − 760 = 20 €.",
+        "quelle": {
+          "name": "Verbraucherzentrale – Budgetplaner",
+          "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
+        },
+        "typ": "gap",
+        "schwierigkeit": "vertiefung"
+      },
+      {
+        "id": "finanzen-v4-gap-7",
+        "frage": "Du willst 180 € in neun Monaten ansparen. Wie viel monatlich? (Betrag in Euro)",
+        "optionen": [
+          "20 €",
+          "30 €"
+        ],
+        "richtig": [
+          0
+        ],
+        "akzeptiert": [
+          "20",
+          "20 €"
+        ],
+        "erklaerung": "180 / 9 = 20 €.",
+        "quelle": {
+          "name": "Verbraucherzentrale – Budgetplaner",
+          "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
+        },
+        "typ": "gap",
+        "schwierigkeit": "vertiefung"
+      },
+      {
+        "id": "finanzen-v4-gap-8",
+        "frage": "Eine Stromnachzahlung von 150 € steht an. Du hast 90 € dafür zurückgelegt. Wie viel fehlt? (Betrag in Euro)",
+        "optionen": [
+          "60 €",
+          "70 €"
+        ],
+        "richtig": [
+          0
+        ],
+        "akzeptiert": [
+          "60",
+          "60 €"
+        ],
+        "erklaerung": "150 − 90 = 60 €.",
+        "quelle": {
+          "name": "Verbraucherzentrale – Budgetplaner",
+          "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
+        },
+        "typ": "gap",
+        "schwierigkeit": "vertiefung"
+      },
+      {
+        "id": "finanzen-v4-gap-9",
+        "frage": "Einnahmen 820 € und 65 €, Ausgaben 720 €. Wie viel bleibt? (Betrag in Euro)",
+        "optionen": [
+          "165 €",
+          "175 €"
+        ],
+        "richtig": [
+          0
+        ],
+        "akzeptiert": [
+          "165",
+          "165 €"
+        ],
+        "erklaerung": "820 + 65 − 720 = 165 €.",
+        "quelle": {
+          "name": "Verbraucherzentrale – Budgetplaner",
+          "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
+        },
+        "typ": "gap",
+        "schwierigkeit": "vertiefung"
+      },
+      {
+        "id": "finanzen-v4-gap-10",
+        "frage": "Eine Ausgabe von 15 € fällt jeden Monat an. Wie viel kostet sie in zwei Jahren? (Betrag in Euro)",
+        "optionen": [
+          "360 €",
+          "370 €"
+        ],
+        "richtig": [
+          0
+        ],
+        "akzeptiert": [
+          "360",
+          "360 €"
+        ],
+        "erklaerung": "24 × 15 = 360 €.",
+        "quelle": {
+          "name": "Verbraucherzentrale – Budgetplaner",
+          "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
+        },
+        "typ": "gap",
+        "schwierigkeit": "vertiefung"
+      },
+      {
+        "id": "finanzen-v4-gap-11",
+        "frage": "Ein Einkauf über 72 € wird unter drei Personen gleich aufgeteilt. Wie hoch ist der Anteil? (Betrag in Euro)",
+        "optionen": [
+          "24 €",
+          "34 €"
+        ],
+        "richtig": [
+          0
+        ],
+        "akzeptiert": [
+          "24",
+          "24 €"
+        ],
+        "erklaerung": "72 / 3 = 24 €.",
+        "quelle": {
+          "name": "Verbraucherzentrale – Budgetplaner",
+          "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
+        },
+        "typ": "gap",
+        "schwierigkeit": "vertiefung"
+      },
+      {
+        "id": "finanzen-v4-order",
+        "frage": "Ordne die Schritte einer Budgetplanung.",
+        "optionen": [
+          "Einnahmen ermitteln",
+          "Feste Verpflichtungen abziehen",
+          "Verfügbaren Betrag planen"
+        ],
+        "richtig": [
+          0,
+          1,
+          2
+        ],
+        "erklaerung": "Erst Einnahmen, dann feste Kosten, zuletzt verfügbares Budget bestimmen.",
+        "quelle": {
+          "name": "Verbraucherzentrale – Budgetplaner",
+          "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
+        },
+        "typ": "order",
+        "schwierigkeit": "vertiefung"
       }
     ]
   },
@@ -345,6 +702,42 @@ window.PS_TOPICS = [
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179"
         },
         "schwierigkeit": "anwendung"
+      },
+      {
+        "id": "wohnung-v4-tf-0",
+        "frage": "Eine Geldkaution für Wohnraum darf grundsätzlich höchstens drei Monatsmieten ohne ausgewiesene Betriebskosten betragen.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          0
+        ],
+        "erklaerung": "Das regelt § 551 BGB.",
+        "quelle": {
+          "name": "BGB § 535",
+          "url": "https://www.gesetze-im-internet.de/bgb/__535.html"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
+      },
+      {
+        "id": "wohnung-v4-tf-1",
+        "frage": "Miete und Strom sind immer gemeinsam im Mietpreis enthalten.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          1
+        ],
+        "erklaerung": "Strom kann einen eigenen Vertrag und zusätzliche Kosten erfordern.",
+        "quelle": {
+          "name": "BGB § 535",
+          "url": "https://www.gesetze-im-internet.de/bgb/__535.html"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
       }
     ]
   },
@@ -461,6 +854,42 @@ window.PS_TOPICS = [
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
         "schwierigkeit": "anwendung"
+      },
+      {
+        "id": "rechte-v4-tf-0",
+        "frage": "Ein wirksamer Vertrag kann auch Verpflichtungen begründen.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          0
+        ],
+        "erklaerung": "Verträge können Rechte und Pflichten schaffen.",
+        "quelle": {
+          "name": "Bürgerliches Gesetzbuch",
+          "url": "https://www.gesetze-im-internet.de/bgb/"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
+      },
+      {
+        "id": "rechte-v4-tf-1",
+        "frage": "Eine Unterschrift unter einen Vertrag ist grundsätzlich bedeutungslos.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          1
+        ],
+        "erklaerung": "Eine Unterschrift kann rechtlich erhebliche Folgen haben.",
+        "quelle": {
+          "name": "Bürgerliches Gesetzbuch",
+          "url": "https://www.gesetze-im-internet.de/bgb/"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
       }
     ]
   },
@@ -577,6 +1006,63 @@ window.PS_TOPICS = [
           "url": "https://www.klicksafe.de/cybermobbing"
         },
         "schwierigkeit": "anwendung"
+      },
+      {
+        "id": "medien-v4-tf-0",
+        "frage": "Viele Likes beweisen die Richtigkeit einer Nachricht.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          1
+        ],
+        "erklaerung": "Reichweite ersetzt keine Quellenprüfung.",
+        "quelle": {
+          "name": "klicksafe – Cybermobbing",
+          "url": "https://www.klicksafe.de/cybermobbing"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
+      },
+      {
+        "id": "medien-v4-tf-1",
+        "frage": "Eine überzeugend klingende KI-Antwort kann Fehler enthalten.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          0
+        ],
+        "erklaerung": "Wichtige Informationen sollten überprüft werden.",
+        "quelle": {
+          "name": "klicksafe – Cybermobbing",
+          "url": "https://www.klicksafe.de/cybermobbing"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
+      },
+      {
+        "id": "medien-v4-order",
+        "frage": "Ordne die Schritte einer Quellenprüfung.",
+        "optionen": [
+          "Behauptung identifizieren",
+          "Unabhängige Quellen prüfen",
+          "Vor dem Weiterleiten bewerten"
+        ],
+        "richtig": [
+          0,
+          1,
+          2
+        ],
+        "erklaerung": "Erst die Behauptung verstehen, dann prüfen und bewerten.",
+        "quelle": {
+          "name": "klicksafe – Cybermobbing",
+          "url": "https://www.klicksafe.de/cybermobbing"
+        },
+        "typ": "order",
+        "schwierigkeit": "vertiefung"
       }
     ]
   },
@@ -693,6 +1179,42 @@ window.PS_TOPICS = [
           "url": "https://www.kv-nr.drk.de/angebote/erste-hilfe/kleiner-lebensretter/bewusstlosigkeit.html"
         },
         "schwierigkeit": "anwendung"
+      },
+      {
+        "id": "psyche-v4-tf-0",
+        "frage": "Eine psychische Erkrankung ist grundsätzlich persönliches Versagen.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          1
+        ],
+        "erklaerung": "Psychische Erkrankungen sind gesundheitliche Probleme und keine moralischen Fehler.",
+        "quelle": {
+          "name": "Gesund.bund.de – Depression",
+          "url": "https://gesund.bund.de/depression"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
+      },
+      {
+        "id": "psyche-v4-tf-1",
+        "frage": "Ein Online-Quiz ersetzt eine fachliche Diagnose.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          1
+        ],
+        "erklaerung": "Eine Diagnose erfordert eine geeignete fachliche Beurteilung.",
+        "quelle": {
+          "name": "Gesund.bund.de – Depression",
+          "url": "https://gesund.bund.de/depression"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
       }
     ]
   },
@@ -809,6 +1331,42 @@ window.PS_TOPICS = [
           "url": "https://www.liebesleben.de/fuer-alle/safer-sex-und-schutz/sexpraktiken-und-schutz/"
         },
         "schwierigkeit": "anwendung"
+      },
+      {
+        "id": "beziehungen-v4-tf-0",
+        "frage": "Zustimmung zu einer intimen Handlung kann jederzeit zurückgenommen werden.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          0
+        ],
+        "erklaerung": "Freiwilligkeit und persönliche Grenzen sind zentral.",
+        "quelle": {
+          "name": "LIEBESLEBEN – Schutz und Grenzen",
+          "url": "https://www.liebesleben.de/fuer-alle/safer-sex-und-schutz/sexpraktiken-und-schutz/"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
+      },
+      {
+        "id": "beziehungen-v4-tf-1",
+        "frage": "Eine Beziehung bedeutet automatisch Zustimmung zu jeder Handlung.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          1
+        ],
+        "erklaerung": "Einverständnis muss freiwillig sein.",
+        "quelle": {
+          "name": "LIEBESLEBEN – Schutz und Grenzen",
+          "url": "https://www.liebesleben.de/fuer-alle/safer-sex-und-schutz/sexpraktiken-und-schutz/"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
       }
     ]
   },
@@ -925,6 +1483,42 @@ window.PS_TOPICS = [
           "url": "https://www.arbeitsagentur.de/bildung/ausbildung/ausbildungsvertrag"
         },
         "schwierigkeit": "anwendung"
+      },
+      {
+        "id": "arbeitswelt-v4-tf-0",
+        "frage": "Bei einer unklaren Arbeitsanweisung ist Nachfragen sinnvoll.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          0
+        ],
+        "erklaerung": "Nachfragen unterstützt sicheres Arbeiten.",
+        "quelle": {
+          "name": "Bundesagentur für Arbeit – Ausbildungsvertrag",
+          "url": "https://www.arbeitsagentur.de/bildung/ausbildung/ausbildungsvertrag"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
+      },
+      {
+        "id": "arbeitswelt-v4-tf-1",
+        "frage": "Bei Krankheit sollte man grundsätzlich erst bei der Rückkehr Bescheid geben.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          1
+        ],
+        "erklaerung": "Die zuständige Stelle sollte rechtzeitig nach den geltenden Regeln informiert werden.",
+        "quelle": {
+          "name": "Bundesagentur für Arbeit – Ausbildungsvertrag",
+          "url": "https://www.arbeitsagentur.de/bildung/ausbildung/ausbildungsvertrag"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
       }
     ]
   },
@@ -1041,6 +1635,42 @@ window.PS_TOPICS = [
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
         "schwierigkeit": "anwendung"
+      },
+      {
+        "id": "fahrrad-v4-tf-0",
+        "frage": "Eine grüne Ampel hebt jede Pflicht zur Rücksichtnahme auf.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          1
+        ],
+        "erklaerung": "Auch bei Grün gilt die Pflicht zur Rücksichtnahme.",
+        "quelle": {
+          "name": "Straßenverkehrs-Ordnung",
+          "url": "https://www.gesetze-im-internet.de/stvo_2013/"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
+      },
+      {
+        "id": "fahrrad-v4-tf-1",
+        "frage": "Geöffnete Autotüren können eine Gefahr für Radfahrende sein.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          0
+        ],
+        "erklaerung": "Ausreichender Abstand zu parkenden Fahrzeugen hilft.",
+        "quelle": {
+          "name": "Straßenverkehrs-Ordnung",
+          "url": "https://www.gesetze-im-internet.de/stvo_2013/"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
       }
     ]
   },
@@ -1157,6 +1787,42 @@ window.PS_TOPICS = [
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
         "schwierigkeit": "anwendung"
+      },
+      {
+        "id": "demokratie-v4-tf-0",
+        "frage": "Deutschland ist ein demokratischer und sozialer Bundesstaat.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          0
+        ],
+        "erklaerung": "Artikel 20 des Grundgesetzes legt das fest.",
+        "quelle": {
+          "name": "Grundgesetz",
+          "url": "https://www.gesetze-im-internet.de/gg/"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
+      },
+      {
+        "id": "demokratie-v4-tf-1",
+        "frage": "Eine geheime Wahl bedeutet, dass auch das Gesamtergebnis geheim bleiben muss.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          1
+        ],
+        "erklaerung": "Geheim ist die individuelle Wahlentscheidung.",
+        "quelle": {
+          "name": "Grundgesetz",
+          "url": "https://www.gesetze-im-internet.de/gg/"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
       }
     ]
   },
@@ -1273,6 +1939,42 @@ window.PS_TOPICS = [
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
         "schwierigkeit": "anwendung"
+      },
+      {
+        "id": "haushalt-v4-tf-0",
+        "frage": "Ein sauber aussehendes Schneidebrett ist garantiert keimfrei.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          1
+        ],
+        "erklaerung": "Keime sind meist nicht sichtbar.",
+        "quelle": {
+          "name": "BfR – Küchenhygiene",
+          "url": "https://www.bfr.bund.de/presse/infografiken/kuechenhygiene/"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
+      },
+      {
+        "id": "haushalt-v4-tf-1",
+        "frage": "Rohes Fleisch und verzehrfertigen Salat getrennt zu bearbeiten vermindert Keimübertragung.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          0
+        ],
+        "erklaerung": "Getrennte Arbeitsmittel helfen Kreuzkontamination zu vermeiden.",
+        "quelle": {
+          "name": "BfR – Küchenhygiene",
+          "url": "https://www.bfr.bund.de/presse/infografiken/kuechenhygiene/"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
       }
     ]
   },
@@ -1389,6 +2091,42 @@ window.PS_TOPICS = [
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
         "schwierigkeit": "anwendung"
+      },
+      {
+        "id": "brandschutz-v4-tf-0",
+        "frage": "Bei einem Gebäudebrand ist ein gewöhnlicher Aufzug der empfohlene Fluchtweg.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          1
+        ],
+        "erklaerung": "Gewöhnliche Aufzüge im Brandfall nicht benutzen.",
+        "quelle": {
+          "name": "BBK – Was tun, wenn es brennt?",
+          "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
+      },
+      {
+        "id": "brandschutz-v4-tf-1",
+        "frage": "Sachwerte sind bei einem Brand wichtiger als die eigene Sicherheit.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          1
+        ],
+        "erklaerung": "Eigenschutz und Menschenleben haben Vorrang.",
+        "quelle": {
+          "name": "BBK – Was tun, wenn es brennt?",
+          "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
       }
     ]
   },
@@ -1505,6 +2243,63 @@ window.PS_TOPICS = [
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
         "schwierigkeit": "anwendung"
+      },
+      {
+        "id": "sozial-v4-tf-0",
+        "frage": "Eine Entschuldigung verpflichtet den anderen sofort zu vergeben.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          1
+        ],
+        "erklaerung": "Jeder Mensch darf selbst entscheiden, ob er eine Entschuldigung annimmt.",
+        "quelle": {
+          "name": "Polizeiliche Kriminalprävention – Zivilcourage",
+          "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
+      },
+      {
+        "id": "sozial-v4-tf-1",
+        "frage": "Ich-Botschaften können eigene Gefühle ohne pauschale Vorwürfe ausdrücken.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          0
+        ],
+        "erklaerung": "Sie können respektvolle Kommunikation unterstützen.",
+        "quelle": {
+          "name": "Polizeiliche Kriminalprävention – Zivilcourage",
+          "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
+      },
+      {
+        "id": "sozial-v4-order",
+        "frage": "Ordne einen möglichen Ablauf eines ruhigen Konfliktgesprächs.",
+        "optionen": [
+          "Einander ausreden lassen",
+          "Bedürfnisse klären",
+          "Eine Vereinbarung suchen"
+        ],
+        "richtig": [
+          0,
+          1,
+          2
+        ],
+        "erklaerung": "Zuhören und Verständnis gehen der Lösungssuche voraus.",
+        "quelle": {
+          "name": "Polizeiliche Kriminalprävention – Zivilcourage",
+          "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
+        },
+        "typ": "order",
+        "schwierigkeit": "vertiefung"
       }
     ]
   },
@@ -1621,6 +2416,42 @@ window.PS_TOPICS = [
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/entwicklungsgrundlagen/"
         },
         "schwierigkeit": "anwendung"
+      },
+      {
+        "id": "paedagogik-v4-tf-0",
+        "frage": "Eine einzelne Beobachtung genügt grundsätzlich für eine Diagnose.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          1
+        ],
+        "erklaerung": "Entwicklung muss im Zusammenhang beurteilt werden.",
+        "quelle": {
+          "name": "BIÖG – Kindliche Entwicklung",
+          "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/entwicklungsgrundlagen/"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
+      },
+      {
+        "id": "paedagogik-v4-tf-1",
+        "frage": "Kinder können im gemeinsamen Spiel soziale Erfahrungen sammeln.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          0
+        ],
+        "erklaerung": "Im Spiel erleben sie beispielsweise Regeln und Zusammenarbeit.",
+        "quelle": {
+          "name": "BIÖG – Kindliche Entwicklung",
+          "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/entwicklungsgrundlagen/"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
       }
     ]
   },
@@ -1737,6 +2568,42 @@ window.PS_TOPICS = [
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
         "schwierigkeit": "anwendung"
+      },
+      {
+        "id": "selbstschutz-v4-tf-0",
+        "frage": "Zeugen sollten Vermutungen als sicher beobachtete Tatsachen darstellen.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          1
+        ],
+        "erklaerung": "Beobachtung und Vermutung müssen getrennt werden.",
+        "quelle": {
+          "name": "Polizeiliche Kriminalprävention – Zivilcourage",
+          "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
+      },
+      {
+        "id": "selbstschutz-v4-tf-1",
+        "frage": "Bei einer gefährlichen Situation ist es sinnvoll, gezielt Hilfe zu holen.",
+        "optionen": [
+          "Richtig",
+          "Falsch"
+        ],
+        "richtig": [
+          0
+        ],
+        "erklaerung": "Hilfeholen und Eigenschutz sind zentral.",
+        "quelle": {
+          "name": "Polizeiliche Kriminalprävention – Zivilcourage",
+          "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
+        },
+        "typ": "tf",
+        "schwierigkeit": "grundlagen"
       }
     ]
   }
@@ -1796,6 +2663,42 @@ window.PS_EXTRAS = {
         "url": "https://www.gesetze-im-internet.de/stvo_2013/"
       },
       "schwierigkeit": "anwendung"
+    },
+    {
+      "id": "escooter-v4-tf-0",
+      "frage": "Eine Versicherung verhindert automatisch alle Unfallrisiken.",
+      "optionen": [
+        "Richtig",
+        "Falsch"
+      ],
+      "richtig": [
+        1
+      ],
+      "erklaerung": "Versicherung ersetzt kein sicheres Verhalten.",
+      "quelle": {
+        "name": "Elektrokleinstfahrzeuge-Verordnung",
+        "url": "https://www.gesetze-im-internet.de/ekfv/"
+      },
+      "typ": "tf",
+      "schwierigkeit": "grundlagen"
+    },
+    {
+      "id": "escooter-v4-tf-1",
+      "frage": "Eine defekte Bremse sollte vor der Fahrt repariert werden.",
+      "optionen": [
+        "Richtig",
+        "Falsch"
+      ],
+      "richtig": [
+        0
+      ],
+      "erklaerung": "Ein verkehrssicheres Fahrzeug ist wichtig.",
+      "quelle": {
+        "name": "Elektrokleinstfahrzeuge-Verordnung",
+        "url": "https://www.gesetze-im-internet.de/ekfv/"
+      },
+      "typ": "tf",
+      "schwierigkeit": "grundlagen"
     }
   ],
   "jugendschutz": [
@@ -1852,6 +2755,42 @@ window.PS_EXTRAS = {
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
       "schwierigkeit": "anwendung"
+    },
+    {
+      "id": "jugendschutz-v4-tf-0",
+      "frage": "Gruppendruck hebt gesetzliche Altersgrenzen auf.",
+      "optionen": [
+        "Richtig",
+        "Falsch"
+      ],
+      "richtig": [
+        1
+      ],
+      "erklaerung": "Gesetzliche Altersgrenzen gelten unabhängig von Gruppendruck.",
+      "quelle": {
+        "name": "Jugendschutzgesetz",
+        "url": "https://www.gesetze-im-internet.de/juschg/"
+      },
+      "typ": "tf",
+      "schwierigkeit": "grundlagen"
+    },
+    {
+      "id": "jugendschutz-v4-tf-1",
+      "frage": "Ein Altersnachweis kann zur Prüfung einer Altersgrenze dienen.",
+      "optionen": [
+        "Richtig",
+        "Falsch"
+      ],
+      "richtig": [
+        0
+      ],
+      "erklaerung": "Bei altersbeschränkten Angeboten kann eine Prüfung erforderlich sein.",
+      "quelle": {
+        "name": "Jugendschutzgesetz",
+        "url": "https://www.gesetze-im-internet.de/juschg/"
+      },
+      "typ": "tf",
+      "schwierigkeit": "grundlagen"
     }
   ],
   "drogen": [
@@ -1908,6 +2847,42 @@ window.PS_EXTRAS = {
         "url": "https://www.drugcom.de/haeufig-gestellte-fragen/allgemeine-fragen/wie-reduziere-ich-die-risiken-beim-drogenkonsum/"
       },
       "schwierigkeit": "anwendung"
+    },
+    {
+      "id": "drogen-v4-tf-0",
+      "frage": "Eine unbekannte Zusammensetzung kann gesundheitliche Risiken erhöhen.",
+      "optionen": [
+        "Richtig",
+        "Falsch"
+      ],
+      "richtig": [
+        0
+      ],
+      "erklaerung": "Unbekannte Inhaltsstoffe erschweren die Risikoeinschätzung.",
+      "quelle": {
+        "name": "drugcom – Risiken des Konsums",
+        "url": "https://www.drugcom.de/haeufig-gestellte-fragen/allgemeine-fragen/wie-reduziere-ich-die-risiken-beim-drogenkonsum/"
+      },
+      "typ": "tf",
+      "schwierigkeit": "grundlagen"
+    },
+    {
+      "id": "drogen-v4-tf-1",
+      "frage": "Mischkonsum ist grundsätzlich risikolos.",
+      "optionen": [
+        "Richtig",
+        "Falsch"
+      ],
+      "richtig": [
+        1
+      ],
+      "erklaerung": "Wechselwirkungen können Gefahren verstärken.",
+      "quelle": {
+        "name": "drugcom – Risiken des Konsums",
+        "url": "https://www.drugcom.de/haeufig-gestellte-fragen/allgemeine-fragen/wie-reduziere-ich-die-risiken-beim-drogenkonsum/"
+      },
+      "typ": "tf",
+      "schwierigkeit": "grundlagen"
     }
   ],
   "vapes": [
@@ -1964,6 +2939,42 @@ window.PS_EXTRAS = {
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
       "schwierigkeit": "anwendung"
+    },
+    {
+      "id": "vapes-v4-tf-0",
+      "frage": "Ein süßer Geschmack beweist gesundheitliche Unbedenklichkeit.",
+      "optionen": [
+        "Richtig",
+        "Falsch"
+      ],
+      "richtig": [
+        1
+      ],
+      "erklaerung": "Aromen sind kein Gesundheitsnachweis.",
+      "quelle": {
+        "name": "rauchfrei-info – Vapes",
+        "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
+      },
+      "typ": "tf",
+      "schwierigkeit": "grundlagen"
+    },
+    {
+      "id": "vapes-v4-tf-1",
+      "frage": "Nikotin kann abhängig machen.",
+      "optionen": [
+        "Richtig",
+        "Falsch"
+      ],
+      "richtig": [
+        0
+      ],
+      "erklaerung": "Nikotin hat ein Abhängigkeitspotenzial.",
+      "quelle": {
+        "name": "rauchfrei-info – Vapes",
+        "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
+      },
+      "typ": "tf",
+      "schwierigkeit": "grundlagen"
     }
   ],
   "datenschutz": [
@@ -2020,6 +3031,63 @@ window.PS_EXTRAS = {
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
       "schwierigkeit": "anwendung"
+    },
+    {
+      "id": "datenschutz-v4-tf-0",
+      "frage": "Ein Einmalcode für dein Konto sollte an unbekannte Anrufer weitergegeben werden.",
+      "optionen": [
+        "Richtig",
+        "Falsch"
+      ],
+      "richtig": [
+        1
+      ],
+      "erklaerung": "Einmalcodes können Zugang zu deinem Konto ermöglichen.",
+      "quelle": {
+        "name": "BSI – Verbraucherschutz",
+        "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
+      },
+      "typ": "tf",
+      "schwierigkeit": "grundlagen"
+    },
+    {
+      "id": "datenschutz-v4-tf-1",
+      "frage": "Unterschiedliche Passwörter können bei einem Datenleck weitere Konten schützen.",
+      "optionen": [
+        "Richtig",
+        "Falsch"
+      ],
+      "richtig": [
+        0
+      ],
+      "erklaerung": "Wiederverwendete Zugangsdaten erhöhen das Risiko.",
+      "quelle": {
+        "name": "BSI – Verbraucherschutz",
+        "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
+      },
+      "typ": "tf",
+      "schwierigkeit": "grundlagen"
+    },
+    {
+      "id": "datenschutz-v4-order",
+      "frage": "Ordne die Schritte bei einer verdächtigen Login-Nachricht.",
+      "optionen": [
+        "Link nicht öffnen",
+        "Dienst über bekannten Weg aufrufen",
+        "Nachricht und Konto prüfen"
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "Nutze einen vertrauenswürdigen Kontaktweg.",
+      "quelle": {
+        "name": "BSI – Verbraucherschutz",
+        "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
+      },
+      "typ": "order",
+      "schwierigkeit": "vertiefung"
     }
   ],
   "verkehrszeichen": [
@@ -2076,6 +3144,42 @@ window.PS_EXTRAS = {
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
       "schwierigkeit": "anwendung"
+    },
+    {
+      "id": "verkehrszeichen-v4-tf-0",
+      "frage": "Verkehrszeichen gelten nur, wenn jemand zusieht.",
+      "optionen": [
+        "Richtig",
+        "Falsch"
+      ],
+      "richtig": [
+        1
+      ],
+      "erklaerung": "Verkehrsregeln gelten unabhängig von Kontrollen.",
+      "quelle": {
+        "name": "StVO – Anlagen zu Verkehrszeichen",
+        "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
+      },
+      "typ": "tf",
+      "schwierigkeit": "grundlagen"
+    },
+    {
+      "id": "verkehrszeichen-v4-tf-1",
+      "frage": "Zusatzzeichen können den Geltungsbereich eines Verkehrszeichens näher bestimmen.",
+      "optionen": [
+        "Richtig",
+        "Falsch"
+      ],
+      "richtig": [
+        0
+      ],
+      "erklaerung": "Sie können beispielsweise Fahrzeugarten oder Zeiten angeben.",
+      "quelle": {
+        "name": "StVO – Anlagen zu Verkehrszeichen",
+        "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
+      },
+      "typ": "tf",
+      "schwierigkeit": "grundlagen"
     }
   ]
 };
@@ -2085,7 +3189,7 @@ window.PS_CATALOG = [
     "titel": "E-Scooter & StVO",
     "category": "Mobilität",
     "beschreibung": "Verkehrsregeln und Sicherheit.",
-    "count": 25,
+    "count": 27,
     "href": "pruefung-escooter.html"
   },
   {
@@ -2093,7 +3197,7 @@ window.PS_CATALOG = [
     "titel": "Jugendschutz",
     "category": "Alltag & Recht",
     "beschreibung": "Altersgrenzen und Jugendschutz.",
-    "count": 24,
+    "count": 26,
     "href": "pruefung-jugendschutz.html"
   },
   {
@@ -2101,7 +3205,7 @@ window.PS_CATALOG = [
     "titel": "Drogen & Suchtmittel",
     "category": "Gesundheit",
     "beschreibung": "Risiken und Hilfe.",
-    "count": 25,
+    "count": 27,
     "href": "pruefung-drogen.html"
   },
   {
@@ -2109,7 +3213,7 @@ window.PS_CATALOG = [
     "titel": "Vapes & E-Zigaretten",
     "category": "Gesundheit",
     "beschreibung": "Nikotin und Gesundheit.",
-    "count": 23,
+    "count": 25,
     "href": "pruefung-vapes.html"
   },
   {
@@ -2117,7 +3221,7 @@ window.PS_CATALOG = [
     "titel": "Datenschutz",
     "category": "Digitales",
     "beschreibung": "Persönliche Daten und Sicherheit.",
-    "count": 25,
+    "count": 28,
     "href": "pruefung-datenschutz.html"
   },
   {
@@ -2125,7 +3229,7 @@ window.PS_CATALOG = [
     "titel": "Verkehrszeichen",
     "category": "Mobilität",
     "beschreibung": "Verkehrszeichen und Regeln.",
-    "count": 23,
+    "count": 25,
     "href": "pruefung-verkehrszeichen.html"
   },
   {
@@ -2133,7 +3237,7 @@ window.PS_CATALOG = [
     "titel": "Erste Hilfe",
     "category": "Gesundheit",
     "beschreibung": "Notfälle erkennen und angemessen helfen.",
-    "count": 6,
+    "count": 8,
     "href": "training.html?thema=erste-hilfe"
   },
   {
@@ -2141,7 +3245,7 @@ window.PS_CATALOG = [
     "titel": "Finanzen & Geld",
     "category": "Selbstständigkeit",
     "beschreibung": "Budget, regelmäßige Kosten und Geldplanung.",
-    "count": 6,
+    "count": 21,
     "href": "training.html?thema=finanzen"
   },
   {
@@ -2149,7 +3253,7 @@ window.PS_CATALOG = [
     "titel": "Die erste eigene Wohnung",
     "category": "Selbstständigkeit",
     "beschreibung": "Mietvertrag, Kaution und Wohnkosten.",
-    "count": 6,
+    "count": 8,
     "href": "training.html?thema=wohnung"
   },
   {
@@ -2157,7 +3261,7 @@ window.PS_CATALOG = [
     "titel": "Rechte & Pflichten",
     "category": "Alltag & Recht",
     "beschreibung": "Volljährigkeit und Grundlagen des Zivilrechts.",
-    "count": 6,
+    "count": 8,
     "href": "training.html?thema=rechte"
   },
   {
@@ -2165,7 +3269,7 @@ window.PS_CATALOG = [
     "titel": "Medienkompetenz",
     "category": "Digitales",
     "beschreibung": "Informationen, Cybermobbing und digitale Sicherheit.",
-    "count": 6,
+    "count": 9,
     "href": "training.html?thema=medien"
   },
   {
@@ -2173,7 +3277,7 @@ window.PS_CATALOG = [
     "titel": "Psychische Gesundheit",
     "category": "Gesundheit",
     "beschreibung": "Wissen über Belastung, Depression und Unterstützung.",
-    "count": 6,
+    "count": 8,
     "href": "training.html?thema=psyche"
   },
   {
@@ -2181,7 +3285,7 @@ window.PS_CATALOG = [
     "titel": "Beziehungen & Sexualität",
     "category": "Gesundheit",
     "beschreibung": "Einvernehmlichkeit, Grenzen und Schutz.",
-    "count": 6,
+    "count": 8,
     "href": "training.html?thema=beziehungen"
   },
   {
@@ -2189,7 +3293,7 @@ window.PS_CATALOG = [
     "titel": "Ausbildung & Arbeitswelt",
     "category": "Selbstständigkeit",
     "beschreibung": "Ausbildungsverträge, Lernziele und Pflichten.",
-    "count": 6,
+    "count": 8,
     "href": "training.html?thema=arbeitswelt"
   },
   {
@@ -2197,7 +3301,7 @@ window.PS_CATALOG = [
     "titel": "Fahrrad & Straßenverkehr",
     "category": "Mobilität",
     "beschreibung": "Sicheres und rücksichtsvolles Radfahren.",
-    "count": 6,
+    "count": 8,
     "href": "training.html?thema=fahrrad"
   },
   {
@@ -2205,7 +3309,7 @@ window.PS_CATALOG = [
     "titel": "Politik & Demokratie",
     "category": "Alltag & Recht",
     "beschreibung": "Grundgesetz, Wahlen und demokratische Prinzipien.",
-    "count": 6,
+    "count": 8,
     "href": "training.html?thema=demokratie"
   },
   {
@@ -2213,7 +3317,7 @@ window.PS_CATALOG = [
     "titel": "Haushalt & Ernährung",
     "category": "Selbstständigkeit",
     "beschreibung": "Saubere Küche und sicherer Umgang mit Lebensmitteln.",
-    "count": 6,
+    "count": 8,
     "href": "training.html?thema=haushalt"
   },
   {
@@ -2221,7 +3325,7 @@ window.PS_CATALOG = [
     "titel": "Brandschutz & Notfälle",
     "category": "Sicherheit",
     "beschreibung": "Brandgefahren erkennen und sicher handeln.",
-    "count": 6,
+    "count": 8,
     "href": "training.html?thema=brandschutz"
   },
   {
@@ -2229,7 +3333,7 @@ window.PS_CATALOG = [
     "titel": "Soziale Kompetenz",
     "category": "Zusammenleben",
     "beschreibung": "Respekt, Hilfe und Konflikte im Alltag.",
-    "count": 6,
+    "count": 9,
     "href": "training.html?thema=sozial"
   },
   {
@@ -2237,7 +3341,7 @@ window.PS_CATALOG = [
     "titel": "Pädagogisches Grundwissen",
     "category": "Zusammenleben",
     "beschreibung": "Kindliche Entwicklung und unterstützende Begleitung.",
-    "count": 6,
+    "count": 8,
     "href": "training.html?thema=paedagogik"
   },
   {
@@ -2245,7 +3349,7 @@ window.PS_CATALOG = [
     "titel": "Selbstschutz & Sicherheit",
     "category": "Sicherheit",
     "beschreibung": "Gefahren, Belästigung und sichere Hilfe.",
-    "count": 6,
+    "count": 8,
     "href": "training.html?thema=selbstschutz"
   }
 ];

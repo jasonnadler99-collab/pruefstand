@@ -14,11 +14,11 @@
   if(window.PS_EXTRAS && window.PS_EXTRAS[D.id]) D.fragen = D.fragen.concat(window.PS_EXTRAS[D.id]);
   var pool = D.fragen.slice(), N = pool.length, mode = 'pruefung', timer = null, deadline = 0;
   var modes = {pruefung:'Prüfungsmodus',lernen:'Lernmodus',zeit:'Zeitprüfung',zufall:'Zufallsprüfung',fehler:'Fehlertraining'};
-  var requested = new URLSearchParams(location.search).get('modus'); if(modes[requested]) mode=requested;
+  var requested = new URLSearchParams(location.search).get('modus'); if(Object.prototype.hasOwnProperty.call(modes,requested)) mode=requested; if(D.id==='meister'&&mode!=='zeit')mode='pruefung';
   function stopTimer(){if(timer!==null){clearInterval(timer);timer=null;}}
   function tick(){var seconds=Math.max(0,Math.ceil((deadline-Date.now())/1000));var n=document.getElementById('quiz-clock');if(n)n.textContent=Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');if(seconds===0&&st&&st.phase!=='ergebnis'){stopTimer();submitExam();}}
   function wrongPool(){var hist=window.PS_HISTORY?window.PS_HISTORY.read():[];var latest=hist.find(function(x){return x.id===D.id;});return latest?pool.filter(function(q){return (latest.wrong||[]).includes(q.id);}):[];}
-  function feedback(i){var q=D.fragen[i];var node=document.getElementById('lern-feedback');if(!node)return;node.replaceChildren();if(!st.answers[i].length)return;node.appendChild(h('p',null,h('strong',null,sameSet(st.answers[i],q.richtig)?'Richtig! ':'Noch nicht richtig. '),q.erklaerung));node.appendChild(h('p',null,'Lösung: '+q.richtig.map(function(k){return q.optionen[k];}).join(' / ')));if(q.quelle)node.appendChild(h('a',{href:q.quelle.url,target:'_blank',rel:'noopener noreferrer'},q.quelle.name));}
+  function feedback(i){var q=D.fragen[i];var node=document.getElementById('lern-feedback');if(!node)return;node.replaceChildren();if(!complete(i)){node.textContent='Bitte zuerst die Antwort vollständig eingeben.';return;}node.appendChild(h('p',null,h('strong',null,correct(q,st.answers[i])?'Richtig! ':'Noch nicht richtig. '),q.erklaerung));node.appendChild(h('p',null,'Lösung: '+q.richtig.map(function(k){return q.optionen[k];}).join(' / ')));if(q.quelle)node.appendChild(h('a',{href:q.quelle.url,target:'_blank',rel:'noopener noreferrer'},q.quelle.name));}
   var passPercent = (typeof D.passPercent === 'number') ? D.passPercent :
     (typeof C.passPercent === 'number' ? C.passPercent : null);
   var shuffleOptions = C.shuffleOptions !== false;
@@ -55,7 +55,13 @@
     return a;
   }
   function pct(x) { return (Math.round(x * 10) / 10).toString().replace('.', ','); }
-  function isMulti(q) { return q.richtig.length > 1; }
+  function isMulti(q) { return q.typ!=='order'&&q.typ!=='gap'&&q.richtig.length > 1; }
+  function norm(s){return String(s).trim().toLocaleLowerCase('de-DE').replace(/\s+/g,' ');}
+  function complete(i){var q=D.fragen[i],a=st.answers[i];return q.typ==='order'?a.length===q.richtig.length&&Array.from(a).every(Number.isInteger)&&new Set(a).size===a.length:q.typ==='gap'?!!(a[0]&&String(a[0]).trim()):a.length>0;}
+  function correct(q,a){if(q.typ==='gap')return (q.akzeptiert||[q.optionen[q.richtig[0]]]).some(function(x){return norm(x)===norm(a[0]);});if(q.typ==='order')return a.length===q.richtig.length&&Array.from(a).every(function(x,i){return x===q.richtig[i];});return sameSet(a,q.richtig);}
+  function updateAnswerStatus(i){var sz=document.getElementById('statusZeile');if(sz)sz.replaceWith(statusLine());var chip=root.querySelector('[data-chip="'+(i+1)+'"]');if(chip){chip.className='chip '+(complete(i)?'beantwortet':'offen')+' aktuell';chip.setAttribute('aria-label','Frage '+(i+1)+', '+(complete(i)?'beantwortet':'offen')+', aktuelle Frage');}}
+  function clearFeedback(){var f=document.getElementById('lern-feedback');if(f)f.replaceChildren();}
+  function timerNode(){return mode==='zeit'?h('p',{class:'clock'},'Restzeit: ',h('strong',{id:'quiz-clock'},'–')):null;}
   function sameSet(a, b) {
     if (a.length !== b.length) { return false; }
     var s = a.slice().sort(), t = b.slice().sort(), i;
@@ -63,7 +69,7 @@
     return true;
   }
   function answeredCount() {
-    return st.answers.filter(function (a) { return a.length > 0; }).length;
+    return st.answers.filter(function(a,i){return complete(i);}).length;
   }
   function setView(nodes, focusSel) {
     root.innerHTML = '';
@@ -91,7 +97,7 @@
         h('h2', { 'data-focus': '1' }, 'Bevor es losgeht'),
         D.beschreibung ? h('p', null, D.beschreibung) : null,
         h('ul', { class: 'liste' },
-          h('li', null, h('strong', null, N + ' Fragen'), ' mit Multiple-Choice-Antworten.'),
+          h('li', null, h('strong', null, (D.id==='meister'?Math.min(N,100):N) + ' Fragen'), ' im Fragenpool; unterschiedliche Aufgabenformate.'),
           mehr ? h('li', null, 'Bei manchen Fragen sind ', h('strong', null, 'mehrere Antworten'), ' richtig. Das steht dann ausdrücklich bei der Frage. Eine solche Frage zählt nur, wenn du genau die richtigen Antworten auswählst.') : null,
           h('li', null, 'Jede Frage zählt 1 Punkt. Unbeantwortete Fragen zählen 0 Punkte und werden in der Auswertung extra angezeigt.'),
           h('li', null, 'Im Lern- und Fehlertraining gibt es sofortige Rückmeldung. In anderen Modi erst am Ende.'),
@@ -99,13 +105,13 @@
           h('li', null, 'Beim Neuladen geht der laufende Versuch verloren. Ergebnisse werden nur bei freiwillig aktiviertem Lernverlauf lokal gespeichert.')
         ),
         h('p', { class: 'klein' }, 'Dies ist ein Lern- und Übungstest. Das Ergebnis ist kein amtlicher Nachweis und ersetzt keine offizielle Prüfung.'),
-        h('div',{class:'mode-select'},h('label',{for:'quiz-mode'},'Modus auswählen'),h('select',{id:'quiz-mode',onchange:function(e){mode=e.target.value;}},Object.keys(modes).filter(function(k){return D.id!=='meister'||k==='pruefung'||k==='zeit';}).map(function(k){return h('option',{value:k,selected:k===mode?'selected':false},modes[k]);})),h('label',{for:'quiz-level'},'Schwierigkeitsauswahl (Fragen mit Einstufung)'),h('select',{id:'quiz-level'},h('option',{value:'alle'},'Alle Fragen'),h('option',{value:'grundlagen'},'Grundlagen'),h('option',{value:'anwendung'},'Anwendung'))),h('p',{class:'klein',id:'mode-error',role:'status'}),h('button', { type: 'button', class: 'btn', id: 'startBtn', onclick: startExam }, 'Prüfung starten')
+        h('div',{class:'mode-select'},h('label',{for:'quiz-mode'},'Modus auswählen'),h('select',{id:'quiz-mode',onchange:function(e){mode=e.target.value;}},Object.keys(modes).filter(function(k){return D.id!=='meister'||k==='pruefung'||k==='zeit';}).map(function(k){return h('option',{value:k,selected:k===mode?'selected':false},modes[k]);})),h('label',{for:'quiz-level'},'Schwierigkeitsauswahl (Fragen mit Einstufung)'),h('select',{id:'quiz-level'},h('option',{value:'alle'},'Alle Fragen'),h('option',{value:'grundlagen'},'Grundlagen'),h('option',{value:'anwendung'},'Anwendung'),h('option',{value:'vertiefung'},'Vertiefung'))),h('p',{class:'klein',id:'mode-error',role:'status'}),h('button', { type: 'button', class: 'btn', id: 'startBtn', onclick: startExam }, 'Prüfung starten')
       )
     ]);
   }
 
   function startExam() {
-    var level=document.getElementById('quiz-level').value; var selected=mode==='fehler'?wrongPool():pool.slice(); if(level!=='alle')selected=selected.filter(function(q){return q.schwierigkeit===level;});
+    var level=document.getElementById('quiz-level').value; var selected=mode==='fehler'?wrongPool():pool.slice(); if(level!=='alle'&&D.id!=='meister')selected=selected.filter(function(q){return (q.schwierigkeit||(q.richtig.length>1?'vertiefung':q.visual?'anwendung':'grundlagen'))===level;});
     if(!selected.length){document.getElementById('mode-error').textContent='Keine Fragen für diese Auswahl. Fehlertraining benötigt einen gespeicherten Versuch mit offenen oder falschen Fragen.';return;}
     if(D.id==='meister')selected=shuffle(selected).slice(0,100); else if(mode==='zufall'||mode==='zeit')selected=shuffle(selected).slice(0,Math.min(20,selected.length));
     D.fragen=selected;N=selected.length; stopTimer(); if(mode==='zeit'){deadline=Date.now()+N*60000;timer=setInterval(tick,250);}
@@ -123,7 +129,7 @@
   function chips() {
     return h('ol', { class: 'chips', 'aria-label': 'Übersicht der Fragen' },
       D.fragen.map(function (q, i) {
-        var done = st.answers[i].length > 0;
+        var done = complete(i);
         var cls = 'chip' + (done ? ' beantwortet' : ' offen') + (st.phase === 'frage' && i === st.cur ? ' aktuell' : '');
         return h('li', null,
           h('button', {
@@ -159,7 +165,10 @@
           h('span', { class: 'opt-text' }, q.optionen[oi])
         ));
     });
-    var pctDone = Math.round((i + 1) / N * 100);
+    var custom=null;
+    if(q.typ==='gap'){custom=h('div',{class:'feld'},h('label',{for:'gap-answer'},'Deine Antwort'),h('input',{id:'gap-answer',type:'text',value:st.answers[i][0]||'',autocomplete:'off',oninput:function(e){st.answers[i]=e.target.value.trim()?[e.target.value]:[];clearFeedback();updateAnswerStatus(i);}}));}
+    if(q.typ==='order'){custom=h('div',{class:'mode-select'},q.richtig.map(function(_,pos){return h('div',{class:'feld'},h('label',{for:'order-'+pos},'Position '+(pos+1)),h('select',{id:'order-'+pos,onchange:function(e){var a=st.answers[i].slice();a[pos]=e.target.value===''?null:Number(e.target.value);st.answers[i]=a;clearFeedback();updateAnswerStatus(i);}},h('option',{value:'',selected:!Number.isInteger(st.answers[i][pos])?'selected':false},'Bitte auswählen'),st.order[i].map(function(oi){return h('option',{value:String(oi),selected:st.answers[i][pos]===oi?'selected':false},q.optionen[oi]);})));}));}
+    var pctDone = Math.round(answeredCount() / N * 100);
     setView([
       h('div', { class: 'quiz-kopf' },
         h('span', { class: 'frage-nr', 'data-focus': '1', id: 'frageNr' }, 'Frage ' + (i + 1) + ' von ' + N),
@@ -170,8 +179,8 @@
         h('fieldset', null,
           h('legend', { class: 'frage-text' }, q.frage),
           q.visual ? h('div', { class: 'visual', role: 'img', 'aria-label': q.visualAlt || 'Abbildung zur Frage', html: null }) : null,
-          multi ? h('p', { class: 'multi-hinweis' }, 'Mehrere Antworten sind richtig: Wähle genau ' + q.richtig.length + ' Antworten aus.') : h('p', { class: 'multi-hinweis' }, 'Wähle eine Antwort aus.'),
-          h('ul', { class: 'optionen' }, opts), (mode==='lernen'||mode==='fehler')?h('div',{id:'lern-feedback',class:'lern-feedback','aria-live':'polite'}):null
+          q.typ==='gap'?h('p',{class:'multi-hinweis'},'Lückentext – gib deine Antwort ein.'):q.typ==='order'?h('p',{class:'multi-hinweis'},'Reihenfolge – verwende jede Antwort genau einmal.'):multi ? h('p', { class: 'multi-hinweis' }, 'Mehrere Antworten sind richtig: Wähle genau ' + q.richtig.length + ' Antworten aus.') : h('p', { class: 'multi-hinweis' }, q.typ==='tf'?'Richtig oder falsch?':'Wähle eine Antwort aus.'),
+          custom||h('ul', { class: 'optionen' }, opts), (mode==='lernen'||mode==='fehler')?[h('button',{type:'button',class:'btn zweit',onclick:function(){feedback(i);}},'Antwort prüfen'),h('div',{id:'lern-feedback',class:'lern-feedback','aria-live':'polite'})]:null
         ),
         h('button', { type: 'button', class: 'btn-text', onclick: function () { st.answers[i] = []; viewFrage(); } }, 'Antwort zurücksetzen')
       ),
@@ -183,7 +192,7 @@
       ),
       h('p', { class: 'mitte' }, h('button', { type: 'button', class: 'btn-text', id: 'reviewLink', onclick: viewReview }, 'Zur Überprüfung vor der Abgabe'))
     ]);
-    if(mode==='lernen'||mode==='fehler')feedback(i); if(mode==='zeit')tick();
+    if(mode==='zeit')tick(); if(st.phase==='ergebnis')return;
     if (q.visual) {
       var v = root.querySelector('.visual');
       v.innerHTML = q.visual; // eigener, fest eingebundener SVG-Code aus fragen/*.js
@@ -200,13 +209,13 @@
     } else {
       st.answers[i] = [oi];
     }
-    if(mode==='lernen'||mode==='fehler')feedback(i);
+    clearFeedback();
     // Nur Übersicht aktualisieren (Fokus bleibt auf der Antwort)
     var sz = document.getElementById('statusZeile');
     if (sz) { sz.replaceWith(statusLine()); }
     var chip = root.querySelector('[data-chip="' + (i + 1) + '"]');
     if (chip) {
-      var done = st.answers[i].length > 0;
+      var done = complete(i);
       chip.className = 'chip ' + (done ? 'beantwortet' : 'offen') + ' aktuell';
       chip.setAttribute('aria-label', 'Frage ' + (i + 1) + ', ' + (done ? 'beantwortet' : 'offen') + ', aktuelle Frage');
     }
@@ -216,12 +225,12 @@
     st.phase = 'review';
     var open = N - answeredCount();
     setView([
-      h('h2', { 'data-focus': '1' }, 'Überprüfung vor der Abgabe'),
+      h('h2', { 'data-focus': '1' }, 'Überprüfung vor der Abgabe'),timerNode(),
       h('p', null, 'Prüfe, ob alles beantwortet ist. Du kannst jede Frage noch ändern. ',
         'Beantwortet: ', h('strong', null, (N - open) + ' von ' + N), '. Offen: ', h('strong', { id: 'offenAnzahl' }, String(open)), '.'),
       open > 0 ? h('div', { class: 'hinweis warn' }, 'Achtung: ' + open + (open === 1 ? ' Frage ist' : ' Fragen sind') + ' noch unbeantwortet. Unbeantwortete Fragen zählen 0 Punkte.') : null,
       h('ul', { class: 'review-liste' }, D.fragen.map(function (q, i) {
-        var done = st.answers[i].length > 0;
+        var done = complete(i);
         return h('li', { class: done ? 'beantwortet' : 'offen' },
           h('button', { type: 'button', class: 'review-eintrag', 'data-review': i + 1, onclick: function () { st.cur = i; viewFrage(); } },
             h('span', { class: 'rnr' }, 'Frage ' + (i + 1)),
@@ -238,7 +247,7 @@
   function viewConfirm() {
     var open = N - answeredCount();
     var box = h('div', { class: 'bestaetigung', role: 'alertdialog', 'aria-labelledby': 'cfTitel', 'aria-describedby': 'cfText', id: 'bestaetigung' },
-      h('h3', { id: 'cfTitel', 'data-focus': '1' }, 'Prüfung wirklich abgeben?'),
+      h('h3', { id: 'cfTitel', 'data-focus': '1' }, 'Prüfung wirklich abgeben?'),timerNode(),
       h('p', { id: 'cfText' },
         open > 0 ? ('Du hast noch ' + open + (open === 1 ? ' unbeantwortete Frage' : ' unbeantwortete Fragen') + '. Sie zählen 0 Punkte. ') : 'Du hast alle Fragen beantwortet. ',
         'Nach der Abgabe kannst du deine Antworten nicht mehr ändern.'),
@@ -252,8 +261,8 @@
     var res = { richtig: 0, falsch: 0, offen: 0, items: [] };
     D.fragen.forEach(function (q, i) {
       var a = st.answers[i], status;
-      if (a.length === 0) { status = 'offen'; res.offen++; }
-      else if (sameSet(a, q.richtig)) { status = 'richtig'; res.richtig++; }
+      if (!complete(i)) { status = 'offen'; res.offen++; }
+      else if (correct(q,a)) { status = 'richtig'; res.richtig++; }
       else { status = 'falsch'; res.falsch++; }
       res.items.push({ i: i, status: status });
     });
@@ -271,6 +280,7 @@
 
   var LABEL = { richtig: 'Richtig', falsch: 'Falsch', offen: 'Nicht beantwortet' };
 
+  function certificate(){var name=window.prompt('Name auf der Teilnahmebescheinigung (freiwillig):','');if(name===null)return;var r=st.result;setView([h('article',{class:'certificate'},h('p',{class:'eyebrow'},'PRÜFSTAND / WISSEN FÜRS LEBEN'),h('h2',{'data-focus':'1'},'Teilnahmebescheinigung'),h('p',null,'Nichtamtlicher Lern- und Übungstest'),h('h3',null,name.trim().slice(0,100)||'Teilnehmende Person'),h('p',null,D.titel),h('div',{class:'punkte'},r.punkte+' / '+r.max+' Punkte'),h('p',null,pct(r.prozent)+' % · '+new Date().toLocaleDateString('de-DE')),h('p',{class:'klein'},'Selbst erstellte Bescheinigung. Kein amtlicher, verifizierter oder beruflicher Qualifikationsnachweis.'),h('div',{class:'nav-reihe'},h('button',{class:'btn',type:'button',onclick:function(){window.print();}},'Drucken / PDF'),h('button',{class:'btn zweit',type:'button',onclick:function(){viewResult('alle');}},'Zur Auswertung')))]);}
   function viewResult(filter) {
     var r = st.result;
     var bestanden = (passPercent !== null) ? (r.prozent >= passPercent) : null;
@@ -295,7 +305,7 @@
           (passPercent !== null ? ' Die Grenze von ' + pct(passPercent) + ' % ist eine Einstellung dieser Übungsseite und keine amtliche Bestehensgrenze.' : '')),
         h('div', { class: 'nav-reihe' },
           h('button', { type: 'button', class: 'btn', id: 'neustartBtn', onclick: viewIntro }, 'Prüfung neu starten'),
-          h('a', { class: 'btn zweit', href: 'pruefungen.html' }, 'Alle Prüfungen'),h('a',{class:'btn zweit',href:'dashboard.html'},'Mein Lernen'),h('button',{class:'btn zweit',type:'button',onclick:function(){window.print();}},'Ergebnis drucken / PDF'))
+          h('a', { class: 'btn zweit', href: 'pruefungen.html' }, 'Alle Prüfungen'),h('a',{class:'btn zweit',href:'dashboard.html'},'Mein Lernen'),h('button',{class:'btn zweit',type:'button',onclick:function(){window.print();}},'Ergebnis drucken / PDF'),h('button',{class:'btn zweit',type:'button',onclick:certificate},'Teilnahmebescheinigung'))
       ),
       h('section', { class: 'rueckblick', 'aria-labelledby': 'rbTitel' },
         h('h2', { id: 'rbTitel' }, 'Auswertung der einzelnen Fragen'),
@@ -310,7 +320,7 @@
   function detail(it) {
     var q = D.fragen[it.i], a = st.answers[it.i];
     function txt(list) { return list.map(function (oi) { return q.optionen[oi]; }); }
-    var gew = a.length ? txt(a) : null;
+    var gew = q.typ==='gap'?(a[0]?[a[0]]:null):a.length?txt(a.filter(Number.isInteger)):null;
     var rich = txt(q.richtig);
     var quelle = q.quelle;
     var node = h('article', { class: 'rb ' + it.status, 'data-status': it.status, 'data-nr': it.i + 1 },
