@@ -1,4 +1,4 @@
-/* Prüfstand – überprüfte Fallfragen und plausible Antwortalternativen. */
+/* Prüfstand – überarbeitete Fallfragen und plausible Antwortalternativen. */
 window.PS_TOPICS = [
   {
     "id": "erste-hilfe",
@@ -11586,39 +11586,41 @@ window.PS_EXTRAS = {
     },
     {
       "id": "escooter-v4-tf-0",
-      "frage": "Eine Versicherung verhindert automatisch alle Unfallrisiken.",
+      "frage": "Ein versicherter E-Scooter wird bei Nässe genutzt. Was folgt aus dem Versicherungsschutz?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Er ersetzt weder die Verkehrssicherheit des Fahrzeugs noch eine angepasste Fahrweise.",
+        "Er bestätigt, dass die Fahrt bei jeder Witterung sicher ist.",
+        "Er gilt zugleich als Nachweis einer aktuellen technischen Prüfung."
       ],
       "richtig": [
-        1
+        0
       ],
       "erklaerung": "Versicherung ersetzt kein sicheres Verhalten.",
       "quelle": {
         "name": "Elektrokleinstfahrzeuge-Verordnung",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "typ": "tf",
-      "schwierigkeit": "grundlagen"
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "escooter-v4-tf-1",
-      "frage": "Eine defekte Bremse sollte vor der Fahrt repariert werden.",
+      "frage": "Bei der Bremsprobe eines Leihrollers fällt eine stark verminderte Bremswirkung auf. Was gilt?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Mit geringer Geschwindigkeit bis zum Ziel fahren.",
+        "Den Roller nicht nutzen und den Mangel melden.",
+        "Nur die Beleuchtung prüfen und danach losfahren."
       ],
       "richtig": [
-        0
+        1
       ],
       "erklaerung": "Ein verkehrssicheres Fahrzeug ist wichtig.",
       "quelle": {
         "name": "Elektrokleinstfahrzeuge-Verordnung",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "typ": "tf",
-      "schwierigkeit": "grundlagen"
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "escooter-v5-01",
@@ -11626,18 +11628,18 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Wie fährst du bei plötzlich auftauchenden Fußgängern?",
+      "frage": "Ein Fußgänger tritt unvermittelt auf den Radweg. Welche Reaktion ist situationsgerecht?",
       "optionen": [
-        "Du reduzierst das Tempo und hältst ausreichend Abstand.",
-        "Du fährst unverändert weiter und erwartest, dass alle ausweichen."
+        "Durch Klingeln Vorrang beanspruchen und gleich schnell weiterfahren.",
+        "Unmittelbar ausweichen, ohne den übrigen Verkehr zu beachten.",
+        "Tempo reduzieren, bremsbereit bleiben und ausreichend Abstand halten."
       ],
       "richtig": [
-        0
+        2
       ],
       "erklaerung": "Du reduzierst das Tempo und hältst ausreichend Abstand.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "escooter-v5-02",
@@ -11645,18 +11647,18 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Was gilt beim Mitnehmen einer zweiten Person auf einem E-Scooter?",
+      "frage": "Zwei Jugendliche wollen auf demselben zugelassenen E-Scooter fahren. Welche Regel gilt im öffentlichen Verkehr?",
       "optionen": [
-        "Personenbeförderung ist nicht erlaubt.",
-        "Eine zweite Person ist bei langsamer Fahrt grundsätzlich erlaubt."
+        "Personenbeförderung ist unabhängig vom Gewicht der Mitfahrenden unzulässig.",
+        "Sie ist erlaubt, wenn beide mindestens 14 Jahre alt sind.",
+        "Sie ist erlaubt, solange das zulässige Gesamtgewicht nicht überschritten wird."
       ],
       "richtig": [
         0
       ],
       "erklaerung": "Personenbeförderung ist nicht erlaubt.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "escooter-v5-03",
@@ -11664,18 +11666,18 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Was ist bei einem geliehenen E-Scooter vor der Fahrt wichtig?",
+      "frage": "Ein Bekannter bietet dir einen privaten E-Scooter an. Was prüfst du vor der Fahrt im öffentlichen Verkehr?",
       "optionen": [
-        "Zulassung und Versicherungsschutz prüfen.",
-        "Eine App-Freischaltung ersetzt jede Prüfung der Verkehrssicherheit."
+        "Ob der Roller laut Hersteller höchstens 25 km/h fährt.",
+        "Ob die erforderliche Betriebserlaubnis und der Versicherungsschutz vorliegen.",
+        "Ob der Eigentümer eine Fahrerlaubnis besitzt."
       ],
       "richtig": [
-        0
+        1
       ],
       "erklaerung": "Zulassung und Versicherungsschutz prüfen.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "escooter-v5-04",
@@ -11683,18 +11685,18 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Wie verhältst du dich an einer roten Ampel für deine Fahrtrichtung?",
+      "frage": "Eine für deine Fahrtrichtung geltende Ampel zeigt Rot. Neben dir erhalten Fußgänger Grün. Was gilt?",
       "optionen": [
-        "Du hältst an.",
-        "Du darfst die rote Ampel auf dem E-Scooter ignorieren."
+        "Das Fußgängersignal erlaubt unmittelbar die Weiterfahrt.",
+        "Mit Schrittgeschwindigkeit über die Kreuzung fahren.",
+        "Anhalten und das für dich geltende Signal beachten."
       ],
       "richtig": [
-        0
+        2
       ],
       "erklaerung": "Du hältst an.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "escooter-v5-05",
@@ -11702,18 +11704,18 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Was ist beim Parken in der Nähe eines Eingangs wichtig?",
+      "frage": "Welche Abstellposition ist an einem Gebäudeeingang geeignet?",
       "optionen": [
-        "Zugang und Bewegungsflächen freihalten.",
-        "Ein Scooter darf grundsätzlich jeden Hauseingang blockieren."
+        "Eine Position, die Zugang und erforderliche Bewegungsflächen freilässt.",
+        "Quer vor dem Eingang, sofern die Tür nach innen aufgeht.",
+        "Auf einem Leitsystem, sofern daneben noch Gehweg vorhanden ist."
       ],
       "richtig": [
         0
       ],
       "erklaerung": "Zugang und Bewegungsflächen freihalten.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "escooter-v5-06",
@@ -11740,18 +11742,18 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Wozu dient eine Versicherungsplakette?",
+      "frage": "Was weist die gültige Versicherungsplakette eines Elektrokleinstfahrzeugs nach?",
       "optionen": [
-        "Sie weist den vorgeschriebenen Versicherungsschutz nach.",
-        "Sie ersetzt die Bremsenprüfung."
+        "Die persönliche Fahrerlaubnis des Nutzers",
+        "Den vorgeschriebenen Versicherungsschutz",
+        "Die aktuelle Funktionsfähigkeit sämtlicher Fahrzeugteile"
       ],
       "richtig": [
-        0
+        1
       ],
       "erklaerung": "Sie weist den vorgeschriebenen Versicherungsschutz nach.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "escooter-v5-08",
@@ -11759,18 +11761,18 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Was machst du bei einem Unfall mit Verletzten?",
+      "frage": "Nach einem Unfall ist eine Person verletzt. Was hat Vorrang?",
       "optionen": [
-        "Du sicherst dich ab und veranlasst erforderliche Hilfe.",
-        "Du fährst grundsätzlich sofort weiter."
+        "Zuerst die App-Buchung beenden und weiterfahren.",
+        "Den Schaden fotografieren, bevor irgendeine notwendige Hilfe organisiert wird.",
+        "Anhalten, Eigenschutz beachten und erforderliche Hilfe veranlassen."
       ],
       "richtig": [
-        0
+        2
       ],
       "erklaerung": "Du sicherst dich ab und veranlasst erforderliche Hilfe.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "escooter-v5-09",
@@ -11778,18 +11780,18 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Wie verhältst du dich gegenüber Radfahrenden beim Überholen?",
+      "frage": "Du möchtest einen langsameren Radfahrer überholen, der verfügbare Abstand ist aber knapp. Was tust du?",
       "optionen": [
-        "Du wartest auf eine sichere Gelegenheit mit ausreichendem Abstand.",
-        "Du erzwingst Platz durch dichtes Auffahren."
+        "Auf eine sichere Gelegenheit mit ausreichendem Abstand warten.",
+        "Klingeln und im vorhandenen Zwischenraum überholen.",
+        "Mit höherer Geschwindigkeit möglichst kurz neben ihm fahren."
       ],
       "richtig": [
         0
       ],
       "erklaerung": "Du wartest auf eine sichere Gelegenheit mit ausreichendem Abstand.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "escooter-v5-10",
@@ -11797,18 +11799,18 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Warum sind intakte Leuchten wichtig?",
+      "frage": "Warum sind funktionierende Leuchten am E-Scooter sicherheitsrelevant?",
       "optionen": [
-        "Sie erhöhen die Sichtbarkeit.",
-        "Sie machen Rücksichtnahme unnötig."
+        "Sie ersetzen bei Dunkelheit eine angepasste Geschwindigkeit.",
+        "Sie verbessern Sicht und Erkennbarkeit bei den entsprechenden Lichtverhältnissen.",
+        "Sie ermöglichen eine zuverlässige Beurteilung der Bremswirkung."
       ],
       "richtig": [
-        0
+        1
       ],
       "erklaerung": "Sie erhöhen die Sichtbarkeit.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "escooter-v5-11",
@@ -11816,18 +11818,18 @@ window.PS_EXTRAS = {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
-      "frage": "Bei plötzlich auftauchenden Fußgängern muss die Fahrweise auf die Situation angepasst werden.",
+      "frage": "Ein Radweg führt an einer schlecht einsehbaren Ausfahrt vorbei. Wie passt du deine Fahrt an?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Die Geschwindigkeit beibehalten, weil der Radweg Vorrang garantiert.",
+        "Nur klingeln und davon ausgehen, dass der Weg frei bleibt.",
+        "So fahren, dass du auf plötzlich auftauchende Personen reagieren kannst."
       ],
       "richtig": [
-        0
+        2
       ],
       "erklaerung": "Du reduzierst das Tempo und hältst ausreichend Abstand.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "escooter-v5-12",
@@ -11926,39 +11928,41 @@ window.PS_EXTRAS = {
     },
     {
       "id": "jugendschutz-v4-tf-0",
-      "frage": "Gruppendruck hebt gesetzliche Altersgrenzen auf.",
+      "frage": "Mehrere Freunde drängen einen Verkäufer, eine gesetzliche Altersgrenze zu ignorieren. Welche Wirkung hat das?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Die Altersgrenze gilt weiterhin.",
+        "Eine Mehrheitsentscheidung ersetzt den Altersnachweis.",
+        "Die Verantwortung geht automatisch auf die Freunde über."
       ],
       "richtig": [
-        1
+        0
       ],
       "erklaerung": "Gesetzliche Altersgrenzen gelten unabhängig von Gruppendruck.",
       "quelle": {
         "name": "Jugendschutzgesetz",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "typ": "tf",
-      "schwierigkeit": "grundlagen"
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "jugendschutz-v4-tf-1",
-      "frage": "Ein Altersnachweis kann zur Prüfung einer Altersgrenze dienen.",
+      "frage": "Ein Kunde wirkt minderjährig, gibt aber an, volljährig zu sein. Welche Funktion hat der Altersnachweis?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Er erlaubt dem Personal eine freie Änderung der Altersgrenze.",
+        "Er ermöglicht bei Zweifeln die Prüfung der Altersvoraussetzung.",
+        "Er ersetzt die Prüfung, ob das Produkt altersbeschränkt ist."
       ],
       "richtig": [
-        0
+        1
       ],
       "erklaerung": "Bei altersbeschränkten Angeboten kann eine Prüfung erforderlich sein.",
       "quelle": {
         "name": "Jugendschutzgesetz",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "typ": "tf",
-      "schwierigkeit": "grundlagen"
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "jugendschutz-v5-01",
@@ -11966,18 +11970,18 @@ window.PS_EXTRAS = {
         "name": "Jugendschutzgesetz (JuSchG)",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "frage": "Welches Alter ist im Jugendschutzgesetz grundsätzlich die Grenze zwischen Kind und Jugendlichem?",
+      "frage": "Ab welchem Alter gilt eine Person im Sinne des JuSchG grundsätzlich als Jugendliche oder Jugendlicher?",
       "optionen": [
-        "14 Jahre.",
-        "12 Jahre."
+        "Ab 12 Jahren",
+        "Ab 16 Jahren",
+        "Ab 14 Jahren"
       ],
       "richtig": [
-        0
+        2
       ],
       "erklaerung": "14 Jahre.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "jugendschutz-v5-02",
@@ -11985,18 +11989,18 @@ window.PS_EXTRAS = {
         "name": "Jugendschutzgesetz (JuSchG)",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "frage": "Bis zu welchem Alter gilt eine Person im Sinne des JuSchG grundsätzlich als Jugendlicher?",
+      "frage": "Eine Person feiert heute ihren 18. Geburtstag. Welcher Status gilt nach dem JuSchG grundsätzlich?",
       "optionen": [
-        "Bis unter 18 Jahre.",
-        "Bis unter 21 Jahre."
+        "Sie ist nicht mehr Jugendliche oder Jugendlicher.",
+        "Sie bleibt bis zum Ende des Kalenderjahres jugendlich.",
+        "Sie bleibt bis zur Ausstellung eines neuen Ausweises jugendlich."
       ],
       "richtig": [
         0
       ],
       "erklaerung": "Bis unter 18 Jahre.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "jugendschutz-v5-03",
@@ -12023,18 +12027,18 @@ window.PS_EXTRAS = {
         "name": "Jugendschutzgesetz (JuSchG)",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "frage": "Warum ist eine USK-Kennzeichnung wichtig?",
+      "frage": "Was besagt die USK-Kennzeichnung eines Spiels in erster Linie?",
       "optionen": [
-        "Sie informiert über die Altersfreigabe eines Spiels.",
-        "Sie garantiert, dass jedes Spiel pädagogisch wertvoll ist."
+        "Sie bewertet die pädagogische Qualität für jedes einzelne Kind.",
+        "Sie kennzeichnet die Altersfreigabe.",
+        "Sie gibt die durchschnittliche benötigte Spielzeit an."
       ],
       "richtig": [
-        0
+        1
       ],
       "erklaerung": "Sie informiert über die Altersfreigabe eines Spiels.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "jugendschutz-v5-05",
@@ -12042,18 +12046,18 @@ window.PS_EXTRAS = {
         "name": "Jugendschutzgesetz (JuSchG)",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "frage": "Was gilt für die Abgabe von Tabakwaren an Minderjährige in der Öffentlichkeit?",
+      "frage": "Eine 17-jährige Person möchte im Laden Zigaretten kaufen. Welche Aussage trifft zu?",
       "optionen": [
-        "Sie ist verboten.",
-        "Sie ist mit einer mündlichen Erlaubnis grundsätzlich zulässig."
+        "Die Abgabe ist mit schriftlicher Erlaubnis der Eltern zulässig.",
+        "Die Abgabe ist erlaubt, wenn sie das Produkt nicht im Laden nutzt.",
+        "Die Abgabe an sie ist verboten."
       ],
       "richtig": [
-        0
+        2
       ],
       "erklaerung": "Sie ist verboten.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "jugendschutz-v5-06",
@@ -12080,18 +12084,18 @@ window.PS_EXTRAS = {
         "name": "Jugendschutzgesetz (JuSchG)",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "frage": "Warum kann Personal nach einem Altersnachweis fragen?",
+      "frage": "Warum kann ein Verkäufer bei einer altersbeschränkten Ware einen geeigneten Altersnachweis verlangen?",
       "optionen": [
-        "Um eine gesetzliche Altersgrenze zu prüfen.",
-        "Um die gesetzliche Altersgrenze nach Belieben zu ändern."
+        "Um zu prüfen, ob die gesetzliche Altersvoraussetzung erfüllt ist.",
+        "Um bei Minderjährigen die Altersgrenze nach eigenem Ermessen zu senken.",
+        "Um die Verantwortung für die Abgabe vollständig an den Kunden zu übertragen."
       ],
       "richtig": [
         0
       ],
       "erklaerung": "Um eine gesetzliche Altersgrenze zu prüfen.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "jugendschutz-v5-08",
@@ -12118,18 +12122,18 @@ window.PS_EXTRAS = {
         "name": "Jugendschutzgesetz (JuSchG)",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "frage": "Kann eine private Abstimmung unter Freunden eine gesetzliche Altersgrenze außer Kraft setzen?",
+      "frage": "Eine Gruppe möchte durch eine Abstimmung die Altersgrenze eines öffentlichen Angebots ändern. Was ist rechtlich maßgeblich?",
       "optionen": [
-        "Nein, eine private Abstimmung ändert keine gesetzlichen Altersgrenzen.",
-        "Ja, wenn alle Beteiligten zustimmen."
+        "Die Mehrheit der anwesenden Personen.",
+        "Die geltende gesetzliche Regelung.",
+        "Die Zustimmung des ältesten Gruppenmitglieds."
       ],
       "richtig": [
-        0
+        1
       ],
       "erklaerung": "Nein, eine private Abstimmung ändert keine gesetzlichen Altersgrenzen.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "jugendschutz-v5-10",
@@ -12137,18 +12141,18 @@ window.PS_EXTRAS = {
         "name": "Jugendschutzgesetz (JuSchG)",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "frage": "Nach dem Jugendschutzgesetz ist ein Kind grundsätzlich unter 14 Jahre alt.",
+      "frage": "Welche Einordnung gilt für eine 13-jährige Person nach dem JuSchG grundsätzlich?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Jugendliche oder Jugendlicher",
+        "Volljährige oder Volljähriger",
+        "Kind"
       ],
       "richtig": [
-        0
+        2
       ],
       "erklaerung": "14 Jahre.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "jugendschutz-v5-11",
@@ -12156,18 +12160,18 @@ window.PS_EXTRAS = {
         "name": "Jugendschutzgesetz (JuSchG)",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "frage": "Jugendliche im Sinne des Jugendschutzgesetzes sind grundsätzlich 14 bis unter 18 Jahre alt.",
+      "frage": "Welche Altersgruppe bezeichnet das JuSchG grundsätzlich als Jugendliche?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "14 bis unter 18 Jahre",
+        "12 bis unter 18 Jahre",
+        "16 bis unter 21 Jahre"
       ],
       "richtig": [
         0
       ],
       "erklaerung": "Bis unter 18 Jahre.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "jugendschutz-v5-12",
@@ -12175,18 +12179,18 @@ window.PS_EXTRAS = {
         "name": "Jugendschutzgesetz (JuSchG)",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "frage": "Die FSK-Freigabe ab 16 im öffentlichen Kino ist lediglich Werbung.",
+      "frage": "Eine 15-jährige Person möchte eine öffentliche FSK-16-Vorstellung besuchen. Welche Regel gilt grundsätzlich?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Begleitung durch irgendeinen Erwachsenen hebt jede FSK-Freigabe auf.",
+        "Die Altersfreigabe muss eingehalten werden.",
+        "Die Freigabe ist nur eine freiwillige Empfehlung."
       ],
       "richtig": [
         1
       ],
       "erklaerung": "Die gesetzliche Altersfreigabe muss eingehalten werden.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "jugendschutz-v5-13",
@@ -12213,18 +12217,18 @@ window.PS_EXTRAS = {
         "name": "Jugendschutzgesetz (JuSchG)",
         "url": "https://www.gesetze-im-internet.de/juschg/"
       },
-      "frage": "Eine mündliche Erlaubnis der Eltern hebt das Verbot der öffentlichen Tabakabgabe an Minderjährige auf.",
+      "frage": "Eine 16-jährige Person hat die Zustimmung ihrer Eltern zum Zigarettenkauf. Was gilt für den Laden?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Die elterliche Zustimmung ersetzt die Altersvoraussetzung.",
+        "Die Zustimmung ist gültig, wenn sie schriftlich vorgelegt wird.",
+        "Das gesetzliche Abgabeverbot bleibt bestehen."
       ],
       "richtig": [
-        1
+        2
       ],
       "erklaerung": "Sie ist verboten.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     }
   ],
   "drogen": [
@@ -12286,10 +12290,11 @@ window.PS_EXTRAS = {
     },
     {
       "id": "drogen-v4-tf-0",
-      "frage": "Eine unbekannte Zusammensetzung kann gesundheitliche Risiken erhöhen.",
+      "frage": "Warum lässt sich das Risiko einer unbekannten Substanz schwer beurteilen?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Zusammensetzung und Wirkstoffgehalt können unbekannt sein.",
+        "Die äußere Form erlaubt eine sichere Bestimmung der Wirkung.",
+        "Der Preis gibt zuverlässig Auskunft über die Reinheit."
       ],
       "richtig": [
         0
@@ -12299,15 +12304,16 @@ window.PS_EXTRAS = {
         "name": "drugcom – Risiken des Konsums",
         "url": "https://www.drugcom.de/haeufig-gestellte-fragen/allgemeine-fragen/wie-reduziere-ich-die-risiken-beim-drogenkonsum/"
       },
-      "typ": "tf",
-      "schwierigkeit": "grundlagen"
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "drogen-v4-tf-1",
-      "frage": "Mischkonsum ist grundsätzlich risikolos.",
+      "frage": "Welche Aussage über Wechselwirkungen beim Mischkonsum ist richtig?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Die Wirkungen entsprechen immer exakt der Summe der Einzelwirkungen.",
+        "Wirkungen und Risiken können sich verändern oder verstärken.",
+        "Die Risiken richten sich ausschließlich nach dem zuerst konsumierten Stoff."
       ],
       "richtig": [
         1
@@ -12317,8 +12323,8 @@ window.PS_EXTRAS = {
         "name": "drugcom – Risiken des Konsums",
         "url": "https://www.drugcom.de/haeufig-gestellte-fragen/allgemeine-fragen/wie-reduziere-ich-die-risiken-beim-drogenkonsum/"
       },
-      "typ": "tf",
-      "schwierigkeit": "grundlagen"
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "drogen-v5-01",
@@ -12326,18 +12332,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Warum kann regelmäßiger Substanzkonsum problematisch werden?",
+      "frage": "Welche langfristige Folge kann regelmäßiger Konsum psychoaktiver Substanzen haben?",
       "optionen": [
-        "Er kann mit Abhängigkeit und gesundheitlichen Schäden verbunden sein.",
-        "Regelmäßigkeit macht jede Substanz sicher."
+        "Ein sicherer Ausschluss späterer Entzugsbeschwerden",
+        "Eine grundsätzlich verringerte Empfindlichkeit gegenüber allen Gesundheitsrisiken",
+        "Abhängigkeit und gesundheitliche Schäden"
       ],
       "richtig": [
-        0
+        2
       ],
       "erklaerung": "Er kann mit Abhängigkeit und gesundheitlichen Schäden verbunden sein.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "drogen-v5-02",
@@ -12364,18 +12370,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Warum ist eine unbekannte Herkunft einer Substanz ein Warnzeichen?",
+      "frage": "Zwei äußerlich ähnliche Substanzen stammen aus unbekannten Quellen. Was ist zu beachten?",
       "optionen": [
-        "Zusammensetzung und Wirkstoffgehalt können unklar sein.",
-        "Unbekannte Herkunft garantiert Reinheit."
+        "Inhaltsstoffe und Wirkstoffgehalt können sich unterscheiden.",
+        "Gleiches Aussehen belegt gleiche Zusammensetzung.",
+        "Gleiche Verpackung schließt Verunreinigungen aus."
       ],
       "richtig": [
         0
       ],
       "erklaerung": "Zusammensetzung und Wirkstoffgehalt können unklar sein.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "drogen-v5-04",
@@ -12402,18 +12408,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Wie kannst du eine Person bei Sorgen über ihren Konsum unterstützen?",
+      "frage": "Ein Freund äußert selbst Zweifel an seinem Konsum. Welche Unterstützung ist angemessen?",
       "optionen": [
-        "Respektvoll ansprechen und Beratung anbieten.",
-        "Sie öffentlich beschämen."
+        "Eine Diagnose allein anhand seiner Aussage festlegen.",
+        "Respektvoll nachfragen und geeignete Beratung anbieten.",
+        "Seine Entscheidung über jede weitere Hilfe ohne Rücksprache übernehmen."
       ],
       "richtig": [
-        0
+        1
       ],
       "erklaerung": "Respektvoll ansprechen und Beratung anbieten.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "drogen-v5-06",
@@ -12421,18 +12427,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Was gilt für Alkohol als psychoaktive Substanz?",
+      "frage": "Eine Person fühlt sich nach Alkoholkonsum subjektiv noch fit. Was kann trotzdem beeinträchtigt sein?",
       "optionen": [
-        "Er kann Wahrnehmung und Reaktionsfähigkeit beeinträchtigen.",
-        "Er verbessert grundsätzlich die Reaktionsfähigkeit."
+        "Ausschließlich die Fähigkeit, Geschmack zu beurteilen",
+        "Nur das Langzeitgedächtnis ohne Einfluss auf Reaktionen",
+        "Wahrnehmung, Aufmerksamkeit und Reaktionsfähigkeit"
       ],
       "richtig": [
-        0
+        2
       ],
       "erklaerung": "Er kann Wahrnehmung und Reaktionsfähigkeit beeinträchtigen.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "drogen-v5-07",
@@ -12440,18 +12446,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Warum ist Konsum vor einer Fahrt gefährlich?",
+      "frage": "Warum kann eine Fahrt nach Substanzkonsum gefährlich sein, obwohl man sich wach fühlt?",
       "optionen": [
-        "Aufmerksamkeit und Reaktion können beeinträchtigt sein.",
-        "Die Teilnahme am Verkehr hebt die Wirkung auf."
+        "Aufmerksamkeit und Reaktion können trotzdem beeinträchtigt sein.",
+        "Das subjektive Wachheitsgefühl bestätigt die Fahrtüchtigkeit.",
+        "Eine Beeinträchtigung tritt nur bei gleichzeitigem Konsum mehrerer Stoffe auf."
       ],
       "richtig": [
         0
       ],
       "erklaerung": "Aufmerksamkeit und Reaktion können beeinträchtigt sein.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "drogen-v5-08",
@@ -12459,18 +12465,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Welche Hilfe bietet eine Suchtberatung?",
+      "frage": "Wofür kann eine Suchtberatungsstelle genutzt werden?",
       "optionen": [
-        "Beratung und Unterstützung bei Problemen mit Konsum.",
-        "Eine Garantie, dass jeder Konsum ohne Risiken bleibt."
+        "Ausschließlich die Bestätigung einer bereits feststehenden Diagnose",
+        "Beratung und Unterstützung bei Konsumproblemen sowie Vermittlung weiterer Hilfe",
+        "Nur die Durchführung gerichtlicher Abstinenznachweise"
       ],
       "richtig": [
-        0
+        1
       ],
       "erklaerung": "Beratung und Unterstützung bei Problemen mit Konsum.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "drogen-v5-09",
@@ -12478,18 +12484,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Ist ein Stoff automatisch harmlos, nur weil er legal erhältlich ist?",
+      "frage": "Eine psychoaktive Substanz ist legal erhältlich. Welche Folgerung ist möglich?",
       "optionen": [
-        "Nein, auch legale Substanzen können schaden.",
-        "Ja, rechtliche Zulässigkeit garantiert Unbedenklichkeit."
+        "Legale Substanzen haben kein Abhängigkeitspotenzial.",
+        "Gesundheitsrisiken bestehen erst nach einem gesetzlichen Verbot.",
+        "Die Legalität allein belegt keine gesundheitliche Unbedenklichkeit."
       ],
       "richtig": [
-        0
+        2
       ],
       "erklaerung": "Nein, auch legale Substanzen können schaden.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "drogen-v5-10",
@@ -12497,18 +12503,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Regelmäßiger Konsum psychoaktiver Substanzen kann zu Abhängigkeit führen.",
+      "frage": "Welche Aussage über regelmäßigen Konsum und Abhängigkeit trifft zu?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Regelmäßiger Konsum kann das Risiko einer Abhängigkeit erhöhen.",
+        "Regelmäßiger Konsum beweist bereits allein eine Abhängigkeit.",
+        "Abhängigkeit ist ausschließlich bei illegalen Substanzen möglich."
       ],
       "richtig": [
         0
       ],
       "erklaerung": "Er kann mit Abhängigkeit und gesundheitlichen Schäden verbunden sein.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "drogen-v5-11",
@@ -12516,18 +12522,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Toleranzentwicklung kann bedeuten, dass dieselbe Menge bei wiederholtem Konsum schwächer wirkt.",
+      "frage": "Dieselbe Menge wirkt nach wiederholtem Konsum schwächer. Welche Erklärung kommt infrage?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Nachweislich vollständige Entgiftung",
+        "Toleranzentwicklung",
+        "Ausschluss körperlicher Gewöhnung"
       ],
       "richtig": [
-        0
+        1
       ],
       "erklaerung": "Die Wirkung einer gleichen Menge kann bei wiederholtem Konsum abnehmen.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "drogen-v5-12",
@@ -12535,18 +12541,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Eine unbekannte Herkunft einer Droge garantiert ihre Reinheit.",
+      "frage": "Eine unbekannte Substanz wird als besonders rein angepriesen. Was kann aus dieser Behauptung allein geschlossen werden?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Die Aussage genügt als Nachweis der Reinheit.",
+        "Ein hoher Preis bestätigt die angegebene Zusammensetzung.",
+        "Reinheit und Wirkstoffgehalt bleiben ohne verlässliche Prüfung unklar."
       ],
       "richtig": [
-        1
+        2
       ],
       "erklaerung": "Zusammensetzung und Wirkstoffgehalt können unklar sein.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "drogen-v5-13",
@@ -12626,39 +12632,41 @@ window.PS_EXTRAS = {
     },
     {
       "id": "vapes-v4-tf-0",
-      "frage": "Ein süßer Geschmack beweist gesundheitliche Unbedenklichkeit.",
+      "frage": "Ein Aerosol schmeckt süß und reizt unmittelbar kaum. Was bedeutet das für die gesundheitliche Beurteilung?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Geschmack und unmittelbares Empfinden sind keine Sicherheitsnachweise.",
+        "Fehlende Reizung beweist, dass keine gesundheitsschädlichen Stoffe enthalten sind.",
+        "Süßer Geschmack verhindert eine Aufnahme von Nikotin."
       ],
       "richtig": [
-        1
+        0
       ],
       "erklaerung": "Aromen sind kein Gesundheitsnachweis.",
       "quelle": {
         "name": "rauchfrei-info – Vapes",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "typ": "tf",
-      "schwierigkeit": "grundlagen"
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "vapes-v4-tf-1",
-      "frage": "Nikotin kann abhängig machen.",
+      "frage": "Welche Eigenschaft von Nikotin ist für regelmäßigen Konsum besonders bedeutsam?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Ein ausschließlich kurzfristiger Geschmackseffekt",
+        "Sein Abhängigkeitspotenzial",
+        "Ein garantierter Schutz vor Gewöhnung"
       ],
       "richtig": [
-        0
+        1
       ],
       "erklaerung": "Nikotin hat ein Abhängigkeitspotenzial.",
       "quelle": {
         "name": "rauchfrei-info – Vapes",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "typ": "tf",
-      "schwierigkeit": "grundlagen"
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "vapes-v5-01",
@@ -12685,18 +12693,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Warum sind Liquids mit Nikotin für Kinder besonders gefährlich?",
+      "frage": "Warum muss nikotinhaltiges Liquid außerhalb der Reichweite von Kindern aufbewahrt werden?",
       "optionen": [
-        "Nikotin kann bei Aufnahme eine Vergiftung verursachen.",
-        "Nikotin ist für Kinder grundsätzlich ungefährlich."
+        "Nikotin ist nur beim Erhitzen gesundheitlich relevant.",
+        "Das Risiko entsteht ausschließlich durch den Akku.",
+        "Aufnahme von Nikotin kann zu einer Vergiftung führen."
       ],
       "richtig": [
-        0
+        2
       ],
       "erklaerung": "Nikotin kann bei Aufnahme eine Vergiftung verursachen.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "vapes-v5-03",
@@ -12704,18 +12712,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Was kann beim häufigen Nikotinkonsum entstehen?",
+      "frage": "Welche Entwicklung kann bei wiederholtem Nikotinkonsum auftreten?",
       "optionen": [
-        "Abhängigkeit.",
-        "Eine garantierte Verbesserung der Lungenfunktion."
+        "Abhängigkeit",
+        "Eine garantiert dauerhafte Abnahme des Konsumverlangens",
+        "Eine vollständige Unempfindlichkeit gegenüber Nebenwirkungen"
       ],
       "richtig": [
         0
       ],
       "erklaerung": "Abhängigkeit.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "vapes-v5-04",
@@ -12761,18 +12769,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Warum ist die Angabe der Inhaltsstoffe relevant?",
+      "frage": "Was kann eine vollständige Inhaltsstoffangabe eines Liquids zur Risikobeurteilung beitragen?",
       "optionen": [
-        "Sie hilft bei der Einschätzung möglicher Risiken.",
-        "Sie beweist, dass keine Risiken bestehen."
+        "Nachweisen, dass beim Erhitzen keine weiteren Stoffe entstehen.",
+        "Informationen über Bestandteile liefern, ohne gesundheitliche Unbedenklichkeit zu beweisen.",
+        "Die Bewertung der Inhalationsrisiken grundsätzlich ersetzen."
       ],
       "richtig": [
-        0
+        1
       ],
       "erklaerung": "Sie hilft bei der Einschätzung möglicher Risiken.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "vapes-v5-07",
@@ -12780,18 +12788,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Was ist eine sinnvolle Unterstützung beim Aufhören?",
+      "frage": "Eine Person möchte mit nikotinhaltigen E-Zigaretten aufhören. Was kann helfen?",
       "optionen": [
-        "Eine qualifizierte Rauchstoppberatung.",
-        "Der Zwang, mehr Nikotin zu konsumieren."
+        "Eine allein auf dem Geschmack beruhende Produktwahl",
+        "Ein Wechsel zu einem beliebigen Produkt ohne Prüfung des Nikotingehalts",
+        "Qualifizierte Beratung zum Rauch- oder Nikotinstopp"
       ],
       "richtig": [
-        0
+        2
       ],
       "erklaerung": "Eine qualifizierte Rauchstoppberatung.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "vapes-v5-08",
@@ -12799,18 +12807,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Was ist bei Liquid auf der Haut sinnvoll?",
+      "frage": "Nikotinhaltiges Liquid gelangt auf die Haut. Welche erste Maßnahme ist sinnvoll?",
       "optionen": [
-        "Kontakt beenden und verunreinigte Haut abwaschen.",
-        "Das Liquid absichtlich weiter auf der Haut verteilen."
+        "Kontakt beenden, verunreinigte Haut abwaschen und bei Beschwerden fachliche Hilfe suchen.",
+        "Die Flüssigkeit auf der Haut vollständig trocknen lassen.",
+        "Die Stelle nur abdecken, ohne das Liquid zu entfernen."
       ],
       "richtig": [
         0
       ],
       "erklaerung": "Kontakt beenden und verunreinigte Haut abwaschen.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "vapes-v5-09",
@@ -12818,18 +12826,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Schützt ein fruchtiger Geschmack vor einer Nikotinabhängigkeit?",
+      "frage": "Zwei nikotinhaltige Liquids unterscheiden sich lediglich im Aroma. Was gilt zum Abhängigkeitspotenzial?",
       "optionen": [
-        "Nein, der Geschmack ändert das Abhängigkeitspotenzial von Nikotin nicht.",
-        "Ja, fruchtige Aromen neutralisieren Nikotin."
+        "Ein fruchtiges Aroma verhindert die Nikotinaufnahme.",
+        "Ein fruchtiges Aroma beseitigt das Abhängigkeitspotenzial von Nikotin nicht.",
+        "Der Geschmack bestimmt unabhängig vom Nikotingehalt das Abhängigkeitspotenzial."
       ],
       "richtig": [
-        0
+        1
       ],
       "erklaerung": "Nein, der Geschmack ändert das Abhängigkeitspotenzial von Nikotin nicht.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "vapes-v5-10",
@@ -12837,18 +12845,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Das Aerosol einer E-Zigarette kann neben Wasser weitere Stoffe enthalten.",
+      "frage": "Welche Bestandteile können im E-Zigaretten-Aerosol vorkommen?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Ausschließlich unverändertes gasförmiges Wasser",
+        "Ausschließlich Sauerstoff und Kohlendioxid",
+        "Tröpfchen, Inhaltsstoffe und beim Erhitzen entstehende Stoffe"
       ],
       "richtig": [
-        0
+        2
       ],
       "erklaerung": "Es kann Inhaltsstoffe und beim Erhitzen entstandene Stoffe enthalten.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "vapes-v5-11",
@@ -12856,18 +12864,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Nikotinhaltiges Liquid kann bei versehentlicher Aufnahme durch Kinder eine Vergiftung verursachen.",
+      "frage": "Ein Kind hat möglicherweise nikotinhaltiges Liquid aufgenommen. Was ist zu beachten?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Eine Vergiftung ist möglich; umgehend fachliche Hilfe beziehungsweise bei schweren Symptomen 112 veranlassen.",
+        "Das Risiko lässt sich allein am Geschmack erkennen.",
+        "Ein Arztkontakt ist erst bei anhaltenden Beschwerden am nächsten Tag nötig."
       ],
       "richtig": [
         0
       ],
       "erklaerung": "Nikotin kann bei Aufnahme eine Vergiftung verursachen.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "vapes-v5-12",
@@ -12875,18 +12883,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Regelmäßiger Nikotinkonsum durch E-Zigaretten verbessert garantiert die Lungenfunktion.",
+      "frage": "Welche Aussage zu regelmäßiger E-Zigarettennutzung und Lungenfunktion ist richtig?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Nikotin verbessert bei jedem Nutzer dauerhaft die Lungenfunktion.",
+        "Stoffe im Aerosol können die Atemwege belasten; eine Verbesserung ist nicht garantiert.",
+        "Eine Belastung der Atemwege ist bei E-Zigaretten grundsätzlich ausgeschlossen."
       ],
       "richtig": [
         1
       ],
       "erklaerung": "Nikotinkonsum kann abhängig machen. Stoffe im Aerosol von E-Zigaretten können die Atemwege reizen oder die Lunge schädigen; eine Verbesserung der Lungenfunktion ist nicht garantiert.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "vapes-v5-13",
@@ -12894,18 +12902,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Ausgediente E-Zigaretten dürfen über die Toilette entsorgt werden.",
+      "frage": "Eine leere Einweg-E-Zigarette enthält einen eingebauten Akku. Wo wird sie abgegeben?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Im normalen Verpackungsmüll",
+        "Im Restmüll, sofern sie nicht mehr dampft",
+        "Bei einer geeigneten Sammel- oder Rückgabestelle für Elektroaltgeräte"
       ],
       "richtig": [
-        1
+        2
       ],
       "erklaerung": "Über geeignete Sammelstellen für Elektroaltgeräte.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "vapes-v5-14",
@@ -12913,18 +12921,18 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Eine auffällig heiße oder beschädigte E-Zigarette sollte weiter aufgeladen und abgedeckt werden.",
+      "frage": "Ein Akku einer E-Zigarette wird beim Laden ungewöhnlich heiß. Was ist bei gefahrloser Möglichkeit sinnvoll?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Laden beenden, Gerät nicht weiterverwenden und fachgerecht behandeln lassen.",
+        "Mit geringerer Ladeleistung weiterladen.",
+        "Abdecken und den Ladevorgang unbeaufsichtigt abschließen."
       ],
       "richtig": [
-        1
+        0
       ],
       "erklaerung": "Nicht weiter benutzen und fachgerecht behandeln lassen.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "vapes-v5-15",
@@ -13006,10 +13014,11 @@ window.PS_EXTRAS = {
     },
     {
       "id": "datenschutz-v4-tf-0",
-      "frage": "Ein Einmalcode für dein Konto sollte an unbekannte Anrufer weitergegeben werden.",
+      "frage": "Ein angeblicher Mitarbeiter fordert telefonisch deinen gerade erhaltenen Login-Code. Warum solltest du ihn nicht nennen?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Der Code dient ausschließlich der Prüfung deiner Telefonnummer.",
+        "Der Code kann den Zugang zu deinem Konto ermöglichen.",
+        "Ein telefonisch übermittelter Code ist automatisch ungültig."
       ],
       "richtig": [
         1
@@ -13019,26 +13028,27 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "typ": "tf",
-      "schwierigkeit": "grundlagen"
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "datenschutz-v4-tf-1",
-      "frage": "Unterschiedliche Passwörter können bei einem Datenleck weitere Konten schützen.",
+      "frage": "Bei einem Shop wird dein Passwort veröffentlicht. Du nutzt für andere Dienste unterschiedliche Passwörter. Welcher Vorteil entsteht?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Das ursprüngliche Datenleck wird dadurch rückgängig gemacht.",
+        "Weitere Schutzmaßnahmen sind dadurch grundsätzlich überflüssig.",
+        "Das veröffentlichte Passwort lässt sich nicht ohne Weiteres für die anderen Konten wiederverwenden."
       ],
       "richtig": [
-        0
+        2
       ],
       "erklaerung": "Wiederverwendete Zugangsdaten erhöhen das Risiko.",
       "quelle": {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "typ": "tf",
-      "schwierigkeit": "grundlagen"
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "datenschutz-v4-order",
@@ -13067,18 +13077,18 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Was ist ein Passwortmanager?",
+      "frage": "Welche Aufgabe hat ein Passwortmanager?",
       "optionen": [
-        "Ein Werkzeug zum sicheren Verwalten von Zugangsdaten.",
-        "Ein Dienst, der Passwörter absichtlich öffentlich postet."
+        "Zugangsdaten geschützt verwalten und bei Bedarf starke Passwörter erzeugen.",
+        "Alle Anmeldungen ohne Prüfung automatisch freigeben.",
+        "Datenlecks beim Anbieter selbst verhindern."
       ],
       "richtig": [
         0
       ],
       "erklaerung": "Ein Werkzeug zum sicheren Verwalten von Zugangsdaten.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "datenschutz-v5-02",
@@ -13086,18 +13096,18 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Warum sind Softwareupdates wichtig?",
+      "frage": "Ein Hersteller veröffentlicht ein Sicherheitsupdate. Warum ist eine zeitnahe Installation sinnvoll?",
       "optionen": [
-        "Sie können bekannte Sicherheitslücken schließen.",
-        "Sie verhindern grundsätzlich jede spätere Sicherheitslücke."
+        "Es macht separate Datensicherungen grundsätzlich unnötig.",
+        "Es kann bekannte Sicherheitslücken schließen.",
+        "Es garantiert die dauerhafte Sicherheit aller Programme."
       ],
       "richtig": [
-        0
+        1
       ],
       "erklaerung": "Sie können bekannte Sicherheitslücken schließen.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "datenschutz-v5-03",
@@ -13124,18 +13134,18 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Wie meldest du dich nach einer verdächtigen Banknachricht an?",
+      "frage": "Eine verdächtige Banknachricht enthält einen Login-Link. Wie prüfst du dein Konto?",
       "optionen": [
-        "Über eine selbst geöffnete bekannte App oder Adresse.",
-        "Über einen unerwartet zugeschickten Link."
+        "Über den Link, wenn das Banklogo korrekt aussieht.",
+        "Durch eine Antwort an den Absender mit deinen Zugangsdaten.",
+        "Über die selbst geöffnete bekannte Bank-App oder Adresse."
       ],
       "richtig": [
-        0
+        2
       ],
       "erklaerung": "Über eine selbst geöffnete bekannte App oder Adresse.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "datenschutz-v5-05",
@@ -13162,18 +13172,18 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Warum sollte ein Gerät eine Bildschirmsperre besitzen?",
+      "frage": "Welche Funktion erfüllt eine Bildschirmsperre bei einem verlorenen Gerät?",
       "optionen": [
-        "Sie erschwert unberechtigten Zugriff.",
-        "Sie veröffentlicht den Geräteinhalt automatisch."
+        "Sie erschwert unberechtigten Zugriff auf gespeicherte Inhalte.",
+        "Sie verhindert automatisch jede Ortung des Geräts.",
+        "Sie ersetzt sämtliche anderen Kontosicherungen."
       ],
       "richtig": [
         0
       ],
       "erklaerung": "Sie erschwert unberechtigten Zugriff.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "datenschutz-v5-07",
@@ -13181,18 +13191,18 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Was ist vor dem Teilen eines fremden privaten Fotos sinnvoll?",
+      "frage": "Du möchtest ein privates Foto einer anderen Person veröffentlichen. Was ist vorher zu klären?",
       "optionen": [
-        "Einverständnis und Rechte klären.",
-        "Das Foto ohne Rücksicht auf die betroffene Person posten."
+        "Nur ob das Foto technisch bearbeitet wurde",
+        "Einwilligung, Verwendungszweck und mögliche Rechte der betroffenen Person",
+        "Nur die Anzahl erwarteter Aufrufe"
       ],
       "richtig": [
-        0
+        1
       ],
       "erklaerung": "Einverständnis und Rechte klären.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "datenschutz-v5-08",
@@ -13200,18 +13210,18 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Warum solltest du ungenutzte Konten prüfen?",
+      "frage": "Warum ist es sinnvoll, nicht mehr genutzte Onlinekonten zu überprüfen?",
       "optionen": [
-        "Nicht benötigte Konten und gespeicherte Daten können zusätzliche Risiken darstellen.",
-        "Jedes ungenutzte Konto ist garantiert sicher."
+        "Ungenutzte Konten löschen sich bei jedem Anbieter automatisch.",
+        "Nicht genutzte Konten können grundsätzlich nicht von Datenlecks betroffen sein.",
+        "Gespeicherte Daten und alte Zugangsdaten können zusätzliche Risiken darstellen."
       ],
       "richtig": [
-        0
+        2
       ],
       "erklaerung": "Nicht benötigte Konten und gespeicherte Daten können zusätzliche Risiken darstellen.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "datenschutz-v5-09",
@@ -13219,18 +13229,18 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Was ist ein sicherer Umgang mit einer unbekannten Dateianlage?",
+      "frage": "Eine unerwartete Nachricht enthält eine Datei von einem bekannten Absender. Was ist sicherer?",
       "optionen": [
-        "Absender und Anlass prüfen, verdächtige Dateien nicht öffnen.",
-        "Jede Anlage sofort ausführen."
+        "Anlass und Absender über einen unabhängigen Weg prüfen, bevor die Datei geöffnet wird.",
+        "Die Datei öffnen, weil der Name des Absenders bekannt ist.",
+        "Die Datei öffnen, sofern die Betreffzeile plausibel klingt."
       ],
       "richtig": [
         0
       ],
       "erklaerung": "Absender und Anlass prüfen, verdächtige Dateien nicht öffnen.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "datenschutz-v5-10",
@@ -13238,18 +13248,18 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Ein Passwortmanager kann helfen, Zugangsdaten zu verwalten.",
+      "frage": "Welchen Vorteil bietet ein Passwortmanager bei vielen Konten?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Er macht ein gutes Masterpasswort überflüssig.",
+        "Er erleichtert die Verwaltung unterschiedlicher starker Zugangsdaten.",
+        "Er verhindert sämtliche Phishingversuche."
       ],
       "richtig": [
-        0
+        1
       ],
       "erklaerung": "Ein Werkzeug zum sicheren Verwalten von Zugangsdaten.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "datenschutz-v5-11",
@@ -13257,18 +13267,18 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Softwareupdates können bekannte Sicherheitslücken schließen.",
+      "frage": "Eine bekannte Schwachstelle wird durch ein Update behoben. Was folgt daraus?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Das Gerät ist danach dauerhaft gegen sämtliche Angriffe geschützt.",
+        "Ein Softwareupdate beseitigt automatisch bereits gestohlene Daten.",
+        "Das Update kann das Risiko einer Ausnutzung dieser Schwachstelle reduzieren."
       ],
       "richtig": [
-        0
+        2
       ],
       "erklaerung": "Sie können bekannte Sicherheitslücken schließen.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "datenschutz-v5-12",
@@ -13276,18 +13286,18 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Ein Backup ist das dauerhafte Löschen aller Dateien.",
+      "frage": "Welche Sicherung schützt besonders vor einer Löschung, die auf andere Geräte synchronisiert wird?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Eine getrennte wiederherstellbare Datensicherung oder geeignete Versionierung",
+        "Ein weiterer synchronisierter Ordner ohne Versionsverlauf",
+        "Ein zusätzliches Gerät mit derselben automatischen Löschsynchronisierung"
       ],
       "richtig": [
-        1
+        0
       ],
       "erklaerung": "Eine zusätzliche Kopie wichtiger Daten.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     }
   ],
   "verkehrszeichen": [
@@ -13348,10 +13358,11 @@ window.PS_EXTRAS = {
     },
     {
       "id": "verkehrszeichen-v4-tf-0",
-      "frage": "Verkehrszeichen gelten nur, wenn jemand zusieht.",
+      "frage": "Eine Straße ist durch ein wirksames Verkehrszeichen gesperrt, eine Kontrolle ist nicht sichtbar. Was gilt?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Das Verbot gilt erst bei Anwesenheit der Polizei.",
+        "Das Verbot gilt unabhängig von sichtbaren Kontrollen.",
+        "Es darf bis zur nächsten Kreuzung ignoriert werden."
       ],
       "richtig": [
         1
@@ -13361,26 +13372,27 @@ window.PS_EXTRAS = {
         "name": "StVO – Anlagen zu Verkehrszeichen",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "typ": "tf",
-      "schwierigkeit": "grundlagen"
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "verkehrszeichen-v4-tf-1",
-      "frage": "Zusatzzeichen können den Geltungsbereich eines Verkehrszeichens näher bestimmen.",
+      "frage": "Unter einem Verkehrszeichen ist ein Zusatzzeichen mit einer Uhrzeit angebracht. Welche Funktion kann es haben?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Die rechtliche Wirkung jedes Hauptzeichens aufheben.",
+        "Das Datum der Aufstellung des Schildes angeben.",
+        "Den zeitlichen Geltungsbereich der Regelung bestimmen."
       ],
       "richtig": [
-        0
+        2
       ],
       "erklaerung": "Sie können beispielsweise Fahrzeugarten oder Zeiten angeben.",
       "quelle": {
         "name": "StVO – Anlagen zu Verkehrszeichen",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "typ": "tf",
-      "schwierigkeit": "grundlagen"
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "verkehrszeichen-v5-01",
@@ -13388,18 +13400,18 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Was kennzeichnet ein rundes Schild mit rotem Rand und der Zahl 70?",
+      "frage": "Ein rundes Schild mit rotem Rand und der Zahl 70 steht an der Straße. Welche Art von Geschwindigkeitsvorgabe enthält es?",
       "optionen": [
-        "Zulässige Höchstgeschwindigkeit 70 km/h.",
-        "Vorgeschriebene Mindestgeschwindigkeit 70 km/h."
+        "Zulässige Höchstgeschwindigkeit 70 km/h",
+        "Vorgeschriebene Mindestgeschwindigkeit 70 km/h",
+        "Empfohlene Richtgeschwindigkeit 70 km/h"
       ],
       "richtig": [
         0
       ],
       "erklaerung": "Zulässige Höchstgeschwindigkeit 70 km/h.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "verkehrszeichen-v5-02",
@@ -13407,18 +13419,18 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Was bedeutet ein blaues rundes Schild mit weißem Pfeil nach rechts?",
+      "frage": "Ein rundes blaues Zeichen mit weißem Pfeil nach rechts steht vor einer Kreuzung. Was bedeutet es grundsätzlich?",
       "optionen": [
-        "Vorgeschriebene Fahrtrichtung rechts.",
-        "Rechtsabbiegen verboten."
+        "Vorfahrt gegenüber Verkehr von rechts",
+        "Vorgeschriebene Fahrtrichtung rechts",
+        "Unverbindliche Empfehlung zum Rechtsabbiegen"
       ],
       "richtig": [
-        0
+        1
       ],
       "erklaerung": "Vorgeschriebene Fahrtrichtung rechts.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "verkehrszeichen-v5-03",
@@ -13502,18 +13514,18 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Was bedeutet ein rundes blaues Schild mit einer weißen Fußgängerfigur?",
+      "frage": "Ein rundes blaues Zeichen zeigt eine weiße Fußgängerfigur. Welche Verkehrsfläche kennzeichnet es?",
       "optionen": [
-        "Gehweg.",
-        "Autobahn."
+        "Gemeinsamen Geh- und Radweg nach Zeichen 240",
+        "Fußgängerüberweg nach Zeichen 350",
+        "Gehweg nach Zeichen 239"
       ],
       "richtig": [
-        0
+        2
       ],
       "erklaerung": "Gehweg.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "verkehrszeichen-v5-08",
@@ -13521,18 +13533,18 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Was zeigt ein dreieckiges Schild mit rotem Rand und Ausrufezeichen?",
+      "frage": "Ein dreieckiges Zeichen mit rotem Rand zeigt ein schwarzes Ausrufezeichen. Was kündigt es an?",
       "optionen": [
-        "Eine Gefahrstelle.",
-        "Einen Taxistand."
+        "Eine Gefahrstelle",
+        "Eine Kreuzung mit Vorfahrt von rechts",
+        "Eine vorgeschriebene Mindestgeschwindigkeit"
       ],
       "richtig": [
         0
       ],
       "erklaerung": "Eine Gefahrstelle.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "verkehrszeichen-v5-09",
@@ -13540,18 +13552,18 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Was bedeutet ein rundes weißes Schild mit rotem Rand und schwarzem Fahrradsymbol?",
+      "frage": "Ein rundes weißes Zeichen mit rotem Rand zeigt ein schwarzes Fahrradsymbol. Welche Regel gilt ohne Ausnahme?",
       "optionen": [
-        "Verbot für den Radverkehr.",
-        "Benutzungspflicht für Radfahrende."
+        "Radverkehr muss diesen Weg benutzen.",
+        "Radverkehr ist verboten.",
+        "Radverkehr hat Vorrang auf dieser Straße."
       ],
       "richtig": [
-        0
+        1
       ],
       "erklaerung": "Verbot für den Radverkehr.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "verkehrszeichen-v5-10",
@@ -13559,18 +13571,18 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Was bedeutet ein Schild mit rotem Kreis und einem waagerechten weißen Balken?",
+      "frage": "Ein rotes rundes Zeichen mit waagerechtem weißem Balken steht vor einer Straße. Was ordnet es grundsätzlich an?",
       "optionen": [
-        "Verbot der Einfahrt.",
-        "Einbahnstraße in beide Richtungen."
+        "Verbot für Fahrzeuge aller Art in beiden Richtungen unabhängig von Beschilderung",
+        "Verbot ausschließlich für parkende Fahrzeuge",
+        "Verbot der Einfahrt aus dieser Richtung"
       ],
       "richtig": [
-        0
+        2
       ],
       "erklaerung": "Verbot der Einfahrt.",
       "schwierigkeit": "anwendung",
-      "typ": "wahl",
-      "lernvariante": false
+      "typ": "wahl"
     },
     {
       "id": "verkehrszeichen-v5-11",
@@ -13578,18 +13590,18 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Ein rundes Schild mit rotem Rand und der Zahl 70 kennzeichnet grundsätzlich eine zulässige Höchstgeschwindigkeit von 70 km/h.",
+      "frage": "Eine ausgeschilderte Höchstgeschwindigkeit beträgt 70 km/h. Dichter Nebel erfordert geringeres Tempo. Welche Aussage ist richtig?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "70 km/h bleiben die Obergrenze; die tatsächliche Geschwindigkeit muss angepasst werden.",
+        "Die ausgeschilderten 70 km/h sind bei jedem Wetter einzuhalten.",
+        "Nebel hebt die ausgeschilderte Obergrenze auf."
       ],
       "richtig": [
         0
       ],
       "erklaerung": "Zulässige Höchstgeschwindigkeit 70 km/h.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "verkehrszeichen-v5-12",
@@ -13597,18 +13609,18 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Ein rundes blaues Schild mit weißem Pfeil nach rechts schreibt die Fahrtrichtung rechts vor.",
+      "frage": "Ein rundes blaues Zeichen mit weißem Pfeil nach rechts steht an einer Kreuzung. Du möchtest geradeaus fahren. Was gilt ohne Ausnahme?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Geradeaus ist erlaubt, wenn kein Gegenverkehr vorhanden ist.",
+        "Die vorgeschriebene Fahrtrichtung muss beachtet werden.",
+        "Der Pfeil gilt nur für Fahrzeuge über 3,5 Tonnen."
       ],
       "richtig": [
-        0
+        1
       ],
       "erklaerung": "Vorgeschriebene Fahrtrichtung rechts.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "verkehrszeichen-v5-13",
@@ -13616,18 +13628,18 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Ein rundes weißes Schild mit rotem Rand ohne Symbol kennzeichnet einen Parkplatz für alle Fahrzeuge.",
+      "frage": "Welche Bedeutung hat Zeichen 250, ein rundes weißes Schild mit rotem Rand ohne Symbol?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Verbot der Einfahrt nur aus einer Richtung wie Zeichen 267",
+        "Verbot ausschließlich für Kraftfahrzeuge",
+        "Verbot für Fahrzeuge aller Art"
       ],
       "richtig": [
-        1
+        2
       ],
       "erklaerung": "Verbot für Fahrzeuge aller Art.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "verkehrszeichen-v5-14",
@@ -13635,18 +13647,18 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Ein rundes blaues Schild mit rotem Rand und rotem Kreuz kennzeichnet einen kostenlosen Parkplatz.",
+      "frage": "Ein rundes blaues Zeichen mit rotem Rand und rotem Kreuz steht am Fahrbahnrand. Was ist dort ohne Ausnahme verboten?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Auch kurzes freiwilliges Halten zum Aussteigenlassen.",
+        "Nur Parken über drei Minuten.",
+        "Nur Parken bei ausgeschaltetem Motor."
       ],
       "richtig": [
-        1
+        0
       ],
       "erklaerung": "Absolutes Haltverbot.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "verkehrszeichen-v5-15",
@@ -13654,18 +13666,18 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Ein rundes blaues Schild mit rotem Rand und einem roten Schrägstrich bedeutet Vorfahrt gewähren.",
+      "frage": "Ein rundes blaues Zeichen mit rotem Rand und einem roten Schrägstrich steht am Fahrbahnrand. Welche Regel gilt grundsätzlich?",
       "optionen": [
-        "Richtig",
-        "Falsch"
+        "Jedes freiwillige Halten ist wie bei Zeichen 283 untersagt.",
+        "Halten bis drei Minuten ist grundsätzlich möglich, Parken grundsätzlich untersagt; Ausnahmen sind zu beachten.",
+        "Parken ist erlaubt, solange die Person im Fahrzeug sitzt."
       ],
       "richtig": [
         1
       ],
       "erklaerung": "Eingeschränktes Haltverbot.",
-      "schwierigkeit": "grundlagen",
-      "typ": "tf",
-      "lernvariante": true
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     }
   ]
 };
