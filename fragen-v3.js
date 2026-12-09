@@ -12595,52 +12595,54 @@ window.PS_EXTRAS = {
     },
     {
       "id": "vapes-v3-2",
-      "frage": "Kann Nikotin abhängig machen?",
+      "frage": "Eine Person nutzt regelmäßig nikotinhaltige E-Zigaretten und hat zunehmend Schwierigkeiten, auf sie zu verzichten. Welcher Zusammenhang ist relevant?",
       "optionen": [
-        "Ja",
-        "Nein",
-        "Nur in Getränken"
+        "Abhängigkeit ist ausschließlich bei Tabakverbrennung möglich.",
+        "Schwierigkeiten beim Verzicht belegen ausschließlich eine Gewohnheit ohne pharmakologischen Einfluss.",
+        "Nikotin kann eine Abhängigkeit verursachen."
       ],
       "richtig": [
-        0
+        2
       ],
-      "erklaerung": "Nikotin hat ein Abhängigkeitspotenzial.",
+      "erklaerung": "Nikotin wirkt im Gehirn und kann abhängig machen.",
       "quelle": {
         "name": "rauchfrei-info – Vapes",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "vapes-v3-3",
-      "frage": "Welche Aussage über nikotinfreie Vapes ist angemessen?",
+      "frage": "Ein Produkt ist als nikotinfrei gekennzeichnet. Welche Gesundheitsfrage bleibt trotzdem relevant?",
       "optionen": [
-        "Auch sie sind nicht automatisch harmlos",
-        "Sie sind grundsätzlich gesund",
-        "Sie bestehen garantiert nur aus Wasser"
+        "Nur die Frage, ob das Produkt eine auffällige Farbe hat.",
+        "Welche Stoffe im Aerosol enthalten sind oder beim Erhitzen entstehen.",
+        "Ausschließlich die Dauer der Akkuladung."
       ],
       "richtig": [
-        0
+        1
       ],
-      "erklaerung": "Beim Erhitzen und Inhalieren können gesundheitlich bedenkliche Stoffe entstehen.",
+      "erklaerung": "Auch nikotinfreie Aerosole können andere gesundheitlich relevante Stoffe enthalten.",
       "quelle": {
         "name": "rauchfrei-info – Vapes",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "vapes-v4-tf-0",
-      "frage": "Ein Aerosol schmeckt süß und reizt unmittelbar kaum. Was bedeutet das für die gesundheitliche Beurteilung?",
+      "frage": "Das Aerosol einer E-Zigarette schmeckt süß und reizt unmittelbar kaum. Was folgt daraus?",
       "optionen": [
-        "Geschmack und unmittelbares Empfinden sind keine Sicherheitsnachweise.",
-        "Fehlende Reizung beweist, dass keine gesundheitsschädlichen Stoffe enthalten sind.",
-        "Süßer Geschmack verhindert eine Aufnahme von Nikotin."
+        "Das unmittelbare Empfinden ist kein zuverlässiger Nachweis gesundheitlicher Sicherheit.",
+        "Fehlende Reizung beweist, dass keine Stoffe in die Atemwege gelangen.",
+        "Süßer Geschmack belegt, dass alle Bestandteile zur Inhalation geeignet sind."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Aromen sind kein Gesundheitsnachweis.",
+      "erklaerung": "Geschmack und kurzfristige Empfindung erlauben keine umfassende Risikobeurteilung.",
       "quelle": {
         "name": "rauchfrei-info – Vapes",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
@@ -12650,16 +12652,16 @@ window.PS_EXTRAS = {
     },
     {
       "id": "vapes-v4-tf-1",
-      "frage": "Welche Eigenschaft von Nikotin ist für regelmäßigen Konsum besonders bedeutsam?",
+      "frage": "Eine Person bemerkt, dass sie regelmäßig an den nächsten Nikotinkonsum denkt. Welche Eigenschaft des Stoffes ist dabei besonders relevant?",
       "optionen": [
-        "Ein ausschließlich kurzfristiger Geschmackseffekt",
-        "Sein Abhängigkeitspotenzial",
-        "Ein garantierter Schutz vor Gewöhnung"
+        "Seine ausschließliche Wirkung als Geschmacksstoff.",
+        "Seine Eigenschaft, beim Erhitzen grundsätzlich vollständig unwirksam zu werden.",
+        "Sein Abhängigkeitspotenzial."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "Nikotin hat ein Abhängigkeitspotenzial.",
+      "erklaerung": "Nikotin kann starkes Verlangen und Abhängigkeit verursachen.",
       "quelle": {
         "name": "rauchfrei-info – Vapes",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
@@ -12692,16 +12694,16 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Warum muss nikotinhaltiges Liquid außerhalb der Reichweite von Kindern aufbewahrt werden?",
+      "frage": "Ein nikotinhaltiger Nachfüllbehälter steht in Reichweite eines Kleinkinds. Warum ist dies gefährlich?",
       "optionen": [
-        "Nikotin ist nur beim Erhitzen gesundheitlich relevant.",
-        "Das Risiko entsteht ausschließlich durch den Akku.",
-        "Aufnahme von Nikotin kann zu einer Vergiftung führen."
+        "Das Risiko besteht ausschließlich, wenn das Gerät eingeschaltet ist.",
+        "Flüssiges Nikotin ist bei versehentlicher Aufnahme grundsätzlich weniger relevant als Aerosol.",
+        "Eine versehentliche Aufnahme kann eine Nikotinvergiftung verursachen."
       ],
       "richtig": [
         2
       ],
-      "erklaerung": "Nikotin kann bei Aufnahme eine Vergiftung verursachen.",
+      "erklaerung": "Nikotinhaltige Flüssigkeiten müssen vor unbeabsichtigter Aufnahme geschützt werden.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12711,16 +12713,16 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Welche Entwicklung kann bei wiederholtem Nikotinkonsum auftreten?",
+      "frage": "Eine Person verwendet Nikotin regelmäßig und stellt fest, dass ihr der Verzicht zunehmend schwerfällt. Welche Entwicklung ist möglich?",
       "optionen": [
-        "Abhängigkeit",
-        "Eine garantiert dauerhafte Abnahme des Konsumverlangens",
-        "Eine vollständige Unempfindlichkeit gegenüber Nebenwirkungen"
+        "Eine grundsätzlich dauerhaft verbesserte Verträglichkeit aller Schadstoffe.",
+        "Eine Nikotinabhängigkeit.",
+        "Eine vollständige Anpassung ohne verbleibendes Abhängigkeitspotenzial."
       ],
       "richtig": [
-        0
+        1
       ],
-      "erklaerung": "Abhängigkeit.",
+      "erklaerung": "Wiederholte Nikotinaufnahme kann Abhängigkeit begünstigen.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12768,16 +12770,16 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Was kann eine vollständige Inhaltsstoffangabe eines Liquids zur Risikobeurteilung beitragen?",
+      "frage": "Eine Inhaltsstoffliste nennt alle Zutaten eines Liquids. Welche Information liefert sie nicht automatisch?",
       "optionen": [
-        "Nachweisen, dass beim Erhitzen keine weiteren Stoffe entstehen.",
-        "Informationen über Bestandteile liefern, ohne gesundheitliche Unbedenklichkeit zu beweisen.",
-        "Die Bewertung der Inhalationsrisiken grundsätzlich ersetzen."
+        "Die vom Hersteller angegebenen Ausgangsstoffe.",
+        "Hinweise darauf, ob bestimmte deklarierte Stoffe enthalten sind.",
+        "Eine vollständige Aussage über die gesundheitlichen Auswirkungen beim Erhitzen und Inhalieren."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "Sie hilft bei der Einschätzung möglicher Risiken.",
+      "erklaerung": "Die Inhaltsstoffliste allein ersetzt keine gesundheitliche Bewertung des Aerosols.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12787,16 +12789,16 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Eine Person möchte mit nikotinhaltigen E-Zigaretten aufhören. Was kann helfen?",
+      "frage": "Eine Person hat bereits mehrere Versuche unternommen, auf E-Zigaretten mit Nikotin zu verzichten. Welche Hilfestellung ist geeignet?",
       "optionen": [
-        "Eine allein auf dem Geschmack beruhende Produktwahl",
-        "Ein Wechsel zu einem beliebigen Produkt ohne Prüfung des Nikotingehalts",
-        "Qualifizierte Beratung zum Rauch- oder Nikotinstopp"
+        "Ausschließlich eine neue Geschmacksrichtung wählen.",
+        "Fachliche Beratung zu geeigneten Strategien und Unterstützung bei Rückfällen.",
+        "Den Erfolg allein daran messen, ob beim ersten Versuch keinerlei Verlangen auftritt."
       ],
       "richtig": [
-        2
+        1
       ],
-      "erklaerung": "Eine qualifizierte Rauchstoppberatung.",
+      "erklaerung": "Beratung kann helfen, realistische Strategien und Unterstützungsmöglichkeiten zu entwickeln.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12806,16 +12808,16 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Nikotinhaltiges Liquid gelangt auf die Haut. Welche erste Maßnahme ist sinnvoll?",
+      "frage": "Nikotinhaltiges Liquid gelangt versehentlich auf die Haut. Welche Sofortmaßnahme ist sinnvoll?",
       "optionen": [
-        "Kontakt beenden, verunreinigte Haut abwaschen und bei Beschwerden fachliche Hilfe suchen.",
-        "Die Flüssigkeit auf der Haut vollständig trocknen lassen.",
-        "Die Stelle nur abdecken, ohne das Liquid zu entfernen."
+        "Kontakt beenden, verunreinigte Haut mit Wasser abwaschen und bei Beschwerden fachliche Hilfe suchen.",
+        "Die Flüssigkeit zunächst auf der Haut trocknen lassen und danach entfernen.",
+        "Die Stelle nur abdecken, um weiteren Kontakt mit Luft zu verhindern."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Kontakt beenden und verunreinigte Haut abwaschen.",
+      "erklaerung": "Nikotin kann über die Haut aufgenommen werden; bei Beschwerden fachlichen Rat einholen.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12825,16 +12827,16 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Zwei nikotinhaltige Liquids unterscheiden sich lediglich im Aroma. Was gilt zum Abhängigkeitspotenzial?",
+      "frage": "Zwei nikotinhaltige Liquids unterscheiden sich lediglich im Aroma. Welche Schlussfolgerung zum Abhängigkeitspotenzial ist zulässig?",
       "optionen": [
-        "Ein fruchtiges Aroma verhindert die Nikotinaufnahme.",
-        "Ein fruchtiges Aroma beseitigt das Abhängigkeitspotenzial von Nikotin nicht.",
-        "Der Geschmack bestimmt unabhängig vom Nikotingehalt das Abhängigkeitspotenzial."
+        "Ein fruchtiges Aroma verhindert die Wirkung von Nikotin im Gehirn.",
+        "Das Abhängigkeitspotenzial lässt sich ausschließlich am Aroma erkennen.",
+        "Ein fruchtiges Aroma beseitigt das Abhängigkeitspotenzial von Nikotin nicht."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "Nein, der Geschmack ändert das Abhängigkeitspotenzial von Nikotin nicht.",
+      "erklaerung": "Die Nikotinwirkung ist nicht durch einen angenehmen Geschmack aufgehoben.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12844,16 +12846,16 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Welche Bestandteile können im E-Zigaretten-Aerosol vorkommen?",
+      "frage": "Ein Liquid wird erhitzt und bildet ein Aerosol. Welche Unterscheidung ist für die Gesundheitsbewertung besonders wichtig?",
       "optionen": [
-        "Ausschließlich unverändertes gasförmiges Wasser",
-        "Ausschließlich Sauerstoff und Kohlendioxid",
-        "Tröpfchen, Inhaltsstoffe und beim Erhitzen entstehende Stoffe"
+        "Zwischen sichtbarer und unsichtbarer Wolke als alleinigem Sicherheitsmaßstab.",
+        "Zwischen ursprünglichen Inhaltsstoffen und zusätzlich beim Erhitzen entstehenden Stoffen.",
+        "Zwischen hellem und dunklem Gerätegehäuse."
       ],
       "richtig": [
-        2
+        1
       ],
-      "erklaerung": "Es kann Inhaltsstoffe und beim Erhitzen entstandene Stoffe enthalten.",
+      "erklaerung": "Die Zusammensetzung des eingeatmeten Aerosols kann sich von der ursprünglichen Flüssigkeit unterscheiden.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12863,16 +12865,16 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Ein Kind hat möglicherweise nikotinhaltiges Liquid aufgenommen. Was ist zu beachten?",
+      "frage": "Ein Kind hat möglicherweise nikotinhaltiges Liquid aufgenommen, zeigt aber noch keine Beschwerden. Was gilt?",
       "optionen": [
-        "Eine Vergiftung ist möglich; umgehend fachliche Hilfe beziehungsweise bei schweren Symptomen 112 veranlassen.",
-        "Das Risiko lässt sich allein am Geschmack erkennen.",
-        "Ein Arztkontakt ist erst bei anhaltenden Beschwerden am nächsten Tag nötig."
+        "Zeitnah Giftnotruf kontaktieren; bei schweren Symptomen oder Lebensgefahr 112.",
+        "Fehlende Beschwerden schließen eine Vergiftung aus.",
+        "Erst bei Erbrechen kann eine fachliche Abklärung sinnvoll sein."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Nikotin kann bei Aufnahme eine Vergiftung verursachen.",
+      "erklaerung": "Bei einer möglichen Nikotinaufnahme sollte fachlicher Rat nicht verzögert werden.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12882,16 +12884,16 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Welche Aussage zu regelmäßiger E-Zigarettennutzung und Lungenfunktion ist richtig?",
+      "frage": "Eine Person berichtet, sie könne nach dem Umstieg auf eine E-Zigarette subjektiv besser atmen. Was lässt sich daraus ableiten?",
       "optionen": [
-        "Nikotin verbessert bei jedem Nutzer dauerhaft die Lungenfunktion.",
-        "Stoffe im Aerosol können die Atemwege belasten; eine Verbesserung ist nicht garantiert.",
-        "Eine Belastung der Atemwege ist bei E-Zigaretten grundsätzlich ausgeschlossen."
+        "Die Besserung zeigt, dass das Aerosol keine Atemwegsbelastung verursacht.",
+        "Jede E-Zigarette verbessert deshalb bei regelmäßiger Verwendung die Lungenfunktion.",
+        "Die subjektive Besserung beweist nicht, dass regelmäßiges Vapen die Lungenfunktion verbessert oder unbedenklich ist."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "Nikotinkonsum kann abhängig machen. Stoffe im Aerosol von E-Zigaretten können die Atemwege reizen oder die Lunge schädigen; eine Verbesserung der Lungenfunktion ist nicht garantiert.",
+      "erklaerung": "Subjektives Empfinden allein erlaubt keine allgemeine gesundheitliche Bewertung.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12901,16 +12903,16 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Eine leere Einweg-E-Zigarette enthält einen eingebauten Akku. Wo wird sie abgegeben?",
+      "frage": "Eine Einweg-E-Zigarette ist leer, der fest eingebaute Akku kann nicht gefahrlos entnommen werden. Welche Entsorgung ist richtig?",
       "optionen": [
-        "Im normalen Verpackungsmüll",
-        "Im Restmüll, sofern sie nicht mehr dampft",
-        "Bei einer geeigneten Sammel- oder Rückgabestelle für Elektroaltgeräte"
+        "Den Akku selbst aus dem Gerät herausbrechen und den Rest in den Verpackungsmüll geben.",
+        "Das vollständige Gerät bei einer geeigneten Elektroaltgeräte-Sammelstelle abgeben.",
+        "Das vollständige Gerät im Restmüll entsorgen, sofern es nicht mehr funktioniert."
       ],
       "richtig": [
-        2
+        1
       ],
-      "erklaerung": "Über geeignete Sammelstellen für Elektroaltgeräte.",
+      "erklaerung": "Elektroaltgeräte mit fest eingebautem Akku sind über geeignete Sammelwege abzugeben.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12920,16 +12922,16 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Ein Akku einer E-Zigarette wird beim Laden ungewöhnlich heiß. Was ist bei gefahrloser Möglichkeit sinnvoll?",
+      "frage": "Beim Laden einer E-Zigarette treten ungewöhnliche Hitze und Verformung auf. Was ist sinnvoll, sofern gefahrlos möglich?",
       "optionen": [
-        "Laden beenden, Gerät nicht weiterverwenden und fachgerecht behandeln lassen.",
-        "Mit geringerer Ladeleistung weiterladen.",
-        "Abdecken und den Ladevorgang unbeaufsichtigt abschließen."
+        "Laden und Nutzung beenden und fachgerechte Behandlung des beschädigten Geräts klären.",
+        "Nur den Ladestrom reduzieren und weiterladen.",
+        "Den Akku allein anhand der Ladestandsanzeige als sicher beurteilen."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Nicht weiter benutzen und fachgerecht behandeln lassen.",
+      "erklaerung": "Ungewöhnliche Hitze und Verformung können auf einen gefährlichen Defekt hinweisen.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13013,16 +13015,16 @@ window.PS_EXTRAS = {
     },
     {
       "id": "datenschutz-v4-tf-0",
-      "frage": "Ein angeblicher Mitarbeiter fordert telefonisch deinen gerade erhaltenen Login-Code. Warum solltest du ihn nicht nennen?",
+      "frage": "Ein angeblicher Support-Mitarbeiter verlangt telefonisch deinen aktuellen Anmeldecode, um dein Konto zu schützen. Welche Gefahr besteht?",
       "optionen": [
-        "Der Code dient ausschließlich der Prüfung deiner Telefonnummer.",
-        "Der Code kann den Zugang zu deinem Konto ermöglichen.",
-        "Ein telefonisch übermittelter Code ist automatisch ungültig."
+        "Ein Anmeldecode dient nur der Identifikation gegenüber dem Support.",
+        "Der Code könnte zum Abschluss einer unberechtigten Anmeldung verwendet werden.",
+        "Ein Code ist ungefährlich, solange du das zugehörige Passwort nicht gleichzeitig nennst."
       ],
       "richtig": [
         1
       ],
-      "erklaerung": "Einmalcodes können Zugang zu deinem Konto ermöglichen.",
+      "erklaerung": "Anmeldecodes sind vertrauliche Sicherheitsmerkmale.",
       "quelle": {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
@@ -13032,16 +13034,16 @@ window.PS_EXTRAS = {
     },
     {
       "id": "datenschutz-v4-tf-1",
-      "frage": "Bei einem Shop wird dein Passwort veröffentlicht. Du nutzt für andere Dienste unterschiedliche Passwörter. Welcher Vorteil entsteht?",
+      "frage": "Dein Shop-Passwort wird veröffentlicht, für alle anderen Konten verwendest du jeweils unterschiedliche Passwörter. Welcher Vorteil besteht?",
       "optionen": [
-        "Das ursprüngliche Datenleck wird dadurch rückgängig gemacht.",
-        "Weitere Schutzmaßnahmen sind dadurch grundsätzlich überflüssig.",
-        "Das veröffentlichte Passwort lässt sich nicht ohne Weiteres für die anderen Konten wiederverwenden."
+        "Das veröffentlichte Passwort lässt sich nicht ohne Weiteres für andere Konten wiederverwenden.",
+        "Das Datenleck hat dadurch keine Folgen für das betroffene Shopkonto.",
+        "Alle anderen Konten sind gegen jede Form von Angriff vollständig geschützt."
       ],
       "richtig": [
-        2
+        0
       ],
-      "erklaerung": "Wiederverwendete Zugangsdaten erhöhen das Risiko.",
+      "erklaerung": "Einzigartige Passwörter begrenzen die Reichweite eines einzelnen Datenlecks.",
       "quelle": {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
@@ -13051,24 +13053,22 @@ window.PS_EXTRAS = {
     },
     {
       "id": "datenschutz-v4-order",
-      "frage": "Ordne die Schritte bei einer verdächtigen Login-Nachricht.",
+      "frage": "Eine angebliche Login-Warnung enthält einen Link zu einem unbekannten Dienst. Welche Prüfstrategie ist sinnvoll?",
       "optionen": [
-        "Link nicht öffnen",
-        "Dienst über bekannten Weg aufrufen",
-        "Nachricht und Konto prüfen"
+        "Link öffnen, persönliche Daten eingeben und erst danach die Domain überprüfen.",
+        "Den Absender über dieselbe Nachricht nach dem korrekten Link fragen.",
+        "Link nicht verwenden, den bekannten Dienst selbst öffnen und dort Kontoaktivität prüfen."
       ],
       "richtig": [
-        0,
-        1,
         2
       ],
-      "erklaerung": "Nutze einen vertrauenswürdigen Kontaktweg.",
+      "erklaerung": "Unabhängige Wege vermeiden die Nutzung möglicherweise manipulierter Links.",
       "quelle": {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "typ": "order",
-      "schwierigkeit": "vertiefung"
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "datenschutz-v5-01",
@@ -13076,16 +13076,16 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Welche Aufgabe hat ein Passwortmanager?",
+      "frage": "Du verwaltest zahlreiche Konten mit jeweils unterschiedlichen starken Passwörtern. Welche Funktion erfüllt ein geeigneter Passwortmanager?",
       "optionen": [
-        "Zugangsdaten geschützt verwalten und bei Bedarf starke Passwörter erzeugen.",
-        "Alle Anmeldungen ohne Prüfung automatisch freigeben.",
-        "Datenlecks beim Anbieter selbst verhindern."
+        "Er ersetzt grundsätzlich jede zusätzliche Anmeldebestätigung.",
+        "Er unterstützt geschützte Speicherung und Erzeugung individueller Zugangsdaten.",
+        "Er verhindert, dass ein Dienst jemals von einem Datenleck betroffen ist."
       ],
       "richtig": [
-        0
+        1
       ],
-      "erklaerung": "Ein Werkzeug zum sicheren Verwalten von Zugangsdaten.",
+      "erklaerung": "Passwortmanager erleichtern die Nutzung starker, einzigartiger Passwörter.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13095,16 +13095,16 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Ein Hersteller veröffentlicht ein Sicherheitsupdate. Warum ist eine zeitnahe Installation sinnvoll?",
+      "frage": "Ein Sicherheitsupdate für eine häufig verwendete App steht bereit. Welche Maßnahme ist sinnvoll?",
       "optionen": [
-        "Es macht separate Datensicherungen grundsätzlich unnötig.",
-        "Es kann bekannte Sicherheitslücken schließen.",
-        "Es garantiert die dauerhafte Sicherheit aller Programme."
+        "Es aus einer verlässlichen Quelle zeitnah installieren.",
+        "Es ausschließlich dann installieren, wenn die App sichtbar nicht mehr funktioniert.",
+        "Es durch eine Passwortänderung ersetzen und die Schwachstelle bestehen lassen."
       ],
       "richtig": [
-        1
+        0
       ],
-      "erklaerung": "Sie können bekannte Sicherheitslücken schließen.",
+      "erklaerung": "Updates können bekannte Sicherheitslücken beheben.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13133,16 +13133,16 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Eine verdächtige Banknachricht enthält einen Login-Link. Wie prüfst du dein Konto?",
+      "frage": "Eine angebliche Banknachricht fordert dich zur Überprüfung einer Transaktion auf. Wie kontrollierst du sie sicher?",
       "optionen": [
-        "Über den Link, wenn das Banklogo korrekt aussieht.",
-        "Durch eine Antwort an den Absender mit deinen Zugangsdaten.",
-        "Über die selbst geöffnete bekannte Bank-App oder Adresse."
+        "Die Bank-App oder bekannte Bankadresse selbst öffnen und dort die Transaktion prüfen.",
+        "Den enthaltenen Link verwenden, wenn das Banklogo korrekt ist.",
+        "Die Nachricht beantworten und deine Kontodaten zur Bestätigung nennen."
       ],
       "richtig": [
-        2
+        0
       ],
-      "erklaerung": "Über eine selbst geöffnete bekannte App oder Adresse.",
+      "erklaerung": "Ein unabhängiger Zugangsweg schützt vor gefälschten Login-Seiten.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13171,16 +13171,16 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Welche Funktion erfüllt eine Bildschirmsperre bei einem verlorenen Gerät?",
+      "frage": "Dein entsperrtes Smartphone enthält private Nachrichten und Kontoinformationen. Welche Schutzfunktion bietet eine sichere Bildschirmsperre bei Verlust?",
       "optionen": [
-        "Sie erschwert unberechtigten Zugriff auf gespeicherte Inhalte.",
-        "Sie verhindert automatisch jede Ortung des Geräts.",
-        "Sie ersetzt sämtliche anderen Kontosicherungen."
+        "Sie erschwert unberechtigten Zugriff, sobald das Gerät gesperrt ist.",
+        "Sie löscht automatisch alle Daten bei jedem Verlust.",
+        "Sie verhindert sämtliche Angriffe auf bereits synchronisierte Onlinekonten."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Sie erschwert unberechtigten Zugriff.",
+      "erklaerung": "Eine Bildschirmsperre ist ein wichtiger Schutz für lokalen Gerätezugriff.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13190,16 +13190,16 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Du möchtest ein privates Foto einer anderen Person veröffentlichen. Was ist vorher zu klären?",
+      "frage": "Du möchtest ein privates Foto eines Freundes auf einem öffentlichen Profil veröffentlichen. Was ist vorher zu klären?",
       "optionen": [
-        "Nur ob das Foto technisch bearbeitet wurde",
-        "Einwilligung, Verwendungszweck und mögliche Rechte der betroffenen Person",
-        "Nur die Anzahl erwarteter Aufrufe"
+        "Nur, ob dein Profil ausreichend viele Follower hat.",
+        "Nur, ob du das Foto selbst aufgenommen hast.",
+        "Einwilligung oder andere tragfähige Rechtsgrundlage, geplanter Zweck und Rechte der abgebildeten Person."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "Einverständnis und Rechte klären.",
+      "erklaerung": "Private Fotos dürfen nicht beliebig veröffentlicht werden.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13209,16 +13209,16 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Warum ist es sinnvoll, nicht mehr genutzte Onlinekonten zu überprüfen?",
+      "frage": "Du nutzt ein Onlinekonto seit Jahren nicht mehr. Welcher Grund spricht für eine Überprüfung oder gegebenenfalls Löschung?",
       "optionen": [
-        "Ungenutzte Konten löschen sich bei jedem Anbieter automatisch.",
-        "Nicht genutzte Konten können grundsätzlich nicht von Datenlecks betroffen sein.",
-        "Gespeicherte Daten und alte Zugangsdaten können zusätzliche Risiken darstellen."
+        "Ungenutzte Konten verlieren grundsätzlich nach einem Jahr sämtliche gespeicherten Daten.",
+        "Gespeicherte Daten und alte Zugangsdaten können zusätzliche Risiken darstellen.",
+        "Nicht verwendete Passwörter sind automatisch gegen Datenlecks geschützt."
       ],
       "richtig": [
-        2
+        1
       ],
-      "erklaerung": "Nicht benötigte Konten und gespeicherte Daten können zusätzliche Risiken darstellen.",
+      "erklaerung": "Auch inaktive Konten können Daten und Zugangsinformationen enthalten.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13228,16 +13228,16 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Eine unerwartete Nachricht enthält eine Datei von einem bekannten Absender. Was ist sicherer?",
+      "frage": "Du erhältst unerwartet einen Dateianhang von einem bekannten Kontakt. Die Nachricht wirkt ungewöhnlich. Was ist sinnvoll?",
       "optionen": [
-        "Anlass und Absender über einen unabhängigen Weg prüfen, bevor die Datei geöffnet wird.",
-        "Die Datei öffnen, weil der Name des Absenders bekannt ist.",
-        "Die Datei öffnen, sofern die Betreffzeile plausibel klingt."
+        "Anlass und Absender über einen unabhängigen Weg prüfen, bevor du die Datei öffnest.",
+        "Datei öffnen, da ein bekannter Absender eine Manipulation ausschließt.",
+        "Nur den Dateinamen prüfen und bei plausibler Bezeichnung öffnen."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Absender und Anlass prüfen, verdächtige Dateien nicht öffnen.",
+      "erklaerung": "Auch Konten bekannter Kontakte können missbraucht werden.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13247,16 +13247,16 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Welchen Vorteil bietet ein Passwortmanager bei vielen Konten?",
+      "frage": "Ein Passwortmanager erzeugt für jedes Konto ein anderes starkes Passwort. Welcher zusätzliche Sicherheitsvorteil entsteht?",
       "optionen": [
-        "Er macht ein gutes Masterpasswort überflüssig.",
-        "Er erleichtert die Verwaltung unterschiedlicher starker Zugangsdaten.",
-        "Er verhindert sämtliche Phishingversuche."
+        "Der Passwortmanager verhindert jedes zukünftige Datenleck beim jeweiligen Dienst.",
+        "Der Passwortmanager macht eine sichere Hauptanmeldung unnötig.",
+        "Ein einzelnes geleaktes Passwort gefährdet nicht unmittelbar alle anderen Konten durch Wiederverwendung."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "Ein Werkzeug zum sicheren Verwalten von Zugangsdaten.",
+      "erklaerung": "Unterschiedliche Passwörter begrenzen die Folgen eines Lecks.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13266,16 +13266,16 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Eine bekannte Schwachstelle wird durch ein Update behoben. Was folgt daraus?",
+      "frage": "Eine App wurde aktualisiert und eine bestimmte bekannte Sicherheitslücke behoben. Was lässt sich daraus ableiten?",
       "optionen": [
-        "Das Gerät ist danach dauerhaft gegen sämtliche Angriffe geschützt.",
-        "Ein Softwareupdate beseitigt automatisch bereits gestohlene Daten.",
-        "Das Update kann das Risiko einer Ausnutzung dieser Schwachstelle reduzieren."
+        "Die App ist nun gegen sämtliche bekannten und unbekannten Angriffe geschützt.",
+        "Das Risiko dieser konkreten Schwachstelle kann sinken, andere Risiken bleiben möglich.",
+        "Das Update macht alle anderen Schutzmaßnahmen dauerhaft überflüssig."
       ],
       "richtig": [
-        2
+        1
       ],
-      "erklaerung": "Sie können bekannte Sicherheitslücken schließen.",
+      "erklaerung": "Sicherheitsupdates reduzieren konkrete Risiken, bieten aber keine umfassende Garantie.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13285,16 +13285,16 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Welche Sicherung schützt besonders vor einer Löschung, die auf andere Geräte synchronisiert wird?",
+      "frage": "Eine gelöschte Datei verschwindet wegen automatischer Synchronisierung auch von anderen Geräten. Welche Sicherungsstrategie bietet zusätzlichen Schutz?",
       "optionen": [
-        "Eine getrennte wiederherstellbare Datensicherung oder geeignete Versionierung",
-        "Ein weiterer synchronisierter Ordner ohne Versionsverlauf",
-        "Ein zusätzliches Gerät mit derselben automatischen Löschsynchronisierung"
+        "Eine getrennte wiederherstellbare Datensicherung oder geeignete Versionierung.",
+        "Ein weiterer synchronisierter Ordner ohne frühere Versionen.",
+        "Ein zweites Gerät, das jede Löschung unmittelbar übernimmt."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Eine zusätzliche Kopie wichtiger Daten.",
+      "erklaerung": "Synchronisierung ersetzt nicht zwingend eine unabhängige Datensicherung.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     }
@@ -13321,52 +13321,54 @@ window.PS_EXTRAS = {
     },
     {
       "id": "verkehrszeichen-v3-2",
-      "frage": "Was bedeutet ein rundes blaues Zeichen mit weißem Fahrrad grundsätzlich?",
+      "frage": "Ein runder blauer Kreis mit weißem Fahrradsymbol kennzeichnet eine Verkehrsfläche. Welche Bedeutung hat das Zeichen grundsätzlich?",
       "optionen": [
-        "Radweg",
-        "Verbot für Fahrräder",
-        "Autobahn"
+        "Radweg mit der für Radfahrende geltenden Benutzungspflicht, sofern die Voraussetzungen erfüllt sind.",
+        "Unverbindliche Empfehlung eines Fahrradwegs ohne weitere rechtliche Wirkung.",
+        "Verbot für Radverkehr auf der gekennzeichneten Fläche."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Zeichen 237 bezeichnet einen Radweg.",
+      "erklaerung": "Zeichen 237 kennzeichnet den Radweg; weitere Fahrzeuggruppen können nach besonderen Regeln zugelassen sein.",
       "quelle": {
         "name": "StVO – Anlagen zu Verkehrszeichen",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "verkehrszeichen-v3-3",
-      "frage": "Was bedeutet ein rundes rotes Zeichen mit waagerechtem weißem Balken?",
+      "frage": "Vor dir steht ein rotes rundes Zeichen mit waagerechtem weißem Balken. Was unterscheidet es von einem allgemeinen Fahrzeugverbot?",
       "optionen": [
-        "Verbot der Einfahrt",
-        "Parkplatz",
-        "Vorfahrtstraße"
+        "Es verbietet den Aufenthalt sämtlicher Verkehrsteilnehmer in der Straße.",
+        "Es ordnet ausschließlich für den Gegenverkehr eine Geschwindigkeitsgrenze an.",
+        "Es verbietet die Einfahrt aus der gekennzeichneten Richtung."
       ],
       "richtig": [
-        0
+        2
       ],
-      "erklaerung": "Zeichen 267 verbietet die Einfahrt aus dieser Richtung.",
+      "erklaerung": "Zeichen 267 bedeutet Verbot der Einfahrt.",
       "quelle": {
         "name": "StVO – Anlagen zu Verkehrszeichen",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "anwendung",
+      "typ": "wahl"
     },
     {
       "id": "verkehrszeichen-v4-tf-0",
-      "frage": "Eine Straße ist durch ein wirksames Verkehrszeichen gesperrt, eine Kontrolle ist nicht sichtbar. Was gilt?",
+      "frage": "Eine Straße ist mit einem wirksamen Verbotszeichen gesperrt, es sind keine Polizeikräfte zu sehen. Was gilt?",
       "optionen": [
-        "Das Verbot gilt erst bei Anwesenheit der Polizei.",
+        "Das Verbot gilt erst, wenn eine Kontrolle ausdrücklich angekündigt wurde.",
         "Das Verbot gilt unabhängig von sichtbaren Kontrollen.",
-        "Es darf bis zur nächsten Kreuzung ignoriert werden."
+        "Das Verbot gilt nur zu Zeiten, in denen eine Kontrolle möglich ist."
       ],
       "richtig": [
         1
       ],
-      "erklaerung": "Verkehrsregeln gelten unabhängig von Kontrollen.",
+      "erklaerung": "Verkehrszeichen sind unabhängig von der sichtbaren Überwachung zu beachten.",
       "quelle": {
         "name": "StVO – Anlagen zu Verkehrszeichen",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
@@ -13376,16 +13378,16 @@ window.PS_EXTRAS = {
     },
     {
       "id": "verkehrszeichen-v4-tf-1",
-      "frage": "Unter einem Verkehrszeichen ist ein Zusatzzeichen mit einer Uhrzeit angebracht. Welche Funktion kann es haben?",
+      "frage": "Unter einem Haltverbot steht ein Zusatzzeichen „Mo–Fr 7–17 h“. Welche Funktion hat die Zusatzangabe grundsätzlich?",
       "optionen": [
-        "Die rechtliche Wirkung jedes Hauptzeichens aufheben.",
-        "Das Datum der Aufstellung des Schildes angeben.",
-        "Den zeitlichen Geltungsbereich der Regelung bestimmen."
+        "Sie beschränkt den zeitlichen Geltungsbereich der betreffenden Anordnung.",
+        "Sie bestimmt ausschließlich die Zeiten, zu denen das Verbot kontrolliert wird.",
+        "Sie setzt die Anordnung während der angegebenen Zeit außer Kraft."
       ],
       "richtig": [
-        2
+        0
       ],
-      "erklaerung": "Sie können beispielsweise Fahrzeugarten oder Zeiten angeben.",
+      "erklaerung": "Zusatzzeichen können den räumlichen, zeitlichen oder sachlichen Geltungsbereich näher bestimmen.",
       "quelle": {
         "name": "StVO – Anlagen zu Verkehrszeichen",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
@@ -13399,16 +13401,16 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Ein rundes Schild mit rotem Rand und der Zahl 70 steht an der Straße. Welche Art von Geschwindigkeitsvorgabe enthält es?",
+      "frage": "Ein rundes Zeichen mit rotem Rand und der Zahl 70 steht an der Straße. Du fährst ein Fahrzeug, für das eine niedrigere gesetzliche Höchstgeschwindigkeit gilt. Welche Regel ist maßgeblich?",
       "optionen": [
-        "Zulässige Höchstgeschwindigkeit 70 km/h",
-        "Vorgeschriebene Mindestgeschwindigkeit 70 km/h",
-        "Empfohlene Richtgeschwindigkeit 70 km/h"
+        "Das Zeichen erlaubt jedem Fahrzeug genau 70 km/h.",
+        "Die fahrzeugspezifische Grenze gilt nur ohne Verkehrszeichen.",
+        "Die niedrigere für dein Fahrzeug geltende Grenze bleibt zu beachten."
       ],
       "richtig": [
-        0
+        2
       ],
-      "erklaerung": "Zulässige Höchstgeschwindigkeit 70 km/h.",
+      "erklaerung": "Eine ausgeschilderte Obergrenze hebt niedrigere anderweitig geltende Grenzen nicht auf.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13418,16 +13420,16 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Ein rundes blaues Zeichen mit weißem Pfeil nach rechts steht vor einer Kreuzung. Was bedeutet es grundsätzlich?",
+      "frage": "Ein rundes blaues Zeichen mit einem weißen Pfeil nach rechts steht vor einer Kreuzung. Welche Bedeutung hat es ohne Ausnahme?",
       "optionen": [
-        "Vorfahrt gegenüber Verkehr von rechts",
-        "Vorgeschriebene Fahrtrichtung rechts",
-        "Unverbindliche Empfehlung zum Rechtsabbiegen"
+        "Hinweis auf eine rechts verlaufende Vorfahrtstraße.",
+        "Vorgeschriebene Fahrtrichtung rechts.",
+        "Erlaubnis zum Rechtsabbiegen unabhängig von anderen Regeln."
       ],
       "richtig": [
         1
       ],
-      "erklaerung": "Vorgeschriebene Fahrtrichtung rechts.",
+      "erklaerung": "Das Zeichen schreibt die dargestellte Fahrtrichtung vor; übrige Regeln bleiben anwendbar.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13513,16 +13515,16 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Ein rundes blaues Zeichen zeigt eine weiße Fußgängerfigur. Welche Verkehrsfläche kennzeichnet es?",
+      "frage": "Ein rundes blaues Zeichen zeigt eine weiße Fußgängerfigur. Welche Verkehrsfläche kennzeichnet es ohne weitere Freigabe?",
       "optionen": [
-        "Gemeinsamen Geh- und Radweg nach Zeichen 240",
-        "Fußgängerüberweg nach Zeichen 350",
-        "Gehweg nach Zeichen 239"
+        "Gemeinsamer Geh- und Radweg.",
+        "Gehweg nach Zeichen 239.",
+        "Verkehrsberuhigter Bereich für sämtliche Fahrzeuge."
       ],
       "richtig": [
-        2
+        1
       ],
-      "erklaerung": "Gehweg.",
+      "erklaerung": "Zeichen 239 kennzeichnet einen Gehweg; Freigaben können durch Zusatzzeichen erfolgen.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13532,16 +13534,16 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Ein dreieckiges Zeichen mit rotem Rand zeigt ein schwarzes Ausrufezeichen. Was kündigt es an?",
+      "frage": "Ein rot umrandetes Dreieck mit schwarzem Ausrufezeichen steht vor einer Strecke. Was unterscheidet es von einem Verbotszeichen?",
       "optionen": [
-        "Eine Gefahrstelle",
-        "Eine Kreuzung mit Vorfahrt von rechts",
-        "Eine vorgeschriebene Mindestgeschwindigkeit"
+        "Es warnt allgemein vor einer Gefahrstelle, ohne selbst ein bestimmtes Verkehrsverbot anzuordnen.",
+        "Es verbietet das Befahren der folgenden Strecke für alle Fahrzeuge.",
+        "Es ordnet unmittelbar ein absolutes Haltverbot an."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Eine Gefahrstelle.",
+      "erklaerung": "Zeichen 101 warnt vor einer allgemeinen Gefahrstelle.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13551,16 +13553,16 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Ein rundes weißes Zeichen mit rotem Rand zeigt ein schwarzes Fahrradsymbol. Welche Regel gilt ohne Ausnahme?",
+      "frage": "Ein weißes rundes Schild mit rotem Rand und schwarzem Fahrradsymbol steht an einer Straße ohne Zusatzzeichen. Was gilt?",
       "optionen": [
-        "Radverkehr muss diesen Weg benutzen.",
-        "Radverkehr ist verboten.",
-        "Radverkehr hat Vorrang auf dieser Straße."
+        "Radfahrer müssen die Straße zwingend benutzen.",
+        "Radfahrer dürfen nur mit Schrittgeschwindigkeit weiterfahren.",
+        "Fahrender Radverkehr ist verboten."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "Verbot für den Radverkehr.",
+      "erklaerung": "Zeichen 254 verbietet Radverkehr; zu Fuß Schiebende sind davon nicht als fahrende Radfahrer erfasst.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13570,16 +13572,16 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Ein rotes rundes Zeichen mit waagerechtem weißem Balken steht vor einer Straße. Was ordnet es grundsätzlich an?",
+      "frage": "Eine Straße ist als Einbahnstraße eingerichtet. Am gegenüberliegenden Ende steht ein rotes rundes Zeichen mit weißem Balken ohne Zusatzzeichen. Was ordnet dieses Zeichen an?",
       "optionen": [
-        "Verbot für Fahrzeuge aller Art in beiden Richtungen unabhängig von Beschilderung",
-        "Verbot ausschließlich für parkende Fahrzeuge",
-        "Verbot der Einfahrt aus dieser Richtung"
+        "Verbot des gesamten Fahrzeugverkehrs auch in erlaubter Fahrtrichtung.",
+        "Verbot der Einfahrt aus dieser Richtung.",
+        "Vorgeschriebene Fahrtrichtung geradeaus für einfahrende Fahrzeuge."
       ],
       "richtig": [
-        2
+        1
       ],
-      "erklaerung": "Verbot der Einfahrt.",
+      "erklaerung": "Zeichen 267 verbietet die Einfahrt aus der beschilderten Richtung.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13589,16 +13591,16 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Eine ausgeschilderte Höchstgeschwindigkeit beträgt 70 km/h. Dichter Nebel erfordert geringeres Tempo. Welche Aussage ist richtig?",
+      "frage": "Die ausgeschilderte Höchstgeschwindigkeit beträgt 70 km/h, dichter Nebel erfordert geringeres Tempo. Welche Aussage trifft zu?",
       "optionen": [
-        "70 km/h bleiben die Obergrenze; die tatsächliche Geschwindigkeit muss angepasst werden.",
-        "Die ausgeschilderten 70 km/h sind bei jedem Wetter einzuhalten.",
-        "Nebel hebt die ausgeschilderte Obergrenze auf."
+        "70 km/h bleiben die ausgeschilderte Obergrenze; die tatsächliche Geschwindigkeit muss den Verhältnissen angepasst sein.",
+        "70 km/h sind auch bei eingeschränkter Sicht die vorgeschriebene Mindestgeschwindigkeit.",
+        "Bei Nebel hat die ausgeschilderte Geschwindigkeitsgrenze keine rechtliche Bedeutung mehr."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Zulässige Höchstgeschwindigkeit 70 km/h.",
+      "erklaerung": "Eine Höchstgeschwindigkeit ist keine Mindestgeschwindigkeit; Sicht und Verkehrslage sind zu beachten.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13608,16 +13610,16 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Ein rundes blaues Zeichen mit weißem Pfeil nach rechts steht an einer Kreuzung. Du möchtest geradeaus fahren. Was gilt ohne Ausnahme?",
+      "frage": "Ein rundes blaues Schild mit weißem Pfeil nach rechts ordnet an einer Kreuzung eine Fahrtrichtung an. Du möchtest geradeaus fahren. Was gilt ohne Ausnahme?",
       "optionen": [
-        "Geradeaus ist erlaubt, wenn kein Gegenverkehr vorhanden ist.",
-        "Die vorgeschriebene Fahrtrichtung muss beachtet werden.",
-        "Der Pfeil gilt nur für Fahrzeuge über 3,5 Tonnen."
+        "Geradeausfahrt bleibt erlaubt, wenn kein Querverkehr vorhanden ist.",
+        "Die Anordnung gilt nur für Kraftfahrzeuge mit mehr als zwei Rädern.",
+        "Die vorgeschriebene Richtung ist zu beachten."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "Vorgeschriebene Fahrtrichtung rechts.",
+      "erklaerung": "Vorgeschriebene Fahrtrichtungen gelten für die erfassten Verkehrsteilnehmer.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13627,16 +13629,16 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Welche Bedeutung hat Zeichen 250, ein rundes weißes Schild mit rotem Rand ohne Symbol?",
+      "frage": "Ein rundes weißes Zeichen mit rotem Rand ohne Symbol steht vor einer Straße. Ein Radfahrer steigt ab und schiebt sein Fahrrad. Was ist der Unterschied?",
       "optionen": [
-        "Verbot der Einfahrt nur aus einer Richtung wie Zeichen 267",
-        "Verbot ausschließlich für Kraftfahrzeuge",
-        "Verbot für Fahrzeuge aller Art"
+        "Das Zeichen verbietet auch jedem Fußgänger das Betreten der Straße.",
+        "Das Zeichen verbietet Fahrzeugverkehr; Schiebende sind grundsätzlich Fußgänger.",
+        "Das Zeichen erlaubt fahrenden Radverkehr grundsätzlich ohne Einschränkung."
       ],
       "richtig": [
-        2
+        1
       ],
-      "erklaerung": "Verbot für Fahrzeuge aller Art.",
+      "erklaerung": "Zeichen 250 verbietet Fahrzeuge aller Art; das Schieben ist vom Fahren zu unterscheiden.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13646,16 +13648,16 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Ein rundes blaues Zeichen mit rotem Rand und rotem Kreuz steht am Fahrbahnrand. Was ist dort ohne Ausnahme verboten?",
+      "frage": "Am Fahrbahnrand steht ein rundes blaues Zeichen mit rotem Rand und rotem Kreuz. Ein Fahrgast möchte kurz aussteigen. Was gilt ohne Ausnahme?",
       "optionen": [
-        "Auch kurzes freiwilliges Halten zum Aussteigenlassen.",
-        "Nur Parken über drei Minuten.",
-        "Nur Parken bei ausgeschaltetem Motor."
+        "Auch freiwilliges kurzes Halten zum Aussteigen ist untersagt.",
+        "Aussteigen ist wie beim eingeschränkten Haltverbot zulässig.",
+        "Halten ist erlaubt, solange der Fahrer das Fahrzeug nicht verlässt."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Absolutes Haltverbot.",
+      "erklaerung": "Zeichen 283 bedeutet absolutes Haltverbot.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13665,16 +13667,16 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Ein rundes blaues Zeichen mit rotem Rand und einem roten Schrägstrich steht am Fahrbahnrand. Welche Regel gilt grundsätzlich?",
+      "frage": "Am Fahrbahnrand steht ein blaues rundes Zeichen mit rotem Rand und einem roten Schrägstrich. Du möchtest zwei Minuten im Fahrzeug freiwillig warten, ohne andere zu behindern. Was gilt grundsätzlich?",
       "optionen": [
-        "Jedes freiwillige Halten ist wie bei Zeichen 283 untersagt.",
-        "Halten bis drei Minuten ist grundsätzlich möglich, Parken grundsätzlich untersagt; Ausnahmen sind zu beachten.",
-        "Parken ist erlaubt, solange die Person im Fahrzeug sitzt."
+        "Jedes freiwillige Halten ist wie beim absoluten Haltverbot untersagt.",
+        "Warten ist ohne zeitliche Grenze erlaubt, solange der Fahrer im Fahrzeug bleibt.",
+        "Halten bis drei Minuten ist dort grundsätzlich erlaubt, sofern keine andere Regel entgegensteht."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "Eingeschränktes Haltverbot.",
+      "erklaerung": "Zeichen 286 verbietet grundsätzlich Parken; Halten bis drei Minuten bleibt grundsätzlich möglich.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     }
