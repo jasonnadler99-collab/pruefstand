@@ -7035,10 +7035,11 @@ window.PS_TOPICS = [
       },
       {
         "id": "demokratie-v4-tf-0",
-        "frage": "Deutschland ist ein demokratischer und sozialer Bundesstaat.",
+        "frage": "Welche Staatsstrukturmerkmale nennt Art. 20 Abs. 1 GG ausdrücklich?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Demokratischer und sozialer Bundesstaat",
+          "Demokratischer Zentralstaat ohne Länder",
+          "Sozialer Staatenbund ohne gemeinsame Staatsgewalt"
         ],
         "richtig": [
           0
@@ -7048,15 +7049,16 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "demokratie-v4-tf-1",
-        "frage": "Eine geheime Wahl bedeutet, dass auch das Gesamtergebnis geheim bleiben muss.",
+        "frage": "Warum dürfen Wahlergebnisse öffentlich bekanntgegeben werden, obwohl die Wahl geheim ist?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die Geheimheit endet für jede einzelne Stimme mit der Auszählung.",
+          "Geheim bleibt die individuelle Stimmabgabe, nicht das Gesamtergebnis.",
+          "Das Wahlgeheimnis gilt ausschließlich während des Wahlkampfs."
         ],
         "richtig": [
           1
@@ -7066,8 +7068,8 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "demokratie-v5-01",
@@ -7075,18 +7077,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Welches Recht schützt Artikel 5 GG unter anderem?",
+        "frage": "Welches Grundrecht ist bei der öffentlichen Äußerung einer politischen Meinung besonders relevant?",
         "optionen": [
-          "Meinungsfreiheit.",
-          "Das Recht auf beliebige Gewalt."
+          "Petitionsrecht nach Art. 17 GG",
+          "Freizügigkeit nach Art. 11 GG",
+          "Meinungsfreiheit nach Art. 5 GG"
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Meinungsfreiheit.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-02",
@@ -7094,18 +7096,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Was regelt Artikel 4 GG unter anderem?",
+        "frage": "Eine Person möchte ihren Glauben wechseln und nach ihrem Gewissen handeln. Welcher Artikel ist besonders relevant?",
         "optionen": [
-          "Glaubens- und Gewissensfreiheit.",
-          "Eine Pflicht zur Mitgliedschaft in einer Religion."
+          "Art. 4 GG",
+          "Art. 8 GG",
+          "Art. 12 GG"
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Glaubens- und Gewissensfreiheit.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-03",
@@ -7113,18 +7115,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Was bedeutet das Demokratieprinzip?",
+        "frage": "Was ist mit der Volkssouveränität im Demokratieprinzip gemeint?",
         "optionen": [
+          "Staatsgewalt entsteht ausschließlich durch die Regierung.",
           "Staatsgewalt geht vom Volk aus.",
-          "Staatsgewalt wird ausschließlich vererbt."
+          "Staatsgewalt wird unabhängig vom Volk durch die Länder übertragen."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Staatsgewalt geht vom Volk aus.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-04",
@@ -7132,18 +7134,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Wessen Wahl regelt Artikel 38 GG?",
+        "frage": "Welche Wahl unterliegt unmittelbar den Grundsätzen des Art. 38 GG?",
         "optionen": [
-          "Die Wahl der Abgeordneten des Deutschen Bundestages.",
-          "Die Wahl von Vereinsvorständen."
+          "Wahl des Bundeskanzlers durch den Bundestag",
+          "Wahl des Bundespräsidenten durch die Bundesversammlung",
+          "Wahl der Abgeordneten des Deutschen Bundestages"
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Die Wahl der Abgeordneten des Deutschen Bundestages.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-05",
@@ -7151,18 +7153,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Welche Grundsätze gelten für die Bundestagswahl nach Art. 38 GG?",
+        "frage": "Welche Kombination entspricht den Wahlgrundsätzen des Art. 38 GG?",
         "optionen": [
-          "Allgemein, unmittelbar, frei, gleich und geheim.",
-          "Öffentlich, erzwungen und nach Einkommen gewichtet."
+          "Allgemein, unmittelbar, frei, gleich und geheim",
+          "Allgemein, mittelbar, frei, gleich und öffentlich",
+          "Allgemein, unmittelbar, frei, gewichtet und geheim"
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Allgemein, unmittelbar, frei, gleich und geheim.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-06",
@@ -7170,18 +7172,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Was ist eine Aufgabe des Bundestages?",
+        "frage": "Welcher Vorgang gehört zur Gesetzgebungsaufgabe des Bundestages?",
         "optionen": [
-          "Gesetze beraten und beschließen.",
-          "Gerichtsurteile in jedem einzelnen Fall fällen."
+          "Gerichtsurteile in einzelnen Strafverfahren fällen.",
+          "Gesetzentwürfe beraten und Gesetze beschließen.",
+          "Landesbehörden im täglichen Verwaltungsvollzug leiten."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Gesetze beraten und beschließen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-07",
@@ -7189,18 +7191,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Welche Rolle hat der Bundesrat?",
+        "frage": "Wie können die Länder auf Bundesgesetzgebung Einfluss nehmen?",
         "optionen": [
-          "Mitwirkung der Länder an Bundesgesetzgebung und Verwaltung.",
-          "Er ersetzt sämtliche Landesparlamente."
+          "Über das Bundesverfassungsgericht als Gesetzgebungsorgan",
+          "Über die unmittelbare Wahl der Bundesminister",
+          "Über den Bundesrat"
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Mitwirkung der Länder an Bundesgesetzgebung und Verwaltung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-08",
@@ -7208,18 +7210,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Was bedeutet Rechtsstaatlichkeit?",
+        "frage": "Welche Anforderung ergibt sich aus dem Rechtsstaatsprinzip?",
         "optionen": [
           "Staatliches Handeln ist an Recht und Gesetz gebunden.",
-          "Staatliche Stellen dürfen grundsätzlich willkürlich handeln."
+          "Behördliche Entscheidungen sind unabhängig von gesetzlichen Grundlagen.",
+          "Die Regierung kann gerichtliche Urteile nach politischen Mehrheiten ersetzen."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Staatliches Handeln ist an Recht und Gesetz gebunden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-09",
@@ -7227,18 +7229,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Was ist eine Petition?",
+        "frage": "Eine Bürgerin richtet eine schriftliche Beschwerde an eine zuständige Behörde. Welches Instrument nutzt sie?",
         "optionen": [
-          "Eine Bitte oder Beschwerde an zuständige Stellen oder Volksvertretungen.",
-          "Eine automatische Änderung des Grundgesetzes."
+          "Gesetzesinitiative des Bundestages",
+          "Petition",
+          "Verfassungsänderung"
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Eine Bitte oder Beschwerde an zuständige Stellen oder Volksvertretungen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-10",
@@ -7246,18 +7248,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Was schützt Artikel 8 GG für Deutsche grundsätzlich?",
+        "frage": "Welche Versammlung wird vom Wortlaut des Art. 8 Abs. 1 GG für Deutsche erfasst?",
         "optionen": [
-          "Das Recht, sich friedlich und ohne Waffen zu versammeln.",
-          "Das Recht auf jede gewaltsame Versammlung."
+          "Eine gewaltsame Versammlung mit Waffen",
+          "Eine Versammlung unabhängig von Bewaffnung und Friedlichkeit",
+          "Eine friedliche Versammlung ohne Waffen"
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Das Recht, sich friedlich und ohne Waffen zu versammeln.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-11",
@@ -7265,18 +7267,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Was ist eine Aufgabe unabhängiger Gerichte?",
+        "frage": "Welche Tätigkeit gehört zur rechtsprechenden Gewalt?",
         "optionen": [
-          "Rechtsprechung.",
-          "Wahlwerbung für Regierungsparteien als Pflicht."
+          "Über einen konkreten Rechtsstreit entscheiden.",
+          "Ein Bundesgesetz politisch aushandeln.",
+          "Eine Behörde bei ihrer täglichen Arbeit anweisen."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Rechtsprechung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-12",
@@ -7284,18 +7286,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Was bedeutet Föderalismus?",
+        "frage": "Bund und Länder haben jeweils eigene staatliche Zuständigkeiten. Welches Prinzip beschreibt das?",
         "optionen": [
-          "Staatliche Zuständigkeiten sind zwischen Bund und Ländern verteilt.",
-          "Alle Zuständigkeiten liegen ausnahmslos in einer Gemeinde."
+          "Unmittelbare Demokratie",
+          "Föderalismus",
+          "Wahlgleichheit"
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Staatliche Zuständigkeiten sind zwischen Bund und Ländern verteilt.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-13",
@@ -7303,18 +7305,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Artikel 5 des Grundgesetzes schützt unter anderem die Meinungsfreiheit.",
+        "frage": "Welche Äußerung fällt grundsätzlich in den Bereich der Meinungsfreiheit?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die Abgabe einer Wahlstimme als alleinige Form politischer Äußerung",
+          "Die gerichtliche Feststellung eines Sachverhalts als Gesetzgebungsakt",
+          "Eine wertende Kritik an einer politischen Entscheidung"
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Meinungsfreiheit.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-14",
@@ -7322,18 +7324,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Artikel 4 des Grundgesetzes schützt unter anderem die Glaubens- und Gewissensfreiheit.",
+        "frage": "Eine Person möchte ihre religiöse Überzeugung selbst bestimmen. Welches Grundrecht ist zentral?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Glaubens- und Gewissensfreiheit",
+          "Berufsfreiheit",
+          "Freizügigkeit"
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Glaubens- und Gewissensfreiheit.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-15",
@@ -7803,10 +7805,11 @@ window.PS_TOPICS = [
       },
       {
         "id": "haushalt-v4-tf-0",
-        "frage": "Ein sauber aussehendes Schneidebrett ist garantiert keimfrei.",
+        "frage": "Ein Schneidebrett sieht sauber aus, wurde aber für rohes Fleisch benutzt. Was ist zu beachten?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Ein sauberer Eindruck beweist ausreichende Hygiene.",
+          "Unsichtbare Keime können weiterhin vorhanden sein.",
+          "Nur sichtbare Fleischreste können Keime übertragen."
         ],
         "richtig": [
           1
@@ -7816,26 +7819,27 @@ window.PS_TOPICS = [
           "name": "BfR – Küchenhygiene",
           "url": "https://www.bfr.bund.de/presse/infografiken/kuechenhygiene/"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "haushalt-v4-tf-1",
-        "frage": "Rohes Fleisch und verzehrfertigen Salat getrennt zu bearbeiten vermindert Keimübertragung.",
+        "frage": "Warum sind getrennte Schneidebretter für rohes Fleisch und verzehrfertigen Salat sinnvoll?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Sie machen die anschließende Reinigung grundsätzlich unnötig.",
+          "Sie ersetzen die richtige Lagerung im Kühlschrank.",
+          "Sie vermindern die Übertragung von Krankheitserregern."
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Getrennte Arbeitsmittel helfen Kreuzkontamination zu vermeiden.",
         "quelle": {
           "name": "BfR – Küchenhygiene",
           "url": "https://www.bfr.bund.de/presse/infografiken/kuechenhygiene/"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "haushalt-v5-01",
@@ -7843,18 +7847,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Wie lagerst du rohes Fleisch im Kühlschrank sinnvoll?",
+        "frage": "Wo sollte rohes Fleisch im Kühlschrank gelagert werden?",
         "optionen": [
-          "Abgedeckt und getrennt von verzehrfertigen Lebensmitteln.",
-          "Offen über einem fertigen Salat."
+          "Abgedeckt, getrennt von verzehrfertigen Speisen und so, dass nichts darauf tropft.",
+          "Offen oberhalb von verzehrfertigem Salat.",
+          "Zusammen mit gegarten Speisen in derselben offenen Schale."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Abgedeckt und getrennt von verzehrfertigen Lebensmitteln.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-02",
@@ -7862,18 +7866,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Warum hältst du die Kühlkette ein?",
+        "frage": "Was kann eine längere Unterbrechung der Kühlkette bei leicht verderblichen Lebensmitteln bewirken?",
         "optionen": [
-          "Um die Vermehrung vieler Keime zu begrenzen.",
-          "Um jede Speise unabhängig von der Dauer sicher zu machen."
+          "Alle bereits vorhandenen Keime werden beim erneuten Kühlen abgetötet.",
+          "Das Wachstum vieler Keime kann begünstigt werden.",
+          "Die Haltbarkeit bleibt unabhängig von der Dauer unverändert."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Um die Vermehrung vieler Keime zu begrenzen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-03",
@@ -7881,18 +7885,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Was bedeutet ein Verbrauchsdatum?",
+        "frage": "Frisches Hackfleisch hat sein Verbrauchsdatum überschritten, riecht aber normal. Was gilt?",
         "optionen": [
-          "Nach Ablauf sollte das betreffende leicht verderbliche Lebensmittel nicht mehr verzehrt werden.",
-          "Es ist immer nur ein unverbindlicher Farbvorschlag."
+          "Nach einer Geruchsprüfung bedenkenlos verwenden.",
+          "Einfrieren und dadurch das Verbrauchsdatum zurücksetzen.",
+          "Nicht mehr verzehren."
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Nach Ablauf sollte das betreffende leicht verderbliche Lebensmittel nicht mehr verzehrt werden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-04",
@@ -7900,18 +7904,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Was bedeutet ein Mindesthaltbarkeitsdatum?",
+        "frage": "Ungeöffnete, richtig gelagerte Nudeln haben das MHD überschritten. Was gilt grundsätzlich?",
         "optionen": [
-          "Es ist kein automatisches Wegwerfdatum bei ungeöffneten richtig gelagerten Produkten.",
-          "Jedes Produkt ist unmittelbar danach zwingend giftig."
+          "Das Datum allein bedeutet nicht, dass sie verdorben sind.",
+          "Sie sind wie Ware nach dem Verbrauchsdatum grundsätzlich zu entsorgen.",
+          "Ihre Genießbarkeit ist unabhängig von Zustand und Lagerung garantiert."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Es ist kein automatisches Wegwerfdatum bei ungeöffneten richtig gelagerten Produkten.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-05",
@@ -7919,18 +7923,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Wie entfernst du rohe Fleischreste von Arbeitsflächen?",
+        "frage": "Fleischsaft gelangt auf eine Arbeitsfläche. Welche Maßnahme verhindert die Weiterverteilung am besten?",
         "optionen": [
-          "Flächen gründlich reinigen und Hände waschen.",
-          "Mit dem gleichen ungewaschenen Tuch den Esstisch abwischen."
+          "Nur sichtbare Tropfen mit dem weiterverwendeten Küchentuch abwischen.",
+          "Fläche gründlich reinigen und Hände waschen.",
+          "Erst die nächsten Speisen zubereiten und danach reinigen."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Flächen gründlich reinigen und Hände waschen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-06",
@@ -7938,18 +7942,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Wie gehst du mit einem verschmutzten Küchenhandtuch um?",
+        "frage": "Ein Küchenhandtuch ist stark verschmutzt und feucht. Was ist sinnvoll?",
         "optionen": [
-          "Es wechseln und ausreichend heiß waschen.",
-          "Es unbegrenzt weiterverwenden."
+          "Trocknen lassen und unverändert weiterverwenden.",
+          "Mit einem sauberen Handtuch gemeinsam ohne Waschgang lagern.",
+          "Wechseln und gemäß Material ausreichend heiß waschen."
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Es wechseln und ausreichend heiß waschen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-07",
@@ -7957,18 +7961,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Warum sollten warme Reste zügig abgekühlt und gekühlt werden?",
+        "frage": "Eine große Portion gegarter Speisen steht noch warm in der Küche. Warum soll sie zügig abgekühlt werden?",
         "optionen": [
           "Lange lauwarme Lagerung kann Keimvermehrung begünstigen.",
-          "Lauwarmes Lagern verhindert grundsätzlich Keimwachstum."
+          "Abkühlen bei Raumtemperatur über Nacht tötet Krankheitserreger.",
+          "Kühlung ist erst nach vollständiger Austrocknung nötig."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Lange lauwarme Lagerung kann Keimvermehrung begünstigen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-08",
@@ -7976,18 +7980,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Was solltest du bei rohem Geflügel vermeiden?",
+        "frage": "Warum sollte rohes Geflügel vor dem Garen nicht abgewaschen werden?",
         "optionen": [
-          "Abwaschen, weil Spritzwasser Keime verteilen kann.",
-          "Getrennte Arbeitsmittel benutzen."
+          "Das Wasser verhindert das spätere Durchgaren grundsätzlich.",
+          "Spritzwasser kann Krankheitserreger auf andere Flächen verteilen.",
+          "Geflügel wird allein durch Abwaschen sicher verzehrfertig."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Abwaschen, weil Spritzwasser Keime verteilen kann.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-09",
@@ -7995,18 +7999,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Warum werden rohe und gegarte Lebensmittel getrennt verarbeitet?",
+        "frage": "Du legst gegartes Fleisch auf einen ungewaschenen Teller, auf dem zuvor rohes Fleisch lag. Welches Risiko entsteht?",
         "optionen": [
-          "Um erneute Verunreinigung gegarter Speisen zu verhindern.",
-          "Damit alle Keime gleichmäßig verteilt werden."
+          "Verlängerung der Haltbarkeit durch Kontakt",
+          "Ausschließlich eine optische Veränderung",
+          "Erneute Verunreinigung durch Keimübertragung"
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Um erneute Verunreinigung gegarter Speisen zu verhindern.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-10",
@@ -8014,18 +8018,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Was ist bei der Zubereitung von Tiefkühlprodukten wichtig?",
+        "frage": "Auf einem Tiefkühlprodukt steht „vor Verzehr durcherhitzen“. Welche Information ist maßgeblich?",
         "optionen": [
-          "Die Herstellerhinweise beachten.",
-          "Alle Tiefkühlprodukte ungegart essen."
+          "Die Zubereitungshinweise des Herstellers.",
+          "Nur die Dauer der Lagerung im Tiefkühler.",
+          "Nur die Tatsache, dass das Produkt aufgetaut ist."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Die Herstellerhinweise beachten.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-11",
@@ -8033,18 +8037,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Was bedeutet gute persönliche Küchenhygiene?",
+        "frage": "Wann ist Händewaschen bei der Küchenarbeit besonders wichtig?",
         "optionen": [
-          "Hände vor der Zubereitung und nach kritischen Kontakten waschen.",
-          "Hände nur beim Verlassen der Küche waschen."
+          "Nur nach dem vollständigen Kochen.",
+          "Vor der Zubereitung und nach Kontakt mit rohem Fleisch oder anderen kritischen Stoffen.",
+          "Nur wenn sichtbare Rückstände an den Händen haften."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Hände vor der Zubereitung und nach kritischen Kontakten waschen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-12",
@@ -8052,18 +8056,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Wie gehst du mit verdächtig verdorbenen Lebensmitteln um?",
+        "frage": "Ein Lebensmittel weist verdächtige Verderbsanzeichen auf. Welche Entscheidung ist sicherer?",
         "optionen": [
-          "Im Zweifel nicht verzehren.",
-          "Sie absichtlich probieren, um sicherzugehen."
+          "Durch eine kleine Kostprobe seine Sicherheit bestimmen.",
+          "Alle Verderbsrisiken durch kurzes Erwärmen ausschließen.",
+          "Im Zweifel nicht verzehren."
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Im Zweifel nicht verzehren.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-13",
@@ -8071,18 +8075,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Rohes Fleisch sollte von verzehrfertigen Lebensmitteln getrennt gelagert werden.",
+        "frage": "Warum sollte rohes Fleisch im Kühlschrank nicht über offenem verzehrfertigem Salat stehen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Flüssigkeit könnte Keime auf den Salat übertragen.",
+          "Die Temperatur des Salats würde grundsätzlich steigen.",
+          "Das Fleisch verliert dadurch seine gesamte Kühlung."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Abgedeckt und getrennt von verzehrfertigen Lebensmitteln.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-14",
@@ -8090,18 +8094,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Die Einhaltung der Kühlkette kann die Vermehrung vieler Keime begrenzen.",
+        "frage": "Welche Wirkung hat durchgehende geeignete Kühlung?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Sie tötet unabhängig von der Temperatur sämtliche Keime.",
+          "Sie kann die Vermehrung vieler Keime begrenzen.",
+          "Sie ersetzt bei allen Lebensmitteln die Hygieneanforderungen."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Um die Vermehrung vieler Keime zu begrenzen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-15",
@@ -8570,39 +8574,41 @@ window.PS_TOPICS = [
       },
       {
         "id": "brandschutz-v4-tf-0",
-        "frage": "Bei einem Gebäudebrand ist ein gewöhnlicher Aufzug der empfohlene Fluchtweg.",
+        "frage": "Ein gewöhnlicher Aufzug funktioniert während eines Gebäudebrands noch. Was gilt?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Er ist sicher, solange die Kabine rauchfrei ist.",
+          "Er darf genutzt werden, wenn das Treppenhaus länger ist.",
+          "Er ist trotzdem kein geeigneter Fluchtweg."
         ],
         "richtig": [
-          1
+          2
         ],
         "erklaerung": "Gewöhnliche Aufzüge im Brandfall nicht benutzen.",
         "quelle": {
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "brandschutz-v4-tf-1",
-        "frage": "Sachwerte sind bei einem Brand wichtiger als die eigene Sicherheit.",
+        "frage": "Auf dem Weg aus einem Brandbereich liegen persönliche Wertsachen. Was hat Vorrang?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Eigenschutz und die Rettung von Menschen",
+          "Sicherung wertvoller Gegenstände vor dem Notruf",
+          "Vollständige Kontrolle aller Räume unabhängig von der Gefahr"
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Eigenschutz und Menschenleben haben Vorrang.",
         "quelle": {
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "brandschutz-v5-01",
@@ -8610,18 +8616,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Was ist eine Aufgabe eines Rauchmelders?",
+        "frage": "Welche Aufgabe hat ein gewöhnlicher Rauchwarnmelder?",
         "optionen": [
+          "Den entstehenden Brand selbstständig löschen.",
           "Frühzeitig vor Rauch warnen.",
-          "Jeden Brand selbst löschen."
+          "Die Raumluft automatisch von Rauch befreien."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Frühzeitig vor Rauch warnen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-02",
@@ -8629,18 +8635,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Was ist vor dem Verlassen einer Wohnung mit Kerzen sinnvoll?",
+        "frage": "Du verlässt die Wohnung für kurze Zeit. Was machst du mit brennenden Kerzen?",
         "optionen": [
-          "Kerzen löschen.",
-          "Kerzen unbeaufsichtigt brennen lassen."
+          "Auf einen feuerfesten Teller stellen und brennen lassen.",
+          "Das Fenster schließen und die Kerzen weiter brennen lassen.",
+          "Löschen."
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Kerzen löschen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-03",
@@ -8648,18 +8654,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Warum hältst du Treppenhäuser frei?",
+        "frage": "Ein Möbelstück steht dauerhaft im Treppenhaus. Welches Problem entsteht im Brandfall?",
         "optionen": [
-          "Sie können als Flucht- und Rettungswege benötigt werden.",
-          "Weil gelagerte Gegenstände einen Brand zuverlässig verhindern."
+          "Flucht- und Rettungswege können behindert werden.",
+          "Das Treppenhaus wird dadurch automatisch rauchfrei.",
+          "Das Hindernis verbessert die Orientierung für Rettungskräfte."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Sie können als Flucht- und Rettungswege benötigt werden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-04",
@@ -8667,18 +8673,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Was machst du bei auffälligem Brandgeruch an einem Elektrogerät?",
+        "frage": "Ein Gerät riecht verschmort. Was ist bei gefahrloser Möglichkeit sinnvoll?",
         "optionen": [
-          "Soweit gefahrlos außer Betrieb nehmen und Hilfe organisieren.",
-          "Das Gerät weiter betreiben."
+          "Weiter betreiben, solange keine Sicherung auslöst.",
+          "Außer Betrieb nehmen, Stromzufuhr trennen und Hilfe organisieren.",
+          "Die Leistung reduzieren und das Gerät unbeaufsichtigt lassen."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Soweit gefahrlos außer Betrieb nehmen und Hilfe organisieren.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-05",
@@ -8686,18 +8692,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Warum sind beschädigte Stromleitungen gefährlich?",
+        "frage": "Was kann durch eine beschädigte elektrische Leitung entstehen?",
         "optionen": [
-          "Sie können Stromschlag oder Brand verursachen.",
-          "Sie machen ein Gerät grundsätzlich effizienter."
+          "Ausschließlich ein höherer Stromverbrauch",
+          "Ausschließlich ein vorübergehender Tonfehler",
+          "Stromschlag oder Brand"
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Sie können Stromschlag oder Brand verursachen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-06",
@@ -8705,18 +8711,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Wie verhältst du dich bei einem verrauchten Fluchtweg?",
+        "frage": "Vor dir liegt ein dicht verrauchtetes Treppenhaus, dein Raum ist noch geschützt. Was tust du?",
         "optionen": [
-          "Nicht in dichten Rauch hineingehen, sicheren Bereich aufsuchen und 112 informieren.",
-          "Dichten Rauch grundsätzlich durchqueren."
+          "Nicht in den Rauch gehen, Tür schließen und 112 informieren.",
+          "Gebückt möglichst schnell durch den Rauch laufen.",
+          "Den gewöhnlichen Aufzug als Ersatz benutzen."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Nicht in dichten Rauch hineingehen, sicheren Bereich aufsuchen und 112 informieren.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-07",
@@ -8724,18 +8730,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Was ist bei einem Notruf über einen Wohnungsbrand wichtig?",
+        "frage": "Welche Ortsangabe hilft bei einem Notruf aus einem Mehrfamilienhaus besonders?",
         "optionen": [
-          "Adresse und Lage möglichst genau angeben.",
-          "Den Ort absichtlich verschweigen."
+          "Nur der Name des Vermieters",
+          "Adresse, Etage und genaue Lage des Brands oder der eingeschlossenen Person",
+          "Nur der Stadtteil ohne weitere Angaben"
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Adresse und Lage möglichst genau angeben.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-08",
@@ -8743,18 +8749,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Wie behandelst du eine heiße Pfanne mit brennendem Fett?",
+        "frage": "Eine Pfanne mit Fett brennt. Welche Maßnahme muss vermieden werden?",
         "optionen": [
-          "Kein Wasser verwenden, bei Gefahr zurückziehen und Hilfe alarmieren.",
-          "Wasser in das brennende Fett gießen."
+          "Bei Gefahr zurückziehen und Hilfe alarmieren.",
+          "Falls gefahrlos möglich die Energiezufuhr abschalten.",
+          "Wasser in das brennende Fett geben."
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Kein Wasser verwenden, bei Gefahr zurückziehen und Hilfe alarmieren.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-09",
@@ -8762,18 +8768,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Was ist ein Grund für das Schließen von Türen beim Verlassen eines Brandbereichs?",
+        "frage": "Was kann eine geschlossene Tür zwischen Brandraum und Flur bewirken?",
         "optionen": [
-          "Es kann die Ausbreitung von Feuer und Rauch verlangsamen.",
-          "Es löscht jeden Brand sofort."
+          "Sie kann Rauch- und Feuerausbreitung verlangsamen.",
+          "Sie löscht jede Brandart automatisch.",
+          "Sie macht die Alarmierung der Feuerwehr unnötig."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Es kann die Ausbreitung von Feuer und Rauch verlangsamen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-10",
@@ -8781,18 +8787,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Warum ist regelmäßige Rauchmelderprüfung sinnvoll?",
+        "frage": "Warum wird ein Rauchwarnmelder regelmäßig nach Anleitung geprüft?",
         "optionen": [
-          "Damit Funktionsprobleme erkannt werden können.",
-          "Weil Rauchmelder ohne Prüfung garantiert funktionieren."
+          "Eine Prüfung stellt sicher, dass kein Brand entstehen kann.",
+          "Funktionsprobleme können erkannt werden.",
+          "Dadurch wird der Melder dauerhaft wartungsfrei."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Damit Funktionsprobleme erkannt werden können.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-11",
@@ -8800,18 +8806,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Was ist bei einem blockierten Rettungsweg wichtig?",
+        "frage": "Du erreichst den Ausgang wegen dichten Rauchs nicht. Welche Angabe ist für die Feuerwehr wichtig?",
         "optionen": [
-          "Notruf und Angaben zur eigenen Position.",
-          "Aus einem hohen Fenster springen, ohne auf Rettung zu warten."
+          "Der Anschaffungspreis der Einrichtung",
+          "Die geschätzte Ursache des Brands als einzige Angabe",
+          "Dein genauer Aufenthaltsort und erreichbare sichere Fenster"
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Notruf und Angaben zur eigenen Position.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-12",
@@ -8819,18 +8825,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Wann ist ein eigener Löschversuch nicht sinnvoll?",
+        "frage": "Wann sollte ein eigener Löschversuch unterbleiben oder abgebrochen werden?",
         "optionen": [
-          "Wenn er die eigene Sicherheit gefährdet.",
-          "Wenn ein Mensch in Sicherheit gebracht werden muss, ist Selbstgefährdung immer Pflicht."
+          "Wenn die eigene Sicherheit nicht gewährleistet ist.",
+          "Erst wenn der Feuerlöscher vollständig leer ist.",
+          "Erst nach einem gescheiterten zweiten Versuch."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Wenn er die eigene Sicherheit gefährdet.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-13",
@@ -8838,18 +8844,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Rauchmelder können frühzeitig vor Rauch warnen.",
+        "frage": "Ein Rauchwarnmelder löst aus. Was zeigt sein Alarm grundsätzlich an?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die sichere Feststellung einer konkreten Brandursache.",
+          "Eine erkannte Rauchentwicklung, die geprüft werden muss.",
+          "Die automatische Beendigung einer Brandgefahr."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Frühzeitig vor Rauch warnen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-14",
@@ -8857,18 +8863,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Vor dem Verlassen einer Wohnung sollten brennende Kerzen gelöscht werden.",
+        "frage": "Warum müssen Kerzen vor dem Verlassen eines Raums gelöscht werden?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Eine Kerze erlischt in jedem geschlossenen Raum von selbst.",
+          "Eine ausreichend kurze Abwesenheit schließt Brandgefahr aus.",
+          "Ein Brand kann entstehen, wenn eine offene Flamme unbeaufsichtigt bleibt."
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Kerzen löschen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-15",
@@ -9337,39 +9343,41 @@ window.PS_TOPICS = [
       },
       {
         "id": "sozial-v4-tf-0",
-        "frage": "Eine Entschuldigung verpflichtet den anderen sofort zu vergeben.",
+        "frage": "Du entschuldigst dich, dein Gegenüber möchte aber noch Abstand. Was gilt?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Es darf selbst entscheiden, ob und wann es die Entschuldigung annimmt.",
+          "Mit der Entschuldigung besteht ein Anspruch auf sofortige Versöhnung.",
+          "Eine Entschuldigung hebt die persönliche Grenze automatisch auf."
         ],
         "richtig": [
-          1
+          0
         ],
         "erklaerung": "Jeder Mensch darf selbst entscheiden, ob er eine Entschuldigung annimmt.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "sozial-v4-tf-1",
-        "frage": "Ich-Botschaften können eigene Gefühle ohne pauschale Vorwürfe ausdrücken.",
+        "frage": "Welche Aussage ist eine Ich-Botschaft ohne pauschale Abwertung?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Du bist grundsätzlich unzuverlässig.",
+          "Ich werde unruhig, wenn Absprachen kurzfristig geändert werden.",
+          "Ich finde, du bist einfach egoistisch."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Sie können respektvolle Kommunikation unterstützen.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "sozial-v4-order",
@@ -9398,18 +9406,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Was hilft beim aktiven Zuhören?",
+        "frage": "Welche Reaktion prüft beim aktiven Zuhören das eigene Verständnis?",
         "optionen": [
-          "In eigenen Worten zusammenfassen, was man verstanden hat.",
-          "Die andere Person ständig unterbrechen."
+          "Ich weiß schon, was du meinst, und erkläre dir jetzt die Lösung.",
+          "Du solltest die Situation genauso sehen wie ich.",
+          "Wenn ich dich richtig verstehe, war die kurzfristige Änderung das Problem?"
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "In eigenen Worten zusammenfassen, was man verstanden hat.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-02",
@@ -9417,18 +9425,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Was ist eine respektvolle Rückmeldung?",
+        "frage": "Welche Rückmeldung beschreibt konkretes Verhalten und eigene Wahrnehmung?",
         "optionen": [
-          "Konkretes Verhalten und eigene Wahrnehmung beschreiben.",
-          "Die gesamte Persönlichkeit abwerten."
+          "Du hast mich zweimal unterbrochen; ich konnte meinen Gedanken nicht beenden.",
+          "Du hörst grundsätzlich nie richtig zu.",
+          "Du bist einfach kein guter Gesprächspartner."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Konkretes Verhalten und eigene Wahrnehmung beschreiben.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-03",
@@ -9436,18 +9444,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Was ist Empathie?",
+        "frage": "Eine Person reagiert anders auf einen Verlust als du. Was zeigt Empathie?",
         "optionen": [
-          "Sich um Verständnis für das Erleben anderer bemühen.",
-          "Andere Menschen immer kontrollieren."
+          "Die eigenen Gefühle als Maßstab festlegen.",
+          "Versuchen, ihre Gefühle aus ihrer Perspektive zu verstehen.",
+          "Ihre Reaktion bewerten, bevor sie erklären kann."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Sich um Verständnis für das Erleben anderer bemühen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-04",
@@ -9455,18 +9463,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Was hilft bei einem Missverständnis?",
+        "frage": "Ein Kollege reagiert knapp auf eine Nachricht. Was ist bei einem möglichen Missverständnis sinnvoll?",
         "optionen": [
-          "Nachfragen, statt Absichten zu unterstellen.",
-          "Ungeprüft die schlimmste Absicht annehmen."
+          "Die Kürze als Beweis einer feindlichen Absicht werten.",
+          "Eine frühere Auseinandersetzung als alleinige Erklärung nutzen.",
+          "Nachfragen, wie die Aussage gemeint war."
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Nachfragen, statt Absichten zu unterstellen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-05",
@@ -9474,18 +9482,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Was kann eine Pause im Streit bewirken?",
+        "frage": "Warum kann eine kurze vereinbarte Pause während eines Streits helfen?",
         "optionen": [
-          "Sie kann helfen, sich zu beruhigen.",
-          "Sie garantiert die sofortige Lösung jedes Konflikts."
+          "Die Beteiligten können sich vor einer weiteren Klärung beruhigen.",
+          "Sie ersetzt grundsätzlich jede weitere Aussprache.",
+          "Sie zeigt, welche Person den Konflikt verursacht hat."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Sie kann helfen, sich zu beruhigen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-06",
@@ -9493,18 +9501,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Was ist eine faire Vereinbarung?",
+        "frage": "Welche Vereinbarung ist am ehesten fair?",
         "optionen": [
-          "Eine verständliche Absprache, die Beteiligte freiwillig mittragen.",
-          "Eine Drohung, die als Kompromiss bezeichnet wird."
+          "Eine Entscheidung der lautesten Person, der niemand öffentlich widerspricht.",
+          "Eine verständliche Absprache, die alle Beteiligten freiwillig mittragen.",
+          "Eine unter Zeitdruck akzeptierte Vereinbarung ohne Gelegenheit zum Widerspruch."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Eine verständliche Absprache, die Beteiligte freiwillig mittragen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-07",
@@ -9512,18 +9520,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Was bedeutet Verantwortung übernehmen?",
+        "frage": "Du beschädigst versehentlich einen geliehenen Gegenstand. Was bedeutet Verantwortungsübernahme?",
         "optionen": [
-          "Eigene Handlungen anerkennen und gegebenenfalls Folgen bearbeiten.",
-          "Jeden Fehler grundsätzlich anderen zuschieben."
+          "Auf eine Entdeckung warten, bevor du reagierst.",
+          "Zuerst Fehler des Eigentümers aufzählen.",
+          "Den Vorfall mitteilen und an einer angemessenen Lösung mitwirken."
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Eigene Handlungen anerkennen und gegebenenfalls Folgen bearbeiten.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-08",
@@ -9531,18 +9539,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Wie reagierst du auf eine persönliche Grenze?",
+        "frage": "Eine Person möchte ein Thema nicht weiter besprechen. Was ist angemessen?",
         "optionen": [
-          "Sie respektieren.",
-          "Sie absichtlich überschreiten."
+          "Ihre Grenze respektieren und gegebenenfalls das Thema wechseln.",
+          "Erst eine ausführliche Rechtfertigung verlangen.",
+          "Das Thema später vor weiteren Personen erneut ansprechen."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Sie respektieren.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-09",
@@ -9550,18 +9558,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Wie unterstützt du jemanden, der ausgeschlossen wird?",
+        "frage": "Ein neues Gruppenmitglied wird wiederholt ausgeschlossen. Wie kannst du helfen?",
         "optionen": [
-          "Kontakt und Unterstützung anbieten.",
-          "Die Ausgrenzung öffentlich verstärken."
+          "Seine Meinung ohne Rückfrage stellvertretend festlegen.",
+          "Kontakt anbieten und seine freiwillige Beteiligung unterstützen.",
+          "Es dauerhaft von gemeinsamen Aktivitäten fernhalten."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Kontakt und Unterstützung anbieten.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-10",
@@ -9569,18 +9577,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Was ist konstruktive Kritik?",
+        "frage": "Welche Kritik ist konstruktiv?",
         "optionen": [
-          "Sie ist konkret und auf Verbesserungsmöglichkeiten gerichtet.",
-          "Sie dient ausschließlich der Demütigung."
+          "Sie beurteilt die Persönlichkeit anhand eines Fehlers.",
+          "Sie nennt nur eine Note ohne Bezug zum Verhalten.",
+          "Sie benennt konkretes Verhalten und mögliche Verbesserungen."
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Sie ist konkret und auf Verbesserungsmöglichkeiten gerichtet.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-11",
@@ -9588,18 +9596,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Warum ist Vertraulichkeit in einem persönlichen Gespräch wichtig?",
+        "frage": "Jemand erzählt dir ein vertrauliches Problem. Welche Bedeutung hat Vertraulichkeit?",
         "optionen": [
-          "Sie unterstützt Vertrauen, soweit keine Schutzpflichten entgegenstehen.",
-          "Alle anvertrauten Informationen müssen immer öffentlich werden."
+          "Sie schützt Vertrauen und Privatsphäre, soweit notwendige Schutzmaßnahmen nicht entgegenstehen.",
+          "Sie schließt auch bei akuter Gefahr jede Hilfe durch andere aus.",
+          "Sie gilt nur für schriftlich mitgeteilte Informationen."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Sie unterstützt Vertrauen, soweit keine Schutzpflichten entgegenstehen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-12",
@@ -9607,18 +9615,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Wie kann man einen Konflikt in einer Gruppe bearbeiten?",
+        "frage": "Zwei Gruppenmitglieder möchten unterschiedliche Lösungen. Wie kann ein Konflikt bearbeitet werden?",
         "optionen": [
-          "Beteiligte zu Wort kommen lassen und gemeinsam Lösungen suchen.",
-          "Nur die lauteste Person entscheiden lassen."
+          "Die Position der zuerst sprechenden Person übernehmen.",
+          "Beide zu Wort kommen lassen und gemeinsam Lösungen suchen.",
+          "Die Entscheidung an die Person mit der lautesten Stimme abgeben."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Beteiligte zu Wort kommen lassen und gemeinsam Lösungen suchen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-13",
@@ -9626,18 +9634,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Beim aktiven Zuhören kann man die Aussage des anderen in eigenen Worten zusammenfassen.",
+        "frage": "Welche Technik gehört zum aktiven Zuhören?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Interpretieren, ohne das Verständnis abzugleichen.",
+          "Unaufgeforderte Bewertung der Persönlichkeit.",
+          "Paraphrasieren, also die Aussage in eigenen Worten wiedergeben."
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "In eigenen Worten zusammenfassen, was man verstanden hat.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-14",
@@ -9645,18 +9653,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Respektvolle Rückmeldungen können konkretes Verhalten und eigene Wahrnehmungen beschreiben.",
+        "frage": "Welche Rückmeldung trennt Verhalten und Persönlichkeit?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Heute wurden zwei vereinbarte Aufgaben nicht erledigt. Wie können wir das ändern?",
+          "Du bist für gemeinsame Aufgaben grundsätzlich ungeeignet.",
+          "Du hast offenbar kein Interesse an anderen Menschen."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Konkretes Verhalten und eigene Wahrnehmung beschreiben.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-15",
@@ -10105,10 +10113,11 @@ window.PS_TOPICS = [
       },
       {
         "id": "paedagogik-v4-tf-0",
-        "frage": "Eine einzelne Beobachtung genügt grundsätzlich für eine Diagnose.",
+        "frage": "Ein Kind spricht während eines einzelnen Morgenkreises kaum. Was lässt sich daraus ableiten?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Eine Sprachentwicklungsstörung ist damit sicher diagnostiziert.",
+          "Die Beobachtung sollte im Zusammenhang mit weiteren Situationen betrachtet werden.",
+          "Das Kind ist grundsätzlich nicht an anderen interessiert."
         ],
         "richtig": [
           1
@@ -10118,26 +10127,27 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/entwicklungsgrundlagen/"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "paedagogik-v4-tf-1",
-        "frage": "Kinder können im gemeinsamen Spiel soziale Erfahrungen sammeln.",
+        "frage": "Kinder einigen sich im Spiel auf eine Reihenfolge und verändern anschließend die Regeln. Welcher Lernbereich wird besonders sichtbar?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Ausschließlich feinmotorische Entwicklung",
+          "Ausschließlich Lautbildung",
+          "Soziale Kompetenz und Aushandlung"
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Im Spiel erleben sie beispielsweise Regeln und Zusammenarbeit.",
         "quelle": {
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/entwicklungsgrundlagen/"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "paedagogik-v5-01",
@@ -10145,18 +10155,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Was ist eine sachliche Beobachtung?",
+        "frage": "Welche Notiz beschreibt direkt beobachtbares Verhalten?",
         "optionen": [
           "Das Kind legte vier Bausteine übereinander.",
-          "Das Kind ist immer unbegabt."
+          "Das Kind wollte seine Überlegenheit beweisen.",
+          "Das Kind hat eine ungewöhnlich gute Intelligenz."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Das Kind legte vier Bausteine übereinander.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-02",
@@ -10164,18 +10174,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Wie förderst du Sprachentwicklung im Alltag?",
+        "frage": "Ein Kind sucht beim Erzählen nach einem Wort. Welche Reaktion unterstützt seine Sprachentwicklung?",
         "optionen": [
-          "Mit dem Kind sprechen, zuhören und Zeit zum Antworten geben.",
-          "Jeden Sprechversuch unterbrechen."
+          "Jeden Satz sofort für das Kind beenden.",
+          "Zuhören, Zeit geben und bei Bedarf sprachlich anregen.",
+          "Nur korrekte und vollständig formulierte Sätze akzeptieren."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Mit dem Kind sprechen, zuhören und Zeit zum Antworten geben.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-03",
@@ -10183,18 +10193,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Warum ist freies Spiel bedeutsam?",
+        "frage": "Ein Kind entscheidet selbst, welches Material es im Freispiel nutzt. Was ermöglicht die Situation?",
         "optionen": [
-          "Es ermöglicht eigene Erfahrungen und Entscheidungen.",
-          "Es hat grundsätzlich keinerlei Lernwert."
+          "Ausschließlich die Ausführung vorgegebener Lernschritte",
+          "Eine objektive Bewertung sämtlicher Entwicklungsbereiche",
+          "Eigene Entscheidungen und selbstinitiierte Erfahrungen"
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Es ermöglicht eigene Erfahrungen und Entscheidungen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-04",
@@ -10202,18 +10212,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Wie unterstützt du ein Kind bei einem Streit?",
+        "frage": "Zwei Kinder streiten um einen Gegenstand. Wie unterstützt du sie pädagogisch?",
         "optionen": [
-          "Gefühle und Bedürfnisse wahrnehmen und bei einer Lösung begleiten.",
-          "Den Streit grundsätzlich durch Demütigung beenden."
+          "Gefühle und Bedürfnisse wahrnehmen und beim Finden einer Lösung begleiten.",
+          "Ohne Zuhören eine feste Lösung vorgeben.",
+          "Den Streit allein als Zeichen fehlender Erziehung werten."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Gefühle und Bedürfnisse wahrnehmen und bei einer Lösung begleiten.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-05",
@@ -10221,18 +10231,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Was bedeutet altersangemessene Beteiligung?",
+        "frage": "Eine Kindergruppe wählt zwischen zwei sicheren Aktivitäten. Welches Prinzip wird umgesetzt?",
         "optionen": [
-          "Kinder entsprechend ihren Fähigkeiten einbeziehen.",
-          "Kinder bei allen Entscheidungen grundsätzlich ausschließen."
+          "Vollständige Übertragung der Aufsichtspflicht",
+          "Altersangemessene Partizipation",
+          "Ausschließliche Fremdbestimmung"
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Kinder entsprechend ihren Fähigkeiten einbeziehen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-06",
@@ -10240,18 +10250,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Was kann eine verlässliche Bezugsperson vermitteln?",
+        "frage": "Ein Kind sucht bei einem Übergang die Nähe einer vertrauten Fachkraft. Was kann die Beziehung bieten?",
         "optionen": [
-          "Sicherheit und Orientierung.",
-          "Eine Garantie, dass ein Kind nie traurig ist."
+          "Eine Garantie, dass kein Abschied mehr traurig macht",
+          "Vollständigen Ersatz sämtlicher anderer Bezugspersonen",
+          "Sicherheit und Orientierung"
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Sicherheit und Orientierung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-07",
@@ -10259,18 +10269,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Wie reagierst du auf einen misslungenen Versuch?",
+        "frage": "Ein Kind scheitert beim Aufbau eines Turms. Welche Begleitung fördert weitere Versuche?",
         "optionen": [
-          "Ermutigen und bei Bedarf Unterstützung anbieten.",
-          "Das Kind öffentlich beschämen."
+          "Ermutigen und bei Bedarf passende Unterstützung anbieten.",
+          "Die Aufgabe sofort vollständig übernehmen.",
+          "Die Leistung grundsätzlich mit älteren Kindern vergleichen."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Ermutigen und bei Bedarf Unterstützung anbieten.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-08",
@@ -10278,18 +10288,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Wozu dient pädagogische Dokumentation?",
+        "frage": "Welche Funktion erfüllt eine pädagogische Entwicklungsdokumentation?",
         "optionen": [
+          "Ungeprüfte Vermutungen in gesicherte Diagnosen umwandeln.",
           "Beobachtungen und Entwicklungen nachvollziehbar festhalten.",
-          "Unbelegte Vermutungen als Diagnosen veröffentlichen."
+          "Ausschließlich die besten Ergebnisse eines Kindes sammeln."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Beobachtungen und Entwicklungen nachvollziehbar festhalten.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-09",
@@ -10297,18 +10307,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Was ist beim Materialangebot wichtig?",
+        "frage": "Worauf achtest du bei der Auswahl von Bastelmaterial für jüngere Kinder?",
         "optionen": [
-          "Es soll zu Entwicklungsstand und Sicherheit passen.",
-          "Jedes Material ist für jedes Alter sicher."
+          "Ausschließlich darauf, wie lange ältere Kinder damit spielen",
+          "Nur auf eine einheitliche Materialauswahl für jedes Alter",
+          "Entwicklungsstand, Handhabung und Sicherheit"
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Es soll zu Entwicklungsstand und Sicherheit passen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-10",
@@ -10316,18 +10326,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Wie begleitet man unterschiedliche Entwicklungsstände?",
+        "frage": "Zwei gleichaltrige Kinder benötigen unterschiedlich viel Unterstützung. Was ist sinnvoll?",
         "optionen": [
-          "Individuelle Bedürfnisse beachten.",
-          "Alle Kinder zu exakt denselben Leistungen zwingen."
+          "Individuelle Bedürfnisse und Fähigkeiten berücksichtigen.",
+          "Für beide grundsätzlich identisches Lerntempo verlangen.",
+          "Nur das weiter entwickelte Kind als Vergleichsmaßstab verwenden."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Individuelle Bedürfnisse beachten.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-11",
@@ -10335,18 +10345,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Was bedeutet Selbstständigkeit fördern?",
+        "frage": "Ein Kind möchte seine Jacke selbst schließen, benötigt aber Hilfe am Reißverschluss. Was fördert Selbstständigkeit?",
         "optionen": [
-          "Gelegenheit zum eigenen Handeln geben und passende Unterstützung anbieten.",
-          "Jede Aufgabe vollständig übernehmen."
+          "Die Jacke vollständig schließen, um Zeit zu sparen.",
+          "Beim schwierigen Anfang helfen und weitere Schritte selbst ausführen lassen.",
+          "Jede Hilfe verweigern, bis es allein gelingt."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Gelegenheit zum eigenen Handeln geben und passende Unterstützung anbieten.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-12",
@@ -10354,18 +10364,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Warum ist Zusammenarbeit mit Bezugspersonen wichtig?",
+        "frage": "Eltern berichten über ein Verhalten, das in der Kita selten beobachtet wird. Wie nutzt du diese Information?",
         "optionen": [
-          "Sie kann ein gemeinsames Verständnis der Bedürfnisse des Kindes fördern.",
-          "Sie ersetzt grundsätzlich jede eigene pädagogische Beobachtung."
+          "Als Ersatz für sämtliche eigenen Beobachtungen.",
+          "Als Beweis, dass eine der beiden Schilderungen falsch ist.",
+          "Als zusätzliche Perspektive zum besseren Verständnis der Bedürfnisse."
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Sie kann ein gemeinsames Verständnis der Bedürfnisse des Kindes fördern.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-13",
@@ -10373,18 +10383,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Die Anzahl übereinandergestapelter Bausteine kann eine sachliche Beobachtung sein.",
+        "frage": "Welche Formulierung ist eine quantifizierbare Beobachtung?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Das Kind stapelte vier Bausteine in zwei Minuten.",
+          "Das Kind ist besonders ehrgeizig.",
+          "Das Kind besitzt sicher eine hohe Begabung."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Das Kind legte vier Bausteine übereinander.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-14",
@@ -10392,18 +10402,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Zuhören und Zeit zum Antworten geben können die Sprachentwicklung eines Kindes unterstützen.",
+        "frage": "Welche Gesprächssituation kann Sprachentwicklung fördern?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Jede Pause durch das Vorsagen des nächsten Wortes füllen.",
+          "Das Kind erzählen lassen, aufmerksam zuhören und angemessen antworten.",
+          "Fragen nur zulassen, wenn das Kind fehlerfrei spricht."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Mit dem Kind sprechen, zuhören und Zeit zum Antworten geben.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-15",
@@ -10872,28 +10882,30 @@ window.PS_TOPICS = [
       },
       {
         "id": "selbstschutz-v4-tf-0",
-        "frage": "Zeugen sollten Vermutungen als sicher beobachtete Tatsachen darstellen.",
+        "frage": "Du hast einen lauten Knall gehört, aber seine Ursache nicht gesehen. Wie schilderst du dies als Zeuge?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Eine wahrscheinliche Ursache als eigene Beobachtung darstellen.",
+          "Nur die Vermutung anderer Zeugen wiedergeben.",
+          "Den gehörten Knall beschreiben und die Ursache als unbekannt kennzeichnen."
         ],
         "richtig": [
-          1
+          2
         ],
         "erklaerung": "Beobachtung und Vermutung müssen getrennt werden.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "selbstschutz-v4-tf-1",
-        "frage": "Bei einer gefährlichen Situation ist es sinnvoll, gezielt Hilfe zu holen.",
+        "frage": "Welche Form der Hilfe ist bei einer gefährlichen Lage aus sicherer Position möglich?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Gezielt Unterstützung organisieren und erforderlichen Notruf absetzen.",
+          "Ohne Lageeinschätzung unmittelbar eingreifen.",
+          "Erst alle Beteiligten befragen und danach Hilfe rufen."
         ],
         "richtig": [
           0
@@ -10903,8 +10915,8 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "selbstschutz-v5-01",
@@ -10912,18 +10924,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Was ist eine sichere erste Reaktion auf eine bedrohliche Situation?",
+        "frage": "Eine Person verhält sich bedrohlich, ein sicherer Ausgang ist erreichbar. Was ist angemessen?",
         "optionen": [
-          "Abstand schaffen und einen sicheren Ort suchen.",
-          "Die Gefahr absichtlich vergrößern."
+          "Den Ausgang zunächst meiden, um die Situation zu klären.",
+          "Abstand schaffen und einen sicheren Ort aufsuchen.",
+          "Nur dann gehen, wenn die Person ihr Verhalten erklärt hat."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Abstand schaffen und einen sicheren Ort suchen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-02",
@@ -10931,18 +10943,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Wie sprichst du Umstehende bei einem Notfall an?",
+        "frage": "Welche Ansprache an Umstehende ist bei einem Notfall besonders wirksam?",
         "optionen": [
-          "Eine konkrete Person um eine konkrete Hilfe bitten.",
-          "Alle Personen gleichzeitig unverständlich anschreien."
+          "Irgendjemand sollte sich vielleicht darum kümmern.",
+          "Warten wir, bis jemand anderes entscheidet.",
+          "Sie mit der roten Jacke, bitte rufen Sie die Polizei und melden Sie mir, wenn Sie Hilfe erreicht haben."
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Eine konkrete Person um eine konkrete Hilfe bitten.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-03",
@@ -10950,18 +10962,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Was hilft bei einem Notruf der Polizei?",
+        "frage": "Welche Information hilft bei einem Polizeinotruf besonders?",
         "optionen": [
-          "Ort und beobachtete Situation sachlich schildern.",
-          "Unbekannte Einzelheiten erfinden."
+          "Einsatzort und sachliche Schilderung der beobachteten Situation",
+          "Eine Vermutung zur Vorgeschichte als gesicherte Tatsache",
+          "Nur die eigene Anschrift, auch wenn der Vorfall woanders ist"
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Ort und beobachtete Situation sachlich schildern.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-04",
@@ -10969,18 +10981,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Wie reagierst du auf eine verdächtige Forderung nach Geld?",
+        "frage": "Ein Anrufer fordert unter Zeitdruck Geld und gibt sich als Angehöriger aus. Wie prüfst du das?",
         "optionen": [
-          "Abstand halten und Angaben unabhängig prüfen.",
-          "Unter Druck sofort überweisen."
+          "Die vom Anrufer genannte Nummer als Identitätsnachweis akzeptieren.",
+          "Über eine bereits bekannte Telefonnummer unabhängig Kontakt aufnehmen.",
+          "Eine kleine Zahlung als Test vornehmen."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Abstand halten und Angaben unabhängig prüfen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-05",
@@ -10988,18 +11000,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Was ist bei einem beobachteten Übergriff als Zeuge wichtig?",
+        "frage": "Du siehst einen Stoß, erfährst später aber von einer angeblichen vorherigen Drohung. Was berichtest du?",
         "optionen": [
-          "Eigene Wahrnehmung von Vermutungen unterscheiden.",
-          "Gerüchte als eigene Beobachtung ausgeben."
+          "Beides als eigene Beobachtung wiedergeben.",
+          "Nur die Drohung berichten, da sie die mögliche Ursache erklärt.",
+          "Den Stoß als eigene Beobachtung und die Drohung als spätere Information kennzeichnen."
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Eigene Wahrnehmung von Vermutungen unterscheiden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-06",
@@ -11007,18 +11019,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Wie unterstützt du eine betroffene Person nach einem Übergriff?",
+        "frage": "Eine Person hat einen Übergriff erlebt und wirkt verunsichert. Welche Unterstützung wahrt ihre Selbstbestimmung?",
         "optionen": [
-          "Fragen, welche Unterstützung sie benötigt.",
-          "Sie ohne Zustimmung öffentlich bloßstellen."
+          "Fragen, welche konkrete Hilfe sie möchte, sofern keine akute Gefahr anderes erfordert.",
+          "Alle nächsten Schritte ohne ihre Beteiligung festlegen.",
+          "Hilfe nur bei sofortiger öffentlicher Schilderung anbieten."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Fragen, welche Unterstützung sie benötigt.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-07",
@@ -11026,18 +11038,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Was ist bei einer unbekannten gefährlichen Substanz sinnvoll?",
+        "frage": "Eine unbekannte Flüssigkeit könnte gefährlich sein. Was tust du?",
         "optionen": [
-          "Abstand halten und zuständige Hilfe verständigen.",
-          "Sie absichtlich berühren oder probieren."
+          "Den Geruch durch Annähern möglichst genau bestimmen.",
+          "Kontakt vermeiden, Abstand halten und geeignete Hilfe verständigen.",
+          "Die Flüssigkeit selbst umfüllen, bevor Hilfe geholt wird."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Abstand halten und zuständige Hilfe verständigen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-08",
@@ -11045,18 +11057,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Warum ist eine Fluchtmöglichkeit bei einer Bedrohung wichtig?",
+        "frage": "Warum ist es sinnvoll, bei einer Bedrohung einen sicheren Rückzugsweg zu nutzen?",
         "optionen": [
-          "Sie kann helfen, eine gefährliche Konfrontation zu vermeiden.",
-          "Sie verpflichtet zur Konfrontation."
+          "Er verpflichtet dazu, vor dem Verlassen die Bedrohung selbst zu beenden.",
+          "Er ersetzt grundsätzlich jeden notwendigen Notruf.",
+          "Er kann eine gefährliche Konfrontation vermeiden."
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Sie kann helfen, eine gefährliche Konfrontation zu vermeiden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-09",
@@ -11064,18 +11076,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Was ist bei wiederholter Belästigung sinnvoll?",
+        "frage": "Eine Person wird wiederholt belästigt. Welche Handlung kann späteren Schutz unterstützen?",
         "optionen": [
-          "Unterstützung suchen und Vorfälle möglichst sicher dokumentieren.",
-          "Sich selbst die Schuld geben und grundsätzlich keine Hilfe holen."
+          "Vorfälle möglichst sicher dokumentieren und geeignete Unterstützung suchen.",
+          "Den Vorfall unabhängig von der Gefahr immer öffentlich machen.",
+          "Erst selbst Beweise beschaffen, bevor irgendeine Hilfe gesucht werden darf."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Unterstützung suchen und Vorfälle möglichst sicher dokumentieren.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-10",
@@ -11083,18 +11095,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Was ist eine geeignete Reaktion auf eine Drohung gegen andere?",
+        "frage": "Du erfährst von einer konkreten akuten Bedrohung gegen eine andere Person. Was ist sinnvoll?",
         "optionen": [
-          "Bei akuter Gefahr Polizei verständigen und Eigenschutz beachten.",
-          "Die Drohung als Unterhaltung weiterverbreiten."
+          "Erst eine öffentliche Diskussion über die Glaubwürdigkeit führen.",
+          "Polizei verständigen und Eigenschutz beachten.",
+          "Auf eine weitere Nachricht warten, auch bei unmittelbarer Gefahr."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Bei akuter Gefahr Polizei verständigen und Eigenschutz beachten.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-11",
@@ -11102,18 +11114,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Was solltest du bei einer unübersichtlichen Gewaltsituation vermeiden?",
+        "frage": "Du beobachtest eine unübersichtliche Gewaltsituation. Was solltest du vermeiden?",
         "optionen": [
-          "Dich unüberlegt selbst in Gefahr bringen.",
-          "Aus sicherer Entfernung Hilfe alarmieren."
+          "Aus sicherer Position einen Notruf absetzen.",
+          "Anderen eine konkrete Aufgabe zur Hilfe geben.",
+          "Dich ohne Einschätzung unmittelbar selbst in Gefahr bringen."
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Dich unüberlegt selbst in Gefahr bringen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-12",
@@ -11121,18 +11133,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Wie verhältst du dich bei einer Person, die Unterstützung ablehnt, ohne dass akute Gefahr vorliegt?",
+        "frage": "Eine Person lehnt Begleitung ab, ohne dass eine akute Gefährdung vorliegt. Was ist angemessen?",
         "optionen": [
-          "Ihre Entscheidung respektieren und bei Bedarf Hilfe anbieten.",
-          "Sie grundsätzlich zu jeder Unterstützung zwingen."
+          "Ihre Entscheidung respektieren und bei Bedarf weitere Hilfe anbieten.",
+          "Die Begleitung trotzdem ohne ihr Wissen organisieren.",
+          "Ihre Ablehnung als Verzicht auf jede zukünftige Unterstützung behandeln."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Ihre Entscheidung respektieren und bei Bedarf Hilfe anbieten.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-13",
@@ -11140,18 +11152,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Bei einer bedrohlichen Situation kann es sinnvoll sein, Abstand zu schaffen und einen sicheren Ort zu suchen.",
+        "frage": "Welche Maßnahme kann bei einer beginnenden Bedrohung das Risiko einer Eskalation senken?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Aus Prinzip in unmittelbarer Nähe bleiben.",
+          "Abstand schaffen und einen sicheren Ort suchen.",
+          "Den blockierten Weg unabhängig vom Risiko erzwingen."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Abstand schaffen und einen sicheren Ort suchen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-14",
@@ -11159,18 +11171,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Bei einem Notfall kann die konkrete Ansprache einzelner Umstehender das Organisieren von Hilfe erleichtern.",
+        "frage": "Mehrere Umstehende sind bei einem Notfall anwesend, aber niemand handelt. Was kann helfen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Nur allgemein in die Menge rufen, ohne eine Aufgabe zu nennen.",
+          "Warten, bis sich die Anwesenden selbst auf eine Person einigen.",
+          "Eine bestimmte Person um eine konkrete Handlung bitten."
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Eine konkrete Person um eine konkrete Hilfe bitten.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-15",
