@@ -1,4 +1,3 @@
-/* Prüfstand – redaktionell überarbeiteter Fragenkatalog. */
 window.PRUEFUNG = {
   "id": "escooter",
   "titel": "E-Scooter und Straßenverkehrsordnung",
@@ -23,7 +22,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "eKFV (Mindestalter 14 Jahre)",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "es02",
@@ -65,7 +64,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "eKFV",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "es04",
@@ -86,7 +85,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "eKFV",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "es05",
@@ -107,7 +106,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 2 Abs. 1 eKFV, § 56 FZV, PflVG",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "es06",
@@ -128,7 +127,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "eKFV (Benutzung von Verkehrsflächen)",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "es07",
@@ -170,7 +169,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "eKFV (keine Helmpflicht geregelt)",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "es09",
@@ -191,7 +190,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "eKFV (Bau- und Ausrüstungsvorschriften)",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "es10",
@@ -212,7 +211,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "eKFV",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "es11",
@@ -233,7 +232,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 24a StVG, § 316 StGB",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "es12",
@@ -254,7 +253,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 24c StVG",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "es13",
@@ -275,7 +274,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 316 StGB (Rechtsprechung zur absoluten Fahruntüchtigkeit)",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "es14",
@@ -296,7 +295,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 23 Abs. 1a StVO",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "es15",
@@ -317,7 +316,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 17 StVO",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "es16",
@@ -359,7 +358,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 34 StVO, § 142 StGB (siehe auch Strafgesetzbuch (StGB) § 142, gesetze-im-internet.de)",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "es18",
@@ -422,7 +421,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 37 StVO",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "es21",
@@ -443,7 +442,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 1 StVO, § 26 StVO",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "es22",
@@ -464,7 +463,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "eKFV, PflVG",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     }
   ]
 };
