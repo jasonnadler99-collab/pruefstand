@@ -110,12 +110,13 @@
         D.beschreibung ? h('p', null, D.beschreibung) : null,
         h('p',{class:'quiz-meta'},h('strong',null,(D.id==='meister'?Math.min(N,100):N)+' Fragen'), ' · Wähle deinen Modus und starte.'),
         h('a',{class:'klein',href:'index.html#ueber-pruefstand'},'So funktioniert Prüfstand'),
-        session.locked?h('p',{class:'quiz-meta'},session.minutes?session.minutes+' Minuten':session.survival?'3 Fehler erlaubt':session.duel?'Abwechselnd antworten':'Bereit zum Lernen'):h('div',{class:'mode-select'},h('label',{for:'quiz-mode'},'Modus auswählen'),h('select',{id:'quiz-mode',onchange:function(e){mode=e.target.value;}},Object.keys(modes).filter(function(k){return D.id!=='meister'||k==='pruefung'||k==='zeit';}).map(function(k){return h('option',{value:k,selected:k===mode?'selected':false},modes[k]);})),h('label',{for:'quiz-level'},'Schwierigkeitsauswahl (Fragen mit Einstufung)'),h('select',{id:'quiz-level'},h('option',{value:'alle'},'Alle Fragen'),h('option',{value:'grundlagen'},'Grundlagen'),h('option',{value:'anwendung'},'Anwendung'),h('option',{value:'vertiefung'},'Vertiefung'))),h('p',{class:'klein',id:'mode-error',role:'status'}),H&&H.get('draft',null)&&H.get('draft',null).key===draftKey?h('button',{class:'btn zweit',type:'button',onclick:resumeDraft},'Gespeicherte Prüfung fortsetzen'):null,h('button', { type: 'button', class: 'btn', id: 'startBtn', onclick: startExam }, 'Prüfung starten')
+        session.locked?h('p',{class:'quiz-meta'},session.minutes?session.minutes+' Minuten':session.survival?'3 Fehler erlaubt':session.duel?'Abwechselnd antworten':'Bereit zum Lernen'):h('div',{class:'mode-select'},h('label',{for:'quiz-mode'},'Modus auswählen'),h('select',{id:'quiz-mode',onchange:function(e){mode=e.target.value;}},Object.keys(modes).filter(function(k){return D.id!=='meister'||k==='pruefung'||k==='zeit';}).map(function(k){return h('option',{value:k,selected:k===mode?'selected':false},modes[k]);})),h('label',{for:'quiz-level'},'Schwierigkeitsstufe'),h('select',{id:'quiz-level'},h('option',{value:'alle'},'Alle Fragen'),h('option',{value:'grundlagen'},'Grundlagen'),h('option',{value:'anwendung'},'Anwendung'),h('option',{value:'vertiefung'},'Vertiefung'))),h('p',{class:'klein',id:'mode-error',role:'status'}),H&&H.get('draft',null)&&H.get('draft',null).key===draftKey?h('button',{class:'btn zweit',type:'button',onclick:resumeDraft},'Gespeicherte Prüfung fortsetzen'):null,h('button', { type: 'button', class: 'btn', id: 'startBtn', onclick: startExam }, 'Prüfung starten')
       )
     ]);
   }
 
   function startExam() {
+    var prior=H&&H.get('draft',null);if(prior&&prior.key===draftKey){if(!window.confirm('Gespeicherten Versuch verwerfen und neu starten?'))return;H.remove('draft');}
     var levelEl=document.getElementById('quiz-level'),level=levelEl?levelEl.value:'alle'; var selected=mode==='fehler'?wrongPool():pool.slice(); if(level!=='alle'&&D.id!=='meister')selected=selected.filter(function(q){return (q.schwierigkeit||(q.richtig.length>1?'vertiefung':q.visual?'anwendung':'grundlagen'))===level;});
     if(!selected.length){document.getElementById('mode-error').textContent='Keine Fragen für diese Auswahl. Fehlertraining benötigt einen gespeicherten Versuch mit offenen oder falschen Fragen.';return;}
     if(session.count)selected=(session.ordered?selected:shuffle(selected)).slice(0,session.count);else if(session.endless)selected=shuffle(selected);else if(D.id==='meister')selected=shuffle(selected).slice(0,100); else if(mode==='zufall'||mode==='zeit')selected=shuffle(selected).slice(0,Math.min(20,selected.length));
@@ -219,7 +220,7 @@
   }
 
   function viewReview() {
-    if(session.duel||session.survival){submitExam();return;}
+    if(session.duel||session.survival){st.answers.forEach(function(a,i){if(!st.locked[i])st.answers[i]=[];});submitExam();return;}
     st.phase = 'review';
     var open = N - answeredCount();
     setView([
@@ -344,7 +345,7 @@
     return h('ul', { class: 'liste' }, arr.map(function (t) { return h('li', null, t); }));
   }
 
-  document.addEventListener('keydown',function(e){if(!st||st.phase!=='frage'||e.altKey||e.ctrlKey||e.metaKey||/INPUT|SELECT|TEXTAREA|BUTTON|A/.test(e.target.tagName)||session.duel||session.survival)return;if(e.key==='ArrowRight'&&st.cur<N-1){e.preventDefault();st.cur++;viewFrage();}if(e.key==='ArrowLeft'&&st.cur>0){e.preventDefault();st.cur--;viewFrage();}});
+  document.addEventListener('keydown',function(e){if(!st||st.phase!=='frage'||e.altKey||e.ctrlKey||e.metaKey||/^(INPUT|SELECT|TEXTAREA|BUTTON|A)$/.test(e.target.tagName)||session.duel||session.survival)return;if(e.key==='ArrowRight'&&st.cur<N-1){e.preventDefault();st.cur++;viewFrage();}if(e.key==='ArrowLeft'&&st.cur>0){e.preventDefault();st.cur--;viewFrage();}});
   /* Start */
   viewIntro();
 })();
