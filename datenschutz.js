@@ -1,4 +1,4 @@
-/* Prüfstand – Fachfragen und präzisierte Erklärungen. */
+/* Prüfstand – redaktionell überarbeiteter Fragenkatalog. */
 window.PRUEFUNG = {
   "id": "datenschutz",
   "titel": "Datenschutz-Grundlagen für Jugendliche",
@@ -6,450 +6,465 @@ window.PRUEFUNG = {
   "fragen": [
     {
       "id": "ds01",
-      "frage": "Welches Passwort ist am sichersten?",
+      "frage": "Du musst ein neues Passwort erstellen. Welche Variante ist bei sicherer Aufbewahrung und ausschließlicher Nutzung für dieses Konto am besten geeignet?",
       "optionen": [
-        "Sommer2024! (Jahreszeit mit Jahreszahl)",
-        "MaxMustermann2010 (Name mit Geburtsjahr)",
-        "Eine lange Passphrase aus zufälligen Wörtern",
-        "qwertz123456 (Tastaturreihe mit Zahlen)"
+        "Ein kurzer Vorname mit angehängtem Geburtsjahr.",
+        "Ein häufig verwendetes Wort mit einem einzelnen Sonderzeichen.",
+        "Eine lange Passphrase aus mehreren zufällig ausgewählten Wörtern."
       ],
       "richtig": [
         2
       ],
-      "erklaerung": "Länge und Einzigartigkeit zählen. Eine lange Kombination aus zufälligen Wörtern ist gut zu merken und schwer zu erraten. Namen, Geburtsjahre und Tastaturmuster sind leicht zu knacken.",
+      "erklaerung": "Länge, Zufälligkeit und Einzigartigkeit verbessern die Passwortsicherheit.",
       "quelle": {
         "name": "Bundesamt für Sicherheit in der Informationstechnik (BSI): Informationen für Verbraucherinnen und Verbraucher",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "ds02",
-      "frage": "Warum solltest du nicht überall dasselbe Passwort benutzen?",
+      "frage": "Ein Dienst erleidet ein Datenleck, bei dem dein Passwort veröffentlicht wird. Welche Gefahr besteht, wenn du es mehrfach verwendest?",
       "optionen": [
-        "Weil das Einloggen dadurch deutlich länger dauert",
-        "Weil Passwörter nach einem Jahr ablaufen müssen",
-        "Weil es in der DSGVO ausdrücklich verboten ist",
-        "Ein Datenleck gefährdet dann alle deine Konten"
+        "Der Schaden bleibt zwingend auf den ursprünglich betroffenen Dienst begrenzt.",
+        "Angreifer können die bekannten Zugangsdaten bei weiteren Diensten ausprobieren.",
+        "Andere Dienste werden erst gefährdet, wenn auch ihre eigenen Datenbanken gehackt werden."
       ],
       "richtig": [
-        3
+        1
       ],
-      "erklaerung": "Gelangen Zugangsdaten bei einem Dienst in falsche Hände, probieren Angreifer sie automatisch bei anderen Diensten aus.",
+      "erklaerung": "Passwortwiederverwendung ermöglicht Credential-Stuffing-Angriffe.",
       "quelle": {
         "name": "Bundesamt für Sicherheit in der Informationstechnik (BSI): Informationen für Verbraucherinnen und Verbraucher",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "ds03",
-      "frage": "Was bringt die Zwei-Faktor-Authentifizierung (2FA)?",
+      "frage": "Ein Angreifer kennt dein Passwort, du hast für die Anmeldung zusätzlich einen Sicherheitsschlüssel eingerichtet. Welche Schutzwirkung ergibt sich?",
       "optionen": [
-        "Zum Einloggen reicht dann ein kürzeres Passwort",
-        "Es wird zusätzlich ein zweiter Nachweis verlangt",
-        "Die Daten werden automatisch gelöscht",
-        "Sie verhindert, dass Freunde dein Profil sehen"
+        "Die Anmeldung allein mit dem Passwort wird erschwert.",
+        "Das Passwort kann grundsätzlich nicht mehr gestohlen werden.",
+        "Alle Formen von Betrug und Phishing werden dadurch vollständig ausgeschlossen."
       ],
       "richtig": [
-        1
+        0
       ],
-      "erklaerung": "Mit 2FA reicht ein gestohlenes Passwort allein nicht aus. Das erhöht die Sicherheit deutlich, ersetzt aber kein gutes Passwort.",
+      "erklaerung": "Ein zusätzlicher Anmeldefaktor schafft eine weitere Schutzebene.",
       "quelle": {
         "name": "Bundesamt für Sicherheit in der Informationstechnik (BSI): Informationen für Verbraucherinnen und Verbraucher",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "ds04",
-      "frage": "Du bekommst eine Nachricht: „Dein Konto wird in 24 Stunden gesperrt! Klicke hier und bestätige deine Daten.“ Was tust du?",
+      "frage": "Eine Nachricht kündigt die Sperrung deines Kontos innerhalb von 24 Stunden an und fordert eine Anmeldung über einen Link. Was ist sicherer?",
       "optionen": [
-        "Sofort auf den Link klicken und Daten eingeben",
-        "Link nicht öffnen und über die offizielle App prüfen",
-        "Den Link an Freunde schicken, damit sie sich schützen",
-        "Mit „Ja, bitte“ antworten und abwarten, was passiert"
+        "Den Link öffnen, sofern die Webseite ein Schlosssymbol zeigt.",
+        "Auf die Nachricht antworten und den Absender um Bestätigung bitten.",
+        "Den Dienst unabhängig über die bekannte App oder selbst eingegebene Adresse aufrufen."
+      ],
+      "richtig": [
+        2
+      ],
+      "erklaerung": "Zeitdruck und glaubwürdige Gestaltung können bei Phishing eingesetzt werden.",
+      "quelle": {
+        "name": "Verbraucherzentrale: Phishing",
+        "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/phishing"
+      },
+      "rechtsgrundlage": "–",
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
+    },
+    {
+      "id": "ds05",
+      "frage": "Welche Kombination von Merkmalen sollte bei einer angeblichen Banknachricht besonders misstrauisch machen?",
+      "optionen": [
+        "Persönliche Anrede, bekannte Bankfarben und eine vollständige Signatur allein.",
+        "Zeitdruck, ungewöhnliche Absenderadresse und ein Link zu einer abweichenden Domain.",
+        "Eine Mitteilung in der selbst geöffneten offiziellen Bank-App mit passender Kontoinformation."
       ],
       "richtig": [
         1
       ],
-      "erklaerung": "Dringlichkeit und ein Link zum „Bestätigen“ sind typische Phishing-Merkmale. Öffne den Link nicht, sondern rufe die Seite selbst auf oder nutze die offizielle App.",
+      "erklaerung": "Phishing kann durch Zeitdruck und irreführende Absender oder Links auffallen.",
       "quelle": {
         "name": "Verbraucherzentrale: Phishing",
         "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/phishing"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "A"
-    },
-    {
-      "id": "ds05",
-      "frage": "Woran kannst du Phishing-Nachrichten erkennen? (Drei Antworten sind richtig.)",
-      "optionen": [
-        "Sie setzen dich unter Zeitdruck",
-        "Die Absenderadresse wirkt seltsam oder passt nicht zum Anbieter",
-        "Der Link führt zu einer anderen Adresse, als der Text vermuten lässt",
-        "Sie kommen immer nachts",
-        "Sie sind immer lang"
-      ],
-      "richtig": [
-        0,
-        1,
-        2
-      ],
-      "erklaerung": "Zeitdruck, seltsame Absender und irreführende Links sind typische Merkmale. Uhrzeit und Länge sagen wenig aus.",
-      "quelle": {
-        "name": "Verbraucherzentrale: Phishing",
-        "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/phishing"
-      },
-      "rechtsgrundlage": "–",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "ds06",
-      "frage": "Ab welchem Alter kann ein Kind in Deutschland bei einem ihm direkt angebotenen Dienst der Informationsgesellschaft grundsätzlich selbst nach Art. 8 DSGVO einwilligen, wenn die Verarbeitung auf Einwilligung beruht?",
+      "frage": "Ein direkt an Kinder gerichteter Dienst der Informationsgesellschaft stützt seine Datenverarbeitung auf Einwilligung nach Art. 8 DSGVO. Ab welchem Alter kann ein Kind in Deutschland grundsätzlich selbst einwilligen?",
       "optionen": [
-        "13 Jahre",
-        "14 Jahre",
         "16 Jahre",
+        "14 Jahre",
         "18 Jahre"
       ],
       "richtig": [
-        2
+        0
       ],
-      "erklaerung": "Art. 8 DSGVO setzt in diesem besonderen Fall 16 Jahre voraus. Darunter ist die Einwilligung oder Zustimmung der Träger elterlicher Verantwortung erforderlich. Andere Rechtsgrundlagen und vertragliche Altersgrenzen sind getrennt zu beurteilen.",
+      "erklaerung": "Art. 8 DSGVO setzt hierfür in Deutschland grundsätzlich 16 Jahre voraus; die Regel gilt nicht pauschal für alle Datenverarbeitungen.",
       "quelle": {
         "name": "Datenschutz-Grundverordnung (DSGVO), Art. 8, EUR-Lex",
         "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"
       },
       "rechtsgrundlage": "Art. 8 DSGVO",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "ds07",
-      "frage": "Welche dieser Angaben sind personenbezogene Daten? (Drei Antworten sind richtig.)",
+      "frage": "Welche Kombination enthält ausschließlich Angaben, die sich auf eine identifizierte oder identifizierbare natürliche Person beziehen können?",
       "optionen": [
-        "Dein Name und dein Geburtsdatum",
-        "Deine Handynummer",
-        "Ein Foto, auf dem du erkennbar bist",
-        "Die Zahl der Einwohner Berlins",
-        "Die Wettervorhersage für morgen"
+        "Allgemeine Wettertemperatur, öffentliche Busliniennummer und anonymisierte Gesamtstatistik.",
+        "Firmenlogo ohne Personenbezug, öffentliche Straßenbezeichnung und allgemeine Öffnungszeit.",
+        "Name mit Geburtsdatum, persönliche Telefonnummer und erkennbares Porträtfoto."
       ],
       "richtig": [
-        0,
-        1,
         2
       ],
-      "erklaerung": "Personenbezogen sind alle Angaben, die sich auf eine bestimmte oder bestimmbare Person beziehen. Allgemeine Statistiken und das Wetter gehören nicht dazu.",
+      "erklaerung": "Personenbezogene Daten beziehen sich auf identifizierte oder identifizierbare natürliche Personen.",
       "quelle": {
         "name": "Datenschutz-Grundverordnung (DSGVO), Art. 4 Nr. 1, EUR-Lex",
         "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"
       },
       "rechtsgrundlage": "Art. 4 Nr. 1 DSGVO",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "ds08",
-      "frage": "Wann kann eine dynamische IP-Adresse ein personenbezogenes Datum sein?",
+      "frage": "Ein Websitebetreiber speichert eine dynamische IP-Adresse. Unter welcher Voraussetzung kann sie personenbezogen sein?",
       "optionen": [
-        "Nie, weil sie sich bei jedem Verbindungswechsel ändert.",
-        "Nur wenn gleichzeitig der vollständige Name öffentlich sichtbar ist.",
-        "Wenn eine Person mit rechtlich und praktisch verfügbaren Mitteln bestimmbar ist.",
-        "Nur wenn die IP-Adresse einem Mobiltelefon zugeordnet ist."
+        "Nur wenn die IP-Adresse für immer derselben Person zugeordnet ist.",
+        "Wenn die Person unter Berücksichtigung vernünftigerweise verfügbarer Mittel bestimmbar ist.",
+        "Nur wenn der Klarname direkt in der IP-Adresse gespeichert ist."
       ],
       "richtig": [
-        2
+        1
       ],
-      "erklaerung": "Der Personenbezug hängt von der Bestimmbarkeit einer natürlichen Person ab. Dynamische IP-Adressen können unter den maßgeblichen Voraussetzungen personenbezogene Daten sein.",
+      "erklaerung": "Identifizierbarkeit hängt vom verfügbaren Zusatzwissen und den rechtlich beziehungsweise praktisch verfügbaren Mitteln ab.",
       "quelle": {
         "name": "Datenschutz-Grundverordnung (DSGVO), Art. 4 Nr. 1, Erwägungsgrund 30, EUR-Lex",
         "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"
       },
       "rechtsgrundlage": "Art. 4 Nr. 1 DSGVO",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "ds09",
-      "frage": "Du möchtest das erkennbare Porträt einer Mitschülerin öffentlich posten. Eine gesetzliche Ausnahme ist nicht ersichtlich. Was ist grundsätzlich erforderlich?",
+      "frage": "Du möchtest ein erkennbares Porträt einer Mitschülerin öffentlich veröffentlichen. Eine gesetzliche Ausnahme liegt nicht ersichtlich vor. Was ist grundsätzlich zu klären?",
       "optionen": [
-        "Allein das Urheberrecht am selbst aufgenommenen Foto reicht aus.",
-        "Eine bloße Markierung der Person genügt.",
-        "Eine wirksame Einwilligung beziehungsweise eine tragfähige Rechtsgrundlage; bei Minderjährigen sind zusätzliche Voraussetzungen zu beachten.",
-        "Die allgemeine Zustimmung der Schule ersetzt die Rechte der abgebildeten Person."
+        "Eine wirksame Einwilligung oder andere tragfähige Rechtsgrundlage; bei Minderjährigen gegebenenfalls zusätzliche Voraussetzungen.",
+        "Nur, ob das Foto auf öffentlichem Gelände aufgenommen wurde.",
+        "Nur, ob du das Foto mit deinem eigenen Gerät aufgenommen hast."
       ],
       "richtig": [
-        2
+        0
       ],
-      "erklaerung": "Das Recht am eigenen Bild und Datenschutzrecht schützen die erkennbare Person. Bei Minderjährigen sind insbesondere Einwilligungsfähigkeit, Tragweite der Veröffentlichung und gegebenenfalls die Zustimmung der Sorgeberechtigten zu beachten.",
+      "erklaerung": "Das Aufnehmen und Veröffentlichen von Bildnissen berührt Rechte der abgebildeten Person.",
       "quelle": {
         "name": "Kunsturhebergesetz (KUG) §§ 22, 23, gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/kunsturhg/__22.html"
       },
       "rechtsgrundlage": "§ 22 KUG",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "ds10",
-      "frage": "Du fotografierst einen öffentlichen Marktplatz. Kleine Passanten sind lediglich unwesentliches Beiwerk. Welche Einordnung trifft grundsätzlich zu?",
+      "frage": "Auf einem Foto eines Marktplatzes sind einzelne Personen nur unwesentliches Beiwerk zur Landschaft oder Örtlichkeit. Welche Aussage zur Veröffentlichung ist angemessen?",
       "optionen": [
-        "Jede erkennbare Person muss ausnahmslos vorher einwilligen.",
-        "Eine Veröffentlichung kann unter die Beiwerk-Ausnahme fallen, sofern keine berechtigten Interessen verletzt werden.",
-        "Jede Aufnahme eines öffentlichen Platzes ist ohne weitere Prüfung veröffentlichbar.",
-        "Die Ausnahme gilt nur bei Nachtaufnahmen."
+        "Die Veröffentlichung ist unabhängig von Bedeutung und Kontext jeder abgebildeten Person automatisch erlaubt.",
+        "Die Beiwerk-Ausnahme gilt nur, wenn auf dem Foto überhaupt keine Personen zu erkennen sind.",
+        "Eine gesetzliche Beiwerk-Ausnahme kann greifen, sofern keine berechtigten Interessen verletzt werden."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "§ 23 KUG kennt eine Ausnahme für Personen als Beiwerk neben einer Landschaft oder sonstigen Örtlichkeit. Berechtigte Interessen der Abgebildeten und die anwendbaren Datenschutzregeln bleiben zu beachten.",
+      "erklaerung": "Die mögliche Ausnahme nach § 23 KUG hängt unter anderem von der Rolle der Personen und ihren berechtigten Interessen ab.",
       "quelle": {
         "name": "Kunsturhebergesetz (KUG) §§ 22, 23, gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/kunsturhg/__22.html"
       },
       "rechtsgrundlage": "§ 23 Abs. 1 Nr. 2 KUG",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "ds11",
-      "frage": "Dir wird ein privates Nacktfoto einer Mitschülerin zugeschickt. Was ist richtig?",
+      "frage": "Dir wird ohne erkennbares Einverständnis ein intimes Bild einer minderjährigen Mitschülerin zugeschickt. Was ist angemessen?",
       "optionen": [
-        "Weiterleiten, damit auch alle anderen Bescheid wissen",
-        "Nicht weiterleiten, löschen und Hilfe holen",
-        "In den Klassenchat stellen, um die Klasse zu warnen",
-        "Als Screenshot speichern und später gegen sie verwenden"
+        "Das Bild als Warnung an sämtliche Klassenmitglieder weiterleiten.",
+        "Nicht weiterleiten oder vervielfältigen, geeignete Hilfe holen und die weitere Behandlung mit einer zuständigen Stelle klären.",
+        "Das Bild ohne Zustimmung öffentlich posten, um die ursprüngliche Quelle zu finden."
       ],
       "richtig": [
         1
       ],
-      "erklaerung": "Das Weiterleiten solcher Bilder verletzt die Betroffene und kann strafbar sein. Nicht weiterleiten, löschen und Hilfe bei einer Vertrauensperson, Beratungsstelle oder Schule suchen.",
+      "erklaerung": "Die Weiterverbreitung kann erhebliche Persönlichkeitsrechtsverletzungen und strafrechtliche Risiken verursachen.",
       "quelle": {
         "name": "Strafgesetzbuch (StGB) § 201a, gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/stgb/__201a.html"
       },
       "rechtsgrundlage": "§ 201a StGB, §§ 184b, 184c StGB",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "ds12",
-      "frage": "Du wirst im Netz beleidigt und bloßgestellt. Was hilft?",
+      "frage": "Du wirst in einem sozialen Netzwerk wiederholt beleidigt und bloßgestellt. Welche Reaktion verbindet Eigenschutz und Beweissicherung?",
       "optionen": [
-        "Zurückbeleidigen, damit der andere Respekt bekommt",
-        "Alles sofort löschen und niemandem etwas erzählen",
-        "Screenshots sichern, melden, blockieren und Hilfe holen",
-        "Das Handy ausschalten und warten, bis es aufhört"
+        "Soweit rechtlich und sicher möglich Belege sichern, melden, blockieren und Unterstützung suchen.",
+        "Die Beiträge öffentlich vervielfältigen, um die Reichweite der Beleidigung zu erhöhen.",
+        "Sämtliche Inhalte ohne Dokumentation löschen und grundsätzlich auf Hilfe verzichten."
       ],
       "richtig": [
-        2
+        0
       ],
-      "erklaerung": "Beweise zu sichern hilft bei Meldung und Anzeige. Melden, blockieren und Unterstützung holen sind wichtige Schritte.",
+      "erklaerung": "Eine sichere Dokumentation und geeignete Meldewege können helfen.",
       "quelle": {
         "name": "klicksafe.de: Sicherheit und Datenschutz im Netz (EU-Initiative)",
         "url": "https://www.klicksafe.de/"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "ds13",
-      "frage": "Du willst von einem Unternehmen erfahren, welche personenbezogenen Daten es über dich verarbeitet. Welches DSGVO-Recht passt dazu?",
+      "frage": "Ein Unternehmen verarbeitet Daten über dich. Du möchtest wissen, welche personenbezogenen Daten und Verarbeitungsinformationen es hat. Welches DSGVO-Recht passt?",
       "optionen": [
-        "Auskunftsrecht nach Art. 15",
-        "Recht auf Berichtigung nach Art. 16",
-        "Recht auf Löschung nach Art. 17",
-        "Recht auf Widerspruch nach Art. 21"
+        "Berichtigungsrecht nach Art. 16 DSGVO.",
+        "Recht auf Datenübertragbarkeit nach Art. 20 DSGVO.",
+        "Auskunftsrecht nach Art. 15 DSGVO."
       ],
       "richtig": [
-        0
+        2
       ],
-      "erklaerung": "Art. 15 DSGVO gewährt Auskunft über die Verarbeitung personenbezogener Daten und weitere Angaben.",
+      "erklaerung": "Art. 15 DSGVO regelt die Auskunft über personenbezogene Daten und weitere Verarbeitungsinformationen.",
       "quelle": {
         "name": "Datenschutz-Grundverordnung (DSGVO), Art. 15, EUR-Lex",
         "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"
       },
       "rechtsgrundlage": "Art. 15 DSGVO",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "ds14",
-      "frage": "Welche Rechte haben Betroffene nach der DSGVO? (Zwei Antworten sind richtig.)",
+      "frage": "Ein Unternehmen führt deine alte Adresse und speichert außerdem Daten, die für ihren Zweck nicht mehr benötigt werden. Welche Rechte können relevant sein?",
       "optionen": [
-        "Recht auf Löschung unter bestimmten Voraussetzungen",
-        "Recht auf Berichtigung falscher Daten",
-        "Recht auf Zahlung für jede Datenspeicherung",
-        "Recht auf unbegrenzte Speicherung durch Unternehmen"
+        "Ausschließlich Datenübertragbarkeit; Berichtigung und Löschung sind nicht vorgesehen.",
+        "Berichtigung unrichtiger Daten und Löschung unter den gesetzlichen Voraussetzungen.",
+        "Ausschließlich Widerruf einer Einwilligung, unabhängig von der Verarbeitungsgrundlage."
       ],
       "richtig": [
-        0,
         1
       ],
-      "erklaerung": "Unter anderem bestehen Rechte auf Auskunft, Berichtigung (Art. 16) und Löschung (Art. 17). Ein pauschaler Zahlungsanspruch oder unbegrenzte Speicherung gehören nicht dazu.",
+      "erklaerung": "Art. 16 und 17 DSGVO regeln Berichtigung und Löschung unter ihren jeweiligen Voraussetzungen.",
       "quelle": {
         "name": "Datenschutz-Grundverordnung (DSGVO), Art. 16, 17, EUR-Lex",
         "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"
       },
       "rechtsgrundlage": "Art. 16, 17 DSGVO",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "ds15",
-      "frage": "Du widerrufst eine zuvor freiwillig erteilte datenschutzrechtliche Einwilligung. Welche Wirkung hat das grundsätzlich?",
+      "frage": "Du widerrufst eine zuvor wirksam erteilte datenschutzrechtliche Einwilligung. Welche Wirkung hat der Widerruf grundsätzlich?",
       "optionen": [
-        "Der Widerruf wirkt automatisch auf den Zeitpunkt der Einwilligung zurück.",
-        "Er wird erst nach Zustimmung des Unternehmens wirksam.",
-        "Er ist nur nach Ablauf einer vertraglichen Frist möglich.",
-        "Er wirkt für die Zukunft; die Rechtmäßigkeit der vorher auf Einwilligung beruhenden Verarbeitung bleibt unberührt."
+        "Er wirkt für die Zukunft; die Rechtmäßigkeit der vorher darauf beruhenden Verarbeitung bleibt unberührt.",
+        "Er macht sämtliche vorherigen Verarbeitungsvorgänge rückwirkend rechtswidrig.",
+        "Er wirkt erst, wenn die verantwortliche Stelle ihn ausdrücklich genehmigt."
       ],
       "richtig": [
-        3
+        0
       ],
-      "erklaerung": "Art. 7 Abs. 3 DSGVO erlaubt den jederzeitigen Widerruf; er muss so einfach sein wie die Erteilung. Die bisherige auf Einwilligung gestützte rechtmäßige Verarbeitung wird durch den Widerruf nicht rückwirkend rechtswidrig.",
+      "erklaerung": "Art. 7 Abs. 3 DSGVO regelt den Widerruf und seine Wirkung.",
       "quelle": {
         "name": "Datenschutz-Grundverordnung (DSGVO), Art. 7 Abs. 3, EUR-Lex",
         "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"
       },
       "rechtsgrundlage": "Art. 7 Abs. 3 DSGVO",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "ds16",
-      "frage": "Wo kannst du dich beschweren, wenn du glaubst, dass ein Unternehmen deine Daten rechtswidrig verarbeitet?",
+      "frage": "Du vermutest, dass ein Unternehmen deine Daten rechtswidrig verarbeitet, und möchtest eine zuständige unabhängige Stelle einschalten. Welche ist geeignet?",
       "optionen": [
-        "Bei der Datenschutz-Aufsichtsbehörde",
-        "Nur beim Unternehmen, über das du dich ärgerst",
-        "Bei der Verkehrsbehörde deiner Heimatstadt",
-        "Beim Fundbüro der Gemeinde"
+        "Ausschließlich die örtliche Meldebehörde.",
+        "Die Registrierungsstelle für die Internetdomain des Unternehmens.",
+        "Die zuständige Datenschutzaufsichtsbehörde."
       ],
       "richtig": [
-        0
+        2
       ],
-      "erklaerung": "Betroffene können sich bei der zuständigen Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel der Landesdatenschutzbehörde ihres Bundeslandes.",
+      "erklaerung": "Art. 77 DSGVO sieht ein Beschwerderecht bei einer Aufsichtsbehörde vor.",
       "quelle": {
         "name": "Datenschutz-Grundverordnung (DSGVO), Art. 77, EUR-Lex",
         "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"
       },
       "rechtsgrundlage": "Art. 77 DSGVO",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "ds17",
-      "frage": "Eine Website möchte Informationen auf deinem Gerät speichern oder auslesen. Welche Ausnahme von der Einwilligungspflicht nach § 25 TDDDG ist besonders relevant?",
+      "frage": "Eine Website möchte Informationen auf deinem Endgerät speichern oder auslesen. Welche Ausnahme von der Einwilligungspflicht des § 25 TDDDG ist besonders relevant?",
       "optionen": [
-        "Jede Speicherung zu Werbezwecken ist ohne Einwilligung erlaubt.",
-        "Eine für den ausdrücklich gewünschten digitalen Dienst unbedingt erforderliche Speicherung oder ein entsprechender Zugriff kann ausgenommen sein.",
-        "Jede Speicherung durch Erstanbieter ist ohne Einwilligung erlaubt.",
-        "Eine kurze Speicherdauer ersetzt grundsätzlich die Einwilligung."
+        "Wenn der Websitebetreiber die Daten für personalisierte Werbung wirtschaftlich benötigt.",
+        "Wenn der Zugriff für einen ausdrücklich gewünschten digitalen Dienst unbedingt erforderlich ist.",
+        "Wenn der Zugriff ausschließlich für eigene Reichweitenmessung genutzt wird, unabhängig von seiner Erforderlichkeit."
       ],
       "richtig": [
         1
       ],
-      "erklaerung": "§ 25 TDDDG verlangt grundsätzlich eine Einwilligung. Unter anderem gibt es eine Ausnahme, wenn die Speicherung oder der Zugriff für einen ausdrücklich gewünschten digitalen Dienst unbedingt erforderlich ist.",
+      "erklaerung": "§ 25 TDDDG enthält eng begrenzte Ausnahmen, etwa für unbedingt erforderliche Zugriffe.",
       "quelle": {
         "name": "§ 25 TDDDG",
         "url": "https://www.gesetze-im-internet.de/ttdsg/__25.html"
       },
       "rechtsgrundlage": "§ 25 TDDDG",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "ds18",
-      "frage": "Eine Taschenlampen-App will Zugriff auf Kontakte, Mikrofon und Standort. Was machst du?",
+      "frage": "Eine Taschenlampen-App verlangt Zugriff auf Kontakte, Mikrofon und Standort, obwohl keine dieser Funktionen für die Taschenlampe nötig ist. Welche Entscheidung ist sinnvoll?",
       "optionen": [
-        "Alles erlauben, sonst funktioniert die App sowieso nicht",
-        "Nur erlauben, was die App wirklich braucht",
-        "Nur die Kontakte erlauben und den Rest verweigern",
-        "Die App sofort an alle Freunde weiterempfehlen"
+        "Nicht erforderliche Berechtigungen verweigern oder entziehen.",
+        "Sämtliche Berechtigungen erteilen, wenn die App kostenlos ist.",
+        "Nur die App-Symbole ausblenden, ohne Berechtigungen zu ändern."
       ],
       "richtig": [
-        1
+        0
       ],
-      "erklaerung": "Apps sollten nur Zugriffe verlangen, die sie für ihre Funktion brauchen. Prüfe Berechtigungen und lehne unnötige ab.",
+      "erklaerung": "Datenzugriff sollte auf den erforderlichen Zweck beschränkt werden.",
       "quelle": {
         "name": "Bundesamt für Sicherheit in der Informationstechnik (BSI): Informationen für Verbraucherinnen und Verbraucher",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "ds19",
-      "frage": "Warum solltest du Urlaubsfotos nicht live mit Ortsangabe öffentlich posten?",
+      "frage": "Du veröffentlichst Urlaubsfotos in Echtzeit mit öffentlicher Standortangabe. Welche Information kann dadurch preisgegeben werden?",
       "optionen": [
-        "Weil die Fotos dann automatisch unscharf werden",
-        "Andere sehen, dass du nicht zuhause bist und wo du bist",
-        "Weil das in Deutschland grundsätzlich verboten ist",
-        "Es gibt keinen Grund, das ist völlig unproblematisch"
+        "Nur das verwendete Smartphone-Modell, nicht dein Standort.",
+        "Ausschließlich die ungefähre Auflösung der veröffentlichten Bilder.",
+        "Dein momentaner Aufenthaltsort und möglicherweise deine Abwesenheit von zu Hause."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "Öffentliche Standortangaben zeigen, wo du bist und dass dein Zuhause leer ist. Teile solche Informationen nur mit Menschen, denen du vertraust.",
+      "erklaerung": "Standortinformationen können Rückschlüsse auf Aufenthaltsort und Abwesenheit ermöglichen.",
       "quelle": {
         "name": "klicksafe.de: Sicherheit und Datenschutz im Netz (EU-Initiative)",
         "url": "https://www.klicksafe.de/"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "ds20",
-      "frage": "Im Spiele-Chat fragt dich ein Unbekannter nach deiner Adresse und möchte ein Foto von dir. Was tust du?",
+      "frage": "Ein unbekannter Kontakt im Spiele-Chat verlangt deine Wohnadresse und ein persönliches Foto. Was ist angemessen?",
       "optionen": [
-        "Das Foto schicken, aber die Adresse für dich behalten",
-        "Nichts verraten, blockieren, melden und Hilfe holen",
-        "Die Adresse schicken, wenn der Mensch nett wirkt",
-        "Zurückschreiben, um herauszufinden, wer das ist"
+        "Die Wohnadresse nennen, wenn die andere Person ebenfalls einen Namen angibt.",
+        "Daten nicht preisgeben, bei Bedarf blockieren, melden und Unterstützung suchen.",
+        "Ein Foto mit sichtbaren Ortsinformationen statt der Adresse senden."
       ],
       "richtig": [
         1
       ],
-      "erklaerung": "Gib Fremden keine persönlichen Daten oder Bilder. Blockieren, melden und mit Eltern oder einer Vertrauensperson sprechen schützt dich.",
+      "erklaerung": "Unbekannte Kontakte können persönliche Daten missbrauchen; vorsichtiger Umgang ist wichtig.",
       "quelle": {
         "name": "klicksafe.de: Sicherheit und Datenschutz im Netz (EU-Initiative)",
         "url": "https://www.klicksafe.de/"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "ds21",
-      "frage": "Warum sollten Betriebssystem und Apps regelmäßig aktualisiert werden?",
+      "frage": "Ein Hersteller veröffentlicht ein Update, das eine bekannte Sicherheitslücke schließt. Warum ist die Installation sinnvoll?",
       "optionen": [
-        "Damit sie mehr Werbung anzeigen können",
-        "Damit Sicherheitslücken geschlossen werden",
-        "Damit der Akku schneller leer ist",
-        "Das ist nur bei Spielen wirklich wichtig"
+        "Sie kann das Risiko einer Ausnutzung der behobenen Schwachstelle verringern.",
+        "Sie garantiert den Schutz gegen alle künftigen Schwachstellen.",
+        "Sie wirkt ausschließlich auf die optische Darstellung des Programms."
       ],
       "richtig": [
-        1
+        0
       ],
-      "erklaerung": "Updates beheben bekannte Sicherheitslücken, die Angreifer sonst ausnutzen können.",
+      "erklaerung": "Sicherheitsupdates beheben bekannte Schwachstellen, ohne vollständigen Schutz zu garantieren.",
       "quelle": {
         "name": "Bundesamt für Sicherheit in der Informationstechnik (BSI): Informationen für Verbraucherinnen und Verbraucher",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "ds22",
-      "frage": "Du hast einen peinlichen Beitrag gepostet und sofort wieder gelöscht. Was stimmt?",
+      "frage": "Du veröffentlichst einen Beitrag und löschst ihn wenige Sekunden später. Welche Aussage zu den Daten ist richtig?",
       "optionen": [
-        "Dann ist er garantiert im ganzen Netz verschwunden",
-        "Andere können ihn schon kopiert oder gespeichert haben",
-        "Gelöschte Beiträge sind nie wieder auffindbar, versprochen",
-        "Löschen ist unnötig, alles verschwindet nach 24 Stunden"
+        "Die Löschung entfernt zwangsläufig sämtliche Kopien bei anderen Personen.",
+        "Die Plattform kann eine Kopie erst anfertigen, nachdem ein Beitrag länger als eine Minute sichtbar war.",
+        "Andere können den Beitrag bereits gespeichert, kopiert oder weitergeleitet haben."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "Was einmal im Netz stand, kann kopiert oder per Screenshot gesichert worden sein. Überlege vor dem Posten.",
+      "erklaerung": "Ein veröffentlichter Inhalt lässt sich nicht zuverlässig aus allen fremden Kopien entfernen.",
       "quelle": {
         "name": "klicksafe.de: Sicherheit und Datenschutz im Netz (EU-Initiative)",
         "url": "https://www.klicksafe.de/"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     }
   ]
 };
