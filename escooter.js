@@ -1,4 +1,4 @@
-/* Prüfstand – Fachfragen und präzisierte Erklärungen. */
+/* Prüfstand – redaktionell überarbeiteter Fragenkatalog. */
 window.PRUEFUNG = {
   "id": "escooter",
   "titel": "E-Scooter und Straßenverkehrsordnung",
@@ -6,448 +6,465 @@ window.PRUEFUNG = {
   "fragen": [
     {
       "id": "es01",
-      "frage": "Ab welchem Alter darf man in Deutschland mit einem zugelassenen E-Scooter (Elektrokleinstfahrzeug) im Straßenverkehr fahren?",
+      "frage": "Eine 13-jährige Person wird in zwei Wochen 14. Ab wann darf sie einen zugelassenen E-Scooter im öffentlichen Verkehr grundsätzlich führen?",
       "optionen": [
-        "Ab 12 Jahren",
-        "Ab 14 Jahren",
-        "Ab 16 Jahren",
-        "Ab 18 Jahren"
+        "Ab dem 14. Geburtstag.",
+        "Ab sofort in Begleitung eines Erwachsenen.",
+        "Ab dem 15. Geburtstag."
       ],
       "richtig": [
-        1
+        0
       ],
-      "erklaerung": "Das Mindestalter für Elektrokleinstfahrzeuge beträgt 14 Jahre. Eine Fahrerlaubnis (Führerschein) ist nicht nötig.",
+      "erklaerung": "§ 3 eKFV verlangt ein Mindestalter von 14 Jahren.",
       "quelle": {
         "name": "eKFV § 3, gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/ekfv/__3.html"
       },
       "rechtsgrundlage": "eKFV (Mindestalter 14 Jahre)",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "es02",
-      "frage": "Jonas ist 13 und bekommt von seinem 16-jährigen Cousin dessen versicherten E-Scooter geliehen. Darf er damit auf dem Radweg fahren?",
+      "frage": "Jonas ist 13. Sein 16-jähriger Cousin leiht ihm einen zugelassenen und versicherten E-Scooter für eine Fahrt auf dem öffentlichen Radweg. Was gilt?",
       "optionen": [
-        "Ja, auf dem Radweg ist das mit einem versicherten Roller erlaubt",
-        "Ja, aber nur wenn der Cousin direkt neben ihm herläuft",
-        "Nein, mit 13 ist er zu jung für den Straßenverkehr",
-        "Ja, wenn er dabei einen Helm trägt und langsam fährt"
+        "Jonas darf in Begleitung seines Cousins fahren.",
+        "Jonas darf fahren, da die Versicherung gültig ist.",
+        "Jonas erfüllt die Altersvoraussetzung nicht."
       ],
       "richtig": [
         2
       ],
-      "erklaerung": "Mit 13 Jahren liegt Jonas unter dem Mindestalter von 14 Jahren. Weder Begleitung noch Helm ändern daran etwas.",
+      "erklaerung": "Alter und Versicherung sind getrennte Voraussetzungen.",
       "quelle": {
         "name": "eKFV § 3, gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/ekfv/__3.html"
       },
       "rechtsgrundlage": "eKFV (Mindestalter 14 Jahre)",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "es03",
-      "frage": "Brauchst du für einen E-Scooter mit Straßenzulassung eine Fahrerlaubnis (Führerschein)?",
+      "frage": "Eine 15-jährige Person besitzt keine Fahrerlaubnis, möchte aber einen zugelassenen und versicherten E-Scooter fahren. Welche Regel gilt?",
       "optionen": [
-        "Ja, einen Führerschein der Klasse B",
-        "Ja, zumindest eine Mofa-Prüfbescheinigung",
-        "Ja, einen Führerschein der Klasse AM",
-        "Nein, eine Fahrerlaubnis ist nicht nötig"
+        "Sie benötigt mindestens die Fahrerlaubnisklasse AM.",
+        "Das Mindestalter ist erfüllt; eine Fahrerlaubnis ist nicht erforderlich.",
+        "Sie benötigt eine Mofa-Prüfbescheinigung."
       ],
       "richtig": [
-        3
+        1
       ],
-      "erklaerung": "Für zugelassene Elektrokleinstfahrzeuge ist keine Fahrerlaubnis und auch keine Prüfbescheinigung nötig. Es gilt aber das Mindestalter von 14 Jahren.",
+      "erklaerung": "Reguläre Elektrokleinstfahrzeuge dürfen ab 14 ohne Führerschein geführt werden.",
       "quelle": {
         "name": "eKFV § 3, gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/ekfv/__3.html"
       },
       "rechtsgrundlage": "eKFV",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "es04",
-      "frage": "Welche bauartbedingte Höchstgeschwindigkeit darf ein Elektrokleinstfahrzeug im Sinne der eKFV höchstens haben?",
+      "frage": "Drei elektrische Tretroller erreichen bauartbedingt 20, 25 beziehungsweise 30 km/h. Welche Geschwindigkeit liegt innerhalb der oberen Grenze nach eKFV?",
       "optionen": [
-        "12 km/h",
         "20 km/h",
         "25 km/h",
         "30 km/h"
       ],
       "richtig": [
-        1
+        0
       ],
-      "erklaerung": "Die eKFV erfasst Fahrzeuge mit einer bauartbedingten Höchstgeschwindigkeit von mehr als 6 und höchstens 20 km/h. Schnellere Fahrzeuge können anderen Zulassungsvorschriften unterliegen.",
+      "erklaerung": "Die bauartbedingte Höchstgeschwindigkeit darf 20 km/h nicht überschreiten; weitere Voraussetzungen gelten.",
       "quelle": {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV), gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
       "rechtsgrundlage": "eKFV",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "es05",
-      "frage": "Welches Merkmal muss bei einem in Deutschland regulär versicherten E-Scooter im öffentlichen Straßenverkehr vorhanden sein?",
+      "frage": "Ein privater E-Scooter hat eine Betriebserlaubnis, seine Versicherung ist abgelaufen. Was ist vor einer öffentlichen Fahrt erforderlich?",
       "optionen": [
-        "Eine gültige Versicherungsplakette",
-        "Ein amtliches Pkw-Kennzeichen",
-        "Eine bloße Kaufquittung als Versicherungsnachweis",
-        "Eine Betriebserlaubnis ohne Versicherungsschutz"
+        "Nur die Betriebserlaubnis erneuern.",
+        "Die frühere Plakette bis zur nächsten technischen Kontrolle verwenden.",
+        "Gültigen Versicherungsschutz einschließlich Versicherungsplakette sicherstellen."
       ],
       "richtig": [
-        0
+        2
       ],
-      "erklaerung": "Ein regulär in Deutschland versicherter E-Scooter benötigt eine gültige Versicherungsplakette. Sie weist den vorgeschriebenen Versicherungsschutz nach.",
+      "erklaerung": "Betriebserlaubnis ersetzt den Pflichtversicherungsschutz nicht.",
       "quelle": {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV), gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
       "rechtsgrundlage": "§ 2 Abs. 1 eKFV, § 56 FZV, PflVG",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "es06",
-      "frage": "Innerorts ist ein baulich angelegter, für dich nutzbarer Radweg vorhanden. Wo fährst du mit einem E-Scooter grundsätzlich?",
+      "frage": "Innerorts gibt es einen zulässigen Radweg parallel zur Fahrbahn und einem reinen Gehweg. Welche Fläche nutzt du grundsätzlich?",
       "optionen": [
-        "Auf dem Gehweg",
-        "Auf der Fahrbahn neben dem Radweg",
-        "Auf dem vorhandenen Radweg",
-        "Wahlweise auf Fahrbahn oder Gehweg"
+        "Die Fahrbahn nach freier Wahl.",
+        "Den vorhandenen zulässigen Radweg.",
+        "Den Gehweg bei dichtem Radverkehr."
       ],
       "richtig": [
-        2
+        1
       ],
-      "erklaerung": "§ 10 eKFV nennt insbesondere bauliche Radwege, Radfahrstreifen und Fahrradstraßen. Fehlen die vorgesehenen Verkehrsflächen, kommt grundsätzlich die Fahrbahn in Betracht. Ein gewöhnlicher Gehweg ist ohne besondere Freigabe nicht erlaubt.",
+      "erklaerung": "§ 10 eKFV regelt die Nutzung vorhandener zulässiger Radverkehrsflächen.",
       "quelle": {
         "name": "§ 10 eKFV",
         "url": "https://www.gesetze-im-internet.de/ekfv/__10.html"
       },
       "rechtsgrundlage": "eKFV (Benutzung von Verkehrsflächen)",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "es07",
-      "frage": "Welche Aussagen zu E-Scootern mit Straßenzulassung stimmen? (Zwei Antworten sind richtig.)",
+      "frage": "Zwei Jugendliche im Alter von 13 und 15 Jahren möchten denselben zugelassenen und versicherten E-Scooter fahren. Welche Aussage trifft zu?",
       "optionen": [
-        "Es besteht Helmpflicht",
-        "Es ist ein Versicherungskennzeichen nötig",
-        "Das Mindestalter beträgt 14 Jahre",
-        "Man braucht einen Führerschein der Klasse B"
+        "Nur die 15-jährige Person erfüllt das gesetzliche Mindestalter.",
+        "Beide erfüllen das Mindestalter, weil der Scooter versichert ist.",
+        "Beide benötigen zusätzlich eine Fahrerlaubnis."
       ],
       "richtig": [
-        1,
-        2
+        0
       ],
-      "erklaerung": "Versicherungskennzeichen und Mindestalter 14 sind Pflicht. Eine Helmpflicht gibt es nicht (ein Helm wird aber empfohlen), und ein Führerschein ist nicht nötig.",
+      "erklaerung": "Das Mindestalter beträgt 14 Jahre; eine Fahrerlaubnis ist nicht nötig.",
       "quelle": {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV), gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
       "rechtsgrundlage": "eKFV, PflVG",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "es08",
-      "frage": "Gibt es in Deutschland eine gesetzliche Helmpflicht für E-Scooter-Fahrende?",
+      "frage": "Eine 16-jährige Person nutzt einen zugelassenen E-Scooter ohne Helm. Welche Einordnung stimmt?",
       "optionen": [
-        "Ja, für alle, die schneller als 15 km/h fahren",
-        "Ja, aber nur für unter 18-Jährige",
-        "Ja, aber nur innerhalb geschlossener Ortschaften",
-        "Nein, aber ein Helm wird empfohlen"
+        "Unter 18 gilt eine allgemeine E-Scooter-Helmpflicht.",
+        "Nur bei Leihrollern besteht eine gesetzliche Helmpflicht.",
+        "Ein Helm ist grundsätzlich nicht vorgeschrieben, wird aber empfohlen."
       ],
       "richtig": [
-        3
+        2
       ],
-      "erklaerung": "Eine Helmpflicht besteht nicht. Bei Stürzen schützt ein Helm den Kopf aber deutlich, deshalb wird er empfohlen.",
+      "erklaerung": "Für reguläre Elektrokleinstfahrzeuge gibt es grundsätzlich keine Helmpflicht.",
       "quelle": {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV), gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
       "rechtsgrundlage": "eKFV (keine Helmpflicht geregelt)",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "es09",
-      "frage": "Welche Ausrüstung muss ein zugelassener E-Scooter haben? (Drei Antworten sind richtig.)",
+      "frage": "Welche Kombination enthält Einrichtungen, die für einen zugelassenen E-Scooter grundsätzlich vorgeschrieben sind?",
       "optionen": [
-        "Zwei voneinander unabhängige Bremsen",
-        "Eine helltönende Klingel",
-        "Eine Beleuchtungseinrichtung mit Scheinwerfer und Rücklicht",
-        "Einen Rückspiegel",
-        "Einen Gepäckträger"
+        "Eine Bremse, zwei Rückspiegel und Beleuchtung.",
+        "Zwei unabhängige Bremsen, Schallzeicheneinrichtung und vorgeschriebene Beleuchtung.",
+        "Zwei Bremsen, Tachometer und Rückspiegel anstelle einer Schallzeicheneinrichtung."
       ],
       "richtig": [
-        0,
-        1,
-        2
+        1
       ],
-      "erklaerung": "Vorgeschrieben sind unter anderem zwei unabhängige Bremsen, eine Klingel und Beleuchtung vorn (weiß) und hinten (rot). Rückspiegel und Gepäckträger sind nicht vorgeschrieben.",
+      "erklaerung": "Die eKFV enthält Anforderungen an Bremsen, Licht und Schallzeichen.",
       "quelle": {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV), gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
       "rechtsgrundlage": "eKFV (Bau- und Ausrüstungsvorschriften)",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "es10",
-      "frage": "Darfst du eine zweite Person auf dem E-Scooter mitnehmen?",
+      "frage": "Ein Scooter ist für hohe Zuladung ausgelegt. Zwei Personen wollen gemeinsam fahren, ohne das zulässige Gewicht zu überschreiten. Was gilt?",
       "optionen": [
-        "Ja, wenn die Person deutlich leichter ist als du",
-        "Ja, aber nur außerhalb von Ortschaften",
-        "Ja, wenn ihr dabei langsam und vorsichtig fahrt",
-        "Nein, Mitnahme ist nicht erlaubt"
+        "Personenbeförderung ist trotzdem nicht gestattet.",
+        "Sie ist erlaubt, wenn beide mindestens 14 sind.",
+        "Sie ist bei Einhaltung der Zuladung zulässig."
       ],
       "richtig": [
-        3
+        0
       ],
-      "erklaerung": "E-Scooter sind nur für eine Person zugelassen. Zu zweit zu fahren ist nicht erlaubt und gefährlich.",
+      "erklaerung": "Die eKFV verbietet Personenbeförderung unabhängig von Gewicht und Alter.",
       "quelle": {
         "name": "eKFV § 8, gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/ekfv/__8.html"
       },
       "rechtsgrundlage": "eKFV",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "es11",
-      "frage": "Mia ist 25, nicht mehr in der Führerscheinprobezeit und hat Alkohol getrunken. Welche Einordnung für eine E-Scooter-Fahrt stimmt?",
+      "frage": "Eine 25-jährige Person außerhalb der Probezeit zeigt nach Alkoholkonsum auffällige Fahrfehler mit einem E-Scooter. Was gilt?",
       "optionen": [
-        "Die Fahrradgrenze ist maßgeblich.",
-        "Es gelten die Regeln für Kraftfahrzeuge; Fahruntüchtigkeit kann auch unter 0,5 Promille relevant sein.",
-        "Unter 0,5 Promille ist eine Fahrt ausnahmslos straffrei.",
-        "Die subjektiv empfundene Fahrtüchtigkeit entscheidet allein."
+        "Unter 0,5 Promille sind Fahrfehler rechtlich bedeutungslos.",
+        "Für E-Scooter gilt dieselbe Einordnung wie für gewöhnliche Fahrräder.",
+        "Auch unter 0,5 Promille kann alkoholbedingte Fahruntüchtigkeit strafrechtlich relevant sein."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "Für E-Scooter gelten die Kraftfahrzeugregeln. § 24a StVG erfasst grundsätzlich ab 0,5 Promille eine Ordnungswidrigkeit; bei alkoholbedingter Fahruntüchtigkeit kann auch darunter eine Straftat nach § 316 StGB vorliegen.",
+      "erklaerung": "E-Scooter sind Kraftfahrzeuge; relative Fahruntüchtigkeit kann unterhalb der Ordnungswidrigkeitsgrenze vorliegen.",
       "quelle": {
         "name": "Straßenverkehrsgesetz (StVG) § 24a, gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/stvg/__24a.html"
       },
       "rechtsgrundlage": "§ 24a StVG, § 316 StGB",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "es12",
-      "frage": "Lukas ist 19 und möchte mit dem E-Scooter fahren, nachdem er ein Bier getrunken hat. Was gilt für ihn?",
+      "frage": "Ein 19-Jähriger besitzt seit drei Jahren eine Fahrerlaubnis und möchte nach Alkoholkonsum einen E-Scooter führen. Was gilt?",
       "optionen": [
-        "Er darf bis 0,5 Promille fahren, wie alle Erwachsenen",
-        "Er darf bis 0,3 Promille fahren, wenn er nicht auffällt",
-        "Für unter 21-Jährige gilt ein absolutes Alkoholverbot",
-        "Es gibt keine Grenze, wenn er langsam fährt"
+        "Das Alkoholverbot endet mit der Probezeit auch vor dem 21. Geburtstag.",
+        "Das Alkoholverbot nach § 24c StVG gilt aufgrund seines Alters weiterhin.",
+        "Das Alkoholverbot gilt nur für fahrerlaubnispflichtige Fahrzeuge."
       ],
       "richtig": [
-        2
+        1
       ],
-      "erklaerung": "Für Fahrende unter 21 Jahren und in der Probezeit gilt § 24c StVG: Alkohol trinken und fahren, oder unter Alkoholwirkung fahren, ist verboten. Einen eigenen Zahlenwert nennt das Gesetz nicht, in der Praxis läuft es auf null Promille hinaus. Das gilt auch für E-Scooter.",
+      "erklaerung": "§ 24c StVG erfasst Kraftfahrzeugführende unter 21 oder in der Probezeit.",
       "quelle": {
         "name": "Straßenverkehrsgesetz (StVG) § 24c, gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/stvg/__24c.html"
       },
       "rechtsgrundlage": "§ 24c StVG",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "es13",
-      "frage": "Ab welcher Promillegrenze gilt man auf einem E-Scooter ohne Ausfallerscheinungen als „absolut fahruntüchtig“ (Straftat)?",
+      "frage": "Welche Aussage zur alkoholbedingten Fahruntüchtigkeit bei E-Scootern ist richtig?",
       "optionen": [
-        "Ab 0,3 Promille",
-        "Ab 0,5 Promille",
-        "Ab 1,1 Promille",
-        "Ab 1,6 Promille"
+        "Die Rechtsprechung nimmt überwiegend absolute Fahruntüchtigkeit ab 1,1 Promille an; auch darunter kann relative Fahruntüchtigkeit vorliegen.",
+        "Für E-Scooter gilt ausschließlich der Fahrradgrenzwert von 1,6 Promille.",
+        "Unterhalb der absoluten Fahruntüchtigkeit kann keine Trunkenheitsfahrt vorliegen."
       ],
       "richtig": [
-        2
+        0
       ],
-      "erklaerung": "Bei E-Scootern gilt wie bei Kraftfahrzeugen der Wert von 1,1 Promille. Die 1,6 Promille gelten beim Fahrrad.",
+      "erklaerung": "E-Scooter sind Kraftfahrzeuge; Fahruntüchtigkeit kann auch aufgrund alkoholbedingter Ausfallerscheinungen vorliegen.",
       "quelle": {
         "name": "Strafgesetzbuch (StGB) § 316, gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/stgb/__316.html"
       },
       "rechtsgrundlage": "§ 316 StGB (Rechtsprechung zur absoluten Fahruntüchtigkeit)",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "es14",
-      "frage": "Du möchtest auf einem E-Scooter eine Nachricht mit dem Handy in der Hand lesen. Welche Handlung erfüllt die Voraussetzungen der Stillstandsausnahme grundsätzlich?",
+      "frage": "Du hältst an einer Ampel und möchtest dein Mobiltelefon in die Hand nehmen. Was verlangt die Stillstandsausnahme grundsätzlich?",
       "optionen": [
-        "Bei Rot anhalten und den eingeschalteten Roller weiter festhalten.",
-        "Das Handy in der Hand halten, solange du langsam rollst.",
-        "Sicher anhalten und den elektrischen Antrieb vollständig ausschalten.",
-        "Die Fahrt fortsetzen und das Handy nur kurz in die Hand nehmen."
+        "Stillstand bei eingeschaltetem Antrieb.",
+        "Schrittgeschwindigkeit bei ausgeschaltetem Antrieb.",
+        "Sicherer Stillstand und vollständig ausgeschalteter elektrischer Antrieb."
       ],
       "richtig": [
         2
       ],
-      "erklaerung": "Nach § 23 Abs. 1a und 1b StVO ist bei einem Kraftfahrzeug für die Stillstandsausnahme der vollständig ausgeschaltete Motor erforderlich. Das bloße Ruhen des elektrischen Antriebs genügt nicht.",
+      "erklaerung": "§ 23 Abs. 1b StVO verlangt bei Kraftfahrzeugen Stillstand und ausgeschalteten Motor.",
       "quelle": {
         "name": "§ 23 StVO",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/__23.html"
       },
       "rechtsgrundlage": "§ 23 Abs. 1a StVO",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "es15",
-      "frage": "Es ist dunkel. Wann musst du am E-Scooter das Licht einschalten?",
+      "frage": "Du fährst tagsüber in dichtem Nebel. Was gilt zur Beleuchtung?",
       "optionen": [
-        "Nur bei Regen oder Schneefall am Abend",
-        "Nur auf Straßen ohne Straßenlaternen",
-        "Nur wenn Polizei in der Nähe unterwegs ist",
-        "Bei Dämmerung, Dunkelheit und schlechter Sicht"
+        "Sie ist erst nach Sonnenuntergang vorgeschrieben.",
+        "Die vorgeschriebene Beleuchtung ist bei entsprechend schlechter Sicht zu verwenden.",
+        "Sie ist nur auf Fahrbahnen, nicht auf Radwegen erforderlich."
       ],
       "richtig": [
-        3
+        1
       ],
-      "erklaerung": "Bei Dämmerung, Dunkelheit oder schlechter Sicht muss die Beleuchtung eingeschaltet sein, damit du gesehen wirst und siehst.",
+      "erklaerung": "Beleuchtung ist bei Dämmerung, Dunkelheit und entsprechend schlechten Sichtverhältnissen zu benutzen.",
       "quelle": {
         "name": "Straßenverkehrs-Ordnung (StVO) § 17, gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/__17.html"
       },
       "rechtsgrundlage": "§ 17 StVO",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "es16",
-      "frage": "Wo darfst du mit einem E-Scooter auf keinen Fall fahren?",
+      "frage": "Ein reiner Gehweg ist nicht für E-Scooter freigegeben. Der parallel verlaufende Radweg ist stark befahren. Welche Alternative ist erlaubt?",
       "optionen": [
-        "Auf dem Gehweg (ohne besondere Freigabe)",
-        "Auf einem Radfahrstreifen neben der Fahrbahn",
-        "Auf einer Straße ohne vorhandenen Radweg",
-        "Auf einem markierten Schutzstreifen am Rand"
+        "Absteigen und den Scooter schieben.",
+        "Mit Schrittgeschwindigkeit auf dem Gehweg fahren.",
+        "Auf dem Gehweg fahren, nachdem Fußgänger angeklingelt wurden."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Gehwege sind für Fußgänger. Auf ihnen ist das Fahren mit dem E-Scooter verboten, solange kein Zusatzzeichen es ausdrücklich erlaubt.",
+      "erklaerung": "Gehwege ohne entsprechende Freigabe dürfen nicht befahren werden.",
       "quelle": {
         "name": "eKFV § 10, gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/ekfv/__10.html"
       },
       "rechtsgrundlage": "eKFV",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "es17",
-      "frage": "Du hast beim Wenden einen geparkten Wagen leicht angefahren, niemand hat es gesehen. Was ist richtig?",
+      "frage": "Du beschädigst ein geparktes Auto mit dem E-Scooter, der Halter ist nicht da. Welche Handlung entspricht grundsätzlich den Unfallpflichten?",
       "optionen": [
-        "Weiterfahren, der Kratzer ist ja nur klein",
-        "Einen Zettel mit Namen anbringen und weiterfahren",
-        "Am nächsten Tag beim Besitzer klingeln",
-        "Anhalten, angemessen warten, sonst die Polizei rufen"
+        "Einen Zettel hinterlassen und sofort weiterfahren.",
+        "Erst am Folgetag Kontakt aufnehmen, falls der Schaden gering ist.",
+        "Anhalten, angemessen warten und anschließend erforderliche Feststellungen ermöglichen, nötigenfalls über die Polizei."
       ],
       "richtig": [
-        3
+        2
       ],
-      "erklaerung": "Nach einem Unfall musst du anhalten, den Unfall melden und Feststellungen ermöglichen. Ein Zettel allein reicht nicht; sonst droht Unfallflucht.",
+      "erklaerung": "§ 34 StVO und § 142 StGB betreffen auch Sachschäden.",
       "quelle": {
         "name": "Straßenverkehrs-Ordnung (StVO) § 34, gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/__34.html"
       },
       "rechtsgrundlage": "§ 34 StVO, § 142 StGB (siehe auch Strafgesetzbuch (StGB) § 142, gesetze-im-internet.de)",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "es18",
-      "frage": "Darfst du mit einem E-Scooter auf die Autobahn fahren?",
+      "frage": "Ein E-Scooter ist versichert und zugelassen. Darf er eine Autobahn benutzen?",
       "optionen": [
-        "Ja, aber nur auf dem Seitenstreifen",
-        "Ja, wenn du Licht und Warnweste trägst",
-        "Ja, wenn du schneller als 20 km/h fährst",
-        "Nein, dafür sind E-Scooter nicht zugelassen"
+        "Ja, auf dem Seitenstreifen.",
+        "Nein; er erreicht nicht die erforderliche bauartbedingte Höchstgeschwindigkeit.",
+        "Ja, außerhalb der Hauptverkehrszeit."
       ],
       "richtig": [
-        3
+        1
       ],
-      "erklaerung": "Auf Autobahnen und Kraftfahrstraßen dürfen nur Fahrzeuge fahren, die schnell genug sind (bauartbedingt mehr als 60 km/h). Für E-Scooter ist das ausgeschlossen.",
+      "erklaerung": "Autobahnen sind grundsätzlich Kraftfahrzeugen mit bauartbedingter Höchstgeschwindigkeit über 60 km/h vorbehalten.",
       "quelle": {
         "name": "Straßenverkehrs-Ordnung (StVO) § 18, gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/__18.html"
       },
       "rechtsgrundlage": "§ 18 StVO",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "es19",
-      "frage": "Du willst einen E-Scooter auf einem Gehweg abstellen. Welcher Standort ist besonders problematisch?",
+      "frage": "Eine App-Parkzone umfasst einen Hauseingang und ein Blindenleitsystem. Wo stellst du den E-Scooter ab?",
       "optionen": [
-        "Auf einer dafür vorgesehenen Abstellfläche ohne Behinderung",
-        "Auf einem ausreichend breiten freigegebenen Bereich ohne Hindernisse",
-        "Quer über einem Blindenleitsystem oder unmittelbar im Zugangsbereich",
-        "In einer ausgewiesenen Sammelabstellzone ohne Blockierung"
+        "So, dass Zugang, Leitstreifen und Verkehr frei bleiben.",
+        "An jeder Stelle innerhalb der App-Zone.",
+        "Auf dem Leitsystem, wenn daneben ein schmaler Durchgang bleibt."
       ],
       "richtig": [
-        2
+        0
       ],
-      "erklaerung": "Beim Abstellen sind insbesondere Behinderungen und Gefährdungen anderer zu vermeiden. Blindenleitsysteme, Zugänge und Fluchtwege müssen nutzbar bleiben.",
+      "erklaerung": "App-Freigaben ersetzen keine Rücksichtspflichten.",
       "quelle": {
         "name": "eKFV § 11, gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/ekfv/__11.html"
       },
       "rechtsgrundlage": "§ 11 eKFV, § 1 StVO",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "es20",
-      "frage": "Die Fahrradampel zeigt Rot, die Fußgängerampel daneben Grün. Was gilt für dich auf dem E-Scooter auf dem Radweg?",
+      "frage": "Ein E-Scooter fährt auf einem Radweg mit eigener Ampel. Diese zeigt Rot, die Fußgängerampel Grün. Welches Signal gilt?",
       "optionen": [
-        "Nach der Fußgängerampel, sie zeigt ja Grün für dich",
-        "Bei Rot darfst du fahren, wenn niemand kommt",
-        "Nach der Radverkehrsampel: bei Rot halten",
-        "Du schiebst kurz und fährst dann weiter"
+        "Das grüne Lichtzeichen für Fußgänger.",
+        "Das Signal, das den parallelen Verkehr zuerst freigibt.",
+        "Das rote Lichtzeichen für den Radverkehr."
       ],
       "richtig": [
         2
       ],
-      "erklaerung": "Gibt es Ampeln für den Radverkehr, gelten sie auch für E-Scooter auf Radwegen. Bei Rot wird gehalten.",
+      "erklaerung": "Die einschlägige Radverkehrsampel ist maßgeblich.",
       "quelle": {
         "name": "Straßenverkehrs-Ordnung (StVO) § 37, gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/__37.html"
       },
       "rechtsgrundlage": "§ 37 StVO",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "es21",
-      "frage": "Welche Aussagen über den Umgang mit anderen im Straßenverkehr sind richtig? (Zwei Antworten sind richtig.)",
+      "frage": "Du näherst dich einem Zebrastreifen; ein Fußgänger möchte erkennbar queren. Welche Pflicht gilt für dich auf dem E-Scooter?",
       "optionen": [
-        "Fußgänger haben an Zebrastreifen Vorrang, wenn sie die Straße überqueren wollen",
-        "Mit dem E-Scooter darfst du Fußgänger auf dem Gehweg überholen, wenn du klingelst",
-        "Du sollst Rücksicht auf Fußgänger nehmen und Abstand halten",
-        "Wer langsamer fährt, hat immer Vorfahrt"
+        "Mit gleichbleibendem Tempo fahren, wenn du zuvor klingelst.",
+        "Mäßig heranfahren und den Fußgänger nötigenfalls durch Warten passieren lassen.",
+        "Nur warten, wenn sich die Person bereits in der Fahrbahnmitte befindet."
       ],
       "richtig": [
-        0,
-        2
+        1
       ],
-      "erklaerung": "Fußgänger haben am Fußgängerüberweg Vorrang, und im Straßenverkehr gilt allgemein Rücksichtnahme. Klingeln erlaubt dir nicht, auf Gehwegen zu fahren.",
+      "erklaerung": "§ 26 StVO schützt erkennbar querungswillige Fußgänger.",
       "quelle": {
         "name": "Straßenverkehrs-Ordnung (StVO) § 26, gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/__26.html"
       },
       "rechtsgrundlage": "§ 1 StVO, § 26 StVO",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "es22",
-      "frage": "Du bist 15 und fährst einen E-Scooter, der bauartbedingt 35 km/h schafft und kein Versicherungskennzeichen hat. Was stimmt?",
+      "frage": "Eine 15-jährige Person nutzt einen Roller, der bauartbedingt 35 km/h erreicht und nicht versichert ist. Welche Einordnung stimmt?",
       "optionen": [
-        "Das ist für Jugendliche ab 14 Jahren erlaubt",
-        "Ohne Plakette ist es erlaubt, wenn du vorsichtig fährst",
-        "Das Gerät ist für den Straßenverkehr nicht zugelassen",
-        "Es ist erlaubt, wenn deine Eltern zustimmen"
+        "Der Roller erfüllt die Voraussetzungen der regulären eKFV-Nutzung nicht.",
+        "Das Mindestalter genügt, wenn sie freiwillig höchstens 20 km/h fährt.",
+        "Zwei funktionierende Bremsen ersetzen die übrigen Zulassungsvoraussetzungen."
       ],
       "richtig": [
-        2
+        0
       ],
-      "erklaerung": "Ein Gerät mit über 20 km/h und ohne Versicherung darf nicht auf öffentlichen Straßen gefahren werden. Es kann ein Bußgeld, Ärger mit der Versicherung und im Schadensfall hohe Kosten geben.",
+      "erklaerung": "Selbst gewählte Geschwindigkeit ersetzt keine bauartbedingte Höchstgeschwindigkeit oder Versicherung.",
       "quelle": {
         "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV), gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/ekfv/"
       },
       "rechtsgrundlage": "eKFV, PflVG",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     }
   ]
 };
