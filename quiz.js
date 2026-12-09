@@ -177,7 +177,7 @@
       chips(),
       h('form', { class: 'frage', onsubmit: function (e) { e.preventDefault(); } },
         h('fieldset', null,
-          h('legend', { class: 'frage-text' }, q.frage),
+          h('legend', { class: 'frage-text' }, q.frage), q.lernvariante?h('p',{class:'klein'},'Wiederholungsvariante zum Festigen des Wissens.'):null,
           q.visual ? h('div', { class: 'visual', role: 'img', 'aria-label': q.visualAlt || 'Abbildung zur Frage', html: null }) : null,
           q.typ==='gap'?h('p',{class:'multi-hinweis'},'Lückentext – gib deine Antwort ein.'):q.typ==='order'?h('p',{class:'multi-hinweis'},'Reihenfolge – verwende jede Antwort genau einmal.'):multi ? h('p', { class: 'multi-hinweis' }, 'Mehrere Antworten sind richtig: Wähle genau ' + q.richtig.length + ' Antworten aus.') : h('p', { class: 'multi-hinweis' }, q.typ==='tf'?'Richtig oder falsch?':'Wähle eine Antwort aus.'),
           custom||h('ul', { class: 'optionen' }, opts), (mode==='lernen'||mode==='fehler')?[h('button',{type:'button',class:'btn zweit',onclick:function(){feedback(i);}},'Antwort prüfen'),h('div',{id:'lern-feedback',class:'lern-feedback','aria-live':'polite'})]:null
