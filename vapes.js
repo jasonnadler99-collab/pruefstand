@@ -1,4 +1,3 @@
-/* Prüfstand – redaktionell überarbeiteter Fragenkatalog. */
 window.PRUEFUNG = {
   "id": "vapes",
   "titel": "Vapes und E-Zigaretten",
@@ -23,7 +22,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 10 JuSchG",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "vp02",
@@ -44,7 +43,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "–",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "vp03",
@@ -65,7 +64,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "–",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "vp04",
@@ -107,7 +106,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 10 JuSchG",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "vp06",
@@ -128,7 +127,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 10 JuSchG",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "vp07",
@@ -170,7 +169,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 10 Abs. 2 JuSchG",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "vp09",
@@ -191,7 +190,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "ElektroG",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "vp10",
@@ -212,7 +211,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "ElektroG",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "vp11",
@@ -233,7 +232,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "–",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "vp12",
@@ -254,7 +253,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "Richtlinie 2014/40/EU, Art. 20",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "vp13",
@@ -275,7 +274,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "–",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "vp14",
@@ -296,7 +295,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "–",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "vp15",
@@ -338,7 +337,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "–",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "vp17",
@@ -380,7 +379,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "–",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "vp19",
@@ -401,7 +400,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 10 JuSchG",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "vp20",
