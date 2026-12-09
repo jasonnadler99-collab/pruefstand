@@ -1,4 +1,4 @@
-/* Prüfstand – überarbeitete Fallfragen und plausible Antwortalternativen. */
+/* Prüfstand – überprüfte Fallfragen und plausible Antwortalternativen. */
 window.PS_TOPICS = [
   {
     "id": "erste-hilfe",
@@ -8494,88 +8494,92 @@ window.PS_TOPICS = [
       },
       {
         "id": "brandschutz-v3-3",
-        "frage": "Was ist bei einem größeren Brand wichtiger als Gegenstände zu retten?",
+        "frage": "In einem Zimmer entwickelt sich ein Brand rasch weiter. Der Fluchtweg ist noch frei. Welche Reihenfolge ist angemessen?",
         "optionen": [
-          "Menschen warnen und sich in Sicherheit bringen",
-          "Wertsachen sammeln",
-          "Den Brand filmen"
+          "Zuerst wichtige Unterlagen sammeln, dann die Ausbreitung prüfen.",
+          "Zunächst einen längeren Löschversuch durchführen und erst danach andere informieren.",
+          "Gefährdete warnen, sich über einen sicheren Weg in Sicherheit bringen und 112 alarmieren."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Menschenleben haben Vorrang.",
+        "erklaerung": "Menschenrettung und Eigenschutz haben Vorrang; Alarmierung darf nicht unnötig verzögert werden.",
         "quelle": {
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v3-4",
-        "frage": "Welche Rufnummer gilt für die Feuerwehr in Deutschland?",
+        "frage": "Du bemerkst Rauch und Flammen in einer Wohnung, Personen könnten gefährdet sein. Welche Rufnummer ist für Feuerwehr und Rettungsdienst zuständig?",
         "optionen": [
+          "110",
           "112",
-          "115",
           "116117"
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "112 ist die Notrufnummer für Feuerwehr und Rettungsdienst.",
         "quelle": {
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v3-5",
-        "frage": "Was solltest du beim Verlassen eines brennenden Bereichs tun, wenn gefahrlos möglich?",
+        "frage": "Du verlässt einen brennenden Raum über einen freien Fluchtweg. Was kann die Rauchausbreitung verlangsamen, sofern es gefahrlos möglich ist?",
         "optionen": [
-          "Türen hinter dir schließen",
-          "Alle Türen offen stehen lassen",
-          "Die Tür abschließen und den Schlüssel wegwerfen"
+          "Die Tür hinter dir schließen, ohne sie abzuschließen.",
+          "Die Tür offen lassen, damit der Rauch leichter ins Treppenhaus abziehen kann.",
+          "Die Tür abschließen und den Schlüssel mitnehmen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Geschlossene Türen können die Rauch- und Brandausbreitung verlangsamen.",
+        "erklaerung": "Geschlossene Türen können Rauch und Feuer vorübergehend zurückhalten und sollen Rettung nicht behindern.",
         "quelle": {
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v3-6",
-        "frage": "Wann solltest du einen eigenen Löschversuch abbrechen?",
+        "frage": "Du versuchst einen kleinen Entstehungsbrand zu löschen. Der Rauch nimmt zu und dein Rückweg könnte gefährdet werden. Was ist jetzt richtig?",
         "optionen": [
-          "Sobald du dich gefährden würdest",
-          "Erst wenn der ganze Raum brennt",
-          "Nie"
-        ],
-        "richtig": [
-          0
-        ],
-        "erklaerung": "Eigenschutz hat Vorrang; im Zweifel Abstand halten und 112 rufen.",
-        "quelle": {
-          "name": "BBK – Was tun, wenn es brennt?",
-          "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
-        },
-        "schwierigkeit": "anwendung"
-      },
-      {
-        "id": "brandschutz-v4-tf-0",
-        "frage": "Ein gewöhnlicher Aufzug funktioniert während eines Gebäudebrands noch. Was gilt?",
-        "optionen": [
-          "Er ist sicher, solange die Kabine rauchfrei ist.",
-          "Er darf genutzt werden, wenn das Treppenhaus länger ist.",
-          "Er ist trotzdem kein geeigneter Fluchtweg."
+          "Den Löschversuch fortsetzen, solange das Löschmittel noch ausreicht.",
+          "Erst abbrechen, wenn die Flammen den Rückweg tatsächlich versperren.",
+          "Löschversuch abbrechen, sicheren Bereich aufsuchen und Feuerwehr alarmieren."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Gewöhnliche Aufzüge im Brandfall nicht benutzen.",
+        "erklaerung": "Ein Löschversuch darf den Eigenschutz nicht gefährden.",
+        "quelle": {
+          "name": "BBK – Was tun, wenn es brennt?",
+          "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
+        },
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
+      },
+      {
+        "id": "brandschutz-v4-tf-0",
+        "frage": "Im Gebäude brennt es, der normale Personenaufzug zeigt weiterhin Betriebsbereitschaft an. Welcher Fluchtweg ist geeignet?",
+        "optionen": [
+          "Der Aufzug, sofern seine Anzeige keinen Fehler meldet.",
+          "Ein freier, rauchfreier gekennzeichneter Fluchtweg über die Treppe.",
+          "Der Aufzug bis zum nächstgelegenen unteren Geschoss, auch ohne besondere Freigabe."
+        ],
+        "richtig": [
+          1
+        ],
+        "erklaerung": "Normale Aufzüge können bei einem Brand ausfallen oder in gefährdete Bereiche führen.",
         "quelle": {
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
@@ -8585,16 +8589,16 @@ window.PS_TOPICS = [
       },
       {
         "id": "brandschutz-v4-tf-1",
-        "frage": "Auf dem Weg aus einem Brandbereich liegen persönliche Wertsachen. Was hat Vorrang?",
+        "frage": "Du hast das brennende Gebäude verlassen, dein Handy liegt noch im Zimmer. Was ist sinnvoll?",
         "optionen": [
-          "Eigenschutz und die Rettung von Menschen",
-          "Sicherung wertvoller Gegenstände vor dem Notruf",
-          "Vollständige Kontrolle aller Räume unabhängig von der Gefahr"
+          "Draußen bleiben und der Feuerwehr relevante Informationen geben.",
+          "Kurz zurückgehen, solange am Eingang noch keine Flammen sichtbar sind.",
+          "Nur bis zur Wohnungstür zurückkehren und dort die Rauchentwicklung prüfen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Eigenschutz und Menschenleben haben Vorrang.",
+        "erklaerung": "Auch scheinbar freie Bereiche können durch Rauch und Feuer schnell gefährlich werden.",
         "quelle": {
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
@@ -8608,16 +8612,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Welche Aufgabe hat ein gewöhnlicher Rauchwarnmelder?",
+        "frage": "Ein Rauchmelder löst Alarm aus, obwohl du noch keine Flammen siehst. Was ist seine wesentliche Funktion?",
         "optionen": [
-          "Den entstehenden Brand selbstständig löschen.",
-          "Frühzeitig vor Rauch warnen.",
-          "Die Raumluft automatisch von Rauch befreien."
+          "Nur die Temperatur eines Raumes messen und bei Hitze reagieren.",
+          "Den Brandherd automatisch lokalisieren und löschen.",
+          "Frühzeitig auf Rauch und eine mögliche Brandgefahr aufmerksam machen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Frühzeitig vor Rauch warnen.",
+        "erklaerung": "Rauchmelder warnen frühzeitig; sie ersetzen weder Lagebeurteilung noch Feuerwehr.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8627,16 +8631,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Du verlässt die Wohnung für kurze Zeit. Was machst du mit brennenden Kerzen?",
+        "frage": "Du willst für wenige Minuten die Wohnung verlassen, auf dem Tisch brennt eine Kerze. Wie gehst du vor?",
         "optionen": [
-          "Auf einen feuerfesten Teller stellen und brennen lassen.",
-          "Das Fenster schließen und die Kerzen weiter brennen lassen.",
-          "Löschen."
+          "Kerze in einen hohen Glasbehälter stellen und brennen lassen.",
+          "Kerze vor dem Verlassen vollständig löschen.",
+          "Kerze auf eine nicht brennbare Unterlage stellen und unbeaufsichtigt lassen."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Kerzen löschen.",
+        "erklaerung": "Auch kurzzeitig unbeaufsichtigte offene Flammen können einen Brand verursachen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8646,16 +8650,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Ein Möbelstück steht dauerhaft im Treppenhaus. Welches Problem entsteht im Brandfall?",
+        "frage": "Im Treppenhaus werden Möbel und Fahrräder so abgestellt, dass der Ausgang schwer erreichbar ist. Was ist besonders problematisch?",
         "optionen": [
-          "Flucht- und Rettungswege können behindert werden.",
-          "Das Treppenhaus wird dadurch automatisch rauchfrei.",
-          "Das Hindernis verbessert die Orientierung für Rettungskräfte."
+          "Die Nutzbarkeit eines Flucht- und Rettungswegs wird eingeschränkt.",
+          "Der Treppenraum ist nur für die regelmäßige Reinigung schwerer zugänglich.",
+          "Die Gegenstände verhindern ausschließlich den Luftaustausch der Wohnungen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Sie können als Flucht- und Rettungswege benötigt werden.",
+        "erklaerung": "Fluchtwege müssen nutzbar bleiben; Hindernisse können Evakuierung und Rettung erschweren.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8665,16 +8669,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Ein Gerät riecht verschmort. Was ist bei gefahrloser Möglichkeit sinnvoll?",
+        "frage": "Aus einem angeschlossenen Gerät dringt ein ungewöhnlicher Brandgeruch, noch ist keine Flamme sichtbar. Was ist angemessen?",
         "optionen": [
-          "Weiter betreiben, solange keine Sicherung auslöst.",
-          "Außer Betrieb nehmen, Stromzufuhr trennen und Hilfe organisieren.",
-          "Die Leistung reduzieren und das Gerät unbeaufsichtigt lassen."
+          "Die Leistung herunterregeln und den Betrieb zur Beobachtung fortsetzen.",
+          "Das Gehäuse während des Betriebs öffnen und die Ursache untersuchen.",
+          "Das Gerät nur gefahrlos außer Betrieb nehmen und bei Anzeichen eines Brandes Hilfe alarmieren."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Soweit gefahrlos außer Betrieb nehmen und Hilfe organisieren.",
+        "erklaerung": "Brandgeruch kann auf einen gefährlichen Defekt hinweisen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8684,16 +8688,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Was kann durch eine beschädigte elektrische Leitung entstehen?",
+        "frage": "Die Isolierung einer Netzleitung ist beschädigt, das Gerät funktioniert noch. Welche Bewertung trifft zu?",
         "optionen": [
-          "Ausschließlich ein höherer Stromverbrauch",
-          "Ausschließlich ein vorübergehender Tonfehler",
-          "Stromschlag oder Brand"
+          "Die Funktion des Geräts beweist, dass die Leitung elektrisch sicher ist.",
+          "Der Defekt kann Stromschlag oder Brand verursachen; Gerät nicht weiterverwenden.",
+          "Eine Beschädigung der Isolierung ist nur bei sichtbarer Funkenbildung relevant."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Sie können Stromschlag oder Brand verursachen.",
+        "erklaerung": "Auch funktionierende Geräte können gefährliche elektrische Mängel aufweisen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8703,16 +8707,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Vor dir liegt ein dicht verrauchtetes Treppenhaus, dein Raum ist noch geschützt. Was tust du?",
+        "frage": "Dein einziger regulärer Fluchtweg ist dicht verraucht, ein sicherer Raum ist erreichbar. Wie handelst du?",
         "optionen": [
-          "Nicht in den Rauch gehen, Tür schließen und 112 informieren.",
-          "Gebückt möglichst schnell durch den Rauch laufen.",
-          "Den gewöhnlichen Aufzug als Ersatz benutzen."
+          "In einem möglichst rauchfreien Bereich bleiben, Türen schließen, 112 rufen und Standort mitteilen.",
+          "Den verrauchten Weg mit einem feuchten Tuch vor dem Gesicht durchqueren.",
+          "Den Weg zunächst allein erkunden und erst bei Orientierungsschwierigkeiten um Hilfe bitten."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Nicht in dichten Rauch hineingehen, sicheren Bereich aufsuchen und 112 informieren.",
+        "erklaerung": "Dichten Brandrauch nicht betreten; Feuerwehr über den Aufenthaltsort informieren.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8722,16 +8726,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Welche Ortsangabe hilft bei einem Notruf aus einem Mehrfamilienhaus besonders?",
+        "frage": "Du meldest einen Brand in einem mehrgeschossigen Haus. Welche Informationen helfen bei der Einsatzplanung besonders?",
         "optionen": [
-          "Nur der Name des Vermieters",
-          "Adresse, Etage und genaue Lage des Brands oder der eingeschlossenen Person",
-          "Nur der Stadtteil ohne weitere Angaben"
+          "Nur die Anschrift des Eigentümers und die Anzahl der Wohnungen.",
+          "Nur deine Telefonnummer und eine Vermutung über den Sachschaden.",
+          "Genaue Adresse, betroffenes Geschoss, erkennbare Gefahren und möglicherweise eingeschlossene Personen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Adresse und Lage möglichst genau angeben.",
+        "erklaerung": "Einsatzort, Lage und Gefährdung ermöglichen gezielte Hilfe.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8741,16 +8745,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Eine Pfanne mit Fett brennt. Welche Maßnahme muss vermieden werden?",
+        "frage": "In einer Pfanne brennt Fett, ein passender Deckel liegt bereit. Welche Reaktion ist bei einem kleinen, sicher beherrschbaren Brand geeignet?",
         "optionen": [
-          "Bei Gefahr zurückziehen und Hilfe alarmieren.",
-          "Falls gefahrlos möglich die Energiezufuhr abschalten.",
-          "Wasser in das brennende Fett geben."
+          "Mit Wasser ablöschen und den Herd anschließend ausschalten.",
+          "Falls gefahrlos möglich Herd ausschalten und Flammen mit passendem Deckel ersticken; bei Gefahr zurückziehen.",
+          "Die brennende Pfanne zum Waschbecken tragen und dort abdecken."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Kein Wasser verwenden, bei Gefahr zurückziehen und Hilfe alarmieren.",
+        "erklaerung": "Kein Wasser auf brennendes Fett; die Pfanne nicht unnötig bewegen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8760,16 +8764,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Was kann eine geschlossene Tür zwischen Brandraum und Flur bewirken?",
+        "frage": "Warum sollen Türen zwischen Brandbereich und sicheren Räumen beim Verlassen möglichst geschlossen werden?",
         "optionen": [
-          "Sie kann Rauch- und Feuerausbreitung verlangsamen.",
-          "Sie löscht jede Brandart automatisch.",
-          "Sie macht die Alarmierung der Feuerwehr unnötig."
+          "Sie können die Ausbreitung von Rauch und Feuer zeitweise verlangsamen.",
+          "Sie sorgen dafür, dass der Brand ohne weitere Maßnahmen vollständig erlischt.",
+          "Sie ersetzen eine vorhandene Brandmeldeanlage."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Es kann die Ausbreitung von Feuer und Rauch verlangsamen.",
+        "erklaerung": "Türen können eine Barriere bilden, löschen den Brand aber nicht.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8779,16 +8783,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Warum wird ein Rauchwarnmelder regelmäßig nach Anleitung geprüft?",
+        "frage": "Ein Rauchmelder hat seit Jahren keinen Alarm ausgelöst. Welche Maßnahme ist sinnvoll?",
         "optionen": [
-          "Eine Prüfung stellt sicher, dass kein Brand entstehen kann.",
-          "Funktionsprobleme können erkannt werden.",
-          "Dadurch wird der Melder dauerhaft wartungsfrei."
+          "Von der Funktion ausgehen, solange kein Warnton zu hören ist.",
+          "Den Melder erst prüfen, wenn sichtbarer Rauch im Raum auftritt.",
+          "Nach Herstellerangaben Funktion und Zustand regelmäßig prüfen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Damit Funktionsprobleme erkannt werden können.",
+        "erklaerung": "Regelmäßige Prüfung kann Störungen oder erforderlichen Austausch erkennen lassen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8798,16 +8802,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Du erreichst den Ausgang wegen dichten Rauchs nicht. Welche Angabe ist für die Feuerwehr wichtig?",
+        "frage": "Du bist wegen dichten Rauchs eingeschlossen und kannst dich an einem Fenster bemerkbar machen. Welche Handlung ist sinnvoll?",
         "optionen": [
-          "Der Anschaffungspreis der Einrichtung",
-          "Die geschätzte Ursache des Brands als einzige Angabe",
-          "Dein genauer Aufenthaltsort und erreichbare sichere Fenster"
+          "Das Fenster als selbstständigen Fluchtweg nutzen, unabhängig von seiner Höhe.",
+          "112 rufen, genaue Position melden und Rettungsanweisungen befolgen.",
+          "Die Position erst melden, wenn Feuerwehrfahrzeuge vor dem Gebäude stehen."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Notruf und Angaben zur eigenen Position.",
+        "erklaerung": "Die Feuerwehr muss den Aufenthaltsort kennen; keine gefährlichen Fluchtversuche unternehmen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8817,16 +8821,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Wann sollte ein eigener Löschversuch unterbleiben oder abgebrochen werden?",
+        "frage": "Ein Feuerlöscher steht bereit, der Brand hat sich jedoch bereits auf mehrere Möbel ausgebreitet. Was ist angemessen?",
         "optionen": [
-          "Wenn die eigene Sicherheit nicht gewährleistet ist.",
-          "Erst wenn der Feuerlöscher vollständig leer ist.",
-          "Erst nach einem gescheiterten zweiten Versuch."
+          "Löschversuch unterlassen, sicheren Fluchtweg nutzen und 112 alarmieren.",
+          "Alle verfügbaren Feuerlöscher sammeln und den Brand weiter bekämpfen.",
+          "Den Löschversuch allein nach der Größe des vorhandenen Löschers beurteilen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Wenn er die eigene Sicherheit gefährdet.",
+        "erklaerung": "Ein fortgeschrittener Brand kann sich schnell ausbreiten und Helfende gefährden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8836,16 +8840,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Ein Rauchwarnmelder löst aus. Was zeigt sein Alarm grundsätzlich an?",
+        "frage": "Ein Rauchmelder warnt, bevor die Bewohner Flammen erkennen. Welche Bedeutung hat diese frühe Warnung?",
         "optionen": [
-          "Die sichere Feststellung einer konkreten Brandursache.",
-          "Eine erkannte Rauchentwicklung, die geprüft werden muss.",
-          "Die automatische Beendigung einer Brandgefahr."
+          "Sie garantiert, dass der Fluchtweg noch für mehrere Minuten rauchfrei bleibt.",
+          "Sie bedeutet, dass die Feuerwehr bereits automatisch informiert wurde.",
+          "Sie kann zusätzliche Zeit für die Flucht und Alarmierung verschaffen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Frühzeitig vor Rauch warnen.",
+        "erklaerung": "Rauchwarnmelder verschaffen möglicherweise Reaktionszeit; automatische Alarmierung ist nicht selbstverständlich.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8855,16 +8859,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Warum müssen Kerzen vor dem Verlassen eines Raums gelöscht werden?",
+        "frage": "Eine Kerze steht in der Nähe eines Vorhangs, der durch Luftzug bewegt wird. Welche Maßnahme reduziert das Risiko?",
         "optionen": [
-          "Eine Kerze erlischt in jedem geschlossenen Raum von selbst.",
-          "Eine ausreichend kurze Abwesenheit schließt Brandgefahr aus.",
-          "Ein Brand kann entstehen, wenn eine offene Flamme unbeaufsichtigt bleibt."
+          "Vorhang nur so lange festhalten, bis die Kerze vollständig brennt.",
+          "Kerze mit ausreichendem Abstand auf standsichere, nicht brennbare Unterlage stellen und beaufsichtigen.",
+          "Kerze näher ans Fenster stellen, damit sich die Wärme besser verteilt."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Kerzen löschen.",
+        "erklaerung": "Abstand und Aufsicht sind entscheidend bei offenen Flammen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8874,16 +8878,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Welche Risiken entstehen durch Kartons im Treppenhaus?",
+        "frage": "Kartonstapel stehen in einem Flur, der als Fluchtweg dient. Welche zwei Risiken entstehen gleichzeitig?",
         "optionen": [
-          "Verringerter Luftwechsel als Schutz vor Rauch",
-          "Ausschließlich Schwierigkeiten bei der Reinigung",
-          "Zusätzliche Brandlast und Behinderung von Fluchtwegen"
+          "Erschwerte Flucht und zusätzliche brennbare Brandlast.",
+          "Bessere Rauchableitung und geringere Durchgangsbreite.",
+          "Ausschließlich eine Verschlechterung der Raumbeleuchtung."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Brennbare Hindernisse können die Flucht erschweren.",
+        "erklaerung": "Brennbare Hindernisse können sowohl die Ausbreitung als auch die Flucht beeinträchtigen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8893,16 +8897,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Ein Elektrogerät riecht verschmort, noch ohne sichtbaren Rauch. Was ist bei gefahrloser Möglichkeit sinnvoll?",
+        "frage": "Ein Verlängerungskabel wird ungewöhnlich heiß und riecht verschmort. Was ist richtig?",
         "optionen": [
-          "Abschalten, Stromzufuhr trennen und fachgerecht prüfen lassen.",
-          "Weiter betreiben, solange die Sicherung nicht auslöst.",
-          "Die Leistung reduzieren und den Raum verlassen."
+          "Weitere Verbraucher anschließen, um die Ursache einzugrenzen.",
+          "Die Wärmeentwicklung nur beobachten, solange keine Sicherung auslöst.",
+          "Belastung gefahrlos beenden, Kabel nicht weiterverwenden und prüfen lassen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Brandgeruch kann einen gefährlichen Defekt anzeigen.",
+        "erklaerung": "Überhitzung kann auf Überlastung oder einen Defekt hinweisen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8912,16 +8916,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Welche Gefahr besteht bei beschädigter Kabelisolierung?",
+        "frage": "Ein Kabel hat eine beschädigte Isolierung nahe dem Stecker. Was ist eine fachgerechte Vorgehensweise?",
         "optionen": [
-          "Ausschließlich ein höherer Stromtarif",
-          "Stromschlag oder elektrische Brandgefahr",
-          "Ausschließlich ein niedrigerer Wirkungsgrad"
+          "Kabel im Betrieb mit einem Tuch umwickeln und weiterverwenden.",
+          "Gerät nicht mehr benutzen und fachgerecht instand setzen oder ersetzen lassen.",
+          "Nur darauf achten, dass das beschädigte Stück den Boden nicht berührt."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Beschädigte Isolierung kann gefährliche Kontakte und Kurzschlüsse ermöglichen.",
+        "erklaerung": "Beschädigte Isolierung gefährdet elektrische Sicherheit.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8931,16 +8935,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Ein Fluchtweg ist dicht verraucht; du bist in einem noch geschützten Raum. Was ist angemessen?",
+        "frage": "Ein Flur erscheint aus der Entfernung nur leicht verraucht, dahinter liegt dichter Rauch. Was musst du berücksichtigen?",
         "optionen": [
-          "Den Rauch gebückt durchqueren.",
-          "Den gewöhnlichen Aufzug benutzen.",
-          "Tür schließen, 112 rufen und Aufenthaltsort melden."
+          "Rauch kann giftig sein und die Orientierung rasch verhindern; dichten Rauch nicht durchqueren.",
+          "Die Gefahr lässt sich allein anhand der Sichtbarkeit der Flammen bestimmen.",
+          "Ein feuchtes Tuch bietet zuverlässigen Schutz vor giftigen Rauchgasen."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Dichten Brandrauch nicht durchqueren.",
+        "erklaerung": "Brandrauch ist lebensgefährlich; einfache Tücher ersetzen keinen Atemschutz.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8950,16 +8954,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Du meldest einen Brand, dessen Ursache unbekannt ist. Welche Angaben sind besonders relevant?",
+        "frage": "Die Leitstelle fragt nach der Zahl eingeschlossener Personen, du kennst sie nicht genau. Was meldest du?",
         "optionen": [
-          "Ort, erkennbare Gefahren und möglicherweise eingeschlossene Personen",
-          "Eine abschließende Erklärung der Ursache",
-          "Eine Schätzung sämtlicher Sachschäden"
+          "Eine möglichst hohe Zahl als gesicherte Tatsache nennen.",
+          "Die Frage unbeantwortet lassen und den Notruf beenden.",
+          "Bekannte Beobachtungen und die verbleibende Unsicherheit ehrlich angeben."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Unbekannte Ursachen dürfen offenbleiben; die Lage ist entscheidend.",
+        "erklaerung": "Verlässliche Angaben und erkennbare Unsicherheit unterstützen den Einsatz.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8969,16 +8973,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Warum ist Wasser bei brennendem Speisefett gefährlich?",
+        "frage": "Warum darf Wasser nicht auf brennendes Speisefett gegeben werden?",
         "optionen": [
-          "Es kühlt ausschließlich den Rand der Pfanne ab.",
-          "Es kann schlagartig verdampfen und brennendes Fett verteilen.",
-          "Es erhöht nur die elektrische Leitfähigkeit des Herds."
+          "Es sinkt langsam ab und kühlt ausschließlich den Pfannenboden.",
+          "Es kann schlagartig verdampfen und brennendes Fett herausschleudern.",
+          "Es bildet eine dauerhafte Schutzschicht auf dem brennenden Fett."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Bei einem Fettbrand kann Wasser eine Fettexplosion auslösen.",
+        "erklaerung": "Die explosionsartige Verdampfung kann den Brand stark ausbreiten.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8988,16 +8992,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Welchen Nutzen hat das Schließen einer Tür beim sicheren Verlassen eines Brandraums?",
+        "frage": "Nach dem Schließen einer Tür ist auf der anderen Seite kein Rauch mehr sichtbar. Welche Aussage trifft zu?",
         "optionen": [
-          "Der Brand wird durch jede geschlossene Tür gelöscht.",
-          "Ein Notruf wird dadurch grundsätzlich überflüssig.",
-          "Rauch- und Feuerausbreitung können verlangsamt werden."
+          "Die Tür kann eine Barriere bilden, der Brand dahinter kann trotzdem weiterbestehen.",
+          "Das Fehlen sichtbaren Rauchs zeigt, dass das Feuer erloschen ist.",
+          "Der Raum kann ohne weitere Prüfung wieder betreten werden."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Geschlossene Türen können die Ausbreitung begrenzen.",
+        "erklaerung": "Eine geschlossene Tür ist kein Nachweis für das Ende eines Brandes.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9007,16 +9011,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Ein Rauchmelder gibt beim Funktionstest kein Signal. Was ist sinnvoll?",
+        "frage": "Ein Rauchwarnmelder erreicht die vom Hersteller vorgesehene Nutzungsdauer. Was ist angemessen?",
         "optionen": [
-          "Funktionsfähigkeit nach Anleitung wiederherstellen oder Gerät ersetzen.",
-          "Bis zur nächsten Renovierung unverändert lassen.",
-          "Das Ausbleiben des Signals als Nachweis rauchfreier Luft werten."
+          "Den Melder unabhängig von Vorgaben weiterverwenden, solange die Testtaste reagiert.",
+          "Nur die Batterie wechseln, auch wenn ein vollständiger Austausch vorgesehen ist.",
+          "Herstellerangaben zum Austausch und zur weiteren Prüfung beachten."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Ein defekter Melder warnt nicht zuverlässig.",
+        "erklaerung": "Rauchwarnmelder haben produktspezifische Prüf- und Austauschvorgaben.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9026,16 +9030,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Du bist in einer höheren Etage eingeschlossen, die Wohnung ist noch rauchfrei. Was tust du?",
+        "frage": "Du bist im dritten Stock eingeschlossen und bemerkst Feuerwehrkräfte vor dem Haus. Was ist sinnvoll?",
         "optionen": [
-          "Die Wohnungstür öffnen, damit Helfende leichter eintreten.",
-          "112 rufen, Position melden und am sicheren Fenster bemerkbar machen.",
-          "Ohne Rücksprache versuchen, über das Fenster nach unten zu gelangen."
+          "Aus dem Fenster springen, sobald die Einsatzkräfte sichtbar sind.",
+          "Standort kenntlich machen und auf koordinierte Rettung warten, soweit der Bereich sicher bleibt.",
+          "Den verrauchten Treppenraum ohne Rücksprache doch durchqueren."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Die Rettung muss mit der Feuerwehr abgestimmt werden.",
+        "erklaerung": "Die Feuerwehr kann eine geeignete Rettung organisieren; gefährliche Eigenversuche vermeiden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9045,16 +9049,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Welche Grenze gilt für Hilfe bei einem Brand?",
+        "frage": "Ein anderer Bewohner befindet sich möglicherweise noch im Brandbereich. Du hast keinen Atemschutz. Welche Hilfe ist sinnvoll?",
         "optionen": [
-          "Jede Rettung unabhängig von der Gefahr selbst beginnen.",
-          "Erst nach eigenen Löschversuchen die Feuerwehr rufen.",
-          "Hilfe organisieren, ohne sich erheblich selbst zu gefährden."
+          "Feuerwehr alarmieren und bekannte Position der Person mitteilen, ohne dich in dichten Rauch zu begeben.",
+          "Den Brandbereich allein durchsuchen, da eine andere Person gefährdet sein könnte.",
+          "Die Rettung bis zum Auffinden der Person ausschließlich selbst übernehmen."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Eigenschutz und rechtzeitige Alarmierung sind wesentlich.",
+        "erklaerung": "Eigenschutz ermöglicht wirksame Hilfe und verhindert zusätzliche Opfer.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9064,19 +9068,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Ein Rauchmelder alarmiert dich nachts. Was ist wichtig?",
+        "frage": "Ein Rauchmelder weckt dich nachts, aus dem Flur riecht es verbrannt. Wie reagierst du?",
         "optionen": [
-          "Die Lage sicher einschätzen und bei Brandgefahr andere warnen sowie Hilfe alarmieren.",
-          "Den Alarm immer ignorieren.",
-          "Den Rauchmelder sofort dauerhaft abschalten und weiterschlafen."
+          "Melder abstellen und erst nach vollständiger Identifizierung des Brandherds reagieren.",
+          "Zunächst alle Zimmer öffnen, auch wenn Rauch in die Wohnung eindringen könnte.",
+          "Lage aus sicherer Position beurteilen, andere warnen und bei Brandgefahr 112 alarmieren; rauchfreie Fluchtwege nutzen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Die Lage sicher einschätzen und bei Brandgefahr andere warnen sowie Hilfe alarmieren.",
+        "erklaerung": "Eine rasche sichere Reaktion ist wichtig; verrauchte Bereiche meiden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-26",
@@ -9103,19 +9106,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Warum gehören brennbare Gegenstände nicht direkt neben eine offene Kerzenflamme?",
+        "frage": "Eine brennende Kerze steht unmittelbar neben Papierdekoration. Warum ist der Abstand entscheidend?",
         "optionen": [
-          "Sie können Feuer fangen.",
-          "Kerzen können grundsätzlich kein Feuer auslösen.",
-          "Brennbare Gegenstände löschen eine Kerze automatisch."
+          "Papier kann nur bei vollständigem Eintauchen in flüssiges Wachs brennen.",
+          "Dekoration ist erst gefährlich, wenn die Kerze fast abgebrannt ist.",
+          "Strahlungswärme oder direkter Flammenkontakt können die Dekoration entzünden."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Sie können Feuer fangen.",
+        "erklaerung": "Brennbare Materialien können sich durch Hitze oder Flammen entzünden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-28",
@@ -9142,19 +9144,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Ein Elektrogerät zeigt Schäden am Kabel. Was ist angemessen?",
+        "frage": "Bei einer Mehrfachsteckdose ist das Gehäuse beschädigt und ein Metallteil sichtbar. Was ist angemessen?",
         "optionen": [
-          "Es nicht weiter verwenden und fachgerecht prüfen lassen.",
-          "Es mit beschädigtem Kabel weiter benutzen.",
-          "Die beschädigte Stelle während des Betriebs berühren."
+          "Die Steckdose weiterverwenden, wenn nur Geräte mit geringer Leistung angeschlossen sind.",
+          "Das beschädigte Gehäuse im angeschlossenen Zustand zusammendrücken.",
+          "Nicht weiter benutzen, nur gefahrlos vom Strom trennen und ersetzen oder prüfen lassen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Es nicht weiter verwenden und fachgerecht prüfen lassen.",
+        "erklaerung": "Beschädigte elektrische Betriebsmittel bergen Stromschlag- und Brandgefahr.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-30",
@@ -9181,19 +9182,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Warum sollte man nach dem Verlassen eines brennenden Hauses nicht für Gegenstände zurückkehren?",
+        "frage": "Du bist aus einem brennenden Gebäude geflohen, möchtest aber einen Haustürschlüssel holen. Warum solltest du nicht zurückgehen?",
         "optionen": [
-          "Feuer und Rauch können lebensgefährlich sein.",
-          "Sachwerte sind immer wichtiger als Menschenleben.",
-          "Die Feuerwehr benötigt grundsätzlich private Gegenstände."
+          "Nur sichtbare Flammen wären ein Grund, den Rückweg zu vermeiden.",
+          "Ein kurzer Aufenthalt ist sicher, wenn du die Wohnung gut kennst.",
+          "Rauch und Brandentwicklung können sich inzwischen verändert haben; Rettungskräfte übernehmen weitere Maßnahmen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Feuer und Rauch können lebensgefährlich sein.",
+        "erklaerung": "Gefahren können sich rasch ändern und auch ohne sichtbare Flammen lebensbedrohlich sein.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-32",
@@ -9201,19 +9201,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Was solltest du bei einem Brand tun, wenn du die Lage nicht sicher einschätzen kannst?",
+        "frage": "Du siehst aus sicherer Entfernung Rauch aus einem Gebäude und kannst die Ursache nicht eindeutig erkennen. Was ist sinnvoll?",
         "optionen": [
-          "Eigenschutz priorisieren und Feuerwehr alarmieren.",
-          "Unabhängig von der Gefahr einen Löschversuch erzwingen.",
-          "Erst alle Wertsachen zusammensuchen."
+          "Erst in das Gebäude gehen, um den Brandverdacht sicher zu bestätigen.",
+          "Bei begründetem Brandverdacht 112 informieren und Beobachtungen aus sicherer Position schildern.",
+          "Nur dann Hilfe holen, wenn bereits Flammen aus einem Fenster schlagen."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Eigenschutz priorisieren und Feuerwehr alarmieren.",
+        "erklaerung": "Ein begründeter Brandverdacht rechtfertigt Alarmierung ohne eigene Gefährdung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       }
     ]
   },
@@ -9225,21 +9224,22 @@ window.PS_TOPICS = [
     "fragen": [
       {
         "id": "sozial-v3-1",
-        "frage": "Eine Person wird öffentlich beleidigt. Was ist hilfreich?",
+        "frage": "Eine Person wird vor einer Gruppe wiederholt abgewertet. Du kannst sie gefahrlos ansprechen. Welche Unterstützung ist sinnvoll?",
         "optionen": [
-          "Unterstützung anbieten, ohne dich zu gefährden",
-          "Mitbeleidigen",
-          "Die Situation zur Unterhaltung filmen"
+          "Die Situation ohne Rücksprache öffentlich filmen und verbreiten.",
+          "Die Person zum sofortigen Gegenangriff auffordern.",
+          "Ihr Unterstützung anbieten und bei Bedarf weitere Hilfe einbeziehen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Zivilcourage bedeutet sich sicher für andere einzusetzen.",
+        "erklaerung": "Unterstützung sollte die betroffene Person stärken und keine weitere Gefahr schaffen.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "sozial-v3-2",
@@ -9262,21 +9262,22 @@ window.PS_TOPICS = [
       },
       {
         "id": "sozial-v3-3",
-        "frage": "Jemand schildert ein Problem. Wie zeigst du Aufmerksamkeit?",
+        "frage": "Jemand erzählt dir von einem Problem, für das du bereits eine Lösung vermutest. Was zeigt aktives Zuhören?",
         "optionen": [
-          "Ausreden lassen und nachfragen",
-          "Sofort unterbrechen",
-          "Die Person auslachen"
+          "Den vermuteten Lösungsvorschlag sofort erläutern und anschließend nach Details fragen.",
+          "Die Schilderung durch eigene ähnliche Erlebnisse ersetzen.",
+          "Zunächst ausreden lassen, Verständnis durch Nachfragen überprüfen und erst dann Rat anbieten."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Zuhören unterstützt gegenseitiges Verständnis.",
+        "erklaerung": "Aktives Zuhören stellt das Erleben der anderen Person in den Mittelpunkt.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "sozial-v3-4",
@@ -9299,52 +9300,54 @@ window.PS_TOPICS = [
       },
       {
         "id": "sozial-v3-5",
-        "frage": "Was bedeutet Zivilcourage nicht?",
+        "frage": "Du beobachtest eine gefährliche Auseinandersetzung. Welche Handlung ist ein Beispiel für Zivilcourage mit Eigenschutz?",
         "optionen": [
-          "Sich absichtlich selbst in Gefahr bringen",
-          "Sicher Hilfe holen",
-          "Andere unterstützen"
+          "Ohne Lagebeurteilung allein körperlich eingreifen.",
+          "Sich selbst in die gefährliche Situation begeben, um die eigene Entschlossenheit zu zeigen.",
+          "Aus sicherer Position Hilfe organisieren und gezielt Umstehende ansprechen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Hilfe soll nicht zu zusätzlichen Opfern führen.",
+        "erklaerung": "Zivilcourage bedeutet verantwortliches Handeln, nicht unnötige Selbstgefährdung.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "sozial-v3-6",
-        "frage": "Wie kannst du bei einem beobachteten Übergriff helfen?",
+        "frage": "Bei einem Übergriff stehen mehrere Menschen untätig daneben. Wie kannst du aus sicherer Entfernung Hilfe organisieren?",
         "optionen": [
-          "Gezielt Umstehende um Hilfe bitten und Polizei rufen",
-          "Allein einen gefährlichen Kampf beginnen",
-          "Unbeteiligte bedrohen"
+          "Ungezielt in die Menge rufen und davon ausgehen, dass bereits jemand angerufen hat.",
+          "Eine bestimmte Person um einen Notruf bitten und die Lage sachlich melden.",
+          "Die Umstehenden zur direkten körperlichen Konfrontation auffordern."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Gemeinsame sichere Hilfe und Alarmierung sind sinnvoll.",
+        "erklaerung": "Konkrete Aufträge und Eigenschutz verbessern die Hilfe.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "sozial-v4-tf-0",
-        "frage": "Du entschuldigst dich, dein Gegenüber möchte aber noch Abstand. Was gilt?",
+        "frage": "Du entschuldigst dich für eine Verletzung, dein Gegenüber braucht aber Zeit. Was bedeutet die Entschuldigung?",
         "optionen": [
-          "Es darf selbst entscheiden, ob und wann es die Entschuldigung annimmt.",
-          "Mit der Entschuldigung besteht ein Anspruch auf sofortige Versöhnung.",
-          "Eine Entschuldigung hebt die persönliche Grenze automatisch auf."
+          "Sie kann Verantwortung ausdrücken, verpflichtet die andere Person aber nicht zur sofortigen Vergebung.",
+          "Sie beendet den Konflikt unabhängig von den Bedürfnissen des Gegenübers.",
+          "Sie stellt einen Anspruch auf die Wiederherstellung des bisherigen Kontakts her."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Jeder Mensch darf selbst entscheiden, ob er eine Entschuldigung annimmt.",
+        "erklaerung": "Vergebung und Versöhnung bleiben freiwillige Entscheidungen.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
@@ -9354,16 +9357,16 @@ window.PS_TOPICS = [
       },
       {
         "id": "sozial-v4-tf-1",
-        "frage": "Welche Aussage ist eine Ich-Botschaft ohne pauschale Abwertung?",
+        "frage": "Welche Aussage ist eine Ich-Botschaft, die eine konkrete Situation statt einer pauschalen Bewertung beschreibt?",
         "optionen": [
-          "Du bist grundsätzlich unzuverlässig.",
-          "Ich werde unruhig, wenn Absprachen kurzfristig geändert werden.",
-          "Ich finde, du bist einfach egoistisch."
+          "Ich finde, dass du immer unzuverlässig bist.",
+          "Ich weiß, dass du mich absichtlich im Stich lässt.",
+          "Ich bin verunsichert, wenn eine Absprache kurzfristig geändert wird."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Sie können respektvolle Kommunikation unterstützen.",
+        "erklaerung": "Eine Ich-Botschaft beschreibt eigene Wahrnehmung und Wirkung, statt Absichten zu unterstellen.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
@@ -9373,24 +9376,22 @@ window.PS_TOPICS = [
       },
       {
         "id": "sozial-v4-order",
-        "frage": "Ordne einen möglichen Ablauf eines ruhigen Konfliktgesprächs.",
+        "frage": "Zwei Personen streiten über eine gemeinsam genutzte Sache. Welche Gesprächsfolge ist konstruktiv?",
         "optionen": [
-          "Einander ausreden lassen",
-          "Bedürfnisse klären",
-          "Eine Vereinbarung suchen"
+          "Zuerst eine Vereinbarung vorgeben, danach unterschiedliche Bedürfnisse besprechen.",
+          "Beide ausreden lassen, Bedürfnisse klären und eine gemeinsame Vereinbarung suchen.",
+          "Zunächst bestimmen, wer schuld ist, und dann nur diese Person anhören."
         ],
         "richtig": [
-          0,
-          1,
-          2
+          1
         ],
-        "erklaerung": "Zuhören und Verständnis gehen der Lösungssuche voraus.",
+        "erklaerung": "Eine tragfähige Lösung setzt Verständnis der Beteiligten voraus.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
-        "typ": "order",
-        "schwierigkeit": "vertiefung"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "sozial-v5-01",
@@ -9398,16 +9399,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Welche Reaktion prüft beim aktiven Zuhören das eigene Verständnis?",
+        "frage": "Dein Gegenüber schildert, dass eine Absprache anders verstanden wurde. Welche Reaktion prüft dein Verständnis?",
         "optionen": [
-          "Ich weiß schon, was du meinst, und erkläre dir jetzt die Lösung.",
-          "Du solltest die Situation genauso sehen wie ich.",
-          "Wenn ich dich richtig verstehe, war die kurzfristige Änderung das Problem?"
+          "Seine Aussage mit eigenen Worten zusammenfassen und fragen, ob du sie richtig verstanden hast.",
+          "Die eigene Erinnerung als einzig möglichen Ablauf wiederholen.",
+          "Die Aussage sofort als Kritik an deiner Person bewerten."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "In eigenen Worten zusammenfassen, was man verstanden hat.",
+        "erklaerung": "Paraphrasieren und Nachfragen helfen, Missverständnisse zu erkennen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9417,16 +9418,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Welche Rückmeldung beschreibt konkretes Verhalten und eigene Wahrnehmung?",
+        "frage": "Eine Kollegin hat eine vereinbarte Aufgabe nicht abgeschlossen. Welche Rückmeldung ist respektvoll und konkret?",
         "optionen": [
-          "Du hast mich zweimal unterbrochen; ich konnte meinen Gedanken nicht beenden.",
-          "Du hörst grundsätzlich nie richtig zu.",
-          "Du bist einfach kein guter Gesprächspartner."
+          "Du bist grundsätzlich unzuverlässig, deshalb klappt die Arbeit nie.",
+          "Andere schaffen ihre Aufgaben, also solltest du dich an ihnen orientieren.",
+          "Die Aufgabe war um 14 Uhr noch nicht fertig; wie können wir den Ablauf verbessern?"
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Konkretes Verhalten und eigene Wahrnehmung beschreiben.",
+        "erklaerung": "Konkrete Beobachtung und Verbesserungsmöglichkeiten sind hilfreicher als persönliche Abwertung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9436,16 +9437,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine Person reagiert anders auf einen Verlust als du. Was zeigt Empathie?",
+        "frage": "Du kannst nachvollziehen, warum ein Freund traurig ist, obwohl du selbst anders reagieren würdest. Welches Konzept beschreibt das?",
         "optionen": [
-          "Die eigenen Gefühle als Maßstab festlegen.",
-          "Versuchen, ihre Gefühle aus ihrer Perspektive zu verstehen.",
-          "Ihre Reaktion bewerten, bevor sie erklären kann."
+          "Unbedingte Zustimmung",
+          "Empathie",
+          "Konfliktvermeidung"
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Sich um Verständnis für das Erleben anderer bemühen.",
+        "erklaerung": "Empathie bedeutet, sich um Verständnis für das Erleben anderer zu bemühen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9455,16 +9456,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Ein Kollege reagiert knapp auf eine Nachricht. Was ist bei einem möglichen Missverständnis sinnvoll?",
+        "frage": "Eine Nachricht klingt für dich vorwurfsvoll, du bist dir über die Absicht aber nicht sicher. Was ist sinnvoll?",
         "optionen": [
-          "Die Kürze als Beweis einer feindlichen Absicht werten.",
-          "Eine frühere Auseinandersetzung als alleinige Erklärung nutzen.",
-          "Nachfragen, wie die Aussage gemeint war."
+          "Nachfragen, wie die Aussage gemeint war, bevor du Absichten unterstellst.",
+          "Den vermuteten Vorwurf als feststehende Tatsache behandeln.",
+          "Die Nachricht absichtlich ebenfalls vorwurfsvoll beantworten."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Nachfragen, statt Absichten zu unterstellen.",
+        "erklaerung": "Unklare Formulierungen können unterschiedlich interpretiert werden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9474,16 +9475,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Warum kann eine kurze vereinbarte Pause während eines Streits helfen?",
+        "frage": "In einem Streit werden beide Beteiligten laut und können kaum noch zuhören. Welche Funktion kann eine vereinbarte Pause erfüllen?",
         "optionen": [
-          "Die Beteiligten können sich vor einer weiteren Klärung beruhigen.",
-          "Sie ersetzt grundsätzlich jede weitere Aussprache.",
-          "Sie zeigt, welche Person den Konflikt verursacht hat."
+          "Sie beendet automatisch alle noch offenen Konfliktpunkte.",
+          "Sie verpflichtet die andere Person, die eigene Position aufzugeben.",
+          "Sie kann helfen, sich zu beruhigen und das Gespräch später konstruktiver fortzuführen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Sie kann helfen, sich zu beruhigen.",
+        "erklaerung": "Eine Pause kann die Gesprächsfähigkeit verbessern, ersetzt aber keine Lösung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9493,16 +9494,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Welche Vereinbarung ist am ehesten fair?",
+        "frage": "Zwei Personen vereinbaren eine Aufgabenverteilung. Woran erkennst du eine faire Vereinbarung besonders?",
         "optionen": [
-          "Eine Entscheidung der lautesten Person, der niemand öffentlich widerspricht.",
-          "Eine verständliche Absprache, die alle Beteiligten freiwillig mittragen.",
-          "Eine unter Zeitdruck akzeptierte Vereinbarung ohne Gelegenheit zum Widerspruch."
+          "Die Person mit mehr Einfluss setzt ihre Wünsche als Kompromiss durch.",
+          "Beide verstehen die Absprache und können ihre Zustimmung ohne Druck geben.",
+          "Beide müssen unabhängig von ihren Möglichkeiten genau dieselbe Aufgabe übernehmen."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Eine verständliche Absprache, die Beteiligte freiwillig mittragen.",
+        "erklaerung": "Fairness berücksichtigt Freiwilligkeit, Verständlichkeit und die Situation.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9512,16 +9513,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Du beschädigst versehentlich einen geliehenen Gegenstand. Was bedeutet Verantwortungsübernahme?",
+        "frage": "Du hast eine falsche Information weitergegeben, wodurch jemand Schwierigkeiten bekam. Was bedeutet Verantwortung übernehmen?",
         "optionen": [
-          "Auf eine Entdeckung warten, bevor du reagierst.",
-          "Zuerst Fehler des Eigentümers aufzählen.",
-          "Den Vorfall mitteilen und an einer angemessenen Lösung mitwirken."
+          "Den eigenen Beitrag anerkennen, die Information korrigieren und mögliche Folgen bearbeiten.",
+          "Den Fehler nur zugeben, wenn keine Konsequenzen zu erwarten sind.",
+          "Die Verantwortung vollständig der Person zuschreiben, die die Information erhalten hat."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Eigene Handlungen anerkennen und gegebenenfalls Folgen bearbeiten.",
+        "erklaerung": "Verantwortung umfasst Anerkennung und angemessene Wiedergutmachung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9531,16 +9532,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine Person möchte ein Thema nicht weiter besprechen. Was ist angemessen?",
+        "frage": "Eine Person möchte über ein privates Thema nicht sprechen. Wie reagierst du respektvoll?",
         "optionen": [
-          "Ihre Grenze respektieren und gegebenenfalls das Thema wechseln.",
-          "Erst eine ausführliche Rechtfertigung verlangen.",
-          "Das Thema später vor weiteren Personen erneut ansprechen."
+          "Weiter nachfragen, bis du eine zufriedenstellende Erklärung bekommst.",
+          "Die Entscheidung nur dann respektieren, wenn sie dir nachvollziehbar erscheint.",
+          "Ihre Entscheidung akzeptieren und ein späteres freiwilliges Gespräch anbieten."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Sie respektieren.",
+        "erklaerung": "Persönliche Grenzen benötigen keine Rechtfertigung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9550,16 +9551,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Ein neues Gruppenmitglied wird wiederholt ausgeschlossen. Wie kannst du helfen?",
+        "frage": "Eine Person wird bei Gruppenaktivitäten regelmäßig nicht einbezogen. Welche Handlung kann ihre Teilhabe unterstützen?",
         "optionen": [
-          "Seine Meinung ohne Rückfrage stellvertretend festlegen.",
-          "Kontakt anbieten und seine freiwillige Beteiligung unterstützen.",
-          "Es dauerhaft von gemeinsamen Aktivitäten fernhalten."
+          "Ohne Rücksprache vor der gesamten Gruppe für sie sprechen.",
+          "Kontakt anbieten, ihre Wünsche erfragen und geeignete Beteiligungsmöglichkeiten schaffen.",
+          "Sie unabhängig von ihren Wünschen zur Teilnahme verpflichten."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Kontakt und Unterstützung anbieten.",
+        "erklaerung": "Unterstützung soll Teilhabe ermöglichen, ohne Selbstbestimmung zu ersetzen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9569,16 +9570,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Welche Kritik ist konstruktiv?",
+        "frage": "Welche Rückmeldung ist am ehesten konstruktive Kritik?",
         "optionen": [
-          "Sie beurteilt die Persönlichkeit anhand eines Fehlers.",
-          "Sie nennt nur eine Note ohne Bezug zum Verhalten.",
-          "Sie benennt konkretes Verhalten und mögliche Verbesserungen."
+          "In deinem Bericht fehlen zwei Beispiele; ergänze sie, damit die Begründung nachvollziehbar wird.",
+          "Deine Berichte sind grundsätzlich schlecht geschrieben.",
+          "Andere Personen hätten die Aufgabe wahrscheinlich besser erledigt."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Sie ist konkret und auf Verbesserungsmöglichkeiten gerichtet.",
+        "erklaerung": "Konstruktive Kritik nennt konkrete Punkte und zeigt Verbesserungswege.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9588,16 +9589,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Jemand erzählt dir ein vertrauliches Problem. Welche Bedeutung hat Vertraulichkeit?",
+        "frage": "Ein Freund erzählt dir etwas Vertrauliches und erwähnt zugleich eine mögliche akute Gefahr für sich. Welche Aussage trifft zu?",
         "optionen": [
-          "Sie schützt Vertrauen und Privatsphäre, soweit notwendige Schutzmaßnahmen nicht entgegenstehen.",
-          "Sie schließt auch bei akuter Gefahr jede Hilfe durch andere aus.",
-          "Sie gilt nur für schriftlich mitgeteilte Informationen."
+          "Das Geheimnis muss unabhängig von einer unmittelbaren Lebensgefahr stets bewahrt werden.",
+          "Vertrauliche Aussagen dürfen zur eigenen Entlastung ohne Begrenzung veröffentlicht werden.",
+          "Vertraulichkeit ist wichtig, bei akuter Gefahr kann das Einbeziehen geeigneter Hilfe notwendig sein."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Sie unterstützt Vertrauen, soweit keine Schutzpflichten entgegenstehen.",
+        "erklaerung": "Vertraulichkeit und Schutzbedarf müssen angemessen berücksichtigt werden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9607,16 +9608,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Zwei Gruppenmitglieder möchten unterschiedliche Lösungen. Wie kann ein Konflikt bearbeitet werden?",
+        "frage": "In einer Gruppe haben zwei Personen unterschiedliche Vorstellungen von einer Aufgabe. Welche Methode unterstützt eine gemeinsame Lösung?",
         "optionen": [
-          "Die Position der zuerst sprechenden Person übernehmen.",
-          "Beide zu Wort kommen lassen und gemeinsam Lösungen suchen.",
-          "Die Entscheidung an die Person mit der lautesten Stimme abgeben."
+          "Sofort eine Mehrheitsentscheidung treffen, ohne die Gründe der Beteiligten anzuhören.",
+          "Beide Perspektiven erfassen, gemeinsame Ziele klären und konkrete nächste Schritte vereinbaren.",
+          "Die Aufgabe dauerhaft der Person mit dem stärksten Auftreten übertragen."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Beteiligte zu Wort kommen lassen und gemeinsam Lösungen suchen.",
+        "erklaerung": "Beteiligung und klare Vereinbarungen fördern tragfähige Lösungen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9626,16 +9627,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Welche Technik gehört zum aktiven Zuhören?",
+        "frage": "Jemand sagt: „Ich habe das Gefühl, dass meine Beiträge übergangen werden.“ Welche Antwort zeigt aktives Zuhören?",
         "optionen": [
-          "Interpretieren, ohne das Verständnis abzugleichen.",
-          "Unaufgeforderte Bewertung der Persönlichkeit.",
-          "Paraphrasieren, also die Aussage in eigenen Worten wiedergeben."
+          "Du möchtest, dass deine Beiträge stärker berücksichtigt werden. Verstehe ich dich richtig?",
+          "Du verlangst also, dass alle deine Vorschläge übernehmen.",
+          "Ich habe das auch schon erlebt, deshalb weiß ich genau, was du meinst."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "In eigenen Worten zusammenfassen, was man verstanden hat.",
+        "erklaerung": "Die erste Reaktion spiegelt das Gehörte, ohne eine weitergehende Absicht zu unterstellen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9645,16 +9646,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Welche Rückmeldung trennt Verhalten und Persönlichkeit?",
+        "frage": "Eine Person kritisiert, dass ein Gespräch mehrmals unterbrochen wurde. Welche Formulierung ist am sachlichsten?",
         "optionen": [
-          "Heute wurden zwei vereinbarte Aufgaben nicht erledigt. Wie können wir das ändern?",
-          "Du bist für gemeinsame Aufgaben grundsätzlich ungeeignet.",
-          "Du hast offenbar kein Interesse an anderen Menschen."
+          "Du bist jemand, der anderen grundsätzlich keinen Respekt zeigt.",
+          "Du unterbrichst mich, weil du meine Meinung für unwichtig hältst.",
+          "Du hast mich in den letzten zwei Sätzen unterbrochen; ich möchte meinen Gedanken beenden."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Konkretes Verhalten und eigene Wahrnehmung beschreiben.",
+        "erklaerung": "Beobachtung und eigenes Bedürfnis sind von Bewertungen zu unterscheiden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9664,16 +9665,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine Person schildert Enttäuschung über eine Entscheidung, die du anders getroffen hättest. Was zeigt Empathie?",
+        "frage": "Du verstehst die Gründe für die Entscheidung eines Freundes, bist aber anderer Meinung. Welche Aussage beschreibt Empathie?",
         "optionen": [
-          "Gefühle nachvollziehen und nach ihrer Perspektive fragen.",
-          "Die eigene Lösung als objektiv besser darstellen.",
-          "Ihre Entscheidung stellvertretend ändern."
+          "Du musst seine Entscheidung gutheißen, um empathisch zu sein.",
+          "Du kannst seine Perspektive nachvollziehen, ohne die Entscheidung zu übernehmen.",
+          "Du musst seine Entscheidung korrigieren, damit er sich verstanden fühlt."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Empathie bedeutet, Gefühle und Sichtweisen nachzuvollziehen.",
+        "erklaerung": "Empathie ist nicht mit Zustimmung gleichzusetzen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9683,16 +9684,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine Nachricht klingt abweisend, könnte aber anders gemeint sein. Was ist sinnvoll?",
+        "frage": "Ein Kollege hat eine Nachricht nicht beantwortet. Welche Reaktion vermeidet vorschnelle Zuschreibungen?",
         "optionen": [
-          "Den Tonfall als Beweis der Absicht behandeln.",
-          "Nach der Bedeutung fragen, bevor du Absichten unterstellst.",
-          "Frühere Konflikte als alleinige Erklärung nutzen."
+          "Nachfragen, ob die Nachricht angekommen ist und wann eine Antwort möglich ist.",
+          "Absichtliche Missachtung unterstellen und entsprechend reagieren.",
+          "Seine fehlende Antwort als endgültige Ablehnung des Inhalts einordnen."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Nachfragen trennt Interpretation von tatsächlicher Aussage.",
+        "erklaerung": "Nicht bekannte Ursachen sollten nicht als sicher angenommen werden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9702,16 +9703,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Bei einem Streit sind beide sehr aufgeregt. Warum kann eine Pause helfen?",
+        "frage": "Ihr vereinbart während eines Konflikts eine Pause von 20 Minuten. Was ist für die weitere Klärung besonders hilfreich?",
         "optionen": [
-          "Sie entscheidet, welche Person recht hat.",
-          "Sie macht spätere Gespräche grundsätzlich überflüssig.",
-          "Sie ermöglicht Beruhigung vor einer späteren Klärung."
+          "Die Pause als Beweis betrachten, dass der Konflikt beendet ist.",
+          "Nach der Pause nur die eigene ursprüngliche Forderung wiederholen.",
+          "Einen Zeitpunkt zum ruhigen Weiterreden vereinbaren."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Eine Pause kann deeskalieren, löst den Konflikt aber nicht automatisch.",
+        "erklaerung": "Eine Pause unterstützt die Regulation, ein Folgegespräch klärt offene Punkte.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9721,16 +9722,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine Vereinbarung entstand nach einer Drohung. Warum ist ihre Fairness fraglich?",
+        "frage": "Eine Person stimmt einer Gruppenentscheidung nur zu, weil ihr sonst Ausschluss angedroht wird. Welche Voraussetzung fehlt?",
         "optionen": [
-          "Sie kann durch Druck statt freiwilliger Abwägung entstanden sein.",
-          "Faire Kompromisse sind nur schriftlich möglich.",
-          "Beide müssen exakt denselben materiellen Nutzen erhalten."
+          "Eine schriftliche Dokumentation der Entscheidung.",
+          "Freiwilligkeit der Zustimmung.",
+          "Eine gleich große Anzahl von Aufgaben für alle Beteiligten."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Ein fairer Kompromiss sollte ohne Zwang zustande kommen.",
+        "erklaerung": "Eine Drohung beeinträchtigt die freie Entscheidung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9740,16 +9741,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Du bemerkst deinen Fehler in einer gemeinsamen Aufgabe. Was zeigt Verantwortungsübernahme?",
+        "frage": "Du hast versehentlich einen gemeinsam genutzten Gegenstand beschädigt. Wie übernimmst du Verantwortung?",
         "optionen": [
-          "Den Fehler nur bei einem Nachweis zugeben.",
-          "Fehler benennen und an einer Korrektur mitwirken.",
-          "Zunächst andere Fehler als Ausgleich aufzählen."
+          "Den Vorfall offen ansprechen und gemeinsam eine angemessene Lösung suchen.",
+          "Nur dann informieren, wenn eine andere Person den Schaden bereits bemerkt hat.",
+          "Auf die gemeinsame Nutzung verweisen und eigene Beteiligung nicht erwähnen."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Verantwortung bedeutet, den eigenen Anteil anzuerkennen.",
+        "erklaerung": "Verantwortung bedeutet, eigenes Handeln und Folgen anzuerkennen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9759,16 +9760,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Ein Freund möchte ein Thema nicht besprechen. Was ist angemessen?",
+        "frage": "Eine Freundin möchte bei einem Gespräch nicht umarmt werden, bittet aber um Unterstützung. Was ist angemessen?",
         "optionen": [
-          "Eine Begründung zur Voraussetzung machen.",
-          "Das Thema später vor anderen erneut ansprechen.",
-          "Grenze respektieren und ein anderes Thema wählen."
+          "Die Umarmung als notwendiges Zeichen der Unterstützung durchsetzen.",
+          "Jede weitere Unterstützung einstellen, weil sie eine Umarmung abgelehnt hat.",
+          "Die körperliche Grenze respektieren und andere gewünschte Unterstützung anbieten."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Grenzen benötigen nicht grundsätzlich eine Rechtfertigung.",
+        "erklaerung": "Unterstützung ist auf unterschiedliche Weise möglich und muss Grenzen wahren.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9778,16 +9779,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Ein Gruppenmitglied wird bei Entscheidungen übergangen. Was hilft?",
+        "frage": "Ein Mitglied einer Gruppe berichtet privat, sich ausgeschlossen zu fühlen. Was ist sinnvoll?",
         "optionen": [
-          "Gelegenheit zur eigenen Beteiligung geben und das Problem ansprechen.",
-          "Seine Meinung ohne Nachfrage stellvertretend festlegen.",
-          "Es dauerhaft von Entscheidungen entlasten."
+          "Den Bericht ohne Zustimmung öffentlich vorlesen.",
+          "Seine Sicht ernst nehmen, gewünschten Unterstützungsbedarf erfragen und passende Schritte abstimmen.",
+          "Die Person auffordern, ihre Gefühle zu ignorieren, solange sie formal zur Gruppe gehört."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Beteiligung ermöglicht eine eigene Perspektive.",
+        "erklaerung": "Eine abgestimmte Hilfe wahrt Privatsphäre und Selbstbestimmung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9797,16 +9798,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Welche Rückmeldung ist konstruktiv?",
+        "frage": "Eine Aufgabe ist fehlerhaft bearbeitet. Welche Kritik hilft der Person am meisten beim Lernen?",
         "optionen": [
-          "Du bist für solche Aufgaben grundsätzlich ungeeignet.",
-          "Beim letzten Treffen fehlten zwei vereinbarte Aufgaben. Wie organisieren wir das künftig?",
-          "Alle anderen schaffen das, also liegt es an dir."
+          "Den konkreten Fehler erklären und einen überprüfbaren Verbesserungsweg anbieten.",
+          "Eine allgemeine schlechte Bewertung ohne Beispiele geben.",
+          "Die Leistung ausschließlich mit der besten Person der Gruppe vergleichen."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Konstruktive Kritik benennt konkretes Verhalten und Verbesserung.",
+        "erklaerung": "Konkretheit und Lernorientierung unterscheiden konstruktive Kritik von Abwertung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9816,16 +9817,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Jemand erzählt dir ein vertrauliches Problem. Was klärst du vor einer Weitergabe?",
+        "frage": "Du möchtest einen persönlichen Gesprächsinhalt an eine andere Person weitergeben. Was prüfst du zuerst?",
         "optionen": [
-          "Ob die Information für andere interessant ist",
-          "Ob du sie mündlich statt schriftlich weitergibst",
-          "Einwilligung, Zweck und mögliche notwendige Ausnahmen bei Gefahr"
+          "Nur, ob die andere Person die Information interessant findet.",
+          "Nur, ob du selbst an dem ursprünglichen Gespräch beteiligt warst.",
+          "Einwilligung, Zweck und gegebenenfalls Schutzpflichten."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Vertraulichkeit schützt Privatsphäre, bei Gefahr kann Hilfe notwendig sein.",
+        "erklaerung": "Vertrauliche Informationen dürfen nicht ohne passenden Grund beliebig weitergegeben werden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9835,16 +9836,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "In einem Gruppenkonflikt spricht eine Person am lautesten. Wie bereitest du eine faire Entscheidung vor?",
+        "frage": "In einer Diskussion setzt sich die lauteste Person durch, obwohl andere nicht zu Wort kamen. Welcher Schritt verbessert den Entscheidungsprozess?",
         "optionen": [
-          "Allen Beteiligten Gelegenheit zur Äußerung geben.",
-          "Lautstärke als Maßstab für die Wichtigkeit nehmen.",
-          "Die zuerst geäußerte Position übernehmen."
+          "Nur die Personen anhören, die bereits eine feste Meinung geäußert haben.",
+          "Allen Beteiligten Gelegenheit zur Stellungnahme geben und Kriterien der Entscheidung klären.",
+          "Die Lautstärke als Maßstab für die Wichtigkeit der Anliegen verwenden."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Faire Prozesse berücksichtigen unterschiedliche Perspektiven.",
+        "erklaerung": "Faire Beteiligung erfordert Möglichkeiten, unterschiedliche Perspektiven einzubringen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9854,19 +9855,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Ein Gesprächspartner widerspricht dir. Welche Reaktion ist konstruktiv?",
+        "frage": "Eine Gesprächspartnerin widerspricht deiner Aussage mit einem nachvollziehbaren Beispiel. Wie reagierst du konstruktiv?",
         "optionen": [
-          "Nach seiner Sichtweise fragen und die eigene erklären.",
-          "Ihn persönlich abwerten.",
-          "Den Widerspruch grundsätzlich verbieten."
+          "Nach ihrem Argument fragen, die eigene Sicht prüfen und sachlich erklären.",
+          "Den Widerspruch als persönlichen Angriff behandeln und das Gespräch beenden.",
+          "Das Beispiel akzeptieren, ohne die unterschiedlichen Aussagen zu klären."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Nach seiner Sichtweise fragen und die eigene erklären.",
+        "erklaerung": "Ein sachlicher Austausch kann verschiedene Sichtweisen und Erkenntnisse berücksichtigen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-26",
@@ -9893,19 +9893,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Was ist eine konkrete Ich-Botschaft?",
+        "frage": "Welche Formulierung verbindet eine eigene Wahrnehmung mit einem konkreten Bedürfnis?",
         "optionen": [
-          "Ich fühle mich unwohl, wenn du mich unterbrichst.",
-          "Du bist immer unerträglich.",
-          "Alle außer mir sind schuld."
+          "Ich verliere beim Unterbrechen den Faden und möchte den Satz beenden.",
+          "Ich finde, dass du absichtlich jedes Gespräch störst.",
+          "Ich fühle mich schlecht, weil du ein respektloser Mensch bist."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Ich fühle mich unwohl, wenn du mich unterbrichst.",
+        "erklaerung": "Eine Ich-Botschaft vermeidet pauschale Bewertungen der anderen Person.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-28",
@@ -9913,19 +9912,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine Gruppe trifft eine Entscheidung, eine Person wurde nicht gehört. Was ist fair?",
+        "frage": "Eine Gruppe hat bereits entschieden, ohne eine betroffene Person einzubeziehen. Welche Reaktion ist fair?",
         "optionen": [
-          "Der Person Gelegenheit geben, ihre Sicht einzubringen.",
-          "Sie dauerhaft ausschließen.",
-          "Ihre Meinung ohne Nachfragen erfinden."
+          "Ihr die Entscheidung erklären, ohne weitere Stellungnahme zuzulassen.",
+          "Die Entscheidung allein ihr überlassen, unabhängig von den übrigen Beteiligten.",
+          "Die betroffene Person anhören und prüfen, ob die Entscheidung angepasst werden muss."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Der Person Gelegenheit geben, ihre Sicht einzubringen.",
+        "erklaerung": "Beteiligung bedeutet, relevante Perspektiven angemessen zu berücksichtigen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-29",
@@ -9971,19 +9969,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Warum kann eine gemeinsame Vereinbarung nach einem Streit sinnvoll sein?",
+        "frage": "Nach einem Streit habt ihr euch über Gefühle ausgesprochen. Warum ist eine konkrete Vereinbarung für die Zukunft zusätzlich sinnvoll?",
         "optionen": [
-          "Sie macht zukünftige Erwartungen und Verhaltensweisen klarer.",
-          "Sie garantiert, dass nie wieder ein Konflikt entsteht.",
-          "Sie ersetzt jede weitere Kommunikation."
+          "Sie macht Erwartungen und mögliche Verhaltensänderungen überprüfbar.",
+          "Sie garantiert, dass nie wieder unterschiedliche Interessen entstehen.",
+          "Sie macht spätere Gespräche über veränderte Bedürfnisse unnötig."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Sie macht zukünftige Erwartungen und Verhaltensweisen klarer.",
+        "erklaerung": "Konkrete Absprachen erleichtern Orientierung, sind aber bei Bedarf anzupassen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       }
     ]
   },
@@ -10014,57 +10011,60 @@ window.PS_TOPICS = [
       },
       {
         "id": "paedagogik-v3-2",
-        "frage": "Ein Kind möchte etwas selbst ausprobieren. Was unterstützt seine Entwicklung?",
+        "frage": "Ein Kind möchte selbstständig ein altersgerechtes Puzzle lösen und probiert verschiedene Teile aus. Wie unterstützt du es?",
         "optionen": [
-          "Sicheren Raum schaffen und bei Bedarf helfen",
-          "Alles grundsätzlich abnehmen",
-          "Jeden Versuch verhindern"
+          "Alle Teile sofort an die richtige Position legen, damit das Kind das fertige Bild sieht.",
+          "Das Kind ausschließlich durch eine feste Schritt-für-Schritt-Anweisung führen.",
+          "Zeit zum Erproben geben und bei Bedarf einen kleinen Hinweis anbieten."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Eigene Erfahrungen fördern Selbstständigkeit.",
+        "erklaerung": "Eigene Lösungsversuche fördern Selbstwirksamkeit und Problemlösen.",
         "quelle": {
           "name": "BIÖG – Entwicklung begleiten",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/entwicklungsfoerderung/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v3-3",
-        "frage": "Warum ist Spielen mit anderen Kindern wichtig?",
+        "frage": "Zwei Kinder verhandeln im gemeinsamen Rollenspiel, wer welche Figur spielt. Welche Lerngelegenheit entsteht besonders?",
         "optionen": [
-          "Es ermöglicht soziale Lernerfahrungen",
-          "Es verhindert immer Streit",
-          "Es ersetzt alle Beziehungen zu Erwachsenen"
+          "Ausschließlich das Training feinmotorischer Fähigkeiten.",
+          "Soziale Aushandlung, Perspektivübernahme und Kommunikation.",
+          "Nur das Einüben einer von Erwachsenen vorgegebenen Lösung."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Kinder können im gemeinsamen Spiel Regeln und Umgang miteinander erproben.",
+        "erklaerung": "Gemeinsames Spiel schafft vielfältige soziale Lernerfahrungen.",
         "quelle": {
           "name": "BIÖG – Soziale Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/soziale-entwicklung/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v3-4",
-        "frage": "Was kann Neugier für die Entwicklung bedeuten?",
+        "frage": "Ein Kind fragt wiederholt, warum ein Gegenstand im Wasser schwimmt. Welche Begleitung fördert seine Neugier?",
         "optionen": [
-          "Sie motiviert zum Erkunden und Lernen",
-          "Sie sollte grundsätzlich unterdrückt werden",
-          "Sie ist immer ein Krankheitszeichen"
+          "Mit dem Kind Vermutungen sammeln und gefahrloses Ausprobieren ermöglichen.",
+          "Nur die fertige Antwort nennen und weitere Fragen beenden.",
+          "Die Frage erst behandeln, wenn das Kind die physikalischen Begriffe auswendig kennt."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Erkundungsdrang gehört zur kindlichen Entwicklung.",
+        "erklaerung": "Neugier kann Ausgangspunkt für selbstständiges Entdecken und Lernen sein.",
         "quelle": {
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/entwicklungsgrundlagen/"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v3-5",
@@ -10087,34 +10087,35 @@ window.PS_TOPICS = [
       },
       {
         "id": "paedagogik-v3-6",
-        "frage": "Warum solltest du Entwicklung nicht nur anhand eines einzelnen Vergleichs beurteilen?",
+        "frage": "Ein Kind zeigt beim Basteln weniger Ausdauer als Gleichaltrige, bei Konstruktionsspielen aber viel Konzentration. Was ist angemessen?",
         "optionen": [
-          "Kinder haben unterschiedliche Entwicklungsverläufe",
-          "Alle Unterschiede sind Beweise einer Erkrankung",
-          "Vergleiche ersetzen jede fachliche Beobachtung"
+          "Unterschiedliche Situationen und Interessen beobachten, bevor Schlüsse zum Entwicklungsstand gezogen werden.",
+          "Die Bastelbeobachtung als alleinigen Maßstab der Konzentrationsfähigkeit verwenden.",
+          "Die Unterschiede als Beweis für einen allgemeinen Entwicklungsrückstand bewerten."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Entwicklungsunterschiede müssen im Zusammenhang betrachtet werden.",
+        "erklaerung": "Entwicklung und Verhalten können situationsabhängig sein.",
         "quelle": {
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/entwicklungsgrundlagen/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v4-tf-0",
-        "frage": "Ein Kind spricht während eines einzelnen Morgenkreises kaum. Was lässt sich daraus ableiten?",
+        "frage": "Ein Kind spricht während einer Beobachtung kaum. Welche Schlussfolgerung ist fachlich vertretbar?",
         "optionen": [
-          "Eine Sprachentwicklungsstörung ist damit sicher diagnostiziert.",
-          "Die Beobachtung sollte im Zusammenhang mit weiteren Situationen betrachtet werden.",
-          "Das Kind ist grundsätzlich nicht an anderen interessiert."
+          "Aus der einzelnen Situation eine Sprachentwicklungsstörung diagnostizieren.",
+          "Die Sprachfähigkeit ausschließlich anhand der heutigen Wortzahl bewerten.",
+          "Die Beobachtung dokumentieren und weitere Situationen erfassen, bevor ein Unterstützungsbedarf beurteilt wird."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Entwicklung muss im Zusammenhang beurteilt werden.",
+        "erklaerung": "Eine einzelne Beobachtung genügt nicht für eine Diagnose.",
         "quelle": {
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/entwicklungsgrundlagen/"
@@ -10124,16 +10125,16 @@ window.PS_TOPICS = [
       },
       {
         "id": "paedagogik-v4-tf-1",
-        "frage": "Kinder einigen sich im Spiel auf eine Reihenfolge und verändern anschließend die Regeln. Welcher Lernbereich wird besonders sichtbar?",
+        "frage": "Zwei Kinder wollen denselben Baustein und finden nach kurzer Begleitung eine gemeinsame Lösung. Welche Entwicklung wird hier sichtbar?",
         "optionen": [
-          "Ausschließlich feinmotorische Entwicklung",
-          "Ausschließlich Lautbildung",
-          "Soziale Kompetenz und Aushandlung"
+          "Eine abgeschlossene Entwicklung aller sprachlichen Fähigkeiten.",
+          "Soziale Kompetenzen wie Aushandlung und Perspektivübernahme.",
+          "Eine rein motorische Fähigkeit ohne soziale Beteiligung."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Im Spiel erleben sie beispielsweise Regeln und Zusammenarbeit.",
+        "erklaerung": "Konflikte können Lerngelegenheiten für soziale Kompetenzen bieten.",
         "quelle": {
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/entwicklungsgrundlagen/"
@@ -10147,16 +10148,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Welche Notiz beschreibt direkt beobachtbares Verhalten?",
+        "frage": "Welche Formulierung ist in einer pädagogischen Dokumentation eine direkte Beobachtung statt einer Interpretation?",
         "optionen": [
-          "Das Kind legte vier Bausteine übereinander.",
-          "Das Kind wollte seine Überlegenheit beweisen.",
-          "Das Kind hat eine ungewöhnlich gute Intelligenz."
+          "Lina stapelte vier Bausteine und legte den fünften daneben.",
+          "Lina ist besonders ehrgeizig beim Bauen.",
+          "Lina legte den fünften Stein aus Angst vor einem Misserfolg daneben."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Das Kind legte vier Bausteine übereinander.",
+        "erklaerung": "Beobachtung beschreibt wahrnehmbare Vorgänge; Motive müssen gesondert interpretiert werden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10166,16 +10167,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Ein Kind sucht beim Erzählen nach einem Wort. Welche Reaktion unterstützt seine Sprachentwicklung?",
+        "frage": "Ein Kind sucht beim Erzählen länger nach einem Wort. Welche Reaktion unterstützt seine Sprachentwicklung?",
         "optionen": [
-          "Jeden Satz sofort für das Kind beenden.",
-          "Zuhören, Zeit geben und bei Bedarf sprachlich anregen.",
-          "Nur korrekte und vollständig formulierte Sätze akzeptieren."
+          "Jeden Satz sofort für das Kind vervollständigen.",
+          "Das Gespräch abbrechen und erst nach korrekter Aussprache fortsetzen.",
+          "Zuhören, ausreichend Antwortzeit geben und bei Bedarf sprachlich anregen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Mit dem Kind sprechen, zuhören und Zeit zum Antworten geben.",
+        "erklaerung": "Sprachförderung braucht dialogische Gelegenheiten und Zeit.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10185,16 +10186,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Ein Kind entscheidet selbst, welches Material es im Freispiel nutzt. Was ermöglicht die Situation?",
+        "frage": "Kinder wählen beim freien Spiel selbst Material und Spielpartner. Welche pädagogische Bedeutung hat das?",
         "optionen": [
-          "Ausschließlich die Ausführung vorgegebener Lernschritte",
-          "Eine objektive Bewertung sämtlicher Entwicklungsbereiche",
-          "Eigene Entscheidungen und selbstinitiierte Erfahrungen"
+          "Freies Spiel dient nur als Pause zwischen eigentlichen Lernangeboten.",
+          "Sie können eigene Interessen verfolgen, Entscheidungen treffen und Erfahrungen sammeln.",
+          "Die Entwicklung wird allein durch die Menge der eingesetzten Materialien bestimmt."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Es ermöglicht eigene Erfahrungen und Entscheidungen.",
+        "erklaerung": "Freies Spiel bietet vielfältige Lern- und Entwicklungsmöglichkeiten.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10204,16 +10205,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Zwei Kinder streiten um einen Gegenstand. Wie unterstützt du sie pädagogisch?",
+        "frage": "Zwei Kinder streiten um ein Spielzeug, es besteht keine unmittelbare Gefahr. Wie begleitest du den Konflikt?",
         "optionen": [
-          "Gefühle und Bedürfnisse wahrnehmen und beim Finden einer Lösung begleiten.",
-          "Ohne Zuhören eine feste Lösung vorgeben.",
-          "Den Streit allein als Zeichen fehlender Erziehung werten."
+          "Beide Sichtweisen und Gefühle erfassen und eine passende Lösung unterstützen.",
+          "Sofort entscheiden, welches Kind nach deiner Einschätzung weniger schuld ist.",
+          "Das Spielzeug grundsätzlich entfernen, ohne den Konflikt zu besprechen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Gefühle und Bedürfnisse wahrnehmen und bei einer Lösung begleiten.",
+        "erklaerung": "Begleitung kann Kinder beim Verstehen und Aushandeln unterstützen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10223,16 +10224,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Eine Kindergruppe wählt zwischen zwei sicheren Aktivitäten. Welches Prinzip wird umgesetzt?",
+        "frage": "Eine Kita-Gruppe entscheidet über ein Ausflugsziel. Wie beteiligst du Kinder altersangemessen?",
         "optionen": [
-          "Vollständige Übertragung der Aufsichtspflicht",
-          "Altersangemessene Partizipation",
-          "Ausschließliche Fremdbestimmung"
+          "Nur Kinder abstimmen lassen, die ihre Entscheidung ausführlich begründen können.",
+          "Die Kinder über alle Sicherheits- und Organisationsfragen allein entscheiden lassen.",
+          "Überschaubare Möglichkeiten anbieten und unterschiedliche Ausdrucksformen der Kinder berücksichtigen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Kinder entsprechend ihren Fähigkeiten einbeziehen.",
+        "erklaerung": "Partizipation berücksichtigt Entwicklungsstand, Rahmen und Fähigkeiten.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10242,16 +10243,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Ein Kind sucht bei einem Übergang die Nähe einer vertrauten Fachkraft. Was kann die Beziehung bieten?",
+        "frage": "Ein neu aufgenommenes Kind sucht regelmäßig dieselbe Fachkraft auf. Welche Funktion kann die verlässliche Beziehung erfüllen?",
         "optionen": [
-          "Eine Garantie, dass kein Abschied mehr traurig macht",
-          "Vollständigen Ersatz sämtlicher anderer Bezugspersonen",
-          "Sicherheit und Orientierung"
+          "Die Notwendigkeit jeder weiteren Beziehung zu anderen Kindern ersetzen.",
+          "Sicherheit und Orientierung beim Erkunden der neuen Umgebung geben.",
+          "Garantieren, dass das Kind keine Trennungsgefühle erlebt."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Sicherheit und Orientierung.",
+        "erklaerung": "Verlässliche Bezugspersonen können Sicherheit und Exploration unterstützen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10261,16 +10262,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Ein Kind scheitert beim Aufbau eines Turms. Welche Begleitung fördert weitere Versuche?",
+        "frage": "Ein Kind versucht einen Turm zu bauen, der mehrfach umfällt. Was ist eine entwicklungsfördernde Reaktion?",
         "optionen": [
-          "Ermutigen und bei Bedarf passende Unterstützung anbieten.",
-          "Die Aufgabe sofort vollständig übernehmen.",
-          "Die Leistung grundsätzlich mit älteren Kindern vergleichen."
+          "Den Versuch wertschätzen und bei Bedarf gemeinsam nach einer nächsten Idee suchen.",
+          "Nur das fertige Ergebnis bewerten und weitere Versuche vermeiden.",
+          "Den Turm ohne Beteiligung des Kindes fertig bauen und als seinen Erfolg bezeichnen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Ermutigen und bei Bedarf Unterstützung anbieten.",
+        "erklaerung": "Ermutigung und passende Unterstützung fördern eigene Problemlösung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10280,16 +10281,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Welche Funktion erfüllt eine pädagogische Entwicklungsdokumentation?",
+        "frage": "Du möchtest die Entwicklung eines Kindes über mehrere Wochen nachvollziehen. Wozu dient eine sachliche Dokumentation?",
         "optionen": [
-          "Ungeprüfte Vermutungen in gesicherte Diagnosen umwandeln.",
-          "Beobachtungen und Entwicklungen nachvollziehbar festhalten.",
-          "Ausschließlich die besten Ergebnisse eines Kindes sammeln."
+          "Einzelne Eindrücke in unveränderbare Persönlichkeitsurteile umwandeln.",
+          "Ausschließlich Leistungen zwischen Kindern vergleichen.",
+          "Beobachtungen mit Zeit, Situation und Kontext festhalten und Veränderungen erkennen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Beobachtungen und Entwicklungen nachvollziehbar festhalten.",
+        "erklaerung": "Dokumentation unterstützt eine differenzierte Entwicklungsbeobachtung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10299,16 +10300,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Worauf achtest du bei der Auswahl von Bastelmaterial für jüngere Kinder?",
+        "frage": "Du planst ein Spielangebot für Zwei- und Fünfjährige. Was muss bei der Materialauswahl berücksichtigt werden?",
         "optionen": [
-          "Ausschließlich darauf, wie lange ältere Kinder damit spielen",
-          "Nur auf eine einheitliche Materialauswahl für jedes Alter",
-          "Entwicklungsstand, Handhabung und Sicherheit"
+          "Nur die Anzahl verfügbarer Materialien für die gesamte Gruppe.",
+          "Entwicklungsstand, Handhabung und altersbezogene Sicherheitsrisiken.",
+          "Ausschließlich die Wünsche der älteren Kinder unabhängig von Gefahren für jüngere."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Es soll zu Entwicklungsstand und Sicherheit passen.",
+        "erklaerung": "Material muss zum Entwicklungsstand und zur Sicherheit passen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10318,16 +10319,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Zwei gleichaltrige Kinder benötigen unterschiedlich viel Unterstützung. Was ist sinnvoll?",
+        "frage": "Zwei Kinder benötigen bei derselben Aufgabe unterschiedlich viel Unterstützung. Was ist pädagogisch sinnvoll?",
         "optionen": [
-          "Individuelle Bedürfnisse und Fähigkeiten berücksichtigen.",
-          "Für beide grundsätzlich identisches Lerntempo verlangen.",
-          "Nur das weiter entwickelte Kind als Vergleichsmaßstab verwenden."
+          "Hilfen an individuelle Fähigkeiten und Bedürfnisse anpassen.",
+          "Beiden unabhängig von ihrem Können exakt dieselben Hilfeschritte geben.",
+          "Dem schneller arbeitenden Kind grundsätzlich jede weitere Herausforderung ersparen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Individuelle Bedürfnisse beachten.",
+        "erklaerung": "Differenzierung ermöglicht angemessene Lerngelegenheiten.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10337,16 +10338,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Ein Kind möchte seine Jacke selbst schließen, benötigt aber Hilfe am Reißverschluss. Was fördert Selbstständigkeit?",
+        "frage": "Ein Kind kann sich die Schuhe fast selbst anziehen, benötigt aber Hilfe beim Verschluss. Welche Begleitung fördert Selbstständigkeit?",
         "optionen": [
-          "Die Jacke vollständig schließen, um Zeit zu sparen.",
-          "Beim schwierigen Anfang helfen und weitere Schritte selbst ausführen lassen.",
-          "Jede Hilfe verweigern, bis es allein gelingt."
+          "Das Anziehen vollständig übernehmen, um Zeit zu sparen.",
+          "Jede Unterstützung verweigern, bis alle Schritte selbstständig gelingen.",
+          "Nur beim schwierigen Teilschritt unterstützen und übrige Schritte selbst ausführen lassen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Gelegenheit zum eigenen Handeln geben und passende Unterstützung anbieten.",
+        "erklaerung": "Bedarfsgerechte Hilfe unterstützt Selbstständigkeit statt Aufgaben zu ersetzen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10356,16 +10357,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Eltern berichten über ein Verhalten, das in der Kita selten beobachtet wird. Wie nutzt du diese Information?",
+        "frage": "Eltern berichten, dass ein Kind zu Hause anders auf Veränderungen reagiert als in der Kita. Wie nutzt du diese Information?",
         "optionen": [
-          "Als Ersatz für sämtliche eigenen Beobachtungen.",
-          "Als Beweis, dass eine der beiden Schilderungen falsch ist.",
-          "Als zusätzliche Perspektive zum besseren Verständnis der Bedürfnisse."
+          "Ausschließlich die häusliche Schilderung als vollständige Entwicklungsbeurteilung übernehmen.",
+          "Perspektiven zusammenführen und Verhalten in unterschiedlichen Kontexten berücksichtigen.",
+          "Die Beobachtungen der Familie grundsätzlich verwerfen, da sie nicht aus der Kita stammen."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Sie kann ein gemeinsames Verständnis der Bedürfnisse des Kindes fördern.",
+        "erklaerung": "Austausch kann ein differenzierteres Bild der Bedürfnisse ermöglichen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10375,16 +10376,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Welche Formulierung ist eine quantifizierbare Beobachtung?",
+        "frage": "Welche Notiz erlaubt eine spätere fachliche Auswertung ohne vorweggenommene Interpretation?",
         "optionen": [
-          "Das Kind stapelte vier Bausteine in zwei Minuten.",
-          "Das Kind ist besonders ehrgeizig.",
-          "Das Kind besitzt sicher eine hohe Begabung."
+          "Um 10 Uhr stapelte das Kind sechs Steine, danach begann es erneut.",
+          "Das Kind zeigte außergewöhnliche Begabung und wollte deshalb erneut bauen.",
+          "Das Kind war ungeduldig, weil es sechs Steine übereinander legte."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Das Kind legte vier Bausteine übereinander.",
+        "erklaerung": "Zeit, Handlung und sichtbarer Verlauf sind beobachtbar; Eigenschaften und Motive sind Deutungen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10394,16 +10395,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Welche Gesprächssituation kann Sprachentwicklung fördern?",
+        "frage": "Ein Kind antwortet langsam auf eine offene Frage. Welche Maßnahme unterstützt den Dialog?",
         "optionen": [
-          "Jede Pause durch das Vorsagen des nächsten Wortes füllen.",
-          "Das Kind erzählen lassen, aufmerksam zuhören und angemessen antworten.",
-          "Fragen nur zulassen, wenn das Kind fehlerfrei spricht."
+          "Sofort eine erwartete Antwort vorgeben und das Kind wiederholen lassen.",
+          "Weitere Fragen ohne Wartezeit hinzufügen.",
+          "Eine angemessene Denkpause lassen und bei Bedarf die Frage verständlicher formulieren."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Mit dem Kind sprechen, zuhören und Zeit zum Antworten geben.",
+        "erklaerung": "Antwortzeit unterstützt sprachliche Beteiligung und eigenes Formulieren.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10413,16 +10414,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Kinder bauen im Freispiel eine Brücke aus Bausteinen. Welche Lernprozesse können dabei stattfinden?",
+        "frage": "Kinder bauen im freien Spiel eine gemeinsame Höhle und verändern mehrfach ihre Konstruktion. Welche Lernbereiche werden besonders angesprochen?",
         "optionen": [
-          "Ausschließlich motorische Wiederholung",
-          "Problemlösen, räumliches Denken und soziale Abstimmung",
-          "Nur das Einüben einer Erwachsenenlösung"
+          "Ausschließlich die Wiedergabe auswendig gelernter Regeln.",
+          "Problemlösen, Kooperation und räumliche Erfahrungen.",
+          "Nur die motorische Entwicklung, ohne soziale oder kognitive Anteile."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Freies Spiel ermöglicht vielfältige selbstinitiierte Lernprozesse.",
+        "erklaerung": "Freies Spiel kann mehrere Entwicklungsbereiche zugleich fördern.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10432,16 +10433,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Zwei Kinder streiten ohne akute Verletzungsgefahr um ein Spielzeug. Welche Begleitung fördert Konfliktkompetenz?",
+        "frage": "Ein Kind schlägt im Streit nach einem anderen Kind. Welche pädagogische Reaktion berücksichtigt Schutz und Lernen?",
         "optionen": [
-          "Sofort eine feste Lösung ohne Anhörung vorgeben.",
-          "Das Spielzeug dauerhaft entziehen.",
-          "Beide Sichtweisen anhören und bei einer gemeinsamen Lösung unterstützen."
+          "Handlung stoppen, Betroffene schützen und anschließend Gefühle sowie alternative Lösungen besprechen.",
+          "Das schlagende Kind vor der Gruppe beschämen, um weitere Konflikte zu vermeiden.",
+          "Den Konflikt unabhängig von der Verletzungsgefahr vollständig sich selbst überlassen."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Kinder können durch Begleitung lernen, Interessen auszuhandeln.",
+        "erklaerung": "Grenzen und Schutz sind mit unterstützender Konfliktbegleitung zu verbinden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10451,16 +10452,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Ein Kind darf zwischen Angeboten wählen, aber Sicherheitsregeln nicht aufheben. Welches Prinzip zeigt sich?",
+        "frage": "Ein Kind kann noch nicht lesen, soll aber über eine Aktivität mitentscheiden. Wie gestaltest du Beteiligung?",
         "optionen": [
-          "Partizipation in einem verantworteten Rahmen",
-          "Vollständige Übertragung der Aufsichtspflicht",
-          "Ausschluss von Entscheidungen"
+          "Erst eine schriftliche Begründung verlangen.",
+          "Das Kind nur informieren, nachdem Erwachsene entschieden haben.",
+          "Möglichkeiten durch Bilder oder Gegenstände verständlich darstellen und die Wahl berücksichtigen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Mitbestimmung und Schutzverantwortung können miteinander verbunden werden.",
+        "erklaerung": "Beteiligungsformen können an die Fähigkeiten der Kinder angepasst werden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10470,16 +10471,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Ein Kind weint beim Abschied und lässt sich später von einer Fachkraft beruhigen. Welche Bedeutung kann die Beziehung haben?",
+        "frage": "Ein eingewöhntes Kind weint bei einer Trennung trotz guter Beziehung zur Fachkraft. Was folgt daraus?",
         "optionen": [
-          "Sie beweist, dass weitere Bezugspersonen unnötig sind.",
-          "Sie kann Sicherheit und emotionale Regulation unterstützen.",
-          "Sie garantiert künftig jeden Abschied ohne Trauer."
+          "Die Beziehung zur Fachkraft muss deshalb unsicher sein.",
+          "Trennungsgefühle können auch bei einer verlässlichen Beziehung auftreten.",
+          "Die Eingewöhnung war ausschließlich wegen des Weinens erfolglos."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Verlässliche Beziehungen unterstützen Sicherheit, ohne alle Gefühle zu verhindern.",
+        "erklaerung": "Verlässliche Beziehungen unterstützen Sicherheit, verhindern aber nicht jedes belastende Gefühl.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10489,16 +10490,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Ein Kind schafft eine Aufgabe noch nicht. Welche Rückmeldung unterstützt Lernmotivation?",
+        "frage": "Ein Kind malt ein Bild, das anders aussieht als beabsichtigt, und ist enttäuscht. Welche Rückmeldung stärkt seine Handlungsfähigkeit?",
         "optionen": [
-          "Andere Kinder schaffen das in deinem Alter bereits.",
-          "Ich übernehme die Aufgabe dauerhaft für dich.",
-          "Du hast schon einen Teil geschafft. Was möchtest du als Nächstes versuchen?"
+          "Du hast verschiedene Dinge ausprobiert. Möchtest du überlegen, was du beim nächsten Versuch ändern kannst?",
+          "Das Bild ist im Vergleich zu den anderen nicht gelungen; versuche es erst später wieder.",
+          "Ich male es für dich fertig, damit du nicht enttäuscht sein musst."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Ressourcenorientierte Rückmeldung ermöglicht weitere Versuche.",
+        "erklaerung": "Prozessorientierte Rückmeldung unterstützt Lernmotivation und Selbstwirksamkeit.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10508,16 +10509,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Eine Fachkraft vermutet eine Entwicklungsbesonderheit. Wie dokumentiert sie diese angemessen?",
+        "frage": "Eine Dokumentation enthält die Aussage „Das Kind ist aggressiv.“ Wie kann diese fachlich verbessert werden?",
         "optionen": [
-          "Verhalten und Kontext festhalten, Vermutung als solche kennzeichnen.",
-          "Die vermutete Diagnose als gesicherte Tatsache eintragen.",
-          "Nur bestätigende Beobachtungen dokumentieren."
+          "Die pauschale Bewertung durch mehrere ähnliche Eigenschaften ergänzen.",
+          "Die Aussage als Diagnose übernehmen, sobald eine weitere Person zustimmt.",
+          "Konkrete beobachtete Handlungen, Situation und Zeitpunkt beschreiben und Interpretation davon trennen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Beobachtung und Interpretation sind zu unterscheiden.",
+        "erklaerung": "Sachliche Beobachtung unterscheidet Verhalten von Zuschreibungen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10527,16 +10528,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Eine Gruppe umfasst Kinder unter drei Jahren und ältere Kinder. Worauf achtest du bei kleinen Spielteilen?",
+        "frage": "In einer altersgemischten Gruppe gibt es Spielmaterial mit verschluckbaren Kleinteilen. Welche Entscheidung ist angemessen?",
         "optionen": [
-          "Nur Beliebtheit bei älteren Kindern",
-          "Entwicklungsstand, Verschluckungsrisiko und geeignete Aufsicht",
-          "Nur bisherige Nutzungsdauer ohne Zwischenfall"
+          "Das Material für alle freigeben, solange ältere Kinder damit umgehen können.",
+          "Zugang entsprechend Entwicklungsstand und Sicherheitsanforderungen gestalten.",
+          "Sicherheit ausschließlich anhand der Bezeichnung als Lernspiel bewerten."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Spielmaterialsicherheit hängt unter anderem von Alter, Fähigkeiten und Aufsicht ab.",
+        "erklaerung": "Alter und Entwicklungsstand beeinflussen Risiken beim Umgang mit Material.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10546,16 +10547,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Zwei gleichaltrige Kinder haben unterschiedliche sprachliche Fähigkeiten. Welche Förderung passt?",
+        "frage": "Ein Kind benötigt beim Balancieren mehr Unterstützung als andere Kinder. Welche Anpassung ist sinnvoll?",
         "optionen": [
-          "Identische Aufgaben und dasselbe Lerntempo verlangen.",
-          "Nur das weiter entwickelte Kind als Maßstab verwenden.",
-          "An individuellen Fähigkeiten anknüpfen und nächste Lernschritte ermöglichen."
+          "Schwierigkeit und Hilfe so wählen, dass das Kind sicher eigene Erfahrungen machen kann.",
+          "Alle Kinder auf demselben Schwierigkeitsniveau ohne unterschiedliche Hilfen üben lassen.",
+          "Das Kind dauerhaft von Bewegungsangeboten ausschließen."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Individuelle Förderung berücksichtigt verschiedene Voraussetzungen.",
+        "erklaerung": "Individuelle Anpassung ermöglicht sichere Teilhabe und Förderung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10565,16 +10566,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Ein Kind möchte selbst einschenken, kann den Krug aber kaum heben. Was unterstützt Selbstständigkeit?",
+        "frage": "Eine Fachkraft erledigt aus Zeitgründen regelmäßig sämtliche Anziehschritte für ein Kind. Welche Folge ist möglich?",
         "optionen": [
-          "Einen kleineren Krug bereitstellen und den Versuch begleiten.",
-          "Das Einschenken grundsätzlich übernehmen.",
-          "Den schweren Krug beibehalten und jede Hilfe verweigern."
+          "Die selbstständige Handlungskompetenz nimmt automatisch durch Beobachten zu.",
+          "Das Kind erwirbt dieselben praktischen Fähigkeiten unabhängig von eigener Beteiligung.",
+          "Das Kind erhält weniger Gelegenheiten, eigene Handlungsschritte zu erproben."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Eine geeignete Umgebung ermöglicht selbstständiges Handeln.",
+        "erklaerung": "Selbstständigkeit entwickelt sich durch eigenes Handeln und passende Unterstützung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10584,16 +10585,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Eltern berichten, dass ihr Kind zu Hause anders spielt als in der Kita. Wie nutzt du diese Information?",
+        "frage": "Eine Bezugsperson beschreibt Fortschritte des Kindes zu Hause. Welche Aufgabe bleibt der pädagogischen Fachkraft?",
         "optionen": [
-          "Als Ersatz für sämtliche Beobachtungen in der Kita",
-          "Als zusätzliche Perspektive neben eigenen Beobachtungen",
-          "Als Beweis, dass eine Schilderung falsch ist"
+          "Alle eigenen Beobachtungen durch den Bericht der Bezugsperson ersetzen.",
+          "Eigene Beobachtungen fortführen und beide Perspektiven im Kontext zusammenführen.",
+          "Den Bericht nur berücksichtigen, wenn er exakt mit der Kita-Beobachtung übereinstimmt."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Verhalten kann vom Kontext abhängen; Perspektiven ergänzen sich.",
+        "erklaerung": "Unterschiedliche Kontexte können sich ergänzen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10603,19 +10604,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Ein Kind verschüttet Wasser beim selbstständigen Einschenken. Wie begleitest du es?",
+        "frage": "Beim selbstständigen Eingießen verschüttet ein Kind Wasser. Welche Reaktion unterstützt Lernen?",
         "optionen": [
-          "Ruhig bleiben, beim Aufwischen unterstützen und weitere Versuche ermöglichen.",
-          "Das Kind wegen des Fehlers beschämen.",
-          "Ihm dauerhaft jedes Einschenken verbieten."
+          "Ruhig beim Aufwischen begleiten und einen weiteren sicheren Versuch ermöglichen.",
+          "Das Eingießen dauerhaft übernehmen, damit kein Wasser mehr verschüttet wird.",
+          "Den Versuch als Fehlverhalten bewerten und andere Kinder zum Vergleich heranziehen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Ruhig bleiben, beim Aufwischen unterstützen und weitere Versuche ermöglichen.",
+        "erklaerung": "Fehler können Lerngelegenheiten sein; angemessene Hilfe fördert Selbstständigkeit.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-26",
@@ -10642,19 +10642,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Warum ist eine Eingewöhnung mit vertrauten Bezugspersonen sinnvoll?",
+        "frage": "Bei einer Eingewöhnung begleitet eine vertraute Person das Kind zunächst in die Einrichtung. Welche Funktion hat dies?",
         "optionen": [
-          "Sie kann den Übergang in eine neue Umgebung erleichtern.",
-          "Sie garantiert, dass niemals Trennungsgefühle auftreten.",
-          "Sie ersetzt den Aufbau pädagogischer Beziehungen."
+          "Sie kann Sicherheit bieten, während neue Beziehungen und Routinen aufgebaut werden.",
+          "Sie ersetzt den Aufbau einer Beziehung zur pädagogischen Fachkraft.",
+          "Sie garantiert, dass das Kind den Übergang ohne Belastung erlebt."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Sie kann den Übergang in eine neue Umgebung erleichtern.",
+        "erklaerung": "Vertraute Beziehungen können Übergänge erleichtern.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-28",
@@ -10662,19 +10661,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Ein Kind hat Mühe, eine Bastelaufgabe zu beginnen. Was ist bedarfsgerechte Hilfe?",
+        "frage": "Ein Kind weiß nicht, wie es eine Bastelaufgabe beginnen soll. Welche Hilfe ist bedarfsgerecht?",
         "optionen": [
-          "Einen ersten Schritt erklären oder vormachen und eigene Versuche zulassen.",
-          "Die gesamte Aufgabe sofort übernehmen.",
-          "Das Kind mit anderen vergleichen und abwerten."
+          "Die gesamte Aufgabe nach eigener Vorstellung fertigstellen.",
+          "Das Kind zur bloßen Wiederholung einer vollständigen Vorlage verpflichten.",
+          "Einen möglichen ersten Schritt zeigen und Raum für eigene Entscheidungen lassen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Einen ersten Schritt erklären oder vormachen und eigene Versuche zulassen.",
+        "erklaerung": "Unterstützung soll Handlungsfähigkeit ermöglichen, nicht die Aufgabe übernehmen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-29",
@@ -10720,19 +10718,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Welche Frage passt zu einem wertschätzenden Gespräch mit einem Kind?",
+        "frage": "Welche Frage regt ein Kind an, über seinen eigenen Lösungsweg nachzudenken?",
         "optionen": [
-          "Wie hast du das geschafft?",
-          "Warum kannst du nie etwas richtig?",
-          "Warum bist du immer schlechter als andere?"
+          "Wie hast du herausgefunden, dass dieser Baustein passt?",
+          "Warum hast du es nicht genauso gemacht wie ich?",
+          "War das Ergebnis richtig oder falsch, ohne dass du es erklärst?"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Wie hast du das geschafft?",
+        "erklaerung": "Offene Fragen können Reflexion und sprachliche Darstellung fördern.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-32",
@@ -10740,19 +10737,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Warum sollten pädagogische Fachkräfte Spielsachen auf Sicherheit prüfen?",
+        "frage": "Eine Fachkraft prüft Spielmaterial vor einem Angebot für Kinder unterschiedlichen Alters. Welcher Grund ist besonders relevant?",
         "optionen": [
-          "Materialien und kleine Teile können je nach Alter unterschiedliche Risiken bergen.",
-          "Jedes Spielzeug ist grundsätzlich in jedem Alter geeignet.",
-          "Sicherheitsprüfung ersetzt die Begleitung von Kindern."
+          "Die Prüfung dient ausschließlich der einheitlichen optischen Gestaltung.",
+          "Sicherheitsanforderungen sind bei als Spielzeug verkauftem Material unabhängig vom Alter identisch.",
+          "Materialzustand und mögliche Gefährdungen hängen auch vom Entwicklungsstand ab."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Materialien und kleine Teile können je nach Alter unterschiedliche Risiken bergen.",
+        "erklaerung": "Kleine Teile, Beschädigungen und Nutzungsmöglichkeiten können unterschiedliche Risiken bergen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       }
     ]
   },
@@ -10783,21 +10779,22 @@ window.PS_TOPICS = [
       },
       {
         "id": "selbstschutz-v3-2",
-        "frage": "Welche Nummer nutzt du bei einer akuten Bedrohung durch eine Straftat in Deutschland?",
+        "frage": "Du beobachtest eine akute Bedrohung durch eine Straftat, es ist noch keine medizinische Versorgung erforderlich. Welche Nummer ist für die Polizei richtig?",
         "optionen": [
+          "112",
           "110",
-          "115",
-          "11880"
+          "116117"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "110 erreicht die Polizei.",
+        "erklaerung": "110 ist der Polizeinotruf in Deutschland; 112 ist für Feuerwehr und Rettungsdienst.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v3-3",
@@ -10820,70 +10817,73 @@ window.PS_TOPICS = [
       },
       {
         "id": "selbstschutz-v3-4",
-        "frage": "Was ist als Zeuge nach einem Übergriff hilfreich?",
+        "frage": "Nach einem Übergriff fragt die Polizei nach dem genauen Ablauf. Welche Angaben sind für deine Zeugenaussage am wichtigsten?",
         "optionen": [
-          "Beobachtete Tatsachen möglichst genau wiedergeben",
-          "Unbekannte Details erfinden",
-          "Gerüchte als eigene Beobachtung darstellen"
+          "Eine möglichst vollständige Geschichte einschließlich angenommener Motive.",
+          "Eigene Beobachtungen mit erkennbaren Unsicherheiten und zeitlicher Einordnung.",
+          "Eine Darstellung, die mit den Aussagen anderer Zeugen möglichst genau übereinstimmt."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Sachliche Beobachtungen können Ermittlungen unterstützen.",
+        "erklaerung": "Zeugen sollen eigene Wahrnehmungen von Vermutungen unterscheiden.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v3-5",
-        "frage": "Jemand belästigt dich und du kannst dich sicher entfernen. Was ist angemessen?",
+        "frage": "Eine unbekannte Person folgt dir und belästigt dich, ein belebtes Geschäft ist erreichbar. Was ist sinnvoll?",
         "optionen": [
-          "Abstand schaffen und Unterstützung suchen",
-          "Dich verpflichtet fühlen, zu bleiben",
-          "Die Situation absichtlich eskalieren"
+          "Abstand schaffen, einen sicheren belebten Ort aufsuchen und bei Bedarf Hilfe rufen.",
+          "An einem abgelegenen Ort stehen bleiben, um die Absicht der Person zu klären.",
+          "Die Person allein konfrontieren, bevor du einen sicheren Ort aufsuchst."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Deine Sicherheit hat Vorrang.",
+        "erklaerung": "Ein erreichbarer sicherer Ort kann Gefährdung verringern.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v3-6",
-        "frage": "Was solltest du bei der Unterstützung einer betroffenen Person beachten?",
+        "frage": "Eine betroffene Person ist nach einem Vorfall ansprechbar und nicht akut gefährdet. Wie bietest du Hilfe an?",
         "optionen": [
-          "Hilfe anbieten und ihre Bedürfnisse respektieren",
-          "Sie unter Druck setzen",
-          "Sie öffentlich bloßstellen"
-        ],
-        "richtig": [
-          0
-        ],
-        "erklaerung": "Unterstützung soll die betroffene Person stärken.",
-        "quelle": {
-          "name": "Polizeiliche Kriminalprävention – Zivilcourage",
-          "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
-        },
-        "schwierigkeit": "anwendung"
-      },
-      {
-        "id": "selbstschutz-v4-tf-0",
-        "frage": "Du hast einen lauten Knall gehört, aber seine Ursache nicht gesehen. Wie schilderst du dies als Zeuge?",
-        "optionen": [
-          "Eine wahrscheinliche Ursache als eigene Beobachtung darstellen.",
-          "Nur die Vermutung anderer Zeugen wiedergeben.",
-          "Den gehörten Knall beschreiben und die Ursache als unbekannt kennzeichnen."
+          "Ohne Rücksprache festlegen, welche Schritte sie ausführen muss.",
+          "Nur dann Unterstützung anbieten, wenn sie sofort Anzeige erstatten möchte.",
+          "Nach ihrem Bedarf fragen, Wahlmöglichkeiten anbieten und Entscheidungen respektieren."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Beobachtung und Vermutung müssen getrennt werden.",
+        "erklaerung": "Unterstützung soll Bedürfnisse und Selbstbestimmung berücksichtigen.",
+        "quelle": {
+          "name": "Polizeiliche Kriminalprävention – Zivilcourage",
+          "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
+        },
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
+      },
+      {
+        "id": "selbstschutz-v4-tf-0",
+        "frage": "Du hast einen lauten Knall gehört, den eigentlichen Vorfall aber nicht gesehen. Wie beschreibst du dies als Zeuge?",
+        "optionen": [
+          "Den vermuteten Vorgang als eigene visuelle Beobachtung darstellen.",
+          "Angeben, dass du den Knall gehört hast, und weitere Schlussfolgerungen als Vermutung kennzeichnen.",
+          "Die Wahrnehmung vollständig auslassen, weil du nicht alles gesehen hast."
+        ],
+        "richtig": [
+          1
+        ],
+        "erklaerung": "Wahrnehmung und Schlussfolgerung müssen klar getrennt bleiben.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
@@ -10893,16 +10893,16 @@ window.PS_TOPICS = [
       },
       {
         "id": "selbstschutz-v4-tf-1",
-        "frage": "Welche Form der Hilfe ist bei einer gefährlichen Lage aus sicherer Position möglich?",
+        "frage": "In einer bedrohlichen Situation stehen mehrere Passanten in sicherer Entfernung. Was verbessert die Organisation von Hilfe?",
         "optionen": [
-          "Gezielt Unterstützung organisieren und erforderlichen Notruf absetzen.",
-          "Ohne Lageeinschätzung unmittelbar eingreifen.",
-          "Erst alle Beteiligten befragen und danach Hilfe rufen."
+          "Eine konkrete Person mit einem klaren Auftrag ansprechen.",
+          "Davon ausgehen, dass irgendein Passant bereits Hilfe gerufen hat.",
+          "Erst eine gemeinsame Abstimmung aller Anwesenden abwarten."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Hilfeholen und Eigenschutz sind zentral.",
+        "erklaerung": "Gezielte Aufgabenverteilung kann unnötige Verzögerungen vermeiden.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
@@ -10916,16 +10916,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine Person verhält sich bedrohlich, ein sicherer Ausgang ist erreichbar. Was ist angemessen?",
+        "frage": "Eine Person wird zunehmend aggressiv, ein sicherer Ausgang ist frei. Welche erste Handlung ist angemessen?",
         "optionen": [
-          "Den Ausgang zunächst meiden, um die Situation zu klären.",
-          "Abstand schaffen und einen sicheren Ort aufsuchen.",
-          "Nur dann gehen, wenn die Person ihr Verhalten erklärt hat."
+          "Die Situation aus nächster Nähe weiter diskutieren, um Missverständnisse zu klären.",
+          "Den Ausgang zunächst blockieren, bis die andere Person sich beruhigt.",
+          "Distanz vergrößern und den sicheren Ausgang nutzen; bei Bedarf Hilfe alarmieren."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Abstand schaffen und einen sicheren Ort suchen.",
+        "erklaerung": "Abstand und sichere Rückzugsmöglichkeiten können Eskalation vermeiden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10935,16 +10935,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Welche Ansprache an Umstehende ist bei einem Notfall besonders wirksam?",
+        "frage": "Du benötigst Hilfe von Umstehenden, weißt aber nicht, wer bereits den Notruf gewählt hat. Welche Ansprache ist geeignet?",
         "optionen": [
-          "Irgendjemand sollte sich vielleicht darum kümmern.",
-          "Warten wir, bis jemand anderes entscheidet.",
-          "Sie mit der roten Jacke, bitte rufen Sie die Polizei und melden Sie mir, wenn Sie Hilfe erreicht haben."
+          "Hat vielleicht irgendjemand schon etwas unternommen?",
+          "Sie mit dem Rucksack, bitte rufen Sie die Polizei und sagen Sie mir, wenn der Anruf erfolgt ist.",
+          "Alle sollen gleichzeitig näher an die Gefahrensituation herantreten."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Eine konkrete Person um eine konkrete Hilfe bitten.",
+        "erklaerung": "Eine konkrete Person und ein klarer Auftrag erleichtern die Verantwortungsübernahme.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10954,16 +10954,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Welche Information hilft bei einem Polizeinotruf besonders?",
+        "frage": "Du meldest eine Bedrohung bei der Polizei. Welche Angaben solltest du zuerst möglichst konkret machen?",
         "optionen": [
-          "Einsatzort und sachliche Schilderung der beobachteten Situation",
-          "Eine Vermutung zur Vorgeschichte als gesicherte Tatsache",
-          "Nur die eigene Anschrift, auch wenn der Vorfall woanders ist"
+          "Ort, beobachtete Gefahr, beteiligte Personen und gegebenenfalls Verletzte.",
+          "Nur die vermutete Motivation des Täters.",
+          "Nur deine persönliche Einschätzung, wer rechtlich verantwortlich ist."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Ort und beobachtete Situation sachlich schildern.",
+        "erklaerung": "Sachliche Lage- und Ortsangaben unterstützen die Einsatzentscheidung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10973,16 +10973,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Ein Anrufer fordert unter Zeitdruck Geld und gibt sich als Angehöriger aus. Wie prüfst du das?",
+        "frage": "Eine unbekannte Person verlangt unter Druck Geld und behauptet, du hättest eine Schuld. Was ist sinnvoll?",
         "optionen": [
-          "Die vom Anrufer genannte Nummer als Identitätsnachweis akzeptieren.",
-          "Über eine bereits bekannte Telefonnummer unabhängig Kontakt aufnehmen.",
-          "Eine kleine Zahlung als Test vornehmen."
+          "Eine geringe Summe zahlen, um die Forderung vorläufig anzuerkennen.",
+          "Persönliche Bankdaten herausgeben, damit die Person die Schuld überprüfen kann.",
+          "Aus der Drucksituation gehen, Forderung unabhängig prüfen und bei Bedrohung Hilfe holen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Abstand halten und Angaben unabhängig prüfen.",
+        "erklaerung": "Druck und unklare Forderungen erfordern Distanz und unabhängige Prüfung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10992,16 +10992,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Du siehst einen Stoß, erfährst später aber von einer angeblichen vorherigen Drohung. Was berichtest du?",
+        "frage": "Du erinnerst dich sicher an einen Schlag, bei der genauen Reihenfolge weiterer Ereignisse bist du unsicher. Wie sagst du aus?",
         "optionen": [
-          "Beides als eigene Beobachtung wiedergeben.",
-          "Nur die Drohung berichten, da sie die mögliche Ursache erklärt.",
-          "Den Stoß als eigene Beobachtung und die Drohung als spätere Information kennzeichnen."
+          "Eine Reihenfolge wählen, damit der Bericht vollständig erscheint.",
+          "Sichere Beobachtung benennen und Unsicherheit über die Reihenfolge deutlich machen.",
+          "Die Reihenfolge anhand der Vermutungen anderer Zeugen ergänzen."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Eigene Wahrnehmung von Vermutungen unterscheiden.",
+        "erklaerung": "Unsicherheiten gehören zu einer wahrheitsgemäßen Aussage.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11011,16 +11011,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine Person hat einen Übergriff erlebt und wirkt verunsichert. Welche Unterstützung wahrt ihre Selbstbestimmung?",
+        "frage": "Eine betroffene Person möchte nach einer Belästigung nicht allein zur Haltestelle gehen. Wie hilfst du?",
         "optionen": [
-          "Fragen, welche konkrete Hilfe sie möchte, sofern keine akute Gefahr anderes erfordert.",
-          "Alle nächsten Schritte ohne ihre Beteiligung festlegen.",
-          "Hilfe nur bei sofortiger öffentlicher Schilderung anbieten."
+          "Soweit sicher möglich Begleitung anbieten und fragen, ob weitere Hilfe gewünscht wird.",
+          "Sie unabhängig von ihrem Wunsch direkt zu einer Polizeidienststelle bringen.",
+          "Zunächst die belästigende Person aufsuchen, um die Situation zu klären."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Fragen, welche Unterstützung sie benötigt.",
+        "erklaerung": "Konkrete, abgestimmte Unterstützung kann Sicherheit erhöhen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11030,16 +11030,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine unbekannte Flüssigkeit könnte gefährlich sein. Was tust du?",
+        "frage": "In einem öffentlichen Raum bemerkst du eine unbekannte Substanz und mehrere Menschen halten sie für gefährlich. Was ist sinnvoll?",
         "optionen": [
-          "Den Geruch durch Annähern möglichst genau bestimmen.",
-          "Kontakt vermeiden, Abstand halten und geeignete Hilfe verständigen.",
-          "Die Flüssigkeit selbst umfüllen, bevor Hilfe geholt wird."
+          "Die Substanz selbst aus nächster Nähe untersuchen, bevor Hilfe gerufen wird.",
+          "Sie in einen anderen öffentlichen Bereich bringen, um den ersten Ort freizuhalten.",
+          "Abstand halten, andere bei Bedarf warnen und zuständige Hilfe informieren."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Abstand halten und zuständige Hilfe verständigen.",
+        "erklaerung": "Unbekannte Gefahren sollten Fachkräften überlassen werden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11049,16 +11049,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Warum ist es sinnvoll, bei einer Bedrohung einen sicheren Rückzugsweg zu nutzen?",
+        "frage": "In einem Gespräch wird eine Person bedrohlich und du bemerkst einen freien Ausgang. Warum ist dessen Erreichbarkeit wichtig?",
         "optionen": [
-          "Er verpflichtet dazu, vor dem Verlassen die Bedrohung selbst zu beenden.",
-          "Er ersetzt grundsätzlich jeden notwendigen Notruf.",
-          "Er kann eine gefährliche Konfrontation vermeiden."
+          "Sie begründet die Verpflichtung, die andere Person am Verlassen zu hindern.",
+          "Sie ermöglicht einen Rückzug, ohne eine gefährliche Konfrontation fortsetzen zu müssen.",
+          "Sie bedeutet, dass weitere Hilfe unabhängig von der Bedrohung unnötig ist."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Sie kann helfen, eine gefährliche Konfrontation zu vermeiden.",
+        "erklaerung": "Fluchtmöglichkeiten können die persönliche Sicherheit verbessern.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11068,16 +11068,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine Person wird wiederholt belästigt. Welche Handlung kann späteren Schutz unterstützen?",
+        "frage": "Du wirst wiederholt unerwünscht kontaktiert. Welche Vorgehensweise ist sinnvoll?",
         "optionen": [
-          "Vorfälle möglichst sicher dokumentieren und geeignete Unterstützung suchen.",
-          "Den Vorfall unabhängig von der Gefahr immer öffentlich machen.",
-          "Erst selbst Beweise beschaffen, bevor irgendeine Hilfe gesucht werden darf."
+          "Vorfälle mit Datum sicher dokumentieren, Grenzen setzen soweit sicher und passende Unterstützung suchen.",
+          "Jede Nachricht öffentlich verbreiten, um Druck auf die Person auszuüben.",
+          "Erst reagieren, wenn alle Vorfälle lückenlos von unabhängigen Zeugen bestätigt wurden."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Unterstützung suchen und Vorfälle möglichst sicher dokumentieren.",
+        "erklaerung": "Sichere Dokumentation kann Beratungsstellen oder Polizei helfen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11087,16 +11087,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Du erfährst von einer konkreten akuten Bedrohung gegen eine andere Person. Was ist sinnvoll?",
+        "frage": "Du erhältst eine konkrete ernsthafte Drohung gegen eine andere Person. Was ist bei unmittelbarer Gefahr angemessen?",
         "optionen": [
-          "Erst eine öffentliche Diskussion über die Glaubwürdigkeit führen.",
-          "Polizei verständigen und Eigenschutz beachten.",
-          "Auf eine weitere Nachricht warten, auch bei unmittelbarer Gefahr."
+          "Die bedrohte Person allein zur direkten Klärung mit dem Drohenden auffordern.",
+          "Erst die Drohung in mehreren Gruppen verbreiten und Reaktionen abwarten.",
+          "Polizei verständigen und konkrete Informationen aus sicherer Position mitteilen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Bei akuter Gefahr Polizei verständigen und Eigenschutz beachten.",
+        "erklaerung": "Akute Bedrohungen erfordern schnelle geeignete Hilfe.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11106,16 +11106,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Du beobachtest eine unübersichtliche Gewaltsituation. Was solltest du vermeiden?",
+        "frage": "Du siehst eine unübersichtliche körperliche Auseinandersetzung, bei der weitere Gefahren nicht ausgeschlossen sind. Was vermeidest du?",
         "optionen": [
-          "Aus sicherer Position einen Notruf absetzen.",
-          "Anderen eine konkrete Aufgabe zur Hilfe geben.",
-          "Dich ohne Einschätzung unmittelbar selbst in Gefahr bringen."
+          "Aus sicherer Entfernung die Polizei zu verständigen.",
+          "Unüberlegt in den Gefahrenbereich hineinzugehen.",
+          "Den Ort und beobachtete Lage sachlich zu melden."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Dich unüberlegt selbst in Gefahr bringen.",
+        "erklaerung": "Eigenschutz ist Grundlage verantwortungsvoller Hilfe.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11125,16 +11125,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine Person lehnt Begleitung ab, ohne dass eine akute Gefährdung vorliegt. Was ist angemessen?",
+        "frage": "Eine Person lehnt Begleitung ab, nachdem du ihr Hilfe angeboten hast; eine akute Gefahr ist nicht erkennbar. Was ist angemessen?",
         "optionen": [
-          "Ihre Entscheidung respektieren und bei Bedarf weitere Hilfe anbieten.",
-          "Die Begleitung trotzdem ohne ihr Wissen organisieren.",
-          "Ihre Ablehnung als Verzicht auf jede zukünftige Unterstützung behandeln."
+          "Entscheidung respektieren und gegebenenfalls eine erreichbare Hilfsmöglichkeit nennen.",
+          "Die Person zur Annahme der Hilfe drängen, bis sie zustimmt.",
+          "Ohne Rücksprache ihre Angehörigen über sämtliche Einzelheiten informieren."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Ihre Entscheidung respektieren und bei Bedarf Hilfe anbieten.",
+        "erklaerung": "Ohne akute Schutznotwendigkeit ist Selbstbestimmung zu respektieren.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11144,16 +11144,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Welche Maßnahme kann bei einer beginnenden Bedrohung das Risiko einer Eskalation senken?",
+        "frage": "Eine Person versucht, dich in ein aggressives Gespräch zu verwickeln. Du kannst gefahrlos zu anderen Menschen gehen. Was ist sinnvoll?",
         "optionen": [
-          "Aus Prinzip in unmittelbarer Nähe bleiben.",
-          "Abstand schaffen und einen sicheren Ort suchen.",
-          "Den blockierten Weg unabhängig vom Risiko erzwingen."
+          "Das Gespräch bis zur vollständigen Klärung unmittelbar fortsetzen.",
+          "Die andere Person absichtlich provozieren, damit die Absicht eindeutig wird.",
+          "Distanz schaffen und einen sicheren Ort aufsuchen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Abstand schaffen und einen sicheren Ort suchen.",
+        "erklaerung": "Ein sicherer Rückzug kann Eskalation vermeiden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11163,16 +11163,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Mehrere Umstehende sind bei einem Notfall anwesend, aber niemand handelt. Was kann helfen?",
+        "frage": "Bei einem Notfall möchten mehrere Menschen helfen, wissen aber nicht, was sie tun sollen. Was ist besonders wirksam?",
         "optionen": [
-          "Nur allgemein in die Menge rufen, ohne eine Aufgabe zu nennen.",
-          "Warten, bis sich die Anwesenden selbst auf eine Person einigen.",
-          "Eine bestimmte Person um eine konkrete Handlung bitten."
+          "Alle gleichzeitig auffordern, dieselbe Aufgabe zu übernehmen.",
+          "Konkrete Aufgaben wie Notruf und Wegweisung einzelnen Personen zuweisen.",
+          "Jede Hilfe ablehnen, bis eine professionelle Person eintrifft."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Eine konkrete Person um eine konkrete Hilfe bitten.",
+        "erklaerung": "Koordinierte Hilfe verhindert Doppelarbeit und Verantwortungsdiffusion.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11182,16 +11182,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Du meldest eine Bedrohung und weißt nicht, ob die Person bewaffnet ist. Was sagst du?",
+        "frage": "Beim Polizeinotruf fragt die Leitstelle nach einer Person, deren Aussehen du nur kurz gesehen hast. Wie antwortest du?",
         "optionen": [
-          "Dass die Person sicher bewaffnet ist.",
-          "Dass die Person sicher unbewaffnet ist.",
-          "Was du beobachtet hast und dass eine Bewaffnung unbekannt ist."
+          "Nur sicher wahrgenommene Merkmale nennen und Unsicherheit offen angeben.",
+          "Weitere Merkmale ergänzen, damit die Beschreibung möglichst vollständig wirkt.",
+          "Eine ähnliche Person aus deiner Erinnerung als Vorlage verwenden."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Eigene Wahrnehmung und Unsicherheit sind zu trennen.",
+        "erklaerung": "Unzutreffende Angaben können eine Suche erschweren.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11201,16 +11201,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine Nachricht fordert sofort Geld für einen angeblichen Angehörigen. Wie prüfst du sie?",
+        "frage": "Jemand verlangt telefonisch sofortige Zahlung und droht mit Konsequenzen. Welche Prüfung ist am sichersten?",
         "optionen": [
-          "Angehörigen über eine bereits bekannte Nummer kontaktieren.",
-          "Die in der Nachricht genannte Nummer als einzigen Nachweis verwenden.",
-          "Eine kleine Testüberweisung vornehmen."
+          "Die Forderung telefonisch bestätigen, um mehr Zeit für die Prüfung zu gewinnen.",
+          "Eine kleine Sofortzahlung vornehmen, damit die Drohung zurückgenommen wird.",
+          "Gespräch beenden und Forderung über einen selbst gewählten, verlässlichen Kontaktweg prüfen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Unabhängige Kontaktwege helfen, Betrug zu erkennen.",
+        "erklaerung": "Unabhängige Prüfung hilft, Manipulation und Betrug zu erkennen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11220,16 +11220,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Zeugen berichten widersprüchliche Details. Was schilderst du bei deiner Aussage?",
+        "frage": "Ein Zeuge berichtet dir von einer Handlung, die du selbst nicht gesehen hast. Wie verwendest du die Information in deiner Aussage?",
         "optionen": [
-          "Die am häufigsten berichtete Version als eigene Erinnerung.",
-          "Eigene Beobachtungen, Informationen Dritter getrennt kennzeichnen.",
-          "Nur Details, bei denen alle Zeugen übereinstimmen."
+          "In deinen Bericht als persönlich beobachtete Tatsache aufnehmen.",
+          "Als Aussage einer anderen Person kennzeichnen, nicht als eigene Beobachtung.",
+          "Nur die Teile übernehmen, die zu deiner bisherigen Erinnerung passen."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Zeugenaussagen sollen die eigene Wahrnehmung genau wiedergeben.",
+        "erklaerung": "Eigene Wahrnehmung und Mitteilungen Dritter müssen unterschieden werden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11239,16 +11239,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine betroffene Person möchte nach Belästigung nicht öffentlich genannt werden. Was ist angemessen?",
+        "frage": "Eine belästigte Person bittet dich, niemandem ihr Foto zu zeigen. Welche Unterstützung ist angemessen, wenn keine akute Gefahr besteht?",
         "optionen": [
-          "Den Vorfall unter ihrem Namen öffentlich machen.",
-          "Eine öffentliche Stellungnahme verlangen.",
-          "Privatsphäre respektieren und sichere Hilfe besprechen."
+          "Privatsphäre respektieren, nach gewünschter Hilfe fragen und abgestimmte Schritte anbieten.",
+          "Das Foto zur Suche nach Zeugen ohne Zustimmung öffentlich posten.",
+          "Unterstützung von einer Einwilligung zur Veröffentlichung abhängig machen."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Unterstützung berücksichtigt Selbstbestimmung.",
+        "erklaerung": "Betroffene sollen die Kontrolle über persönliche Informationen behalten.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11258,16 +11258,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine unbekannte Flüssigkeit könnte gefährlich sein. Was ist sinnvoll?",
+        "frage": "Ein Gegenstand könnte gefährliche Rückstände enthalten. Du kannst den Bereich gefahrlos verlassen. Was ist angemessen?",
         "optionen": [
-          "Kontakt vermeiden, Abstand halten und gegebenenfalls geeignete Hilfe verständigen.",
-          "Den Geruch durch Annähern möglichst genau bestimmen.",
-          "Die Flüssigkeit selbst umfüllen, um sie später zu prüfen."
+          "Den Gegenstand für eine spätere Untersuchung selbst sichern.",
+          "Den Inhalt durch direkten Kontakt auf mögliche Gefahr prüfen.",
+          "Nicht berühren, Abstand halten und zuständige Hilfe verständigen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Unbekannte Stoffe können gefährlich sein.",
+        "erklaerung": "Unbekannte Gefahren sollen nicht durch eigene Versuche untersucht werden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11277,16 +11277,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Ein bedrohlicher Mensch versperrt einen Weg, ein sicherer alternativer Ausgang ist erreichbar. Was tust du?",
+        "frage": "Bei einer Bedrohung ist ein anderer Ausgang frei, als die aggressive Person erwartet. Welche Bedeutung hat diese Möglichkeit?",
         "optionen": [
-          "Den versperrten Weg aus Prinzip erzwingen.",
-          "Die sichere Möglichkeit zum Verlassen der Situation nutzen.",
-          "Zunächst die Person zur Erklärung auffordern."
+          "Sie sollte genutzt werden, um die andere Person einzuschließen.",
+          "Sie kann einen sicheren Rückzug ermöglichen.",
+          "Sie macht eine Lagebeurteilung und mögliche Alarmierung grundsätzlich überflüssig."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Distanz und Rückzug können Eskalation vermeiden.",
+        "erklaerung": "Rückzugsmöglichkeiten dienen dem Eigenschutz.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11296,16 +11296,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine belästigte Person zögert, Hilfe zu suchen. Welche Einordnung ist angemessen?",
+        "frage": "Eine Person wird wiederholt belästigt und gibt sich selbst die Schuld. Welche Unterstützung ist hilfreich?",
         "optionen": [
-          "Sie muss zuerst ihr eigenes Verhalten vollständig ändern.",
-          "Hilfe ist erst möglich, wenn sie den Vorfall allein nachgewiesen hat.",
-          "Sie kann Unterstützung suchen, ohne Verantwortung für fremdes Fehlverhalten zu übernehmen."
+          "Ihr zuhören, die Verantwortung für die Belästigung nicht ihr zuschreiben und passende Hilfe anbieten.",
+          "Sie auffordern, zuerst selbst nachzuweisen, dass sie keinen Anlass gegeben hat.",
+          "Unterstützung erst anbieten, wenn die Person ihre Schuldfrage geklärt hat."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Betroffene haben ein Recht auf Unterstützung und Schutz.",
+        "erklaerung": "Belästigung ist keine Verantwortung der betroffenen Person.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11315,16 +11315,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Du erhältst eine konkrete ernsthafte Drohung gegen eine andere Person. Was ist sinnvoll?",
+        "frage": "Eine Drohnachricht nennt eine konkrete bevorstehende Gefahr gegen eine andere Person. Wie gehst du mit der Nachricht um?",
         "optionen": [
-          "Informationen sichern und bei akuter Gefahr Polizei verständigen.",
-          "Den Inhalt öffentlich zur Diskussion stellen.",
-          "Eine erneute Bestätigung abwarten, auch bei akuter Gefahr."
+          "Die Nachricht zur Warnung ungeprüft öffentlich weiterverbreiten.",
+          "Nur den Absender blockieren und unabhängig von der Gefahr nichts weiter tun.",
+          "Bei akuter Gefahr Polizei verständigen und die Nachricht als möglichen Beleg sichern."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Ernsthafte Drohungen können schnelle professionelle Hilfe erfordern.",
+        "erklaerung": "Konkrete Gefahren sollten zuständigen Stellen gemeldet werden; Belege können helfen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11334,16 +11334,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Du beobachtest eine unübersichtliche Gewaltsituation. Welche Hilfe ist aus sicherer Position möglich?",
+        "frage": "Du möchtest bei einem gewalttätigen Vorfall eingreifen, bist aber allein und erkennst die Risiken nicht vollständig. Was ist verantwortungsvoll?",
         "optionen": [
-          "Ohne Einschätzung zwischen die Beteiligten treten.",
-          "Gezielt Unterstützung organisieren und Polizei alarmieren.",
-          "Die Beteiligten erst zur Rede stellen."
+          "Ohne Rücksicht auf unbekannte Gefahren direkt eingreifen.",
+          "Aus sicherer Entfernung Hilfe alarmieren und weitere Unterstützung organisieren.",
+          "Die Situation erst durch körperlichen Kontakt mit den Beteiligten beurteilen."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Zivilcourage ist auch durch einen sicheren Notruf möglich.",
+        "erklaerung": "Hilfe kann wirksam sein, ohne sich selbst zu gefährden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11353,16 +11353,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine nicht akut gefährdete Person lehnt Begleitung ab. Wie reagierst du?",
+        "frage": "Eine erwachsene Person lehnt angebotene Hilfe ab und ist nicht akut gefährdet. Welche Reaktion ist richtig?",
         "optionen": [
-          "Begleitung trotzdem ohne ihr Wissen organisieren.",
-          "Unterstützung nur bei Befolgung deiner Empfehlung anbieten.",
-          "Entscheidung respektieren und gegebenenfalls weitere Hilfe anbieten."
+          "Die Ablehnung akzeptieren und eine freiwillige spätere Kontaktmöglichkeit anbieten.",
+          "Die Person ohne weitere Prüfung gegen ihren Willen begleiten.",
+          "Die Ablehnung als Beweis behandeln, dass sie nicht entscheidungsfähig ist."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Unterstützung sollte Selbstbestimmung wahren.",
+        "erklaerung": "Eine Ablehnung ist grundsätzlich zu respektieren; akute Gefahr kann andere Maßnahmen erfordern.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11372,19 +11372,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Du beobachtest eine Bedrohung in einer Menschenmenge. Wie holst du sicher Hilfe?",
+        "frage": "In einer Menschenmenge hörst du Hilferufe und erkennst eine mögliche Bedrohung. Was ist sinnvoll?",
         "optionen": [
-          "Eine konkrete Person ansprechen und bei akuter Gefahr die Polizei rufen.",
-          "Dich absichtlich allein in Gefahr bringen.",
-          "Alle Umstehenden zum Kampf auffordern."
+          "Dich zunächst bis zur Mitte der Auseinandersetzung durchdrängen.",
+          "Nur dann einen Notruf veranlassen, wenn du sämtliche Beteiligten kennst.",
+          "Aus sicherer Position Lage erfassen, gezielt Hilfe organisieren und bei akuter Gefahr 110 rufen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Eine konkrete Person ansprechen und bei akuter Gefahr die Polizei rufen.",
+        "erklaerung": "Schnelle Hilfe und Eigenschutz sind vereinbar.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-26",
@@ -11392,19 +11391,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine unbekannte Person setzt dich bei einer Geldforderung unter Zeitdruck. Was ist sinnvoll?",
+        "frage": "Eine unbekannte Person behauptet, eine Zahlung müsse innerhalb weniger Minuten erfolgen. Was ist besonders wichtig?",
         "optionen": [
-          "Die Situation verlassen, Forderung unabhängig prüfen und Hilfe holen.",
-          "Sofort persönliche Bankdaten herausgeben.",
-          "Jede Prüfung wegen des Zeitdrucks unterlassen."
+          "Den Zeitdruck durch sofortige Teilzahlung verringern.",
+          "Zeitdruck als Warnsignal erkennen und Forderung über unabhängige Wege prüfen.",
+          "Die Forderung allein anhand eines vorgezeigten Screenshots akzeptieren."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Die Situation verlassen, Forderung unabhängig prüfen und Hilfe holen.",
+        "erklaerung": "Dringlichkeit ersetzt keinen Nachweis einer berechtigten Forderung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-27",
@@ -11431,19 +11429,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine betroffene Person bittet nach einer Belästigung um Begleitung. Wie kannst du helfen?",
+        "frage": "Nach einer Belästigung möchte die betroffene Person an einen ruhigen Ort. Wie unterstützt du sie?",
         "optionen": [
-          "Wenn sicher möglich, mit ihr zu einem geschützten Ort gehen.",
-          "Sie ohne Zustimmung fotografieren und veröffentlichen.",
-          "Sie zur erneuten Konfrontation drängen."
+          "Ohne Rücksprache einen abgelegenen Ort auswählen, an dem niemand erreichbar ist.",
+          "Einen sicheren Ort gemeinsam aufsuchen, sofern sie dies wünscht, und weitere Hilfe anbieten.",
+          "Zunächst die belästigende Person zur gemeinsamen Aussprache hinzuholen."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Wenn sicher möglich, mit ihr zu einem geschützten Ort gehen.",
+        "erklaerung": "Ein geschützter Ort und abgestimmte Begleitung können entlasten.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-29",
@@ -11470,19 +11467,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Warum ist bei einer Bedrohung ein erreichbarer Ausgang wichtig?",
+        "frage": "Eine Bedrohung findet in einem Raum mit mehreren Ausgängen statt. Welche Überlegung dient dem Eigenschutz?",
         "optionen": [
-          "Er kann ermöglichen, die Situation sicher zu verlassen.",
-          "Er macht Hilfe grundsätzlich unnötig.",
-          "Er verpflichtet dazu, den Angreifer einzuschließen."
+          "Sich so positionieren, dass die andere Person keinen Ausgang mehr erreichen kann.",
+          "Einen erreichbaren sicheren Rückweg kennen und eine Eskalation vermeiden.",
+          "Den Rückweg erst prüfen, nachdem die Auseinandersetzung begonnen hat."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Er kann ermöglichen, die Situation sicher zu verlassen.",
+        "erklaerung": "Sichere Rückzugsmöglichkeiten können bei einer Eskalation entscheidend sein.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-31",
@@ -11509,19 +11505,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Was bedeutet Zivilcourage in einer gefährlichen Lage?",
+        "frage": "Welche Handlung zeigt Zivilcourage, wenn ein direktes Eingreifen gefährlich wäre?",
         "optionen": [
-          "Verantwortungsvoll Hilfe organisieren, ohne sich unnötig selbst zu gefährden.",
-          "Jede körperliche Konfrontation allein austragen.",
-          "Gefahren ignorieren, um mutig zu wirken."
+          "Die eigene Sicherheit zurückstellen, um die Gefahr allein zu beenden.",
+          "Gefährdung aus sicherer Position melden, Hilfe organisieren und Betroffene soweit möglich unterstützen.",
+          "Die Situation ausschließlich filmen, ohne geeignete Hilfe zu veranlassen."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Verantwortungsvoll Hilfe organisieren, ohne sich unnötig selbst zu gefährden.",
+        "erklaerung": "Zivilcourage umfasst verantwortungsvolles Handeln und Eigenschutz.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       }
     ]
   }
