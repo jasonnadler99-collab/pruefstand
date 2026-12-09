@@ -1,4 +1,4 @@
-/* Prüfstand – Fachfragen und präzisierte Erklärungen. */
+/* Prüfstand – redaktionell überarbeiteter Fragenkatalog. */
 window.PRUEFUNG = {
   "id": "drogen",
   "titel": "Drogen und Suchtmittel",
@@ -6,448 +6,465 @@ window.PRUEFUNG = {
   "fragen": [
     {
       "id": "dr01",
-      "frage": "Was gehört alles zu den Drogen im weiteren Sinn?",
+      "frage": "Welche Aussage unterscheidet psychoaktive Substanzen von illegalen Stoffen richtig?",
       "optionen": [
-        "Nur verbotene Stoffe wie Heroin, Kokain und Ecstasy",
-        "Nur Stoffe, die gespritzt oder geraucht werden",
-        "Alle Stoffe mit psychischer Wirkung, auch Alkohol und Nikotin",
-        "Nur Stoffe, die in Apotheken nicht erhältlich sind"
+        "Psychoaktiv sind ausschließlich Stoffe, deren Besitz strafbar ist.",
+        "Auch legale Stoffe wie Alkohol und Nikotin können psychoaktiv wirken.",
+        "Die Einordnung als psychoaktiv hängt allein von der Konsumform ab."
       ],
       "richtig": [
-        2
+        1
       ],
-      "erklaerung": "Auch legale Stoffe wie Alkohol, Nikotin oder bestimmte Medikamente können die Psyche verändern und abhängig machen.",
+      "erklaerung": "Psychoaktive Stoffe beeinflussen psychische Prozesse unabhängig von ihrer rechtlichen Einordnung.",
       "quelle": {
         "name": "Bundesinstitut für Öffentliche Gesundheit (Informationen zu Sucht und Drogen)",
         "url": "https://www.bioeg.de/"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "dr02",
-      "frage": "Warum ist Drogenkonsum für Jugendliche besonders riskant?",
+      "frage": "Warum kann regelmäßiger Substanzkonsum in der Jugend besondere Risiken mit sich bringen?",
       "optionen": [
-        "Das Gehirn entwickelt sich noch, Schäden sind eher möglich",
-        "Jugendliche vertragen mehr als Erwachsene, weil sie fitter sind",
-        "Das Gehirn ist mit 14 bereits voll ausgereift",
-        "Für Jugendliche ist es genauso riskant wie für alle"
+        "Das Gehirn entwickelt sich noch; Lernprozesse und psychische Gesundheit können beeinträchtigt werden.",
+        "Die körperliche Entwicklung schützt Jugendliche grundsätzlich vor den Wirkungen.",
+        "Die Risiken entstehen in der Jugend ausschließlich bei illegalen Substanzen."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Das Gehirn reift bis weit ins junge Erwachsenenalter. In dieser Zeit können Drogen Entwicklung und Lernfähigkeit stärker stören.",
+      "erklaerung": "Die Gehirnentwicklung kann Jugendliche besonders verletzlich machen.",
       "quelle": {
         "name": "Bundesinstitut für Öffentliche Gesundheit (Informationen zu Sucht und Drogen)",
         "url": "https://www.bioeg.de/"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "dr03",
-      "frage": "Darf eine 17-jährige Person allein aufgrund der Teillegalisierung Cannabis zum Eigenkonsum besitzen?",
+      "frage": "Eine 17-jährige Person beruft sich auf die gesetzliche Cannabis-Besitzerlaubnis für Erwachsene. Was gilt?",
       "optionen": [
-        "Ja, wenn die Menge unter der Erwachsenen-Besitzgrenze liegt.",
-        "Ja, bei Zustimmung der Personensorgeberechtigten.",
-        "Ja, wenn es nicht öffentlich konsumiert wird.",
-        "Nein, die gesetzliche Besitzerlaubnis für Erwachsene gilt nicht für Minderjährige."
+        "Sie gilt ab 16, sofern keine Weitergabe geplant ist.",
+        "Sie gilt unter 18 mit Einwilligung der Eltern.",
+        "Diese Besitzerlaubnis gilt nicht für Minderjährige."
       ],
       "richtig": [
-        3
+        2
       ],
-      "erklaerung": "Die Besitzerlaubnis nach § 3 KCanG gilt erst ab 18 Jahren. Besitzverbot und strafrechtliche Ahndung sind zu unterscheiden; § 7 KCanG enthält besondere Regelungen zur Frühintervention bei Minderjährigen.",
+      "erklaerung": "Das KCanG beschränkt die entsprechende Besitzbefugnis auf Volljährige.",
       "quelle": {
         "name": "§§ 2, 3 und 7 KCanG",
         "url": "https://www.gesetze-im-internet.de/kcang/"
       },
       "rechtsgrundlage": "§§ 2, 3 KCanG",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "dr04",
-      "frage": "An welchen zwei Orten gilt nach § 5 KCanG grundsätzlich ein Verbot des öffentlichen Cannabiskonsums?",
+      "frage": "Welche Kombination von Orten unterliegt grundsätzlich einem öffentlichen Cannabiskonsumverbot nach § 5 KCanG?",
       "optionen": [
-        "In Schulen und in deren Sichtweite",
-        "Auf jeder öffentlichen Straße unabhängig von ihrer Lage",
-        "Auf Kinderspielplätzen und in deren Sichtweite",
-        "In jeder öffentlichen Parkanlage ohne Rücksicht auf weitere Umstände"
+        "Jeder öffentliche Park und jede Straße ohne weitere Umstände.",
+        "Schulen und Kinderspielplätze.",
+        "Jede Wohnung und jeder private Garten ohne weitere Umstände."
       ],
       "richtig": [
-        0,
-        2
+        1
       ],
-      "erklaerung": "§ 5 KCanG nennt Schulen, Kinderspielplätze und weitere Einrichtungen sowie deren Sichtweite. Auch der Konsum in unmittelbarer Gegenwart Minderjähriger ist verboten.",
+      "erklaerung": "§ 5 KCanG enthält spezifische Verbote unter anderem in Schulen und auf Kinderspielplätzen sowie in deren Sichtweite.",
       "quelle": {
         "name": "§ 5 KCanG",
         "url": "https://www.gesetze-im-internet.de/kcang/__5.html"
       },
       "rechtsgrundlage": "§ 5 KCanG",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "dr05",
-      "frage": "Was bedeutet die 100-Meter-Regel zur Sichtweite nach § 5 KCanG bei Schulen und Kinderspielplätzen?",
+      "frage": "Eine erwachsene Person ist 110 Meter vom Eingangsbereich eines Kinderspielplatzes entfernt. Was gilt allein hinsichtlich der gesetzlichen Sichtweite?",
       "optionen": [
-        "Ab 100 Metern gilt unabhängig von der Situation immer ein Konsumverbot.",
-        "Bis 100 Meter besteht unabhängig von jeder Sichtverbindung stets Sichtweite.",
-        "Bei mehr als 100 Metern vom Eingangsbereich ist die gesetzliche Sichtweite nicht mehr gegeben.",
-        "Die Entfernung wird von der Grundstücksmitte aus gemessen."
+        "Bei mehr als 100 Metern liegt gesetzlich keine Sichtweite mehr vor; andere Verbote können weiterhin gelten.",
+        "Sichtweite liegt bei jeder optischen Sichtverbindung unabhängig von der Entfernung vor.",
+        "Gemessen wird grundsätzlich ab Grundstücksmitte."
       ],
       "richtig": [
-        2
+        0
       ],
-      "erklaerung": "Die 100 Meter sind eine gesetzliche Obergrenze für die Sichtweite, gemessen vom Eingangsbereich. Andere Konsumverbote können unabhängig davon weiterhin gelten.",
+      "erklaerung": "§ 5 KCanG knüpft die 100-Meter-Grenze an den Eingangsbereich.",
       "quelle": {
         "name": "§ 5 KCanG",
         "url": "https://www.gesetze-im-internet.de/kcang/__5.html"
       },
       "rechtsgrundlage": "§ 5 Abs. 2 KCanG",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "dr06",
-      "frage": "Ist der Besitz von Ecstasy-Tabletten in Deutschland erlaubt, wenn es nur eine kleine Menge ist?",
+      "frage": "Eine Person besitzt ohne entsprechende Erlaubnis eine geringe Menge MDMA. Welche Aussage zum BtMG stimmt?",
       "optionen": [
-        "Ja, bis zu fünf Tabletten pro Person",
-        "Ja, ab 16 Jahren in kleinen Mengen",
-        "Nein, Besitz ist grundsätzlich strafbar",
-        "Ja, wenn man sie nicht weiterverkauft"
+        "Eine geringe Menge zum Eigenbedarf ist grundsätzlich legal.",
+        "Nur ein geplanter Weiterverkauf macht den Besitz strafbar.",
+        "Unerlaubter Besitz ist grundsätzlich strafbar; geringe Menge bedeutet nicht Legalität."
       ],
       "richtig": [
         2
       ],
-      "erklaerung": "Ecstasy zählt zu den verbotenen Betäubungsmitteln. Besitz ist grundsätzlich strafbar. Bei kleinen Mengen kann ein Verfahren unter Umständen eingestellt werden, erlaubt wird es dadurch nicht.",
+      "erklaerung": "§ 29 BtMG erfasst unerlaubten Besitz; mögliche Verfahrenseinstellungen ändern die grundsätzliche Rechtslage nicht.",
       "quelle": {
         "name": "BtMG § 29, gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/btmg_1981/__29.html"
       },
       "rechtsgrundlage": "§ 29 BtMG",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "dr07",
-      "frage": "Welche Schutzregel für Minderjährige gilt bundesweit seit 12. April 2026 für Lachgas nach dem NpSG grundsätzlich?",
+      "frage": "Eine minderjährige Person möchte technisches Lachgas zu Rauschzwecken erwerben. Was gilt seit 12. April 2026 nach dem NpSG?",
       "optionen": [
-        "Abgabe an Minderjährige sowie Erwerb und Besitz durch Minderjährige sind verboten.",
-        "Die Regelung gilt nur für Berlin und nur für öffentliche Parks.",
-        "Minderjährige dürfen Lachgas erwerben, wenn eine volljährige Person zustimmt.",
-        "Das Gesetz beschränkt lediglich die Werbekennzeichnung."
+        "Die Altersbeschränkung betrifft nur Kartuschen mit gewerblicher Kennzeichnung.",
+        "Abgabe an sowie Erwerb und Besitz durch Minderjährige sind grundsätzlich verboten.",
+        "Mit schriftlicher Elternzustimmung ist der Erwerb zu Rauschzwecken zulässig."
       ],
       "richtig": [
-        0
+        1
       ],
-      "erklaerung": "Die NpSG-Änderung enthält unter anderem Abgabe-, Erwerbs- und Besitzverbote zum Schutz Minderjähriger. Daneben bestehen weitere Beschränkungen und Ausnahmen für bestimmte Verwendungen.",
+      "erklaerung": "Die Neuregelung soll Minderjährige vor dem Missbrauch psychoaktiver Stoffe schützen.",
       "quelle": {
         "name": "Bundesregierung – Schutz Minderjähriger vor psychoaktiven Stoffen",
         "url": "https://www.bundesregierung.de/breg-de/aktuelles/neue-psychoaktive-stoffe-gesetz-2361568"
       },
       "rechtsgrundlage": "Gesetz zur Änderung des Neue-psychoaktive-Stoffe-Gesetzes",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "dr08",
-      "frage": "Welches Risiko ist bei häufigem Lachgaskonsum bekannt?",
+      "frage": "Eine Person konsumiert wiederholt Lachgas und entwickelt Taubheitsgefühle und Gangunsicherheit. Welches Risiko ist besonders relevant?",
       "optionen": [
-        "Es führt dauerhaft zu einem besseren Gedächtnis",
-        "Es kann Nerven schädigen und Lähmungen auslösen",
-        "Es hat nie Folgen, solange es kalt genug ist",
-        "Es stärkt das Immunsystem und die Abwehrkräfte"
+        "Mögliche Nervenschädigung, die medizinisch abgeklärt werden muss.",
+        "Eine ausschließlich vorübergehende Geschmacksveränderung.",
+        "Eine zuverlässige Verbesserung der motorischen Koordination."
       ],
       "richtig": [
-        1
+        0
       ],
-      "erklaerung": "Regelmäßiger Konsum kann den Vitamin-B12-Stoffwechsel stören und zu Taubheitsgefühlen, Lähmungen und Nervenschäden führen. Das Einatmen direkt aus Druckbehältern kann außerdem zu Erfrierungen und Sauerstoffmangel führen.",
+      "erklaerung": "Lachgasmissbrauch kann erhebliche neurologische Schäden verursachen.",
       "quelle": {
         "name": "Bundesinstitut für Öffentliche Gesundheit (Informationen zu Sucht und Drogen)",
         "url": "https://www.bioeg.de/"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "dr09",
-      "frage": "Warum ist Mischkonsum, also mehrere Substanzen zusammen, so gefährlich?",
+      "frage": "Warum ist die Wirkung mehrerer gemeinsam konsumierter psychoaktiver Substanzen schwer einschätzbar?",
       "optionen": [
-        "Er wirkt immer schwächer als jede einzelne Substanz",
-        "Die Wirkung ist unberechenbar und oft lebensgefährlich",
-        "Er ist harmloser als eine einzelne Substanz",
-        "Er ist nur bei Tabletten und Spritzen gefährlich"
+        "Die Wirkung entspricht zuverlässig der Summe der Einzelwirkungen.",
+        "Die zuletzt konsumierte Substanz bestimmt ausschließlich die Gesamtwirkung.",
+        "Die Stoffe können Wirkungen und Nebenwirkungen gegenseitig verändern oder verstärken."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "Substanzen können sich gegenseitig verstärken. Das erhöht Risiken wie Atemstillstand, Kreislaufprobleme oder Bewusstlosigkeit.",
+      "erklaerung": "Wechselwirkungen können Risiken verändern.",
       "quelle": {
         "name": "Bundesinstitut für Öffentliche Gesundheit (Informationen zu Sucht und Drogen)",
         "url": "https://www.bioeg.de/"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "dr10",
-      "frage": "Was hilft einer betrunkenen Person, schneller nüchtern zu werden?",
+      "frage": "Eine alkoholisierte Person fühlt sich nach Kaffee wacher. Was gilt für den Alkoholabbau?",
       "optionen": [
-        "Mehrere Tassen starker schwarzer Kaffee",
-        "Eine kalte Dusche, um den Kreislauf anzuregen",
-        "Frische Luft und ein langer Spaziergang",
-        "Nur Zeit, der Körper baut Alkohol langsam ab"
+        "Koffein beschleunigt den Alkoholabbau zuverlässig.",
+        "Wachheit bedeutet nicht, dass Alkohol schneller abgebaut wird.",
+        "Das Wachheitsgefühl beweist wiederhergestellte Fahrtüchtigkeit."
       ],
       "richtig": [
-        3
+        1
       ],
-      "erklaerung": "Kaffee, Duschen oder Bewegung senken den Alkoholspiegel nicht. Betrunkene sollten nicht allein bleiben.",
+      "erklaerung": "Der Alkoholabbau benötigt Zeit.",
       "quelle": {
         "name": "Bundesinstitut für Öffentliche Gesundheit (Informationen zu Sucht und Drogen)",
         "url": "https://www.bioeg.de/"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "dr11",
-      "frage": "Nach starkem Alkoholkonsum ist eine Person kaum ansprechbar. Welche Maßnahme hat Vorrang?",
+      "frage": "Nach starkem Alkoholkonsum ist eine Person kaum ansprechbar. Was hat Vorrang?",
       "optionen": [
-        "Die Person schlafen lassen und erst bei vollständiger Bewusstlosigkeit Hilfe rufen.",
-        "112 rufen, Bewusstsein und Atmung prüfen und die Person nicht allein lassen.",
-        "Die Person zum Gehen bringen und den Zustand anschließend beurteilen.",
-        "Zunächst Flüssigkeit geben und auf Besserung warten."
+        "112 alarmieren, Bewusstsein und Atmung prüfen, die Person nicht allein lassen.",
+        "Die Person zunächst zum Gehen bringen und den Zustand anschließend beurteilen.",
+        "Flüssigkeit geben und erst bei fehlender Besserung Hilfe organisieren."
       ],
       "richtig": [
-        1
+        0
       ],
-      "erklaerung": "Eine kaum ansprechbare Person kann eine lebensbedrohliche Vergiftung haben. Sofort 112 rufen. Bei Bewusstlosigkeit mit normaler Atmung stabile Seitenlage; bei fehlender normaler Atmung Wiederbelebung nach Leitstellenanweisung.",
+      "erklaerung": "Starke Bewusstseinsstörungen können auf eine lebensbedrohliche Vergiftung hinweisen.",
       "quelle": {
         "name": "Deutsches Rotes Kreuz: Erste Hilfe (Informationen zu Notruf und Bewusstlosigkeit)",
         "url": "https://www.drk.de/"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "dr12",
-      "frage": "Eine Person liegt bewusstlos auf dem Boden, reagiert nicht auf Ansprechen und Anfassen, atmet aber normal. Was tust du?",
+      "frage": "Nach Substanzkonsum reagiert eine Person nicht auf Ansprache, atmet aber normal. Was ist zu tun?",
       "optionen": [
-        "Warten, bis sie von selbst wieder aufwacht",
-        "Notruf 112 wählen, stabile Seitenlage",
-        "Kalt abduschen, damit sie aufwacht",
-        "Etwas zu trinken geben, damit sie wach wird"
+        "112 rufen und sie ohne Atemkontrolle auf dem Rücken belassen.",
+        "Flüssigkeit anbieten und beobachten, ob sie ansprechbar wird.",
+        "112 rufen, stabile Seitenlage und fortlaufende Atemkontrolle."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "Bei Bewusstlosigkeit mit normaler Atmung: Hilfe rufen (112), in die stabile Seitenlage bringen, Atmung weiter kontrollieren, bis der Rettungsdienst da ist.",
+      "erklaerung": "Die stabile Seitenlage schützt bei normaler Atmung die Atemwege.",
       "quelle": {
         "name": "Deutsches Rotes Kreuz: Erste Hilfe (Informationen zu Notruf und Bewusstlosigkeit)",
         "url": "https://www.drk.de/"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "dr13",
-      "frage": "Eine Person reagiert nicht und atmet nicht normal. Was ist die richtige Reaktion?",
+      "frage": "Nach einer möglichen Vergiftung reagiert eine Person nicht und atmet nicht normal. Was ist erforderlich?",
       "optionen": [
-        "Stabile Seitenlage und dann erst einmal abwarten",
-        "Notruf 112 und sofort Herzdruckmassage beginnen",
-        "Nur den Puls am Handgelenk tasten und warten",
-        "Der Person Wasser ins Gesicht spritzen"
+        "112 alarmieren und zunächst die Seitenlage herstellen.",
+        "112 alarmieren und sofort Wiederbelebung beginnen.",
+        "112 alarmieren und bis zur Ankunft nur das Bewusstsein überprüfen."
       ],
       "richtig": [
         1
       ],
-      "erklaerung": "Ohne normale Atmung sofort Notruf 112 wählen und kräftig und schnell in der Mitte des Brustkorbs drücken. Wenn möglich, den Notruf auf Lautsprecher stellen und Anweisungen der Leitstelle befolgen.",
+      "erklaerung": "Fehlende normale Atmung erfordert sofortige Wiederbelebung.",
       "quelle": {
         "name": "Deutsches Rotes Kreuz: Erste Hilfe (Informationen zu Notruf und Bewusstlosigkeit)",
         "url": "https://www.drk.de/"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "dr14",
-      "frage": "Welche drei Merkmale können auf eine Abhängigkeit hinweisen?",
+      "frage": "Welche Kombination enthält drei mögliche Merkmale einer Abhängigkeit?",
       "optionen": [
-        "Wiederholter Kontrollverlust",
-        "Entzugserscheinungen bei Reduktion",
-        "Toleranzentwicklung",
-        "Ein einmaliger Konsum ohne weitere Auffälligkeiten",
-        "Eine unveränderte Wirkung bei gleichbleibendem Konsum allein"
+        "Kontrollverlust, Entzugssymptome und Toleranzentwicklung.",
+        "Gelegentliches Interesse, einmaliger Konsum und Kenntnis verschiedener Stoffe.",
+        "Unveränderte Wirkung, einmaliger Konsum und Kenntnis gesundheitlicher Risiken."
       ],
       "richtig": [
-        0,
-        1,
-        2
+        0
       ],
-      "erklaerung": "Kontrollverlust, Entzugserscheinungen und Toleranzentwicklung sind mögliche Merkmale. Eine Diagnose berücksichtigt mehrere Kriterien und die individuelle Situation.",
+      "erklaerung": "Kontrollverlust, Entzug und Toleranz können diagnostisch relevante Merkmale sein; einzelne Merkmale beweisen keine Diagnose.",
       "quelle": {
         "name": "Bundesinstitut für Öffentliche Gesundheit (Informationen zu Sucht und Drogen)",
         "url": "https://www.bioeg.de/"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "dr15",
-      "frage": "Cannabis ist pflanzlich, also ist es für Jugendliche ungefährlich. Stimmt das?",
+      "frage": "Eine Person hält Cannabis allein wegen der pflanzlichen Herkunft für ungefährlich. Was ist fachlich angemessen?",
       "optionen": [
-        "Ja, denn was natürlich wächst, ist auch harmlos für die Gesundheit",
-        "Nein, es kann Lernen und Psyche Jugendlicher beeinträchtigen",
-        "Ja, aber nur Tabletten sind wirklich gefährlich",
-        "Ja, aber nur wenn man es nicht raucht"
+        "Gesundheitsrisiken pflanzlicher Stoffe entstehen ausschließlich durch künstliche Zusätze.",
+        "Die natürliche Herkunft genügt zur Beurteilung der individuellen Verträglichkeit.",
+        "Pflanzliche Herkunft schließt Risiken für Entwicklung und psychische Gesundheit nicht aus."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "„Natürlich“ heißt nicht harmlos. Gerade bei jungen Menschen kann Cannabis Konzentration, Gedächtnis und Psyche beeinträchtigen und zu Abhängigkeit führen.",
+      "erklaerung": "Herkunft und gesundheitliche Wirkung sind zu unterscheiden.",
       "quelle": {
         "name": "Bundesinstitut für Öffentliche Gesundheit (Informationen zu Sucht und Drogen)",
         "url": "https://www.bioeg.de/"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "dr16",
-      "frage": "Dein Freund hat Drogen genommen und möchte noch Fahrrad oder E-Scooter fahren. Was stimmt?",
+      "frage": "Eine Person möchte nach Substanzkonsum trotz deutlich beeinträchtigter Reaktion Fahrrad fahren. Was trifft zu?",
       "optionen": [
-        "Auf dem Fahrrad ist das immer erlaubt, es ist ja kein Auto",
-        "Wer fahruntüchtig ist, macht sich auch auf dem Rad strafbar",
-        "Nur das Autofahren unter Drogen ist verboten",
-        "Es ist erlaubt, solange man dabei langsam fährt"
+        "§ 316 StGB erfasst nur fahrerlaubnispflichtige Fahrzeuge.",
+        "Auch das Führen eines Fahrrads im fahruntüchtigen Zustand kann nach § 316 StGB strafbar sein.",
+        "Eine niedrige Fahrgeschwindigkeit schließt Strafbarkeit grundsätzlich aus."
       ],
       "richtig": [
         1
       ],
-      "erklaerung": "Auch Radfahrer und E-Scooter-Fahrer, die wegen Rauschmitteln nicht sicher fahren können, riskieren eine Strafe nach § 316 StGB. Vor allem aber gefährden sie sich und andere.",
+      "erklaerung": "§ 316 StGB betrifft Fahrzeuge, nicht nur Autos.",
       "quelle": {
         "name": "Strafgesetzbuch (StGB) § 316, gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/stgb/__316.html"
       },
       "rechtsgrundlage": "§ 316 StGB",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "dr17",
-      "frage": "Freunde bieten dir etwas an, du willst aber nicht. Was ist richtig?",
+      "frage": "Eine Person möchte bei einer Feier keinen angebotenen Stoff konsumieren, Freunde drängen weiter. Was ist angemessen?",
       "optionen": [
-        "Ein klares Nein reicht, eine Begründung brauchst du nicht",
-        "Du solltest mitmachen, damit du dazugehörst und nicht auffällst",
-        "Du musst dir erst eine glaubwürdige Ausrede ausdenken",
-        "Einmal probieren schadet nie, das ist ganz harmlos"
+        "Die eigene Entscheidung klar äußern, Distanz schaffen und bei Bedarf Unterstützung suchen.",
+        "Einmal mitmachen, um die spätere Ablehnung besser begründen zu können.",
+        "Die Entscheidung ausschließlich von der Mehrheit abhängig machen."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Nein sagen ist deine freie Entscheidung. Wenn der Druck groß ist, such dir Unterstützung bei einer Vertrauensperson.",
+      "erklaerung": "Eine Ablehnung benötigt keine Rechtfertigung.",
       "quelle": {
         "name": "Bundesinstitut für Öffentliche Gesundheit (Informationen zu Sucht und Drogen)",
         "url": "https://www.bioeg.de/"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "dr18",
-      "frage": "Wo bekommst du kostenlos und anonym Hilfe per Telefon, wenn du als Kind oder Jugendlicher Sorgen hast?",
+      "frage": "Ein Jugendlicher sucht ein anonymes kostenloses Gespräch über persönliche Sorgen, ohne akute Lebensgefahr. Welche Nummer gehört zum Kinder- und Jugendtelefon der Nummer gegen Kummer?",
       "optionen": [
-        "Beim Jugendtelefon „Nummer gegen Kummer“ (116 111)",
-        "Nur bei der Polizei, wenn eine Straftat geschehen ist",
-        "Nirgends, so etwas muss man ganz allein schaffen",
-        "Nur im Internet in anonymen Foren und Chats"
+        "116 117",
+        "112",
+        "116 111"
       ],
       "richtig": [
-        0
+        2
       ],
-      "erklaerung": "Das Kinder- und Jugendtelefon ist unter 116 111 erreichbar und kostenlos. Für Erwachsene gibt es unter anderem die TelefonSeelsorge (0800 111 0 111).",
+      "erklaerung": "116 111 ist die Nummer des Kinder- und Jugendtelefons.",
       "quelle": {
         "name": "Nummer gegen Kummer e. V.",
         "url": "https://www.nummergegenkummer.de/"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "dr19",
-      "frage": "Wo bekommt man Hilfe, wenn man sich Sorgen um den eigenen Konsum macht? (Zwei Antworten sind richtig.)",
+      "frage": "Welche Kombination von Anlaufstellen eignet sich für eine fachliche Abklärung von Sorgen über Substanzkonsum?",
       "optionen": [
-        "Bei Suchtberatungsstellen",
-        "Bei einer Ärztin oder einem Arzt",
-        "Bei Dealern",
-        "Nur in Internetforen ohne fachliche Beratung"
+        "Verkaufsforum und allgemeiner Online-Shop.",
+        "Suchtberatungsstelle und Arztpraxis.",
+        "Unmoderiertes Erfahrungsforum und Werbeportal als alleinige Diagnosestellen."
       ],
       "richtig": [
-        0,
         1
       ],
-      "erklaerung": "Suchtberatungsstellen und Ärzte beraten vertraulich. Man muss nicht abhängig sein, um nachzufragen.",
+      "erklaerung": "Beratungsstellen und medizinische Fachpersonen können Risiken und Hilfebedarf beurteilen.",
       "quelle": {
         "name": "Bundesinstitut für Öffentliche Gesundheit (Informationen zu Sucht und Drogen)",
         "url": "https://www.bioeg.de/"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "dr20",
-      "frage": "Welche Nummer wählst du in Deutschland und der EU im lebensbedrohlichen Notfall?",
+      "frage": "Du beobachtest eine mögliche lebensbedrohliche Vergiftung. Welche europaweite Notrufnummer ist richtig?",
       "optionen": [
-        "110",
         "112",
-        "116 117",
-        "19222"
+        "116117",
+        "116111"
       ],
       "richtig": [
-        1
+        0
       ],
-      "erklaerung": "Die 112 ist der europaweite Notruf für Rettungsdienst und Feuerwehr. Die 110 erreicht die Polizei. Die 116 117 ist der ärztliche Bereitschaftsdienst für nicht lebensbedrohliche Fälle.",
+      "erklaerung": "112 ist die europäische Notrufnummer.",
       "quelle": {
         "name": "Deutsches Rotes Kreuz: Erste Hilfe (Informationen zu Notruf und Bewusstlosigkeit)",
         "url": "https://www.drk.de/"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "dr21",
-      "frage": "Kräutermischungen oder „Legal Highs“ aus dem Internet gelten als ungefährlich, weil sie legal verkauft werden. Stimmt das?",
+      "frage": "Eine Onlinewerbung bezeichnet eine unbekannte Kräutermischung als „legal“ und „natürlich“. Welche Schlussfolgerung ist zulässig?",
       "optionen": [
-        "Ja, was legal verkauft wird, ist automatisch sicher",
-        "Ja, wenn auf der Packung „natürlich“ steht",
-        "Nein, Inhaltsstoffe sind oft unbekannt, die Wirkung riskant",
-        "Ja, solange man nur eine kleine Menge nimmt"
+        "Die rechtliche Verfügbarkeit belegt gesundheitlich geprüfte Wirkung.",
+        "Die natürliche Bezeichnung ersetzt eine Prüfung möglicher Inhaltsstoffe.",
+        "Die Werbung belegt weder sichere Zusammensetzung noch gesundheitliche Unbedenklichkeit."
       ],
       "richtig": [
         2
       ],
-      "erklaerung": "Bei solchen Produkten ist oft unklar, was enthalten ist. Die Wirkung kann stark schwanken und gefährlich sein.",
+      "erklaerung": "Unbekannte Zusammensetzung und Wirkstoffgehalt erschweren die Risikobeurteilung.",
       "quelle": {
         "name": "Bundesinstitut für Öffentliche Gesundheit (Informationen zu Sucht und Drogen)",
         "url": "https://www.bioeg.de/"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "dr22",
-      "frage": "Welche Medikamente können abhängig machen, wenn man sie ohne ärztliche Begleitung länger einnimmt?",
+      "frage": "Eine Person nimmt verschriebene Schlaf- oder Beruhigungsmittel länger ein als vorgesehen. Was ist zu beachten?",
       "optionen": [
-        "Keine, Medikamente sind grundsätzlich nie riskant",
-        "Manche Beruhigungs-, Schlaf- und Schmerzmittel",
-        "Nur Tropfen für die Augen und Nasensprays",
-        "Nur Vitamintabletten und Mineralstoffpräparate"
+        "Bei verschriebenen Arzneimitteln ist Abhängigkeit grundsätzlich ausgeschlossen.",
+        "Manche dieser Arzneimittel haben Abhängigkeitspotenzial; Einnahme und Änderungen fachlich besprechen.",
+        "Abhängigkeitspotenzial hängt ausschließlich von der Rezeptpflicht ab."
       ],
       "richtig": [
         1
       ],
-      "erklaerung": "Auch Arzneimittel können Abhängigkeit auslösen, vor allem manche Beruhigungs-, Schlaf- und Schmerzmittel. Sie sollten nur nach ärztlicher Anweisung genommen werden.",
+      "erklaerung": "Auch zugelassene Arzneimittel können abhängig machen.",
       "quelle": {
         "name": "Bundesinstitut für Öffentliche Gesundheit (Informationen zu Sucht und Drogen)",
         "url": "https://www.bioeg.de/"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     }
   ]
 };
