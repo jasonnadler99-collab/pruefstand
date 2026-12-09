@@ -59,7 +59,7 @@
   function norm(s){return String(s).trim().toLocaleLowerCase('de-DE').replace(/\s+/g,' ');}
   function complete(i){var q=D.fragen[i],a=st.answers[i];return q.typ==='order'?a.length===q.richtig.length&&Array.from(a).every(Number.isInteger)&&new Set(a).size===a.length:q.typ==='gap'?!!(a[0]&&String(a[0]).trim()):a.length>0;}
   function correct(q,a){if(q.typ==='gap')return (q.akzeptiert||[q.optionen[q.richtig[0]]]).some(function(x){return norm(x)===norm(a[0]);});if(q.typ==='order')return a.length===q.richtig.length&&Array.from(a).every(function(x,i){return x===q.richtig[i];});return sameSet(a,q.richtig);}
-  function updateAnswerStatus(i){var sz=document.getElementById('statusZeile');if(sz)sz.replaceWith(statusLine());var chip=root.querySelector('[data-chip="'+(i+1)+'"]');if(chip){chip.className='chip '+(complete(i)?'beantwortet':'offen')+' aktuell';chip.setAttribute('aria-label','Frage '+(i+1)+', '+(complete(i)?'beantwortet':'offen')+', aktuelle Frage');}}
+  function updateAnswerStatus(i){var bar=root.querySelector('.balken');if(bar){var done=answeredCount();bar.setAttribute('aria-valuenow',String(done));var fill=bar.querySelector('i');if(fill)fill.style.width=Math.round(done/N*100)+'%';}var sz=document.getElementById('statusZeile');if(sz)sz.replaceWith(statusLine());var chip=root.querySelector('[data-chip="'+(i+1)+'"]');if(chip){chip.className='chip '+(complete(i)?'beantwortet':'offen')+' aktuell';chip.setAttribute('aria-label','Frage '+(i+1)+', '+(complete(i)?'beantwortet':'offen')+', aktuelle Frage');}}
   function clearFeedback(){var f=document.getElementById('lern-feedback');if(f)f.replaceChildren();}
   function timerNode(){return mode==='zeit'?h('p',{class:'clock'},'Restzeit: ',h('strong',{id:'quiz-clock'},'–')):null;}
   function sameSet(a, b) {
@@ -72,12 +72,19 @@
     return st.answers.filter(function(a,i){return complete(i);}).length;
   }
   function setView(nodes, focusSel) {
+    var initial=firstRender, before=st&&st.phase;
     root.innerHTML = '';
     append(root, nodes);
-    if (firstRender) { firstRender = false; return; } // beim Laden der Seite keinen Fokus verschieben
-    var f = root.querySelector(focusSel || '[data-focus]');
-    if (f) { f.setAttribute('tabindex', '-1'); f.focus({ preventScroll: false }); }
-    window.scrollTo(0, 0);
+    firstRender=false;
+    if(!initial&&root.animate&&!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)){
+      root.getAnimations&&root.getAnimations().forEach(function(a){a.cancel();});
+      root.animate([{opacity:.5,transform:'translateY(7px)'},{opacity:1,transform:'translateY(0)'}],{duration:180,easing:'ease-out'});
+    }
+    if(initial)return;
+    var f=root.querySelector(focusSel||'[data-focus]');
+    if(f){f.setAttribute('tabindex','-1');f.focus({preventScroll:true});}
+    var target=f||root;
+    if(target.getBoundingClientRect){var r=target.getBoundingClientRect();if(r.top<12||r.top>window.innerHeight-64)target.scrollIntoView({block:'start',behavior:'instant'});}
   }
   function onBeforeUnload(e) {
     if (st && (st.phase === 'frage' || st.phase === 'review')) {
@@ -91,20 +98,12 @@
   /* ---------- Ansichten ---------- */
   function viewIntro() {
     stopTimer(); st = null; D.fragen=pool.slice(); N=pool.length;
-    var mehr = D.fragen.some(isMulti);
     setView([
       h('div', { class: 'karte' },
         h('h2', { 'data-focus': '1' }, 'Bevor es losgeht'),
         D.beschreibung ? h('p', null, D.beschreibung) : null,
-        h('ul', { class: 'liste' },
-          h('li', null, h('strong', null, (D.id==='meister'?Math.min(N,100):N) + ' Fragen'), ' im Fragenpool; unterschiedliche Aufgabenformate.'),
-          mehr ? h('li', null, 'Bei manchen Fragen sind ', h('strong', null, 'mehrere Antworten'), ' richtig. Das steht dann ausdrücklich bei der Frage. Eine solche Frage zählt nur, wenn du genau die richtigen Antworten auswählst.') : null,
-          h('li', null, 'Jede Frage zählt 1 Punkt. Unbeantwortete Fragen zählen 0 Punkte und werden in der Auswertung extra angezeigt.'),
-          h('li', null, 'Im Lern- und Fehlertraining gibt es sofortige Rückmeldung. In anderen Modi erst am Ende.'),
-          h('li', null, 'Vor dem Abgeben gibt es eine Übersicht. Erst nach deiner Bestätigung bekommst du die Auswertung mit Erklärungen und Quellen.'),
-          h('li', null, 'Beim Neuladen geht der laufende Versuch verloren. Ergebnisse werden nur bei freiwillig aktiviertem Lernverlauf lokal gespeichert.')
-        ),
-        h('p', { class: 'klein' }, 'Dies ist ein Lern- und Übungstest. Das Ergebnis ist kein amtlicher Nachweis und ersetzt keine offizielle Prüfung.'),
+        h('p',{class:'quiz-meta'},h('strong',null,(D.id==='meister'?Math.min(N,100):N)+' Fragen'), ' · Wähle deinen Modus und starte.'),
+        h('a',{class:'klein',href:'index.html#ueber-pruefstand'},'So funktioniert Prüfstand'),
         h('div',{class:'mode-select'},h('label',{for:'quiz-mode'},'Modus auswählen'),h('select',{id:'quiz-mode',onchange:function(e){mode=e.target.value;}},Object.keys(modes).filter(function(k){return D.id!=='meister'||k==='pruefung'||k==='zeit';}).map(function(k){return h('option',{value:k,selected:k===mode?'selected':false},modes[k]);})),h('label',{for:'quiz-level'},'Schwierigkeitsauswahl (Fragen mit Einstufung)'),h('select',{id:'quiz-level'},h('option',{value:'alle'},'Alle Fragen'),h('option',{value:'grundlagen'},'Grundlagen'),h('option',{value:'anwendung'},'Anwendung'),h('option',{value:'vertiefung'},'Vertiefung'))),h('p',{class:'klein',id:'mode-error',role:'status'}),h('button', { type: 'button', class: 'btn', id: 'startBtn', onclick: startExam }, 'Prüfung starten')
       )
     ]);
@@ -173,11 +172,11 @@
       h('div', { class: 'quiz-kopf' },
         h('span', { class: 'frage-nr', 'data-focus': '1', id: 'frageNr' }, 'Frage ' + (i + 1) + ' von ' + N),
         statusLine(),mode==='zeit'?h('p',{class:'clock'},'Restzeit: ',h('strong',{id:'quiz-clock'},'–')):null),
-      h('div', { class: 'balken', role: 'presentation' }, h('i', { style: 'width:' + pctDone + '%' })),
+      h('div', { class: 'balken', role: 'progressbar','aria-label':'Beantwortete Fragen','aria-valuemin':'0','aria-valuemax':N,'aria-valuenow':answeredCount() }, h('i', { style: 'width:' + pctDone + '%' })),
       chips(),
       h('form', { class: 'frage', onsubmit: function (e) { e.preventDefault(); } },
         h('fieldset', null,
-          h('legend', { class: 'frage-text' }, q.frage), q.lernvariante?h('p',{class:'klein'},'Wiederholungsvariante zum Festigen des Wissens.'):null,
+          h('legend', { class: 'frage-text' }, q.frage), q.lernvariante?h('span',{class:'quiz-variant'},'Wiederholung'):null,
           q.visual ? h('div', { class: 'visual', role: 'img', 'aria-label': q.visualAlt || 'Abbildung zur Frage', html: null }) : null,
           q.typ==='gap'?h('p',{class:'multi-hinweis'},'Lückentext – gib deine Antwort ein.'):q.typ==='order'?h('p',{class:'multi-hinweis'},'Reihenfolge – verwende jede Antwort genau einmal.'):multi ? h('p', { class: 'multi-hinweis' }, 'Mehrere Antworten sind richtig: Wähle genau ' + q.richtig.length + ' Antworten aus.') : h('p', { class: 'multi-hinweis' }, q.typ==='tf'?'Richtig oder falsch?':'Wähle eine Antwort aus.'),
           custom||h('ul', { class: 'optionen' }, opts), (mode==='lernen'||mode==='fehler')?[h('button',{type:'button',class:'btn zweit',onclick:function(){feedback(i);}},'Antwort prüfen'),h('div',{id:'lern-feedback',class:'lern-feedback','aria-live':'polite'})]:null
@@ -210,15 +209,7 @@
       st.answers[i] = [oi];
     }
     clearFeedback();
-    // Nur Übersicht aktualisieren (Fokus bleibt auf der Antwort)
-    var sz = document.getElementById('statusZeile');
-    if (sz) { sz.replaceWith(statusLine()); }
-    var chip = root.querySelector('[data-chip="' + (i + 1) + '"]');
-    if (chip) {
-      var done = complete(i);
-      chip.className = 'chip ' + (done ? 'beantwortet' : 'offen') + ' aktuell';
-      chip.setAttribute('aria-label', 'Frage ' + (i + 1) + ', ' + (done ? 'beantwortet' : 'offen') + ', aktuelle Frage');
-    }
+    updateAnswerStatus(i);
   }
 
   function viewReview() {
@@ -301,8 +292,7 @@
           h('div', { class: 'r' }, h('b', { id: 'ergRichtig' }, String(r.richtig)), 'richtig'),
           h('div', { class: 'f' }, h('b', { id: 'ergFalsch' }, String(r.falsch)), 'falsch'),
           h('div', { class: 'o' }, h('b', { id: 'ergOffen' }, String(r.offen)), 'nicht beantwortet')),
-        h('p', { class: 'klein' }, 'Jede richtig beantwortete Frage zählt 1 Punkt, falsche und unbeantwortete Fragen zählen 0 Punkte. Das Ergebnis ist ein Lern- und Übungsergebnis und kein amtlicher Nachweis.' +
-          (passPercent !== null ? ' Die Grenze von ' + pct(passPercent) + ' % ist eine Einstellung dieser Übungsseite und keine amtliche Bestehensgrenze.' : '')),
+        h('div',{class:'result-meter',role:'progressbar','aria-label':'Erreichte Punktzahl','aria-valuemin':'0','aria-valuemax':r.max,'aria-valuenow':r.punkte},h('i',{style:'--result-width:'+r.prozent+'%'})),
         h('div', { class: 'nav-reihe' },
           h('button', { type: 'button', class: 'btn', id: 'neustartBtn', onclick: viewIntro }, 'Prüfung neu starten'),
           h('a', { class: 'btn zweit', href: 'pruefungen.html' }, 'Alle Prüfungen'),h('a',{class:'btn zweit',href:'dashboard.html'},'Mein Lernen'),h('button',{class:'btn zweit',type:'button',onclick:function(){window.print();}},'Ergebnis drucken / PDF'),h('button',{class:'btn zweit',type:'button',onclick:certificate},'Teilnahmebescheinigung'))
