@@ -1,4 +1,4 @@
-/* Prüfstand – Fragenkatalog mit überarbeiteten Fallfragen und plausiblen Antwortalternativen. */
+/* Prüfstand – überprüfte Fallfragen und plausible Antwortalternativen. */
 window.PS_TOPICS = [
   {
     "id": "erste-hilfe",
@@ -8,21 +8,22 @@ window.PS_TOPICS = [
     "fragen": [
       {
         "id": "erste-hilfe-v3-1",
-        "frage": "Welche Nummer rufst du bei einem lebensbedrohlichen Notfall in Deutschland?",
+        "frage": "Bei einem Unfall ist eine Person bewusstlos, ein anderer Passant hat lediglich eine leichte Schürfwunde. Welche Rufnummer ist für die bewusstlose Person richtig?",
         "optionen": [
           "112",
           "116117",
-          "115"
+          "110"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "112 erreicht Feuerwehr und Rettungsdienst.",
+        "erklaerung": "112 alarmiert Rettungsdienst und Feuerwehr bei lebensbedrohlichen Notfällen.",
         "quelle": {
           "name": "DRK – Bewusstlosigkeit und Erste Hilfe",
           "url": "https://www.kv-nr.drk.de/angebote/erste-hilfe/kleiner-lebensretter/bewusstlosigkeit.html"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v3-2",
@@ -83,21 +84,22 @@ window.PS_TOPICS = [
       },
       {
         "id": "erste-hilfe-v3-5",
-        "frage": "Was gilt bei einer gefährlichen Unfallstelle?",
+        "frage": "Nach einem Zusammenstoß liegt ein Verletzter auf der Fahrbahn, während noch Fahrzeuge vorbeifahren. Wie beginnst du mit der Hilfe?",
         "optionen": [
-          "Eigenschutz beachten und Hilfe alarmieren",
-          "Unüberlegt in den Verkehr laufen",
-          "Gefahren ignorieren"
+          "Sofort zur Person laufen und erst danach den Verkehr beobachten.",
+          "Zunächst die Person ohne Beachtung des Verkehrs von der Fahrbahn tragen.",
+          "Aus sicherer Position Hilfe alarmieren und die Unfallstelle soweit gefahrlos absichern."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Helfende dürfen sich nicht zusätzlich gefährden.",
+        "erklaerung": "Eigenschutz hat Vorrang; zusätzliche Gefährdungen müssen vermieden werden.",
         "quelle": {
           "name": "DRK – Bewusstlosigkeit und Erste Hilfe",
           "url": "https://www.kv-nr.drk.de/angebote/erste-hilfe/kleiner-lebensretter/bewusstlosigkeit.html"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v3-6",
@@ -120,39 +122,41 @@ window.PS_TOPICS = [
       },
       {
         "id": "erste-hilfe-v4-tf-0",
-        "frage": "Schnappatmung bei einem bewusstlosen Erwachsenen gilt als normale Atmung.",
+        "frage": "Bei der Atemkontrolle einer bewusstlosen Person hörst du einzelne unregelmäßige, geräuschvolle Atemzüge. Welche Einordnung ist richtig?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Das ist ausreichende Atmung für die stabile Seitenlage.",
+          "Die Atembeurteilung ist erst nach einer Pulsmessung möglich.",
+          "Das ist keine normale Atmung."
+        ],
+        "richtig": [
+          2
+        ],
+        "erklaerung": "Schnappatmung ist ein Zeichen eines möglichen Kreislaufstillstands.",
+        "quelle": {
+          "name": "DRK – Bewusstlosigkeit und Erste Hilfe",
+          "url": "https://www.kv-nr.drk.de/angebote/erste-hilfe/kleiner-lebensretter/bewusstlosigkeit.html"
+        },
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
+      },
+      {
+        "id": "erste-hilfe-v4-tf-1",
+        "frage": "Ein AED trifft ein, während du eine bewusstlose Person wiederbelebst. Wie nutzt ihr das Gerät zu zweit?",
+        "optionen": [
+          "Beide unterbrechen die Wiederbelebung, bis der AED vollständig vorbereitet ist.",
+          "Eine Person setzt die Herzdruckmassage fort, die andere bereitet den AED vor und folgt seinen Anweisungen.",
+          "Der AED wird erst nach mehreren Minuten Herzdruckmassage eingeschaltet."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Schnappatmung ist keine normale Atmung. Notruf und Wiederbelebung sind erforderlich.",
+        "erklaerung": "Unterbrechungen sollen möglichst kurz sein; der AED leitet die Anwendung an.",
         "quelle": {
           "name": "DRK – Bewusstlosigkeit und Erste Hilfe",
           "url": "https://www.kv-nr.drk.de/angebote/erste-hilfe/kleiner-lebensretter/bewusstlosigkeit.html"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
-      },
-      {
-        "id": "erste-hilfe-v4-tf-1",
-        "frage": "Ein AED gibt Anweisungen zur Anwendung.",
-        "optionen": [
-          "Richtig",
-          "Falsch"
-        ],
-        "richtig": [
-          0
-        ],
-        "erklaerung": "Befolge die Anweisungen des Geräts und der Leitstelle.",
-        "quelle": {
-          "name": "DRK – Bewusstlosigkeit und Erste Hilfe",
-          "url": "https://www.kv-nr.drk.de/angebote/erste-hilfe/kleiner-lebensretter/bewusstlosigkeit.html"
-        },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "erste-hilfe-v5-01",
@@ -179,18 +183,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Wann solltest du das Notrufgespräch beenden?",
+        "frage": "Du hast den Einsatzort und die Beschwerden am Telefon genannt. Die Leitstelle stellt weitere Fragen. Wie verhältst du dich?",
         "optionen": [
-          "Wenn die Leitstelle das Gespräch beendet oder es dir sagt.",
-          "Sofort nach dem Nennen der eigenen Telefonnummer."
+          "Das Gespräch beenden, sobald der Einsatzort bestätigt wurde.",
+          "In der Leitung bleiben, Rückfragen beantworten und Anweisungen befolgen.",
+          "Auflegen und nach einer Minute erneut anrufen, um die Entsendung zu kontrollieren."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Wenn die Leitstelle das Gespräch beendet oder es dir sagt.",
+        "erklaerung": "Die Leitstelle bestimmt, wann das Gespräch beendet werden kann.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-03",
@@ -198,18 +202,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Wozu dient ein AED?",
+        "frage": "Welche Funktion unterscheidet einen AED von einer gewöhnlichen Herzfrequenzanzeige?",
         "optionen": [
-          "Er kann bei bestimmten Herzrhythmusstörungen einen Stromimpuls abgeben und leitet Helfende an.",
-          "Er ersetzt grundsätzlich jede Herzdruckmassage."
+          "Er analysiert den Herzrhythmus und kann bei geeigneten Rhythmen zur Schockabgabe anleiten.",
+          "Er misst den Blutdruck und legt daraus die Drucktiefe fest.",
+          "Er erkennt ausschließlich, ob eine Person bewusstlos ist."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Er kann bei bestimmten Herzrhythmusstörungen einen Stromimpuls abgeben und leitet Helfende an.",
+        "erklaerung": "Ein AED analysiert den Herzrhythmus und unterstützt die Defibrillation.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-04",
@@ -217,18 +221,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Wie gehst du mit einem AED um, wenn das Gerät eine Analyse ankündigt?",
+        "frage": "Ein AED kündigt an, den Herzrhythmus zu analysieren. Welche Handlung ist während dieser Phase richtig?",
         "optionen": [
-          "Die Person während der Analyse nicht berühren.",
-          "Die Person während jeder Analyse schütteln."
+          "Die Herzdruckmassage während der gesamten Analyse unverändert fortsetzen.",
+          "Die Elektroden während der Analyse neu positionieren.",
+          "Die Herzdruckmassage kurz unterbrechen und sicherstellen, dass niemand die Person berührt."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Die Person während der Analyse nicht berühren.",
+        "erklaerung": "Bewegungen können die Analyse stören. Folge den Geräteanweisungen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-05",
@@ -236,18 +240,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Was ist bei einer stark blutenden Wunde eine wichtige Erste-Hilfe-Maßnahme?",
+        "frage": "Eine tiefe Wunde am Unterarm blutet stark, ein Fremdkörper steckt nicht darin. Was ist eine geeignete Sofortmaßnahme?",
         "optionen": [
-          "Mit geeigneter Wundauflage direkten Druck ausüben und Hilfe veranlassen.",
-          "Die Wunde absichtlich vergrößern."
+          "Den Arm ausschließlich hochhalten und die Blutung zunächst beobachten.",
+          "Mit einer geeigneten Auflage direkt Druck auf die Wunde ausüben und Hilfe holen.",
+          "Die Wunde vor der Blutstillung ausführlich mit Wasser reinigen."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Mit geeigneter Wundauflage direkten Druck ausüben und Hilfe veranlassen.",
+        "erklaerung": "Direkter Druck kann den Blutverlust begrenzen; bei schwerer Blutung ist schnelle Hilfe nötig.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-06",
@@ -255,18 +259,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Warum ist Eigenschutz bei einem Stromunfall entscheidend?",
+        "frage": "Eine Person berührt ein möglicherweise unter Spannung stehendes Elektrogerät. Was musst du vor dem direkten Kontakt klären?",
         "optionen": [
-          "Die Stromquelle kann auch Helfende gefährden.",
-          "Strom gefährdet nur die zuerst betroffene Person."
+          "Ob die Stromquelle gefahrlos abgeschaltet werden kann.",
+          "Ob die Person auf Ansprache reagiert, während du ihre Hand festhältst.",
+          "Ob das Gerät eine sichtbare Beschädigung am Gehäuse hat."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Die Stromquelle kann auch Helfende gefährden.",
+        "erklaerung": "Strom kann auch Helfende gefährden. Bei Hochspannung Abstand halten und Fachkräfte alarmieren.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-07",
@@ -274,18 +278,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Was ist bei einer großflächigen Verbrennung zu beachten?",
+        "frage": "Eine Person hat großflächige Verbrennungen am Oberkörper. Welche Priorität ist richtig?",
         "optionen": [
-          "Unterkühlung vermeiden und Notruf veranlassen.",
-          "Den gesamten Körper lange mit Eis kühlen."
+          "Den gesamten Oberkörper über längere Zeit mit kaltem Wasser kühlen.",
+          "Vor dem Notruf sämtliche verbrannte Kleidung von der Haut entfernen.",
+          "112 rufen, vor Auskühlung schützen und Anweisungen der Leitstelle befolgen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Unterkühlung vermeiden und Notruf veranlassen.",
+        "erklaerung": "Großflächiges Kühlen kann gefährliche Unterkühlung verursachen; festhaftende Kleidung nicht abreißen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-08",
@@ -293,18 +297,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Was hilft bei einer vermuteten Knochenverletzung?",
+        "frage": "Nach einem Sturz ist der Unterarm schmerzhaft verformt. Welche Hilfe ist sinnvoll?",
         "optionen": [
-          "Die verletzte Stelle möglichst ruhig halten und Hilfe organisieren.",
-          "Den Knochen eigenständig mit Gewalt einrenken."
+          "Den Arm vor der Ruhigstellung vorsichtig in die übliche Form bringen.",
+          "Den Arm in der vorgefundenen Stellung ruhig halten und medizinische Hilfe organisieren.",
+          "Die Beweglichkeit durch mehrmaliges Beugen und Strecken prüfen."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Die verletzte Stelle möglichst ruhig halten und Hilfe organisieren.",
+        "erklaerung": "Eine vermutete Fraktur soll nicht durch unnötige Bewegung verschlimmert werden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-09",
@@ -312,18 +316,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Wie reagierst du auf einen vermuteten Schlaganfall?",
+        "frage": "Eine Person spricht plötzlich undeutlich, ein Mundwinkel hängt. Die Symptome bestehen erst seit wenigen Minuten. Was ist richtig?",
         "optionen": [
-          "Sofort 112 alarmieren.",
-          "Bis zum nächsten Tag abwarten."
+          "112 rufen und den Beginn der Symptome mitteilen.",
+          "Zuerst einen regulären Hausarzttermin vereinbaren.",
+          "Abwarten, ob die Beschwerden nach einer Ruhepause verschwinden."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Sofort 112 alarmieren.",
+        "erklaerung": "Ein Schlaganfallverdacht ist ein zeitkritischer Notfall.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-10",
@@ -331,18 +335,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Was ist bei akuter schwerer Atemnot sinnvoll?",
+        "frage": "Eine ansprechbare Person hat plötzlich schwere Atemnot. Welche Maßnahme passt?",
         "optionen": [
-          "Notruf veranlassen und die betroffene Person unterstützen.",
-          "Sie gegen ihren Willen zu körperlicher Anstrengung zwingen."
+          "Die Person flach hinlegen, obwohl dadurch ihre Atemnot zunimmt.",
+          "Zunächst einen längeren Spaziergang zur Beurteilung der Belastbarkeit beginnen.",
+          "112 veranlassen und eine für die Person atemerleichternde Position unterstützen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Notruf veranlassen und die betroffene Person unterstützen.",
+        "erklaerung": "Schwere Atemnot erfordert rasche Hilfe; die Position soll die Atmung erleichtern.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-11",
@@ -350,18 +354,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Warum sollst du bei einem Krampfanfall keine Gegenstände in den Mund stecken?",
+        "frage": "Bei einem Krampfanfall schlägt eine Person unkontrolliert mit den Armen. Welche Maßnahme schützt sie?",
         "optionen": [
-          "Dadurch können zusätzliche Verletzungen entstehen.",
-          "Gegenstände verhindern grundsätzlich jede Verletzung."
+          "Die Arme und Beine mit mehreren Helfenden ruhigstellen.",
+          "Gefährliche Gegenstände entfernen und den Kopf möglichst schützen, ohne sie festzuhalten.",
+          "Den Mund mit einem weichen Gegenstand offenhalten."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Dadurch können zusätzliche Verletzungen entstehen.",
+        "erklaerung": "Festhalten oder Gegenstände im Mund können zusätzliche Verletzungen verursachen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-12",
@@ -369,18 +373,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Was machst du nach einem schweren Unfall mit unbekannter Lage?",
+        "frage": "Nach einem Unfall ist die Lage unübersichtlich und du weißt nicht, wie viele Menschen verletzt sind. Was meldest du?",
         "optionen": [
-          "Eigenschutz beachten, Hilfe holen und Anweisungen der Leitstelle folgen.",
-          "Alle verletzten Personen ohne Anlass umhertragen."
+          "Den Ort, die erkennbare Gefahr und die beobachtete Lage; Unbekanntes als solches benennen.",
+          "Eine geschätzte genaue Verletztenzahl ohne Hinweis auf Unsicherheit.",
+          "Nur die schwerste vermutete Verletzung, ohne den Unfallort zu beschreiben."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Eigenschutz beachten, Hilfe holen und Anweisungen der Leitstelle folgen.",
+        "erklaerung": "Die Leitstelle braucht verlässliche Angaben und kann gezielt nachfragen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-13",
@@ -388,18 +392,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Bei einem Notruf ist es wichtig, den Ort des Notfalls möglichst genau anzugeben.",
+        "frage": "Eine Person stürzt im Park. Du kennst nur den Parknamen, nicht die genaue Adresse. Wie verbesserst du die Ortsangabe beim Notruf?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Nur den Stadtteil nennen, damit die Leitstelle die Stelle selbst eingrenzt.",
+          "Den Notruf erst nach Ermittlung einer postalischen Hausnummer beginnen.",
+          "Eingang, Wegekreuzung oder Kartenposition nennen und Rückfragen beantworten."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Den Ort des Notfalls möglichst genau.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Auch Orientierungspunkte können helfen; der Notruf sollte nicht unnötig verzögert werden.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-14",
@@ -407,18 +411,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Ein Notrufgespräch sollte erst beendet werden, wenn die Leitstelle dazu auffordert.",
+        "frage": "Während des Notrufs verschlechtert sich der Zustand der verletzten Person. Was tust du?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Das Gespräch beenden und erst bei vollständiger Bewusstlosigkeit erneut anrufen.",
+          "Die Veränderung sofort der Leitstelle mitteilen und ihre Anweisungen beachten.",
+          "Die Änderung erst dem Rettungsdienst beim Eintreffen mitteilen."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Wenn die Leitstelle das Gespräch beendet oder es dir sagt.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Aktuelle Informationen helfen der Leitstelle, die Hilfe anzupassen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-15",
@@ -426,18 +430,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Ein AED ersetzt grundsätzlich die Herzdruckmassage bei einer Wiederbelebung.",
+        "frage": "Ein AED meldet, dass kein Schock empfohlen wird. Die Person reagiert nicht und atmet nicht normal. Was folgt?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die Wiederbelebung nach Geräteanweisung fortsetzen.",
+          "Die Person in die Seitenlage bringen, weil kein Schock notwendig ist.",
+          "Die Wiederbelebung einstellen und ausschließlich die Elektroden überwachen."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Er kann bei bestimmten Herzrhythmusstörungen einen Stromimpuls abgeben und leitet Helfende an.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Kein empfohlener Schock bedeutet nicht, dass der Kreislauf wieder funktioniert.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-16",
@@ -445,18 +449,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Während ein AED den Herzrhythmus analysiert, sollte man die betroffene Person schütteln.",
+        "frage": "Die Elektroden des AED sitzen korrekt. Das Gerät fordert alle auf, Abstand zu halten. Warum?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die Elektroden sollen sich durch Körperwärme selbst befestigen.",
+          "Der AED funktioniert nur, wenn die Helfenden mehrere Meter entfernt stehen.",
+          "Bei Analyse und Schockabgabe darf niemand die Person berühren."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Die Person während der Analyse nicht berühren.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Geräteanweisungen schützen vor Störungen und Risiken während der Schockabgabe.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-17",
@@ -464,18 +468,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Eine stark blutende Wunde sollte absichtlich vergrößert werden.",
+        "frage": "Der erste Verband einer stark blutenden Wunde ist durchblutet. Was ist bei fortgesetzter Blutung sinnvoll?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Den Verband vollständig entfernen und die Wunde ohne Druck beobachten.",
+          "Den Druck aufrechterhalten, weiteres Verbandmaterial ergänzen und Notfallhilfe veranlassen.",
+          "Den Druck lösen und ausschließlich auf eine Hochlagerung vertrauen."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Mit geeigneter Wundauflage direkten Druck ausüben und Hilfe veranlassen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Druck soll möglichst nicht unterbrochen werden; starke Blutung erfordert medizinische Hilfe.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-18",
@@ -483,18 +487,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Bei einem Stromunfall kann die Stromquelle Helfende nicht gefährden.",
+        "frage": "Ein Unfall ereignet sich an einer heruntergerissenen Stromleitung. Welche Vorgehensweise ist richtig?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Abstand halten, andere warnen und 112 rufen.",
+          "Die Leitung mit einem beliebigen trockenen Gegenstand beiseiteschieben.",
+          "Die verletzte Person sofort durch direkten Kontakt wegziehen."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Die Stromquelle kann auch Helfende gefährden.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Bei möglicherweise hoher Spannung kann bereits die Annäherung gefährlich sein.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-19",
@@ -502,18 +506,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Eine großflächige Verbrennung sollte durch langes Kühlen des gesamten Körpers mit Eis behandelt werden.",
+        "frage": "Bei einer großflächig verbrannten Person beginnen die Hände zu zittern und sie friert. Welche Gefahr muss berücksichtigt werden?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Eine ausschließlich lokale Hautreaktion ohne Einfluss auf den Körper.",
+          "Ein Hinweis darauf, dass weiteres Kühlen des gesamten Körpers nötig ist.",
+          "Unterkühlung zusätzlich zur Verbrennung."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Unterkühlung vermeiden und Notruf veranlassen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Großflächige Verbrennungen können den Wärmehaushalt erheblich beeinträchtigen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-20",
@@ -521,18 +525,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Eine vermutete Knochenverletzung sollte von Laien mit Gewalt eingerenkt werden.",
+        "frage": "Eine Person klagt nach einem Sturz über starke Schmerzen im Bein und möchte aufstehen. Was ist sinnvoll?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die Belastbarkeit durch einige Schritte erproben.",
+          "Sie bitten, die verletzte Stelle möglichst wenig zu bewegen, und Hilfe holen.",
+          "Das Bein unter Zug ausrichten, bevor Hilfe gerufen wird."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Die verletzte Stelle möglichst ruhig halten und Hilfe organisieren.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Unnötige Belastung kann eine Knochenverletzung verschlimmern.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-21",
@@ -540,18 +544,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Bei Verdacht auf einen Schlaganfall kann man grundsätzlich bis zum nächsten Tag abwarten.",
+        "frage": "Verdächtige Schlaganfallsymptome verschwinden nach wenigen Minuten wieder. Was ist angemessen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Trotzdem sofort 112 rufen.",
+          "Nur bei erneutem Auftreten einen Notruf erwägen.",
+          "Am Folgetag die Beschwerden bei einer Routineuntersuchung schildern."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Sofort 112 alarmieren.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Auch vorübergehende Symptome können auf einen dringenden Gefäßnotfall hindeuten.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-22",
@@ -559,18 +563,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Bei akuter schwerer Atemnot sollte man die betroffene Person zu körperlicher Anstrengung zwingen.",
+        "frage": "Bei einer Person mit schwerer Atemnot verschlechtert sich die Lage, wenn sie sich hinlegt. Welche Maßnahme ist sinnvoll?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die Rückenlage gegen ihren Wunsch beibehalten.",
+          "Die Person zum schnellen Gehen auffordern, um die Atmung anzuregen.",
+          "Eine atemerleichternde Position unterstützen und 112 alarmieren."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Notruf veranlassen und die betroffene Person unterstützen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Eine geeignete Position kann die Atemarbeit erleichtern; schwere Atemnot ist ein Notfall.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-23",
@@ -578,18 +582,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Gegenstände im Mund verhindern bei einem Krampfanfall zuverlässig Verletzungen.",
+        "frage": "Nach einem Krampfanfall reagiert die Person nicht, atmet aber normal. Was ist jetzt wichtig?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die Person sofort zum Aufstehen auffordern.",
+          "Stabile Seitenlage, Notruf beziehungsweise weitere Hilfe und Atemkontrolle.",
+          "Ihr etwas zu trinken geben, bevor sie vollständig wach ist."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Dadurch können zusätzliche Verletzungen entstehen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Bei Bewusstlosigkeit mit normaler Atmung gilt die Seitenlage und fortgesetzte Kontrolle.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-24",
@@ -597,18 +601,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Nach einem schweren Unfall sollte man alle Verletzten unabhängig von der Situation umhertragen.",
+        "frage": "Ein Verletzter liegt nach einem Sturz an einem sicheren Ort und klagt über Rückenschmerzen. Was ist angemessen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Unnötige Bewegungen vermeiden und nach Lage fachliche Hilfe alarmieren.",
+          "Ihn zur bequemeren Position ohne weitere Beurteilung aufsetzen.",
+          "Ihn allein zur Prüfung der Gehfähigkeit einige Meter laufen lassen."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Eigenschutz beachten, Hilfe holen und Anweisungen der Leitstelle folgen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Bei möglichen Wirbelsäulenverletzungen unnötige Bewegung vermeiden, sofern keine unmittelbare Gefahr besteht.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-25",
@@ -616,19 +620,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Eine Person ist ansprechbar, hat sich aber verletzt. Was fragst du zuerst?",
+        "frage": "Eine ansprechbare Person hat sich bei einem Sturz verletzt. Welche Frage hilft zunächst am meisten?",
         "optionen": [
-          "Ob sie Hilfe benötigt und was passiert ist.",
-          "Ob sie allein nach Hause fahren kann.",
-          "Welche Medikamente sie anderen empfehlen würde."
+          "Welche Erkrankungen hattest du in deiner gesamten Kindheit?",
+          "Wer soll deiner Ansicht nach die Unfallkosten übernehmen?",
+          "Wo hast du Schmerzen, was ist passiert und brauchst du Hilfe?"
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Ob sie Hilfe benötigt und was passiert ist.",
+        "erklaerung": "Aktuelle Beschwerden und der Unfallhergang helfen, die benötigte Hilfe einzuschätzen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-26",
@@ -636,19 +639,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Warum sind Einmalhandschuhe bei Kontakt mit Blut sinnvoll?",
+        "frage": "Bei der Versorgung einer blutenden Wunde trägst du Einmalhandschuhe. Welchen Schutz bieten sie hauptsächlich?",
         "optionen": [
-          "Sie vermindern direkten Kontakt mit Körperflüssigkeiten.",
-          "Sie ersetzen die Wundversorgung.",
-          "Sie machen einen Notruf überflüssig."
+          "Sie verhindern jede Übertragung unabhängig von Beschädigungen.",
+          "Sie verringern den direkten Kontakt mit Blut und anderen Körperflüssigkeiten.",
+          "Sie machen die anschließende Händehygiene überflüssig."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Sie vermindern direkten Kontakt mit Körperflüssigkeiten.",
+        "erklaerung": "Handschuhe reduzieren Kontakt, ersetzen aber keine Händehygiene.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-27",
@@ -656,19 +658,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Eine Person bekommt einen Krampfanfall. Wie schützt du sie vor zusätzlichen Verletzungen?",
+        "frage": "Ein Krampfanfall hält mehrere Minuten an. Welche Handlung ist sinnvoll?",
         "optionen": [
-          "Gefährliche Gegenstände in ihrer Nähe entfernen, soweit sicher möglich.",
-          "Ihre Bewegungen mit Gewalt festhalten.",
-          "Ihr einen Gegenstand zwischen die Zähne schieben."
+          "Die Dauer beobachten, vor Verletzungen schützen und bei anhaltendem Anfall den Notruf veranlassen.",
+          "Die Person festhalten, bis die Bewegungen aufhören.",
+          "Den Anfall durch Trinken oder Essen zu unterbrechen versuchen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Gefährliche Gegenstände in ihrer Nähe entfernen, soweit sicher möglich.",
+        "erklaerung": "Ein länger anhaltender Anfall kann ein Notfall sein; bei Unsicherheit 112 kontaktieren.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-28",
@@ -676,19 +677,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Eine bewusstlose Person atmet normal. Was kontrollierst du nach der Seitenlage regelmäßig?",
+        "frage": "Bei einer bewusstlosen Person in Seitenlage verändert sich die Atmung zu vereinzeltem Schnappen. Was musst du tun?",
         "optionen": [
-          "Ob sie weiterhin normal atmet.",
-          "Ob ihre Schuhe richtig sitzen.",
-          "Ob sie bereits allein aufstehen kann."
+          "Die Seitenlage beibehalten und erst bei völlig ausbleibender Atmung handeln.",
+          "Nur die Kopfposition ändern und den Rettungsdienst abwarten.",
+          "Die Person auf den Rücken bringen und sofort Wiederbelebung beginnen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Ob sie weiterhin normal atmet.",
+        "erklaerung": "Schnappatmung ist keine normale Atmung und erfordert Wiederbelebung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-29",
@@ -696,19 +696,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Was ist bei einem Notruf in einer fremden Straße hilfreich?",
+        "frage": "Bei einem Notruf in einer fremden Stadt kennt dein Handy die Kartenposition, du siehst außerdem ein Geschäft. Was meldest du?",
         "optionen": [
-          "Straßennamen, Hausnummer oder markante Orientierungspunkte nennen.",
-          "Die ungefähre Region als einzige Ortsangabe nennen.",
-          "Keine Angaben zum Standort machen."
+          "Nur die Entfernung von deinem Wohnort zum Unfall.",
+          "Beide verfügbaren Orientierungshilfen und die erkennbare Lage.",
+          "Ausschließlich den Namen des Geschäfts ohne Hinweis auf die Straße."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Straßennamen, Hausnummer oder markante Orientierungspunkte nennen.",
+        "erklaerung": "Mehrere konkrete Ortsinformationen können das Auffinden erleichtern.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-30",
@@ -716,19 +715,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Warum darf eine Person mit Bewusstseinsstörungen nicht einfach etwas trinken?",
+        "frage": "Eine verletzte Person ist benommen und bittet um Wasser. Welche Überlegung ist entscheidend?",
         "optionen": [
-          "Sie könnte sich verschlucken und Flüssigkeit einatmen.",
-          "Wasser verhindert grundsätzlich jede Wiederbelebung.",
-          "Trinken ist nach jedem Unfall verboten."
+          "Bei Bewusstseinsstörungen kann Flüssigkeit in die Atemwege gelangen.",
+          "Wasser ist unabhängig vom Bewusstsein immer die wichtigste Sofortmaßnahme.",
+          "Flüssigkeit ist ausschließlich bei sichtbaren Kopfverletzungen problematisch."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Sie könnte sich verschlucken und Flüssigkeit einatmen.",
+        "erklaerung": "Beeinträchtigtes Bewusstsein kann das sichere Schlucken erschweren.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-31",
@@ -736,19 +734,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Welche Aufgabe kann ein zweiter Helfer während einer Wiederbelebung übernehmen?",
+        "frage": "Du führst die Herzdruckmassage durch, eine zweite Person ist verfügbar. Wie kann sie dich am wirksamsten unterstützen?",
         "optionen": [
-          "Den Notruf unterstützen oder einen AED holen.",
-          "Die Wiederbelebung ohne Grund unterbrechen.",
-          "Die verletzte Person zum Aufstehen auffordern."
+          "Die Druckmassage zur Kontrolle regelmäßig ohne Anlass unterbrechen.",
+          "Die bewusstlose Person parallel aufsetzen, um die Atmung zu erleichtern.",
+          "Notruf und AED organisieren sowie bei Bedarf nach Anleitung ablösen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Den Notruf unterstützen oder einen AED holen.",
+        "erklaerung": "Aufgabenteilung hilft, die Wiederbelebung möglichst unterbrechungsarm fortzuführen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "erste-hilfe-v5-32",
@@ -756,19 +753,18 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Was ist bei einer schweren Verletzung bis zum Eintreffen des Rettungsdienstes sinnvoll?",
+        "frage": "Eine schwer verletzte Person wartet auf den Rettungsdienst und ist zunächst ansprechbar. Was ist deine Aufgabe bis dahin?",
         "optionen": [
-          "Bei der Person bleiben, ihren Zustand beobachten und Leitstellenanweisungen beachten.",
-          "Sie grundsätzlich allein lassen.",
-          "Sie zum Essen auffordern."
+          "Die Person allein lassen, sobald der Rettungswagen unterwegs ist.",
+          "Bei ihr bleiben, Zustandsänderungen beobachten und Leitstellenanweisungen befolgen.",
+          "Nur die ursprüngliche Verletzung beobachten, auch wenn sich ihr Bewusstsein verändert."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Bei der Person bleiben, ihren Zustand beobachten und Leitstellenanweisungen beachten.",
+        "erklaerung": "Der Zustand kann sich ändern; Betreuung und Beobachtung bleiben wichtig.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       }
     ]
   },
@@ -856,360 +852,326 @@ window.PS_TOPICS = [
       },
       {
         "id": "finanzen-v3-5",
-        "frage": "Warum ist eine Rücklage sinnvoll?",
+        "frage": "Du hast monatlich 65 € übrig und keine Rücklagen. Dein Kühlschrank fällt unerwartet aus. Welche Planung hätte das finanzielle Risiko am besten reduziert?",
         "optionen": [
-          "Für unvorhergesehene Ausgaben",
-          "Weil Rechnungen dann nicht mehr gelten",
-          "Weil man nie planen muss"
+          "Regelmäßig einen verfügbaren Teil für unerwartete notwendige Ausgaben zurücklegen.",
+          "Den gesamten Restbetrag für langfristig gebundene Freizeitverträge einsetzen.",
+          "Nur dann Geld zurücklegen, wenn bereits eine Reparatur ansteht."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Eine Rücklage schafft Spielraum bei unerwarteten Kosten.",
+        "erklaerung": "Ein Notgroschen dient unvorhersehbaren notwendigen Kosten.",
         "quelle": {
           "name": "Verbraucherzentrale – Haushaltsbuch",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "finanzen-v3-6",
-        "frage": "Welche Angaben helfen beim monatlichen Budget?",
+        "frage": "Deine Einnahmen schwanken, die Miete bleibt gleich und Lebensmittelkosten ändern sich. Welche Daten braucht eine belastbare Monatsplanung?",
         "optionen": [
-          "Einnahmen, feste und variable Ausgaben",
-          "Nur der Kontostand am Monatsanfang",
-          "Nur die Wunschliste"
+          "Nur den Kontostand am Monatsanfang und die Miete.",
+          "Nur den Durchschnitt der Einnahmen ohne bisherige Ausgaben.",
+          "Realistisch erwartete Einnahmen, Fixkosten, variable Ausgaben und fällige Rücklagen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Alle relevanten Geldflüsse gehören in die Übersicht.",
+        "erklaerung": "Eine vollständige Planung berücksichtigt Einnahmen und alle relevanten Ausgabengruppen.",
         "quelle": {
           "name": "Verbraucherzentrale – Haushaltsbuch",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "finanzen-v4-tf-0",
-        "frage": "Ein positiver Kontostand bedeutet immer, dass alle künftigen Rechnungen bezahlt werden können.",
+        "frage": "Auf dem Girokonto stehen 350 €. Eine Lastschrift über 300 € und eine Rechnung über 90 € werden morgen fällig. Welche Aussage trifft zu?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Nach der Lastschrift bleiben 50 € frei für die Rechnung.",
+          "Trotz positivem Kontostand fehlen 40 € zur Deckung beider Zahlungen.",
+          "Die 90 € sind erst im nächsten Budget zu berücksichtigen."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Anstehende Kosten müssen eingeplant werden.",
+        "erklaerung": "350 − 300 − 90 ergibt −40 €.",
         "quelle": {
           "name": "Verbraucherzentrale – Haushaltsbuch",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "finanzen-v4-tf-1",
-        "frage": "Auch kleine regelmäßige Ausgaben gehören ins Haushaltsbuch.",
+        "frage": "Du bezahlst an 20 Tagen im Monat je 3,50 € für Snacks. Wie stark beeinflusst das dein Monatsbudget?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "70 €",
+          "35 €",
+          "105 €"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Viele kleine Beträge können sich summieren.",
+        "erklaerung": "20 × 3,50 € ergeben 70 €.",
         "quelle": {
           "name": "Verbraucherzentrale – Haushaltsbuch",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "finanzen-v4-gap-0",
-        "frage": "Ein Jahresabo kostet 120 €. Welche monatliche Rücklage deckt es? (Betrag in Euro)",
+        "frage": "Eine Versicherung kostet 156 € jährlich, ein weiteres Abo 84 €. Welchen Betrag musst du monatlich für beide Jahresrechnungen zurücklegen?",
         "optionen": [
-          "10 €",
+          "13 €",
+          "24 €",
           "20 €"
         ],
         "richtig": [
-          0
+          2
         ],
-        "akzeptiert": [
-          "10",
-          "10 €"
-        ],
-        "erklaerung": "120 / 12 = 10 €.",
+        "erklaerung": "240 € geteilt durch zwölf Monate ergeben 20 €.",
         "quelle": {
           "name": "Verbraucherzentrale – Budgetplaner",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
         },
-        "typ": "gap",
+        "typ": "wahl",
         "schwierigkeit": "anwendung"
       },
       {
         "id": "finanzen-v4-gap-1",
-        "frage": "Du hast 350 € Rücklage und bezahlst 85 € Reparatur. Was bleibt? (Betrag in Euro)",
+        "frage": "Du hast 350 € Rücklagen. Eine Reparatur kostet 85 €, eine zweite notwendige Ausgabe 120 €. Welche Rücklage bleibt danach?",
         "optionen": [
           "265 €",
-          "275 €"
+          "145 €",
+          "205 €"
         ],
         "richtig": [
-          0
+          1
         ],
-        "akzeptiert": [
-          "265",
-          "265 €"
-        ],
-        "erklaerung": "350 − 85 = 265 €.",
+        "erklaerung": "350 − 85 − 120 ergibt 145 €.",
         "quelle": {
           "name": "Verbraucherzentrale – Budgetplaner",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
         },
-        "typ": "gap",
+        "typ": "wahl",
         "schwierigkeit": "anwendung"
       },
       {
         "id": "finanzen-v4-gap-2",
-        "frage": "Du sparst sechs Monate je 35 €. Wie viel hast du? (Betrag in Euro)",
+        "frage": "Du sparst sechs Monate je 35 €. Im dritten Monat legst du zusätzlich 45 € zurück, im fünften entnimmst du 20 €. Wie hoch ist der Endbetrag?",
         "optionen": [
-          "210 €",
-          "220 €"
+          "235 €",
+          "255 €",
+          "190 €"
         ],
         "richtig": [
           0
         ],
-        "akzeptiert": [
-          "210",
-          "210 €"
-        ],
-        "erklaerung": "6 × 35 = 210 €.",
+        "erklaerung": "6 × 35 + 45 − 20 ergibt 235 €.",
         "quelle": {
           "name": "Verbraucherzentrale – Budgetplaner",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
         },
-        "typ": "gap",
+        "typ": "wahl",
         "schwierigkeit": "anwendung"
       },
       {
         "id": "finanzen-v4-gap-3",
-        "frage": "Ein Produkt kostet 80 €, Rabatt 25 %. Was zahlst du? (Betrag in Euro)",
+        "frage": "Ein Artikel kostet 80 €. Erst werden 25 % Rabatt abgezogen, danach zusätzlich 5 € Gutschein. Wie viel zahlst du?",
         "optionen": [
           "60 €",
-          "70 €"
+          "56,25 €",
+          "55 €"
         ],
         "richtig": [
-          0
+          2
         ],
-        "akzeptiert": [
-          "60",
-          "60 €"
-        ],
-        "erklaerung": "80 − 20 = 60 €.",
+        "erklaerung": "80 × 0,75 − 5 = 55 €.",
         "quelle": {
           "name": "Verbraucherzentrale – Budgetplaner",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
         },
-        "typ": "gap",
+        "typ": "wahl",
         "schwierigkeit": "anwendung"
       },
       {
         "id": "finanzen-v4-gap-4",
-        "frage": "Ein Gerät kostet bar 300 €, in Raten insgesamt 336 €. Wie hoch sind die Mehrkosten? (Betrag in Euro)",
+        "frage": "Ein Gerät kostet sofort 300 €. Beim Ratenkauf fallen zwölf Raten zu 27 € und 12 € Gebühr an. Wie hoch sind die Mehrkosten?",
         "optionen": [
+          "24 €",
           "36 €",
-          "46 €"
+          "12 €"
         ],
         "richtig": [
-          0
+          1
         ],
-        "akzeptiert": [
-          "36",
-          "36 €"
-        ],
-        "erklaerung": "336 − 300 = 36 €.",
+        "erklaerung": "12 × 27 + 12 − 300 = 36 €.",
         "quelle": {
           "name": "Verbraucherzentrale – Budgetplaner",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
         },
-        "typ": "gap",
+        "typ": "wahl",
         "schwierigkeit": "anwendung"
       },
       {
         "id": "finanzen-v4-gap-5",
-        "frage": "Ein Vertrag kostet 18 € monatlich und einmalig 24 € Anschlusskosten. Wie viel kostet das erste Jahr? (Betrag in Euro)",
+        "frage": "Ein Vertrag kostet sechs Monate je 12 €, danach sechs Monate je 20 €, zusätzlich 24 € Anschlusskosten. Wie hoch sind die Kosten im ersten Jahr?",
         "optionen": [
-          "240 €",
-          "250 €"
+          "216 €",
+          "192 €",
+          "240 €"
         ],
         "richtig": [
           0
         ],
-        "akzeptiert": [
-          "240",
-          "240 €"
-        ],
-        "erklaerung": "12 × 18 + 24 = 240 €.",
+        "erklaerung": "72 + 120 + 24 = 216 €.",
         "quelle": {
           "name": "Verbraucherzentrale – Budgetplaner",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
         },
-        "typ": "gap",
-        "schwierigkeit": "vertiefung"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "finanzen-v4-gap-6",
-        "frage": "Einnahmen 760 €, Fixkosten 590 €, notwendige weitere Ausgaben 190 €. Wie groß ist das Defizit? (Betrag in Euro)",
+        "frage": "Du hast 760 € Einnahmen, 590 € Fixkosten, 190 € notwendige variable Ausgaben und möchtest 25 € sparen. Wie groß wäre das Defizit mit Sparziel?",
         "optionen": [
           "20 €",
-          "30 €"
+          "5 €",
+          "45 €"
         ],
         "richtig": [
-          0
+          2
         ],
-        "akzeptiert": [
-          "20",
-          "20 €"
-        ],
-        "erklaerung": "590 + 190 − 760 = 20 €.",
+        "erklaerung": "590 + 190 + 25 − 760 = 45 €.",
         "quelle": {
           "name": "Verbraucherzentrale – Budgetplaner",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
         },
-        "typ": "gap",
-        "schwierigkeit": "vertiefung"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "finanzen-v4-gap-7",
-        "frage": "Du willst 180 € in neun Monaten ansparen. Wie viel monatlich? (Betrag in Euro)",
+        "frage": "Du möchtest in neun Monaten 270 € ansparen und hast bereits 90 €. Wie viel musst du jeden Monat zusätzlich zurücklegen?",
         "optionen": [
+          "30 €",
           "20 €",
-          "30 €"
+          "10 €"
         ],
         "richtig": [
-          0
+          1
         ],
-        "akzeptiert": [
-          "20",
-          "20 €"
-        ],
-        "erklaerung": "180 / 9 = 20 €.",
+        "erklaerung": "180 € Restbedarf geteilt durch neun ergibt 20 €.",
         "quelle": {
           "name": "Verbraucherzentrale – Budgetplaner",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
         },
-        "typ": "gap",
-        "schwierigkeit": "vertiefung"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "finanzen-v4-gap-8",
-        "frage": "Eine Stromnachzahlung von 150 € steht an. Du hast 90 € dafür zurückgelegt. Wie viel fehlt? (Betrag in Euro)",
+        "frage": "Eine Stromnachzahlung beträgt 150 €. Du hast 90 € zurückgelegt und kannst bis zur Fälligkeit noch 35 € sparen. Wie viel fehlt dann?",
         "optionen": [
+          "25 €",
           "60 €",
-          "70 €"
+          "35 €"
         ],
         "richtig": [
           0
         ],
-        "akzeptiert": [
-          "60",
-          "60 €"
-        ],
-        "erklaerung": "150 − 90 = 60 €.",
+        "erklaerung": "150 − 90 − 35 = 25 €.",
         "quelle": {
           "name": "Verbraucherzentrale – Budgetplaner",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
         },
-        "typ": "gap",
-        "schwierigkeit": "vertiefung"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "finanzen-v4-gap-9",
-        "frage": "Einnahmen 820 € und 65 €, Ausgaben 720 €. Wie viel bleibt? (Betrag in Euro)",
+        "frage": "Deine Einnahmen betragen 820 € und 65 €. Die laufenden Ausgaben liegen bei 720 €, zusätzlich wird ein Jahresbeitrag von 120 € fällig. Was bleibt im betreffenden Monat?",
         "optionen": [
           "165 €",
-          "175 €"
+          "55 €",
+          "45 €"
         ],
         "richtig": [
-          0
+          2
         ],
-        "akzeptiert": [
-          "165",
-          "165 €"
-        ],
-        "erklaerung": "820 + 65 − 720 = 165 €.",
+        "erklaerung": "820 + 65 − 720 − 120 = 45 €.",
         "quelle": {
           "name": "Verbraucherzentrale – Budgetplaner",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
         },
-        "typ": "gap",
-        "schwierigkeit": "vertiefung"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "finanzen-v4-gap-10",
-        "frage": "Eine Ausgabe von 15 € fällt jeden Monat an. Wie viel kostet sie in zwei Jahren? (Betrag in Euro)",
+        "frage": "Ein Abo kostet zwölf Monate je 15 €, danach zwölf Monate je 19 €. Wie hoch sind die Gesamtkosten in zwei Jahren?",
         "optionen": [
           "360 €",
-          "370 €"
+          "408 €",
+          "456 €"
         ],
         "richtig": [
-          0
+          1
         ],
-        "akzeptiert": [
-          "360",
-          "360 €"
-        ],
-        "erklaerung": "24 × 15 = 360 €.",
+        "erklaerung": "180 + 228 = 408 €.",
         "quelle": {
           "name": "Verbraucherzentrale – Budgetplaner",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
         },
-        "typ": "gap",
-        "schwierigkeit": "vertiefung"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "finanzen-v4-gap-11",
-        "frage": "Ein Einkauf über 72 € wird unter drei Personen gleich aufgeteilt. Wie hoch ist der Anteil? (Betrag in Euro)",
+        "frage": "Drei Personen teilen einen Einkauf über 72 € gleichmäßig. Eine Person hat zusätzlich bereits 9 € für gemeinsame Zutaten bezahlt. Wie viel muss sie von den beiden anderen insgesamt erhalten, wenn sie auch die 72 € vollständig ausgelegt hat?",
         "optionen": [
-          "24 €",
-          "34 €"
+          "54 €",
+          "48 €",
+          "27 €"
         ],
         "richtig": [
           0
         ],
-        "akzeptiert": [
-          "24",
-          "24 €"
-        ],
-        "erklaerung": "72 / 3 = 24 €.",
+        "erklaerung": "Gesamtkosten 81 €, Anteil pro Person 27 €. Die anderen schulden zusammen 54 €.",
         "quelle": {
           "name": "Verbraucherzentrale – Budgetplaner",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
         },
-        "typ": "gap",
-        "schwierigkeit": "vertiefung"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "finanzen-v4-order",
-        "frage": "Ordne die Schritte einer Budgetplanung.",
+        "frage": "Du erstellst ein Budget und willst vermeiden, dass du bereits verplantes Geld ausgibst. Welche Reihenfolge ist sinnvoll?",
         "optionen": [
-          "Einnahmen ermitteln",
-          "Feste Verpflichtungen abziehen",
-          "Verfügbaren Betrag planen"
+          "Wunschausgaben festlegen, Rücklagen entnehmen, danach Einnahmen prüfen.",
+          "Kontostand als verfügbares Budget festlegen, Jahresrechnungen erst bei Fälligkeit erfassen.",
+          "Einnahmen erfassen, fällige Verpflichtungen und Rücklagen abziehen, Restbetrag verplanen."
         ],
         "richtig": [
-          0,
-          1,
           2
         ],
-        "erklaerung": "Erst Einnahmen, dann feste Kosten, zuletzt verfügbares Budget bestimmen.",
+        "erklaerung": "Verpflichtungen und Rücklagen müssen vor freien Ausgaben berücksichtigt werden.",
         "quelle": {
           "name": "Verbraucherzentrale – Budgetplaner",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
         },
-        "typ": "order",
-        "schwierigkeit": "vertiefung"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "finanzen-v5-01",
@@ -1217,18 +1179,18 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "Was bedeutet eine Rücklastschrift?",
+        "frage": "Eine autorisierte Lastschrift wird wegen fehlender Kontodeckung zurückgegeben. Welche Folge ist möglich?",
         "optionen": [
-          "Eine Lastschrift wurde zurückgegeben.",
-          "Ein Geldgeschenk wurde automatisch verbucht."
+          "Die Forderung erlischt mit der technischen Rückgabe.",
+          "Die ursprüngliche Forderung bleibt grundsätzlich bestehen; zusätzliche berechtigte Kosten können entstehen.",
+          "Die Zahlung wird automatisch in einen Dauerauftrag umgewandelt."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Eine Lastschrift wurde zurückgegeben.",
+        "erklaerung": "Eine Rücklastschrift beendet nicht die zugrunde liegende Zahlungspflicht.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "finanzen-v5-02",
@@ -1236,18 +1198,18 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "Was ist ein Dauerauftrag?",
+        "frage": "Du möchtest jeden Monat automatisch einen festen Betrag auf dein Sparkonto überweisen. Welche Zahlungsart passt?",
         "optionen": [
-          "Ein regelmäßig ausgeführter Überweisungsauftrag.",
-          "Eine automatische Löschung aller Verträge."
+          "Dauerauftrag",
+          "SEPA-Lastschriftmandat an einen Händler",
+          "Einmalige Kartenzahlung"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Ein regelmäßig ausgeführter Überweisungsauftrag.",
+        "erklaerung": "Ein Dauerauftrag führt regelmäßige Überweisungen nach Vorgabe aus.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "finanzen-v5-03",
@@ -1255,18 +1217,18 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "Was beschreibt ein Dispokredit?",
+        "frage": "Dein Girokonto hat 0 € Guthaben, aber einen eingeräumten Dispokredit über 300 €. Du zahlst 80 €. Was bedeutet das?",
         "optionen": [
-          "Einen vereinbarten Kreditrahmen auf dem Girokonto.",
-          "Ein kostenloses Guthaben ohne Rückzahlungspflicht."
+          "Du hast ein zusätzliches Guthaben von 220 € erworben.",
+          "Die Bank schenkt dir 80 € bis zum nächsten Gehalt.",
+          "Du nutzt 80 € des Kreditrahmens und kannst Zinsen schulden."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Einen vereinbarten Kreditrahmen auf dem Girokonto.",
+        "erklaerung": "Ein Dispo ist ein Kredit, kein Guthaben.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "finanzen-v5-04",
@@ -1274,18 +1236,18 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "Warum solltest du bei Ratenkäufen den Gesamtbetrag vergleichen?",
+        "frage": "Zwei Ratenangebote haben dieselbe Monatsrate, aber unterschiedliche Laufzeiten und Gebühren. Was ist für den Preisvergleich entscheidend?",
         "optionen": [
-          "Zinsen und Gebühren können den Kauf verteuern.",
-          "Nur die kleinste Rate entscheidet über die Gesamtkosten."
+          "Die Höhe der ersten Rate ohne Berücksichtigung der Laufzeit.",
+          "Die Summe aller Raten und zusätzlichen obligatorischen Kosten.",
+          "Der beworbene Barpreis, selbst wenn er nicht gezahlt wird."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Zinsen und Gebühren können den Kauf verteuern.",
+        "erklaerung": "Gesamtkosten berücksichtigen Laufzeit und Gebühren.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "finanzen-v5-05",
@@ -1293,18 +1255,18 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "Wofür ist ein Notgroschen da?",
+        "frage": "Du hast 250 € Notgroschen und 200 € für eine bereits geplante Jahresrechnung zurückgelegt. Eine ungeplante Reparatur kostet 180 €. Was ist nach Zahlung aus dem Notgroschen übrig?",
         "optionen": [
-          "Für unerwartete notwendige Ausgaben.",
-          "Damit alle Verpflichtungen automatisch entfallen."
+          "70 € Notgroschen und 200 € zweckgebundene Rücklage.",
+          "270 € frei verfügbares Geld ohne weitere Verpflichtung.",
+          "250 € Notgroschen und 20 € Rücklage für die Jahresrechnung."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Für unerwartete notwendige Ausgaben.",
+        "erklaerung": "Der Notgroschen sinkt um 180 €; die geplante Rücklage bleibt für die Rechnung reserviert.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "finanzen-v5-06",
@@ -1312,18 +1274,18 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "Was gehört zur Planung jährlicher Rechnungen?",
+        "frage": "Eine Versicherung von 360 € wird in sechs Monaten fällig. Bisher sind 90 € angespart. Welche monatliche Rücklage deckt den Rest?",
         "optionen": [
-          "Monatlich Geld für später fällige Zahlungen zurücklegen.",
-          "Jährliche Rechnungen aus dem Budget weglassen."
+          "30 €",
+          "60 €",
+          "45 €"
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Monatlich Geld für später fällige Zahlungen zurücklegen.",
+        "erklaerung": "270 € geteilt durch sechs ergibt 45 €.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "finanzen-v5-07",
@@ -1331,18 +1293,18 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "Was ist ein Fixkostenvergleich?",
+        "frage": "Mobilfunktarif A kostet 18 € monatlich ohne Anschlussgebühr. Tarif B kostet 15 € monatlich plus 48 € einmalig. Welche Variante ist nach zwölf Monaten günstiger?",
         "optionen": [
-          "Regelmäßige Kosten verschiedener Angebote vergleichen.",
-          "Nur Werbefarben vergleichen."
+          "B, um 36 €",
+          "A, um 12 €",
+          "Beide kosten gleich viel."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Regelmäßige Kosten verschiedener Angebote vergleichen.",
+        "erklaerung": "A kostet 216 €, B 228 €.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "finanzen-v5-08",
@@ -1350,18 +1312,18 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "Was ist bei unbekannten Zahlungsaufforderungen sinnvoll?",
+        "frage": "Du erhältst eine Mahnung eines unbekannten Unternehmens mit einer Zahlungsfrist. Was ist zuerst sinnvoll?",
         "optionen": [
-          "Absender und Forderung unabhängig prüfen.",
-          "Ungeprüft an die angegebene Kontonummer überweisen."
+          "Forderungsgrund und Absender unabhängig prüfen und fristgerecht reagieren.",
+          "Ungeprüft zahlen, weil eine Frist genannt wird.",
+          "Die Nachricht unabhängig von ihrem Inhalt löschen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Absender und Forderung unabhängig prüfen.",
+        "erklaerung": "Unbekannte Forderungen sollten geprüft, echte Fristen aber nicht ignoriert werden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "finanzen-v5-09",
@@ -1369,18 +1331,18 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "Was bedeutet ein negativer Saldo im Budget?",
+        "frage": "Ein Monatsbudget weist Einnahmen von 980 € und geplante Ausgaben von 1.040 € aus. Was zeigt der Saldo?",
         "optionen": [
-          "Die geplanten Ausgaben übersteigen die Einnahmen.",
-          "Die Einnahmen sind garantiert höher als die Ausgaben."
+          "Eine Rücklage von 60 €",
+          "Ein Defizit von 1.040 €",
+          "Ein Defizit von 60 €"
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Die geplanten Ausgaben übersteigen die Einnahmen.",
+        "erklaerung": "980 − 1.040 ergibt −60 €.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "finanzen-v5-10",
@@ -1388,18 +1350,18 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "Warum sind Zahlungsfristen wichtig?",
+        "frage": "Eine berechtigte Rechnung kann bis zum Fälligkeitsdatum nicht bezahlt werden. Was ist sinnvoll?",
         "optionen": [
-          "Verspätungen können zusätzliche Folgen verursachen.",
-          "Zahlungsfristen sind immer unverbindlich."
+          "Die Rechnung erst nach Eingang eines gerichtlichen Schreibens prüfen.",
+          "Frühzeitig Kontakt aufnehmen und eine mögliche Zahlungsvereinbarung klären.",
+          "Eine neue Rechnung mit demselben Betrag anfordern, um die Frist automatisch zu verlängern."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Verspätungen können zusätzliche Folgen verursachen.",
+        "erklaerung": "Frühe Kommunikation kann zusätzliche Kosten und weitere Folgen begrenzen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "finanzen-v5-11",
@@ -1407,18 +1369,18 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "Was prüfst du bei einem kostenlosen Probeabo?",
+        "frage": "Ein kostenloses 14-Tage-Probeabo geht danach in einen Vertrag zu 12 € monatlich über. Welche Angabe ist vor Abschluss besonders wichtig?",
         "optionen": [
-          "Kosten nach Ablauf und Kündigungsbedingungen.",
-          "Nur den Namen der App."
+          "Wann und auf welchem Weg eine Kündigung vor der Kostenpflicht möglich ist.",
+          "Nur der Preis während der kostenlosen Probephase.",
+          "Nur die Anzahl der Nutzerbewertungen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Kosten nach Ablauf und Kündigungsbedingungen.",
+        "erklaerung": "Kosten nach der Probephase und Kündigungsbedingungen beeinflussen die Verpflichtung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "finanzen-v5-12",
@@ -1426,18 +1388,18 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "Bei einer Rücklastschrift wird eine Lastschrift zurückgegeben.",
+        "frage": "Eine Rechnung wurde per Lastschrift eingezogen und anschließend zurückgebucht. Welche Position solltest du im Budget berücksichtigen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Nur die Gutschrift der Rückbuchung als freie Einnahme.",
+          "Den Rechnungsbetrag erst im nächsten Kalenderjahr.",
+          "Die weiterhin offene Forderung und gegebenenfalls berechtigte Zusatzkosten."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Eine Lastschrift wurde zurückgegeben.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Die Rückbuchung bedeutet nicht automatisch, dass die Forderung erledigt ist.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "finanzen-v5-13",
@@ -1445,18 +1407,18 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "Ein Dauerauftrag kann eine Überweisung regelmäßig automatisch ausführen.",
+        "frage": "Du überweist jeden Monat 25 € auf ein Sparkonto und möchtest den Betrag gelegentlich ändern. Welche Funktion eignet sich?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Ein unveränderbares Lastschriftmandat.",
+          "Ein anpassbarer Dauerauftrag.",
+          "Eine einmalige Überweisung ohne Wiederholung."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Ein regelmäßig ausgeführter Überweisungsauftrag.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Daueraufträge können üblicherweise angepasst oder beendet werden.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "finanzen-v5-14",
@@ -1464,18 +1426,18 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "Ein Dispokredit ist kostenloses Guthaben ohne Rückzahlungspflicht.",
+        "frage": "Ein Dispokredit von 200 € wird über mehrere Monate genutzt. Welche Aussage ist richtig?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Der geliehene Betrag muss zurückgezahlt werden; Zinsen können anfallen.",
+          "Nach drei Monaten wird der Kredit automatisch zu einer Rücklage.",
+          "Zinsen fallen ausschließlich an, wenn der Kreditrahmen überschritten wird."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Einen vereinbarten Kreditrahmen auf dem Girokonto.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Ein eingeräumter Dispo ist ein verzinslicher Kreditrahmen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "finanzen-v5-15",
@@ -1502,18 +1464,18 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "Ein Notgroschen hebt alle bestehenden Zahlungsverpflichtungen auf.",
+        "frage": "Du hast 300 € Notgroschen, aber nächste Woche eine fällige Rechnung von 110 €. Welche Aussage trifft zu?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die Rechnung muss trotz Rücklage bezahlt werden; du musst gegebenenfalls Geld dafür einplanen.",
+          "Die Rücklage setzt die Fälligkeit der Rechnung aus.",
+          "Der Notgroschen kann in voller Höhe als frei verfügbares Geld behandelt werden."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Für unerwartete notwendige Ausgaben.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Rücklagen ändern bestehende Zahlungsverpflichtungen nicht.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "finanzen-v5-17",
@@ -1521,18 +1483,18 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "Jährlich fällige Rechnungen sollten aus der Haushaltsplanung weggelassen werden.",
+        "frage": "In acht Monaten wird ein Jahresbeitrag von 192 € fällig. Bisher wurden keine Rücklagen gebildet. Welche Monatsrate ist nötig?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "16 €",
+          "32 €",
+          "24 €"
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Monatlich Geld für später fällige Zahlungen zurücklegen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "192 € geteilt durch acht Monate ergibt 24 €.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "finanzen-v5-18",
@@ -1540,18 +1502,18 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "Bei einem Fixkostenvergleich werden ausschließlich Werbefarben verglichen.",
+        "frage": "Tarif A kostet monatlich 10 € und 60 € einmalig. Tarif B kostet monatlich 14 € ohne Einmalkosten. Nach wie vielen Monaten sind die Gesamtkosten gleich?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "6 Monaten",
+          "15 Monaten",
+          "12 Monaten"
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Regelmäßige Kosten verschiedener Angebote vergleichen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "4 € monatliche Differenz gleichen nach 15 Monaten 60 € aus.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "finanzen-v5-19",
@@ -1559,18 +1521,18 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "Bei einer unbekannten Zahlungsaufforderung sollte man ohne Prüfung sofort überweisen.",
+        "frage": "Eine angebliche Zahlungsaufforderung enthält eine korrekte Kundennummer, aber eine neue Bankverbindung. Wie prüfst du sie?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Über einen selbst gewählten Kontaktweg des tatsächlichen Unternehmens.",
+          "Über die Telefonnummer ausschließlich in der verdächtigen Nachricht.",
+          "Durch eine kleine Testüberweisung an die neue Bankverbindung."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Absender und Forderung unabhängig prüfen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Bekannte Daten können missbraucht werden. Unabhängige Prüfung schützt vor Betrug.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       }
     ]
   },
@@ -1582,39 +1544,41 @@ window.PS_TOPICS = [
     "fragen": [
       {
         "id": "wohnung-v3-1",
-        "frage": "Was ist eine zentrale Pflicht des Mieters?",
+        "frage": "Du hast einen wirksamen Wohnraummietvertrag ohne besondere Zahlungsregelung. Welche Hauptpflicht übernimmst du als Mieter grundsätzlich?",
         "optionen": [
-          "Vereinbarte Miete zahlen",
-          "Alle Schäden am Haus unabhängig von Ursache bezahlen",
-          "Dem Vermieter das Konto überlassen"
+          "Das Eigentum an der Wohnung erwerben.",
+          "Die vereinbarte Miete entrichten.",
+          "Sämtliche Instandhaltung unabhängig von Ursache und Vertrag übernehmen."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Der Mietvertrag verpflichtet zur Zahlung der vereinbarten Miete.",
+        "erklaerung": "§ 535 BGB regelt insbesondere die Pflicht zur Mietzahlung.",
         "quelle": {
           "name": "BGB § 535",
           "url": "https://www.gesetze-im-internet.de/bgb/__535.html"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v3-2",
-        "frage": "Was muss der Vermieter grundsätzlich bereitstellen?",
+        "frage": "Die Heizung einer gemieteten Wohnung fällt ohne Verschulden des Mieters aus. Welche grundsätzliche Vermieterpflicht ist betroffen?",
         "optionen": [
-          "Eine zum vereinbarten Gebrauch geeignete Wohnung",
-          "Nur einen Schlüssel ohne nutzbare Wohnung",
-          "Kostenloses Internet in jedem Fall"
+          "Die Mietsache in einem zum vertragsgemäßen Gebrauch geeigneten Zustand erhalten.",
+          "Die Betriebskostenvorauszahlungen ohne Abrechnung erstatten.",
+          "Den Mietvertrag durch einen Kaufvertrag ersetzen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "§ 535 BGB beschreibt diese Hauptpflicht.",
+        "erklaerung": "§ 535 BGB verpflichtet grundsätzlich zur Erhaltung des vertragsgemäßen Zustands.",
         "quelle": {
           "name": "BGB § 535",
           "url": "https://www.gesetze-im-internet.de/bgb/__535.html"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v3-3",
@@ -1675,57 +1639,60 @@ window.PS_TOPICS = [
       },
       {
         "id": "wohnung-v3-6",
-        "frage": "Was solltest du vor einem Mietvertrag tun?",
+        "frage": "Zwei Wohnungen haben dieselbe Kaltmiete, aber unterschiedliche Nebenkosten und Vertragsbedingungen. Was solltest du vor der Unterschrift vergleichen?",
         "optionen": [
-          "Kosten und Vertragsbedingungen lesen",
-          "Ungelesen unterschreiben",
-          "Nur auf die Wohnungsbilder achten"
+          "Nur den Quadratmeterpreis der Kaltmiete.",
+          "Nur die Höhe der Kaution unabhängig von den laufenden Kosten.",
+          "Gesamtkosten, Mietbedingungen, Kaution und enthaltene Leistungen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Ein Vertrag schafft Verpflichtungen; bei Unklarheiten beraten lassen.",
+        "erklaerung": "Laufende und einmalige Kosten sowie Vertragsbedingungen sind gemeinsam zu berücksichtigen.",
         "quelle": {
           "name": "Verbraucherzentrale – Haushaltsbuch",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v4-tf-0",
-        "frage": "Eine Geldkaution für Wohnraum darf grundsätzlich höchstens drei Monatsmieten ohne ausgewiesene Betriebskosten betragen.",
+        "frage": "Die Monatsmiete setzt sich aus 500 € Nettokaltmiete und 180 € gesondert ausgewiesenen Betriebskosten zusammen. Der Vermieter fordert 2.040 € Geldkaution. Welche Aussage trifft grundsätzlich zu?",
         "optionen": [
-          "Richtig",
-          "Falsch"
-        ],
-        "richtig": [
-          0
-        ],
-        "erklaerung": "Das regelt § 551 BGB.",
-        "quelle": {
-          "name": "BGB § 535",
-          "url": "https://www.gesetze-im-internet.de/bgb/__535.html"
-        },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
-      },
-      {
-        "id": "wohnung-v4-tf-1",
-        "frage": "Miete und Strom sind immer gemeinsam im Mietpreis enthalten.",
-        "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die gesetzliche Höchstgrenze liegt bei 2.040 €.",
+          "Die gesetzliche Höchstgrenze liegt bei 1.500 €.",
+          "Die gesetzliche Höchstgrenze liegt bei 1.860 €."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Strom kann einen eigenen Vertrag und zusätzliche Kosten erfordern.",
+        "erklaerung": "Drei Monatsmieten ohne ausgewiesene Betriebskosten sind die grundsätzliche Obergrenze.",
         "quelle": {
           "name": "BGB § 535",
           "url": "https://www.gesetze-im-internet.de/bgb/__535.html"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
+      },
+      {
+        "id": "wohnung-v4-tf-1",
+        "frage": "Ein Mietvertrag nennt 650 € Warmmiete und sieht vor, dass der Haushaltsstrom separat beim Versorger bezahlt wird. Was muss der Mieter einplanen?",
+        "optionen": [
+          "Die Warmmiete zuzüglich der eigenen Stromkosten.",
+          "Nur die Warmmiete, weil Strom stets darin enthalten ist.",
+          "Nur die Stromkosten, weil die Warmmiete bereits den Stromvertrag ersetzt."
+        ],
+        "richtig": [
+          0
+        ],
+        "erklaerung": "Haushaltsstrom wird häufig getrennt abgerechnet; der Vertrag ist entscheidend.",
+        "quelle": {
+          "name": "BGB § 535",
+          "url": "https://www.gesetze-im-internet.de/bgb/__535.html"
+        },
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "wohnung-v5-01",
@@ -1733,18 +1700,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Wozu dient ein Wohnungsübergabeprotokoll?",
+        "frage": "Bei der Wohnungsübergabe entdeckst du Kratzer im Boden und eine beschädigte Steckdose. Warum sollten beide im Protokoll stehen?",
         "optionen": [
-          "Den Zustand bei Übergabe festhalten.",
-          "Die Miete automatisch auf null setzen."
+          "Damit jede spätere Forderung des Vermieters automatisch ausgeschlossen ist.",
+          "Damit der Mieter sämtliche späteren Reparaturen selbst übernehmen muss.",
+          "Damit der Zustand zum Übergabezeitpunkt nachvollziehbar dokumentiert ist."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Den Zustand bei Übergabe festhalten.",
+        "erklaerung": "Ein Protokoll ist ein Beweismittel, entscheidet aber nicht automatisch jeden Streit.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-02",
@@ -1771,18 +1738,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Was ist eine Betriebskostenvorauszahlung?",
+        "frage": "Du zahlst monatlich 140 € auf vereinbarte Betriebskosten. Nach Jahresende erhältst du eine Abrechnung. Welche Funktion haben die 140 €?",
         "optionen": [
-          "Eine Abschlagszahlung für vereinbarte Betriebskosten.",
-          "Eine einmalige Kaufzahlung für die Wohnung."
+          "Sie sind grundsätzlich eine endgültige Pauschale ohne Abrechnung.",
+          "Sie sind eine monatliche Rate auf die Mietkaution.",
+          "Sie sind Vorauszahlungen, die mit den abrechenbaren Kosten verrechnet werden."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Eine Abschlagszahlung für vereinbarte Betriebskosten.",
+        "erklaerung": "Vorauszahlungen werden grundsätzlich im Rahmen der Betriebskostenabrechnung verrechnet.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-04",
@@ -1790,18 +1757,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Was ist bei einem erkannten Wohnungsmangel sinnvoll?",
+        "frage": "Du bemerkst Wasserflecken an der Decke, deren Ursache du nicht kennst. Welche Reaktion ist sinnvoll?",
         "optionen": [
-          "Den Vermieter zeitnah informieren und den Mangel dokumentieren.",
-          "Den Mangel grundsätzlich verheimlichen."
+          "Den Fleck überstreichen und nur bei erneutem Auftreten melden.",
+          "Zustand dokumentieren und Vermieter oder Verwaltung zeitnah informieren.",
+          "Die Ursache selbst als Rohrbruch feststellen und die Wand öffnen."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Den Vermieter zeitnah informieren und den Mangel dokumentieren.",
+        "erklaerung": "Mängel sollten angezeigt werden; die Ursache kann fachlich geklärt werden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-05",
@@ -1809,18 +1776,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Wofür dient eine Hausratversicherung typischerweise?",
+        "frage": "Durch einen versicherten Leitungswasserschaden werden deine eigenen Möbel beschädigt. Welche Versicherung ist typischerweise einschlägig?",
         "optionen": [
-          "Zum Schutz versicherter beweglicher Haushaltsgegenstände gegen vereinbarte Gefahren.",
-          "Zur Bezahlung jeder beliebigen Rechnung."
+          "Hausratversicherung",
+          "Privathaftpflichtversicherung",
+          "Kfz-Haftpflichtversicherung"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Zum Schutz versicherter beweglicher Haushaltsgegenstände gegen vereinbarte Gefahren.",
+        "erklaerung": "Die Hausratversicherung schützt versicherte bewegliche Haushaltsgegenstände gegen vereinbarte Gefahren.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-06",
@@ -1828,18 +1795,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Was ist vor einer Wohnungsbesichtigung mit Geldforderungen ratsam?",
+        "frage": "Ein angeblicher Vermieter verlangt vor einer Besichtigung eine Reservierungszahlung und sendet nur einen Ausweisscan. Was ist sinnvoll?",
         "optionen": [
-          "Angebot und Identität sorgfältig prüfen und nicht unbedacht vorauszahlen.",
-          "Ohne Prüfung Geld an unbekannte Personen schicken."
+          "Die Zahlung leisten, da ein Ausweisscan die Berechtigung beweist.",
+          "Eine geringere Teilzahlung leisten, ohne die Berechtigung zu prüfen.",
+          "Identität und Berechtigung unabhängig überprüfen, bevor Geld gezahlt wird."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Angebot und Identität sorgfältig prüfen und nicht unbedacht vorauszahlen.",
+        "erklaerung": "Ausweiskopien können missbraucht werden; Zahlungsforderungen vor Besichtigungen sind ein Warnsignal.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-07",
@@ -1847,18 +1814,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Was bedeutet Kaltmiete?",
+        "frage": "Eine Wohnung wird für 510 € Nettokaltmiete, 90 € kalte Betriebskosten und 80 € Heizkosten angeboten. Was bezeichnet die Nettokaltmiete?",
         "optionen": [
-          "Miete ohne gesondert berechnete Betriebs- und Heizkosten.",
-          "Die Temperatur im Schlafzimmer."
+          "600 €",
+          "510 €",
+          "680 €"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Miete ohne gesondert berechnete Betriebs- und Heizkosten.",
+        "erklaerung": "Die Nettokaltmiete enthält hier weder die ausgewiesenen Betriebs- noch Heizkosten.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-08",
@@ -1866,18 +1833,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Was gehört zur Planung beim Einzug?",
+        "frage": "Du planst den Einzug mit 900 € Kaution, 620 € erster Monatsmiete und 350 € notwendiger Einrichtung. Wie hoch ist der Gesamtbedarf, wenn alle drei Beträge eingeplant werden?",
         "optionen": [
-          "Kaution, Einrichtung und laufende Kosten berücksichtigen.",
-          "Nur die erste Monatsmiete berücksichtigen."
+          "1.870 €",
+          "1.520 €",
+          "1.250 €"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Kaution, Einrichtung und laufende Kosten berücksichtigen.",
+        "erklaerung": "900 + 620 + 350 ergibt 1.870 €. Eine zulässige Kautionsratenzahlung kann die unmittelbare Belastung verringern.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-09",
@@ -1885,18 +1852,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Was ist ein sinnvoller Umgang mit einem neuen Mietvertrag?",
+        "frage": "Im Mietvertrag wird eine Kostenposition genannt, die im Exposé nicht enthalten war. Was ist vor der Unterschrift sinnvoll?",
         "optionen": [
-          "Alle Vertragsbestandteile und Kosten vor Unterschrift lesen.",
-          "Nur die erste Seite ansehen."
+          "Die Position ignorieren, weil das Exposé verbindlich alle Kosten festlegt.",
+          "Unterschreiben und davon ausgehen, dass Zusatzkosten stets unwirksam sind.",
+          "Die Position schriftlich klären und die Gesamtkosten neu berechnen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Alle Vertragsbestandteile und Kosten vor Unterschrift lesen.",
+        "erklaerung": "Vertragsinhalt und Kosten sollten vor Abschluss verstanden werden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-10",
@@ -1904,18 +1871,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Was machst du bei einem Rohrbruch?",
+        "frage": "Ein Rohr in deiner Wohnung ist undicht, Wasser läuft in den Raum. Was ist zuerst sinnvoll, sofern sicher möglich?",
         "optionen": [
-          "Wasserzufuhr soweit sicher stoppen und zuständige Hilfe informieren.",
-          "Den Wasserschaden absichtlich weiterlaufen lassen."
+          "Zunächst den gesamten Schaden fotografieren und danach die Wasserzufuhr prüfen.",
+          "Wasserzufuhr stoppen und zuständige Hilfe beziehungsweise Verwaltung informieren.",
+          "Den nächsten regulären Wartungstermin abwarten."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Wasserzufuhr soweit sicher stoppen und zuständige Hilfe informieren.",
+        "erklaerung": "Schnelles Begrenzen des Wasseraustritts kann Folgeschäden verhindern.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-11",
@@ -1923,18 +1890,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Warum lüftet man regelmäßig?",
+        "frage": "Nach dem Duschen ist die Luftfeuchtigkeit im Bad hoch. Warum ist gezieltes Lüften sinnvoll?",
         "optionen": [
-          "Um Feuchtigkeit abzuführen und die Raumluft auszutauschen.",
-          "Um die Heizkosten grundsätzlich zu verdoppeln."
+          "Feuchte Raumluft kann gegen trockenere Außenluft ausgetauscht werden.",
+          "Lüften ersetzt grundsätzlich jedes Heizen in der kalten Jahreszeit.",
+          "Feuchtigkeit verschwindet auch ohne Luftaustausch durch höhere Raumtemperatur vollständig."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Um Feuchtigkeit abzuführen und die Raumluft auszutauschen.",
+        "erklaerung": "Luftaustausch kann Feuchtigkeit abführen und Schimmelrisiken verringern.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-12",
@@ -1942,18 +1909,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Welche Gegenstände gehören nicht in die Toilette?",
+        "frage": "Du möchtest Feuchttücher entsorgen, die sich beim Spülen kaum auflösen. Welche Vorgehensweise ist sinnvoll?",
         "optionen": [
-          "Feuchttücher und andere Abfälle.",
-          "Normales Toilettenpapier ist grundsätzlich ebenso ungeeignet."
+          "Mit zusätzlichem Wasser in der Toilette herunterspülen.",
+          "Im Küchenabfluss entsorgen, weil dort mehr Wasser fließt.",
+          "In den Restmüll geben, sofern keine andere örtliche Vorgabe gilt."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Feuchttücher und andere Abfälle.",
+        "erklaerung": "Feuchttücher können Abwasserleitungen verstopfen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-13",
@@ -1961,18 +1928,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Ein Wohnungsübergabeprotokoll kann den Zustand der Wohnung bei Übergabe dokumentieren.",
+        "frage": "Der Vermieter erklärt nach deinem Auszug, ein Kratzer sei während deiner Mietzeit entstanden. Welche Unterlage hilft besonders bei der zeitlichen Einordnung?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die aktuelle Stromrechnung mit dem Verbrauchswert.",
+          "Das Übergabeprotokoll vom Einzug mit dokumentiertem Kratzer.",
+          "Die ursprüngliche Wohnungsanzeige ohne Angaben zum Boden."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Den Zustand bei Übergabe festhalten.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Eine datierte Zustandsdokumentation hilft bei der Abgrenzung vorhandener Schäden.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-14",
@@ -1980,18 +1947,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Zählerstände beim Einzug können als Ausgangspunkt für spätere Abrechnungen dienen.",
+        "frage": "Bei Einzug zeigt der Stromzähler 2.100 kWh, beim Auszug 2.860 kWh. Welcher Verbrauch entfällt auf diesen Zeitraum bei unverändertem Zähler?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "760 kWh",
+          "2.860 kWh",
+          "4.960 kWh"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Um den Ausgangsstand für Abrechnungen zu dokumentieren.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Der Verbrauch entspricht der Differenz beider Zählerstände.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-15",
@@ -1999,18 +1966,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Eine Betriebskostenvorauszahlung ist eine einmalige Kaufpreiszahlung für die Wohnung.",
+        "frage": "Du zahlst zwölf Monate je 100 € Betriebskostenvorauszahlung. Die ordnungsgemäße Abrechnung weist 1.080 € Kosten aus. Was ergibt sich?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "120 € Nachzahlung",
+          "Keine Verrechnung, weil Vorauszahlungen endgültig sind.",
+          "120 € Guthaben"
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Eine Abschlagszahlung für vereinbarte Betriebskosten.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "1.200 € Vorauszahlungen minus 1.080 € Kosten ergeben 120 € Guthaben.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-16",
@@ -2018,18 +1985,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Einen erkannten Wohnungsmangel sollte man dem Vermieter grundsätzlich verschweigen.",
+        "frage": "Du bemerkst Schimmel an einer Außenwand. Welche Information sollte eine Mängelanzeige enthalten?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Ausschließlich eine Vermutung über die Schuld des Vermieters.",
+          "Ort, Zeitpunkt, Ausmaß und gegebenenfalls Fotos des beobachteten Mangels.",
+          "Nur eine allgemeine Forderung nach einer Mietsenkung ohne Beschreibung."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Den Vermieter zeitnah informieren und den Mangel dokumentieren.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Eine konkrete Beschreibung ermöglicht Prüfung und Abhilfe.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-17",
@@ -2037,18 +2004,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Eine Hausratversicherung bezahlt jede beliebige private Rechnung.",
+        "frage": "Du beschädigst versehentlich den Laptop eines Besuchers. Welche Versicherung kommt bei einem versicherten Haftpflichtschaden typischerweise infrage?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Privathaftpflichtversicherung",
+          "Deine eigene Hausratversicherung",
+          "Deine Rechtsschutzversicherung als automatische Schadenersatzleistung"
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Zum Schutz versicherter beweglicher Haushaltsgegenstände gegen vereinbarte Gefahren.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Die Privathaftpflicht kann versicherte Schadenersatzansprüche Dritter abdecken.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-18",
@@ -2056,18 +2023,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Bei einem Wohnungsangebot sollte man Geldforderungen unbekannter Personen ohne Prüfung erfüllen.",
+        "frage": "Ein Wohnungsanbieter setzt dich unter Zeitdruck und fordert die Kaution über einen unbekannten Zahlungsdienst vor Vertragsabschluss. Was ist ratsam?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Einen kleinen Teil zahlen, um den Besichtigungstermin zu sichern.",
+          "Nur die Bewertungen des Zahlungsdienstes prüfen und dann bezahlen.",
+          "Nicht unter Druck zahlen und das Angebot unabhängig überprüfen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Angebot und Identität sorgfältig prüfen und nicht unbedacht vorauszahlen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Zeitdruck und Vorauszahlungen ohne gesicherte Vertragsgrundlage sind Warnzeichen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-19",
@@ -2075,18 +2042,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Der Begriff Kaltmiete beschreibt die Temperatur im Schlafzimmer.",
+        "frage": "In einer Anzeige stehen 470 € Kaltmiete und 160 € Nebenkosten. Welche Größe ist für die monatliche Wohnkostenplanung noch zusätzlich zu prüfen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Ob die Kaution statt der Kaltmiete monatlich berechnet wird.",
+          "Ob weitere Kosten wie Haushaltsstrom oder Internet separat anfallen.",
+          "Ob die Kaltmiete automatisch sämtliche Stromkosten abdeckt."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Miete ohne gesondert berechnete Betriebs- und Heizkosten.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Die ausgewiesene Miete umfasst nicht zwingend alle eigenen Wohnkosten.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-20",
@@ -2094,18 +2061,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Bei der Planung des Einzugs reicht es aus, ausschließlich die erste Monatsmiete zu berücksichtigen.",
+        "frage": "Du kannst eine Kaution von 900 € in drei zulässigen Teilzahlungen leisten. Die erste Miete beträgt 600 €, notwendige Einrichtung 250 €. Wie viel ist dafür zu Mietbeginn einzuplanen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "1.150 €",
+          "1.750 €",
+          "850 €"
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Kaution, Einrichtung und laufende Kosten berücksichtigen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "300 € erste Kautionsrate + 600 € Miete + 250 € Einrichtung.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-21",
@@ -2113,18 +2080,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Vor der Unterzeichnung eines Mietvertrags genügt es, nur dessen erste Seite zu lesen.",
+        "frage": "Du erhältst einen Mietvertrag mit Anlage zur Betriebskostenregelung. Was gehört zur Prüfung?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Nur die Unterschriftsseite prüfen, da Anlagen keine Bedeutung haben.",
+          "Nur die Kaltmiete prüfen, weil Betriebskosten gesetzlich immer gleich sind.",
+          "Auch die Anlage lesen und prüfen, welche Kosten vereinbart werden."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Alle Vertragsbestandteile und Kosten vor Unterschrift lesen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Anlagen können Bestandteil des Vertrags sein und die Kosten beeinflussen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-22",
@@ -2132,18 +2099,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Bei einem Rohrbruch sollte man den Wasserschaden absichtlich weiterlaufen lassen.",
+        "frage": "Wasser läuft aus einer Waschmaschine. Der Boden um eine Steckdose ist bereits nass. Welche Maßnahme berücksichtigt den Eigenschutz?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Den Stecker unmittelbar mit nassen Händen herausziehen.",
+          "Nasse elektrische Bereiche nicht berühren; Wasserzufuhr nur gefahrlos stoppen und Hilfe holen.",
+          "Das Gerät weiterlaufen lassen, bis das Programm endet."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Wasserzufuhr soweit sicher stoppen und zuständige Hilfe informieren.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Wasser in Verbindung mit Elektrizität kann lebensgefährlich sein.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-23",
@@ -2151,18 +2118,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Regelmäßiges Lüften dient grundsätzlich dazu, die Heizkosten zu verdoppeln.",
+        "frage": "An kalten Tagen sammelt sich Kondenswasser am Fenster. Welche Kombination hilft grundsätzlich bei der Feuchteregulierung?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Bedarfsgerecht stoßlüften und die Wohnung angemessen beheizen.",
+          "Fenster dauerhaft geschlossen halten und Räume stark auskühlen lassen.",
+          "Die feuchte Luft ausschließlich durch mehr Heizen ohne Lüftung beseitigen."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Um Feuchtigkeit abzuführen und die Raumluft auszutauschen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Heizen und Lüften wirken zusammen; bauliche Ursachen können eine fachliche Prüfung erfordern.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-24",
@@ -2170,18 +2137,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Normales Toilettenpapier ist für die Toilette grundsätzlich genauso ungeeignet wie Feuchttücher.",
+        "frage": "Im Abfluss treten wiederholt Verstopfungen auf. Welche Gewohnheit kann das Risiko senken?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Feuchttücher zusammen mit besonders viel Toilettenpapier spülen.",
+          "Abfälle zunächst zerkleinern und danach über den Abfluss entsorgen.",
+          "Feuchttücher und andere Abfälle im geeigneten Müll statt in der Toilette entsorgen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Feuchttücher und andere Abfälle.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Nicht ausreichend lösliche Abfälle können Leitungen belasten.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-25",
@@ -2189,19 +2156,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Ein Wohnungsangebot verlangt vor der ersten Besichtigung eine Überweisung. Was ist ratsam?",
+        "frage": "Eine Anzeige verspricht eine günstige Wohnung, verlangt aber vor der ersten Besichtigung eine Überweisung. Welcher Schritt ist sinnvoll?",
         "optionen": [
-          "Die Forderung und Identität des Anbieters unabhängig prüfen.",
-          "Das Geld als Zeichen guten Willens sofort überweisen.",
-          "Die Bankverbindung öffentlich verbreiten."
+          "Die Überweisung durchführen, wenn der Preis unter dem Durchschnitt liegt.",
+          "Anbieter und Verfügungsberechtigung unabhängig prüfen, bevor Geld fließt.",
+          "Die Zahlung durch einen privaten Geldtransfer ohne Rückholmöglichkeit absichern."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Die Forderung und Identität des Anbieters unabhängig prüfen.",
+        "erklaerung": "Ein günstiger Preis beweist keine Seriosität.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-26",
@@ -2209,19 +2175,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Du ziehst in eine Wohnung ein. Warum fotografierst du vorhandene Schäden?",
+        "frage": "Beim Einzug fotografierst du bereits vorhandene Schäden mit Datum und Raumangabe. Welchem Zweck dient das?",
         "optionen": [
-          "Um den Zustand bei der Übergabe nachvollziehbar zu dokumentieren.",
-          "Damit jede Reparatur automatisch kostenlos wird.",
-          "Damit der Mietvertrag unwirksam wird."
+          "Den Zustand bei Übergabe als möglichen Nachweis festhalten.",
+          "Die Pflicht zur Zahlung der Miete aufheben.",
+          "Alle zukünftigen Schäden automatisch dem Vermieter zuordnen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Um den Zustand bei der Übergabe nachvollziehbar zu dokumentieren.",
+        "erklaerung": "Dokumentation hilft, vorhandene von späteren Schäden abzugrenzen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-27",
@@ -2248,19 +2213,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Welche Ausgabe sollte bei der Wohnungsplanung als einmalig eingeordnet werden?",
+        "frage": "Welche Ausgabe ist im ersten Wohnmonat typischerweise einmalig statt laufend?",
         "optionen": [
-          "Der Kauf einer notwendigen Waschmaschine beim Einzug.",
-          "Die monatliche Miete.",
-          "Der monatliche Internetvertrag."
+          "Kauf eines benötigten Betts",
+          "Monatlicher Stromabschlag",
+          "Monatlicher Internetgrundpreis"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Der Kauf einer notwendigen Waschmaschine beim Einzug.",
+        "erklaerung": "Anschaffungen beim Einzug sind von laufenden Verpflichtungen zu unterscheiden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-29",
@@ -2268,19 +2232,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Du findest Feuchtigkeit an einer Wand. Was ist sinnvoll?",
+        "frage": "Du entdeckst erstmals Feuchtigkeit hinter einem Schrank und weißt nicht, ob die Ursache baulich ist. Was ist sinnvoll?",
         "optionen": [
-          "Den Zustand dokumentieren und den Vermieter informieren.",
-          "Die Stelle sofort überstreichen und verheimlichen.",
-          "Die Raumlüftung grundsätzlich einstellen."
+          "Sofort ausschließlich eigenes Lüftungsverhalten als Ursache festlegen.",
+          "Den Schaden vor einer Meldung vollständig überstreichen.",
+          "Dokumentieren, zeitnah melden und die Ursache fachlich klären lassen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Den Zustand dokumentieren und den Vermieter informieren.",
+        "erklaerung": "Feuchtigkeit kann unterschiedliche Ursachen haben; dokumentierte Meldung ermöglicht Klärung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-30",
@@ -2288,19 +2251,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Was solltest du mit einem Wohnungsübergabeprotokoll tun?",
+        "frage": "Du unterschreibst gemeinsam mit der Verwaltung das Übergabeprotokoll. Was solltest du zur späteren Nachvollziehbarkeit tun?",
         "optionen": [
-          "Eine Kopie behalten.",
-          "Es unmittelbar nach der Übergabe vernichten.",
-          "Es ohne Prüfung unterschreiben und abgeben."
+          "Nur die Seite mit deiner Unterschrift behalten.",
+          "Eine vollständige Kopie einschließlich Anlagen behalten.",
+          "Das Protokoll nach Zahlung der ersten Miete vernichten."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Eine Kopie behalten.",
+        "erklaerung": "Die vollständige Dokumentation kann später als Nachweis wichtig sein.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-31",
@@ -2308,19 +2270,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Wofür ist die private Haftpflichtversicherung grundsätzlich gedacht?",
+        "frage": "Ein Besucher verletzt sich durch einen von dir fahrlässig verursachten Vorfall. Welche Versicherung kann bei einem versicherten Schaden Ansprüche des Besuchers abdecken?",
         "optionen": [
-          "Für versicherte Ansprüche Dritter wegen von dir verursachter Schäden.",
-          "Für die Erstattung aller eigenen Möbelkäufe.",
-          "Für die automatische Zahlung deiner Miete."
+          "Privathaftpflichtversicherung",
+          "Hausratversicherung des Verursachers",
+          "Wohngebäudeversicherung des Vermieters"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Für versicherte Ansprüche Dritter wegen von dir verursachter Schäden.",
+        "erklaerung": "Die Privathaftpflicht betrifft versicherte Ansprüche Dritter.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "wohnung-v5-32",
@@ -2328,19 +2289,18 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Welche Angabe hilft bei der Planung der Stromkosten?",
+        "frage": "Dein Stromtarif kostet 12 € Grundpreis monatlich und 0,30 € je kWh. Du erwartest 1.200 kWh Jahresverbrauch. Wie hoch sind die geschätzten Jahreskosten?",
         "optionen": [
-          "Der erwartete Verbrauch und der vertragliche Preis.",
-          "Nur die Anzahl der Steckdosen.",
-          "Nur die Farbe des Stromzählers."
+          "360 €",
+          "372 €",
+          "504 €"
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Der erwartete Verbrauch und der vertragliche Preis.",
+        "erklaerung": "144 € Grundpreis plus 360 € Verbrauchskosten ergeben 504 €.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       }
     ]
   },
