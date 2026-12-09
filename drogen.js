@@ -1,4 +1,3 @@
-/* Prüfstand – redaktionell überarbeiteter Fragenkatalog. */
 window.PRUEFUNG = {
   "id": "drogen",
   "titel": "Drogen und Suchtmittel",
@@ -23,7 +22,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "–",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "dr02",
@@ -65,7 +64,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§§ 2, 3 KCanG",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "dr04",
@@ -86,7 +85,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 5 KCanG",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "dr05",
@@ -107,7 +106,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 5 Abs. 2 KCanG",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "dr06",
@@ -128,7 +127,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 29 BtMG",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "dr07",
@@ -149,7 +148,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "Gesetz zur Änderung des Neue-psychoaktive-Stoffe-Gesetzes",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "dr08",
@@ -170,7 +169,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "–",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "dr09",
@@ -212,7 +211,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "–",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "dr11",
@@ -233,7 +232,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "–",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "dr12",
@@ -275,7 +274,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "–",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "dr14",
@@ -296,7 +295,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "–",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "dr15",
@@ -338,7 +337,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 316 StGB",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "dr17",
@@ -380,7 +379,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "–",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "dr19",
@@ -422,7 +421,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "–",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "dr21",
