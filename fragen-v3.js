@@ -1,4 +1,4 @@
-/* Prüfstand – überprüfte Fallfragen und plausible Antwortalternativen. */
+/* Prüfstand – überarbeitete Fallfragen und plausible Antwortalternativen. */
 window.PS_TOPICS = [
   {
     "id": "erste-hilfe",
@@ -2729,18 +2729,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Alle Minderjährigen zwischen sieben und siebzehn Jahren sind uneingeschränkt geschäftsfähig.",
+        "frage": "Ein 15-Jähriger bestellt ohne Zustimmung ein Gerät auf Raten. Welche Einordnung trifft grundsätzlich zu?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Wirksamkeit kann von der Genehmigung seiner gesetzlichen Vertreter abhängen.",
+          "Der Vertrag ist allein durch die Bestellung wirksam.",
+          "Der Taschengeldparagraph macht sämtliche Ratenkäufe wirksam."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Beschränkte Geschäftsfähigkeit.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Beschränkte Geschäftsfähigkeit und noch offene Zahlungsverpflichtungen sind zu beachten.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-16",
@@ -2748,18 +2748,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Ein Kaufvertrag kann niemals eine Zahlungspflicht für den Käufer begründen.",
+        "frage": "Welche Hauptpflicht hat ein Käufer nach § 433 BGB?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Kaufgegenstand bis zur Zahlung versichern",
+          "Kaufpreis zahlen und Sache abnehmen",
+          "Kaufpreis und eine Kaution hinterlegen"
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Pflichten zur Übergabe und Kaufpreiszahlung.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Der Kaufvertrag verpflichtet den Käufer zur Zahlung und Abnahme.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-17",
@@ -2767,18 +2767,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Eigentum und Besitz sind im Zivilrecht identische Begriffe.",
+        "frage": "Du leihst dir ein Fahrrad. Welche rechtliche Stellung entsteht durch die Übergabe?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Eigentum ohne Besitz",
+          "Eigentum bis zur Rückgabe",
+          "Besitz ohne Eigentumsübergang"
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Eigentum ist die rechtliche Zuordnung einer Sache, Besitz die tatsächliche Sachherrschaft.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Die Leihe überträgt regelmäßig nur den Gebrauch, nicht das Eigentum.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-18",
@@ -2786,18 +2786,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Eine Mahnung ist eine automatische Schenkung.",
+        "frage": "Was kann eine Mahnung bei einer fälligen Forderung bewirken?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Unter den gesetzlichen Voraussetzungen Verzug begründen",
+          "Unmittelbar einen Vollstreckungstitel schaffen",
+          "Die Zahlungsforderung in eine Vertragsstrafe umwandeln"
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Eine Aufforderung zur Leistung.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Mahnung und gerichtlicher Vollstreckungstitel sind verschiedene Dinge.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-19",
@@ -2805,18 +2805,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Das Aufbewahren von Vertragsunterlagen hebt alle Vertragspflichten auf.",
+        "frage": "Du kündigst einen Vertrag. Welcher Nachweis hilft bei einem Streit über den Zugang?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Ein Screenshot der Vertragsüberschrift",
+          "Nachweis über den Zugang der Kündigung",
+          "Eine Kopie der letzten Rechnung"
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Sie können Absprachen und Verpflichtungen dokumentieren.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Der Zugang der Erklärung kann für die Wirksamkeit entscheidend sein.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-20",
@@ -2824,18 +2824,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Der Ablauf einer rechtlichen Frist ist grundsätzlich bedeutungslos.",
+        "frage": "Ein Schreiben setzt eine Frist ab Zustellung. Welche Information brauchst du für die Berechnung?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Nur das Ausstellungsdatum",
+          "Nur das Datum deiner Antwort",
+          "Zustelldatum und anzuwendende Fristenregelung"
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Ihr Ablauf kann rechtliche Folgen haben.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Fristbeginn und Berechnungsregeln richten sich nach dem konkreten Fall.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-21",
@@ -2843,18 +2843,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Unbelegte Kommentare in sozialen Medien sind eine zuverlässige Quelle für den aktuellen Wortlaut eines Bundesgesetzes.",
+        "frage": "Eine Rechtsfrage hängt von einer Gesetzesänderung ab. Welche Quelle ist maßgeblich?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Aktuelle Gesetzesfassung samt Übergangsvorschriften",
+          "Ältere Gesetzesfassung mit gleicher Überschrift",
+          "Meistgelesener privater Ratgeber"
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Auf Gesetze im Internet.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Rechtsänderungen können zeitlich gestaffelt wirksam werden.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-22",
@@ -2862,18 +2862,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Ein zivilrechtlicher Anspruch ist ein Wunsch, der niemals rechtlich durchsetzbar sein kann.",
+        "frage": "Was bedeutet Anspruch im Sinne des § 194 BGB?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Recht, eine fremde Sache tatsächlich zu besitzen",
+          "Recht, von einem anderen ein Tun oder Unterlassen zu verlangen",
+          "Recht, einen Vertrag ohne Zustimmung zu ändern"
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Das Recht, von jemand anderem ein Tun oder Unterlassen zu verlangen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Ansprüche richten sich auf ein Tun oder Unterlassen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-23",
@@ -2881,18 +2881,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Bei einem Online-Kauf sollte man alle Vertrags-Checkboxen ohne Lesen aktivieren.",
+        "frage": "Ein Online-Kauf bietet eine kostenpflichtige Zusatzleistung an. Was prüfst du vor Abschluss?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Nur den Grundpreis des Produkts",
+          "Nur die Dauer der gesetzlichen Gewährleistung",
+          "Preis und Bedingungen der Zusatzleistung"
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Preis und Vertragsbedingungen kontrollieren.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Zusatzleistungen können eigenständige Kosten verursachen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-24",
@@ -2900,18 +2900,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Ein allgemeines Rechtsquiz liefert immer dieselbe verbindliche Einzelfallentscheidung wie eine individuelle Rechtsberatung.",
+        "frage": "Zwei Verträge haben unterschiedliche Kündigungsklauseln. Weshalb kann eine Musterlösung unzureichend sein?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Vertragswortlaut und gesetzliche Vorgaben können das Ergebnis beeinflussen.",
+          "Verträge derselben Produktgruppe müssen gleich behandelt werden.",
+          "Nur der Zeitpunkt der Unterschrift entscheidet."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Sie berücksichtigt den konkreten Einzelfall.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Eine rechtliche Bewertung hängt vom konkreten Sachverhalt ab.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-25",
@@ -3519,18 +3519,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Ein kurzer Videoausschnitt zeigt garantiert das gesamte Ereignis.",
+        "frage": "Ein Video beginnt mitten in einem Streit. Was belegt es über dessen Beginn?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die zuerst sichtbare Person hat ihn ausgelöst.",
+          "Ohne weiteren Kontext nicht zuverlässig, wer ihn ausgelöst hat.",
+          "Der lautere Beteiligte hat ihn ausgelöst."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Wichtiger Kontext kann fehlen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Ein Ausschnitt kann wesentliche Vorgeschichte auslassen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-16",
@@ -3538,18 +3538,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Ein Deepfake ist grundsätzlich eine amtlich bestätigte Originalaufnahme.",
+        "frage": "Was unterscheidet einen Deepfake von einem unveränderten Original?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die Auflösung der Datei ist grundsätzlich niedriger.",
+          "Die Datei wurde lediglich in ein anderes Format konvertiert.",
+          "Synthetisch erzeugte oder manipulierte Inhalte können authentisch erscheinen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Künstlich erzeugtes oder manipuliertes Bild-, Video- oder Audiomaterial.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Deepfakes verändern oder erzeugen überzeugend wirkende Medieninhalte.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-17",
@@ -3557,18 +3557,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Die Anzahl der Emojis unter einem Bild reicht aus, um seine Herkunft zu überprüfen.",
+        "frage": "Ein Foto wird mit verschiedenen Ortsangaben geteilt. Welche Prüfung hilft?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Frühere Fundstellen durch Rückwärtssuche suchen.",
+          "Die Zahl der Aufrufe vergleichen.",
+          "Die Dateigröße der Beiträge vergleichen."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Die Herkunft und andere Veröffentlichungen prüfen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Frühere Veröffentlichungen können den ursprünglichen Kontext zeigen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-18",
@@ -3576,18 +3576,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Personalisierte Werbung berücksichtigt niemals Daten oder Interessen.",
+        "frage": "Nach einer Produktsuche erscheinen ähnliche Anzeigen. Welche Erklärung ist möglich?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Anzeigen werden ausschließlich nach Uhrzeit ausgewählt.",
+          "Nutzungsdaten oder abgeleitete Interessen beeinflussen die Auswahl.",
+          "Der Werbende muss deinen Namen persönlich kennen."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Werbung, die unter anderem an vermutete Interessen angepasst ist.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Personalisierung kann auf verschiedenen Nutzungsdaten beruhen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-19",
@@ -3595,18 +3595,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Eine Produktempfehlung kann grundsätzlich nicht durch finanzielle Interessen beeinflusst sein.",
+        "frage": "Ein Rezensent erhält Provision für Käufe über seinen Link. Was folgt daraus?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die Bewertung ist dadurch nachweislich falsch.",
+          "Die Provision garantiert eine unabhängige Prüfung.",
+          "Ein mögliches wirtschaftliches Interesse ist bei der Bewertung zu berücksichtigen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Eigene Vorteile können die Empfehlung beeinflussen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Ein Interessenkonflikt ist kein Beweis einer Falschaussage.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-20",
@@ -3614,18 +3614,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Hasskommentare gegen eine Person sollte man möglichst weit verbreiten.",
+        "frage": "Eine beleidigende Nachricht soll als Beleg dienen. Wie vermeidest du weitere Verbreitung?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Beleg privat sichern und gegebenenfalls melden.",
+          "Den vollständigen Inhalt öffentlich zur Diskussion stellen.",
+          "Den Inhalt an möglichst viele Gruppen weiterleiten."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Nicht verstärken, melden und Unterstützung anbieten.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Beweissicherung muss nicht öffentlich erfolgen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-21",
@@ -3633,18 +3633,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "KI-generierte Zitate können ohne Überprüfung als authentisch übernommen werden.",
+        "frage": "Eine KI schreibt einem Autor ein Zitat zu. Was ist vor der Übernahme erforderlich?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die Antwort von einer zweiten KI bestätigen lassen.",
+          "Den Wortlaut in einer überprüfbaren Originalquelle finden.",
+          "Den Satzbau mit anderen Texten des Autors vergleichen."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Originalquelle und Wortlaut überprüfen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Sprachliche Plausibilität ersetzt keinen Quellenbeleg.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-22",
@@ -3652,18 +3652,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Ein Impressum beweist automatisch, dass jeder Beitrag einer Website richtig ist.",
+        "frage": "Eine Website hat ein Impressum. Welche Aussage ist dadurch belegt?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Jeder Artikel ist von einer unabhängigen Stelle geprüft.",
+          "Alle Inhalte sind wissenschaftlich abgesichert.",
+          "Verantwortliche sind benannt; die Richtigkeit des Artikels ist damit nicht bewiesen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Es kann Hinweise auf Verantwortliche eines Angebots geben.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Ein Impressum dient der Zuordnung, nicht dem Faktencheck.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-23",
@@ -3671,18 +3671,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Clickbait ist eine amtliche Auszeichnung für geprüfte Informationen.",
+        "frage": "Eine Überschrift verspricht eine Enthüllung, die der Artikel nicht liefert. Welches Muster liegt nahe?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Clickbait",
+          "Quellenkorrektur",
+          "Gegendarstellung"
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Eine stark auf Klicks ausgerichtete Aufmachung.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Clickbait setzt auf Aufmerksamkeit durch zugespitzte Überschriften.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-24",
@@ -3690,18 +3690,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Beim Teilen einer Nachricht ist die Empörung wichtiger als ihre Überprüfbarkeit.",
+        "frage": "Eine alarmierende Meldung hat keine auffindbare Quelle. Was ist vor dem Teilen sinnvoll?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Reichweite als vorläufigen Wahrheitsnachweis nutzen.",
+          "Originalquelle und belastbare Bestätigung suchen.",
+          "Die Meldung mit einem Fragezeichen versehen und teilen."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Ob sie belegt und für andere relevant ist.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Auch fragend weitergegebene Inhalte können Falschinformationen verbreiten.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-25",
@@ -4267,18 +4267,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Beim Zuhören sollte man die Gefühle eines belasteten Menschen sofort abwerten.",
+        "frage": "Eine Freundin berichtet von Überforderung. Welche Antwort unterstützt sie am ehesten?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Ich erkläre dir, warum andere es schwieriger haben.",
+          "Ich entscheide für dich, was du jetzt brauchst.",
+          "Das klingt belastend. Was würde dir gerade helfen?"
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Aufmerksam und ohne vorschnelle Bewertung.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Gefühle anerkennen und Wünsche erfragen kann Unterstützung ermöglichen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-16",
@@ -4286,18 +4286,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Eine regelmäßige Tagesstruktur garantiert die Heilung jeder psychischen Erkrankung.",
+        "frage": "Eine Person hat trotz geregeltem Alltag depressive Beschwerden. Was folgt daraus?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Tagesstruktur kann helfen, ersetzt aber nicht automatisch eine Behandlung.",
+          "Die Tagesstruktur ist bei Depressionen grundsätzlich ungeeignet.",
+          "Die Person muss ihren Alltag nur strenger organisieren."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Sie kann Orientierung und Halt bieten.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Psychische Erkrankungen benötigen individuell passende Hilfe.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-17",
@@ -4305,18 +4305,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Bei länger anhaltenden starken psychischen Beschwerden sollte man grundsätzlich niemals Hilfe suchen.",
+        "frage": "Beschwerden beeinträchtigen seit Wochen Arbeit und Schlaf. Was ist sinnvoll?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Zunächst ausschließlich Online-Tests wiederholen.",
+          "Zeitnah eine fachliche Abklärung vereinbaren.",
+          "Erst bei vollständiger Arbeitsunfähigkeit Hilfe suchen."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Fachliche Unterstützung suchen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Anhaltende belastende Beschwerden können professionell abgeklärt werden.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-18",
@@ -4324,18 +4324,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Eine Depression verändert die gesetzliche Staatsangehörigkeit einer Person.",
+        "frage": "Welche Schlafveränderungen können bei einer Depression vorkommen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Nur ein erhöhtes Schlafbedürfnis",
+          "Nur eine verkürzte Schlafdauer",
+          "Sowohl vermehrtes Schlafbedürfnis als auch Schlafstörungen"
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Schlaf oder Antrieb.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Beschwerden können sich individuell unterscheiden.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-19",
@@ -4343,18 +4343,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Psychische Erkrankungen lassen sich immer anhand des Gesichts sicher diagnostizieren.",
+        "frage": "Eine Person wirkt nach außen leistungsfähig. Was lässt sich über ihre psychische Gesundheit sagen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Äußeres Verhalten allein reicht für eine fachliche Beurteilung nicht aus.",
+          "Regelmäßige Arbeitsleistung schließt eine Depression aus.",
+          "Freundliches Auftreten erlaubt eine sichere Diagnose."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Beschwerden sind nicht immer äußerlich sichtbar.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Psychische Belastungen sind nicht immer sichtbar.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-20",
@@ -4362,18 +4362,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Ein einziger Online-Tipp ist für alle Menschen mit psychischen Beschwerden gleichermaßen geeignet.",
+        "frage": "Zwei Menschen reagieren unterschiedlich auf denselben allgemeinen Ratschlag. Warum?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Psychische Beschwerden erfordern grundsätzlich identische Maßnahmen.",
+          "Lebensumstände und Bedürfnisse können sich unterscheiden.",
+          "Die Reaktion zeigt ausschließlich die Motivation der Person."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Individuell passende Unterstützung nach professioneller Beurteilung.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Unterstützung sollte zur individuellen Situation passen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-21",
@@ -4381,18 +4381,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Erholung ersetzt garantiert jede medizinische Behandlung einer psychischen Erkrankung.",
+        "frage": "Nach einem erholsamen Wochenende geht es einer Person besser. Was folgt daraus?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Eine vorherige Depression ist damit ausgeschlossen.",
+          "Eine laufende Behandlung kann ohne Rücksprache beendet werden.",
+          "Die Besserung erlaubt keine sichere Aussage über den weiteren Verlauf."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Erholung kann Wohlbefinden unterstützen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Vorübergehende Besserung ist nicht gleichbedeutend mit Heilung.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-22",
@@ -4400,18 +4400,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Äußerungen über akute Selbstgefährdung sollte man grundsätzlich als Scherz behandeln.",
+        "frage": "Eine Person kündigt an, sich unmittelbar etwas anzutun. Was ist angemessen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Ernst nehmen, bei akuter Gefahr 112 rufen und soweit sicher bei ihr bleiben.",
+          "Erst auf eine erneute Ankündigung warten.",
+          "Einen regulären Termin für die folgende Woche empfehlen."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Ernst nehmen und bei akuter Gefahr 112 veranlassen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Akute Selbstgefährdung erfordert unmittelbare Hilfe.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-23",
@@ -4419,18 +4419,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Ein unterstützendes Umfeld sollte professionelle Hilfe grundsätzlich verhindern.",
+        "frage": "Ein Freund vertraut dir eine schwere Belastung an. Was ist deine mögliche Rolle?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Eine fachliche Behandlung vollständig selbst übernehmen.",
+          "Zuhören und bei Bedarf Zugang zu professioneller Hilfe unterstützen.",
+          "Professionelle Hilfe erst nach Abschluss aller privaten Gespräche erwägen."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Es kann den Zugang zu Hilfe erleichtern.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Persönlicher Beistand kann professionelle Hilfe ergänzen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-24",
@@ -4438,18 +4438,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Die Dosierung verschriebener Medikamente sollte ohne Rücksprache eigenmächtig verändert werden.",
+        "frage": "Ein verschriebenes Medikament verursacht unangenehme Nebenwirkungen. Was ist angemessen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die Dosis anhand eigener Erfahrungen reduzieren.",
+          "Die Einnahme ohne Rücksprache beliebig verändern.",
+          "Zeitnah fachlich beraten lassen und Änderungen abstimmen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Änderungen mit behandelnden Fachpersonen besprechen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Medikamentenanpassungen sollten fachlich abgestimmt werden.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-25",
@@ -5035,18 +5035,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Der Schlaf einer Person gilt automatisch als Zustimmung zu einer intimen Handlung.",
+        "frage": "Eine Person schläft nach einer zuvor einvernehmlichen Umarmung ein. Was gilt für eine neue intime Handlung?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Schlaf ist keine aktuelle Einwilligung in die neue Handlung.",
+          "Die Zustimmung zur Umarmung gilt für alle weiteren Handlungen.",
+          "Eine bestehende Beziehung ersetzt die Zustimmung."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Eine schlafende Person kann nicht aktuell freiwillig zustimmen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Einwilligung muss freiwillig sein und sich auf die konkrete Handlung beziehen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v5-16",
@@ -5054,18 +5054,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Nach einer Verhütungspanne kann eine Schwangerschaft oder Infektion grundsätzlich ausgeschlossen werden.",
+        "frage": "Ein Kondom ist gerissen. Welche Risiken können abhängig von der Situation bestehen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Ausschließlich Schwangerschaft",
+          "Schwangerschaft und sexuell übertragbare Infektionen",
+          "Ausschließlich Infektionen"
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Zeitnah fachliche Beratung einholen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Eine fachliche Beratung kann beide Risiken berücksichtigen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v5-17",
@@ -5073,18 +5073,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Ein korrekt verwendetes Kondom schützt mit absoluter Sicherheit vor jeder sexuell übertragbaren Infektion.",
+        "frage": "Ein Kondom wurde korrekt angewendet. Welche Aussage zum Infektionsschutz ist zutreffend?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Jede STI wird sicher verhindert.",
+          "Das Kondom schützt ausschließlich vor Schwangerschaft.",
+          "Das Risiko vieler STI wird reduziert, aber nicht vollständig ausgeschlossen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Vor vielen sexuell übertragbaren Infektionen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Einige Infektionen können auch durch Hautkontakt übertragen werden.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v5-18",
@@ -5092,18 +5092,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Die Antibabypille verhindert sexuell übertragbare Infektionen.",
+        "frage": "Eine Person nutzt die Antibabypille. Was gilt für den STI-Schutz?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die Pille schützt nicht vor STI; eine Barrieremethode kann zusätzlich schützen.",
+          "Die Pille schützt vor bakteriellen STI.",
+          "Die Pille schützt vor viralen STI."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Sie schützt nicht vor sexuell übertragbaren Infektionen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Hormonelle Verhütung bietet keinen STI-Schutz.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v5-19",
@@ -5111,18 +5111,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Sexuell übertragbare Infektionen verursachen immer sofort sichtbare Symptome.",
+        "frage": "Eine STI verläuft ohne Beschwerden. Was ist dennoch möglich?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Übertragung erst nach sichtbaren Symptomen",
+          "Infektion und Übertragung",
+          "Infektion ohne jede mögliche Übertragung"
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Auch ohne erkennbare Beschwerden.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "STI können symptomlos verlaufen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v5-20",
@@ -5130,18 +5130,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Ein Gerücht reicht aus, um eine sexuell übertragbare Infektion zu diagnostizieren.",
+        "frage": "Welche Methode kann eine vermutete STI fachlich abklären?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Vergleich äußerer Merkmale mit Online-Fotos",
+          "Übereinstimmende Berichte im Freundeskreis",
+          "Geeignete medizinische Untersuchung oder Tests"
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Medizinische Abklärung und Beratung.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Eine Diagnose benötigt eine geeignete fachliche Abklärung.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v5-21",
@@ -5149,18 +5149,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Das private Versenden eines intimen Fotos gilt automatisch als Zustimmung zu seiner weltweiten Verbreitung.",
+        "frage": "Ein privates intimes Foto wurde freiwillig an den Partner geschickt. Was gilt für Weitergabe?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Der Empfang beinhaltet keine Zustimmung zur Weiterverbreitung.",
+          "Weitergabe ohne sichtbaren Namen ist automatisch erlaubt.",
+          "Mit dem Empfang entsteht ein Veröffentlichungsrecht."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Es betrifft die Privatsphäre und Rechte der abgebildeten Person.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Die Einwilligung zur privaten Nutzung ist nicht automatisch eine Einwilligung zur Veröffentlichung.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v5-22",
@@ -5168,18 +5168,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Eine Trennungsdrohung ist ein angemessenes Mittel, um Zustimmung zu einer intimen Handlung zu erzwingen.",
+        "frage": "Eine Person möchte erst später über eine intime Handlung entscheiden. Was wahrt Freiwilligkeit?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Eine sofortige Entscheidung verlangen.",
+          "Ohne Druck abwarten und ihre Entscheidung respektieren.",
+          "Eine Gegenleistung für schnelle Zustimmung anbieten."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Wünsche und Grenzen in Ruhe besprechen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Freiwilligkeit umfasst Ablehnung und Aufschub.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v5-23",
@@ -5187,18 +5187,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Bedrohungen in einer Partnerschaft sind grundsätzlich ein Liebesbeweis.",
+        "frage": "Ein Partner droht mit Nachteilen, wenn die andere Person Freunde trifft. Was kann das anzeigen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Eine einvernehmliche Grenze unabhängig vom Gegenüber",
+          "Eine notwendige Voraussetzung gegenseitigen Vertrauens",
+          "Kontrollierendes und möglicherweise gewaltsames Verhalten"
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Unterstützung bei einer geeigneten Beratungsstelle suchen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Drohungen und soziale Isolation können Warnzeichen von Beziehungsgewalt sein.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v5-24",
@@ -5206,18 +5206,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Ungeprüfte Internetgerüchte können eine fachliche Diagnose bei Fragen zur sexuellen Gesundheit ersetzen.",
+        "frage": "Zwei Internetforen widersprechen sich bei einer persönlichen Gesundheitsfrage. Welche Quelle ist geeignet?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Qualifizierte Beratung oder Arztpraxis",
+          "Das Forum mit mehr Mitgliedern",
+          "Der Beitrag, der die eigene Vermutung bestätigt"
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Qualifizierte Beratung nutzen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Fachliche Beratung kann den konkreten Fall berücksichtigen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v5-25",
@@ -5803,18 +5803,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Eine Berufsausbildung dient ausschließlich der Erledigung privater Besorgungen.",
+        "frage": "Ein BBiG-Azubi soll regelmäßig Aufgaben ohne Bezug zum Beruf erledigen. Woran ist das zu messen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "An der Zahl der Beschäftigten mit denselben Aufgaben",
+          "Am Ausbildungszweck und den körperlichen Kräften des Azubis",
+          "An der Geschwindigkeit der Ausführung"
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Berufliche Handlungsfähigkeit erwerben.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "§ 14 BBiG begrenzt die übertragbaren Aufgaben.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-16",
@@ -5822,18 +5822,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Ausbildende dürfen Auszubildenden grundsätzlich jede Anleitung verweigern.",
+        "frage": "Eine neue berufliche Fertigkeit soll vermittelt werden. Welche Aufgabe hat der Ausbildende?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die Fertigkeit ausschließlich am Ausbildungsende abprüfen.",
+          "Die Vermittlung grundsätzlich dem Azubi selbst überlassen.",
+          "Planmäßige Vermittlung und geeignete Anleitung ermöglichen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Die beruflichen Fähigkeiten entsprechend dem Ausbildungsziel vermitteln.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Ausbildende sollen berufliche Handlungsfähigkeit vermitteln.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-17",
@@ -5841,18 +5841,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Ein Ausbildungsnachweis ersetzt jede praktische Ausbildungstätigkeit.",
+        "frage": "Der Ausbildungsnachweis ist vollständig, die dokumentierte Tätigkeit wurde aber nie ausgeführt. Was gilt?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Der Nachweis ersetzt die tatsächliche Vermittlung nicht.",
+          "Die Unterschrift ersetzt die praktische Ausbildung.",
+          "Ein vollständiges Berichtsheft genügt für alle Lernziele."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Er dokumentiert Ausbildungsinhalte und Verlauf.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Dokumentation und tatsächliche Ausbildung erfüllen verschiedene Zwecke.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-18",
@@ -5860,18 +5860,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Auszubildende müssen nach dem BBiG grundsätzlich sämtliche erforderlichen Ausbildungsmittel selbst kaufen.",
+        "frage": "Wer stellt erforderliche Werkzeuge einer BBiG-Ausbildung grundsätzlich kostenlos bereit?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die Berufsschule unabhängig vom Einsatzort",
+          "Der Ausbildende",
+          "Der Azubi durch Abzug von der Vergütung"
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Ausbildende stellen sie kostenlos bereit.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "§ 14 BBiG regelt die kostenlose Bereitstellung erforderlicher Ausbildungsmittel.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-19",
@@ -5879,18 +5879,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Geschäftsgeheimnisse darf man ohne Berechtigung veröffentlichen.",
+        "frage": "Ein Bekannter fragt nach vertraulichen Kundendaten deines Betriebs. Welche Antwort ist richtig?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Mündliche Weitergabe ist grundsätzlich erlaubt.",
+          "Eine unentgeltliche Weitergabe ist grundsätzlich erlaubt.",
+          "Ohne Berechtigung dürfen sie nicht weitergegeben werden."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Vertrauliche Informationen schützen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Vertraulichkeits- und Datenschutzpflichten gelten auch privat.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-20",
@@ -5898,18 +5898,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Eine unbekannte gefährliche Arbeit sollte ohne Einweisung begonnen werden.",
+        "frage": "Du sollst erstmals eine gefährliche Maschine bedienen. Was muss vor der Nutzung geklärt sein?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Erforderliche Unterweisung und Freigabe",
+          "Ob Kollegen ähnliche Maschinen bedienen",
+          "Ob die Maschine beim Einschalten ruhig läuft"
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Anleitung und Sicherheitsinformationen einholen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Geeignete Unterweisung dient der Arbeitssicherheit.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-21",
@@ -5917,18 +5917,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Der Berufsschulunterricht in der dualen Ausbildung dient ausschließlich der Freizeitgestaltung.",
+        "frage": "Ein Betrieb will während der verpflichtenden Berufsschulzeit normale Arbeitsaufgaben übertragen. Was ist zu beachten?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Freistellung nur bei fehlendem Arbeitsbedarf",
+          "Freistellung für den Unterricht nach geltenden Vorschriften",
+          "Ersatz des Unterrichts durch privates Nachlesen"
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Er vermittelt ergänzende berufliche und allgemeine Kenntnisse.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Das BBiG enthält Freistellungspflichten für Berufsschulunterricht.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-22",
@@ -5936,18 +5936,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Bei einem Feedbackgespräch sollte man sämtliche Rückmeldungen von vornherein ablehnen.",
+        "frage": "Eine Rückmeldung lautet, deine Arbeit sei unvollständig. Wie nutzt du sie am besten?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Nur die abschließende Bewertung erfragen.",
+          "Die Aufgabe unverändert wiederholen, ohne nachzufragen.",
+          "Nach konkreten Beobachtungen und nächsten Lernschritten fragen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Konkrete Erfahrungen und Fragen notieren.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Konkrete Rückmeldung hilft bei gezielter Verbesserung.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-23",
@@ -5955,18 +5955,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Vor Unterzeichnung eines Ausbildungsvertrags genügt es, dessen Schriftart zu prüfen.",
+        "frage": "Welche Angaben sind beim Vergleich von BBiG-Ausbildungsverträgen relevant?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Dauer, Vergütung, Ausbildungszeit und Ausbildungsziel",
+          "Unternehmensgröße und Schriftart des Vertrags",
+          "Nur Abteilung und Entfernung zur Berufsschule"
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Ausbildungsdauer, Vergütung und Bedingungen prüfen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Vertragsinhalte beeinflussen Rechte, Pflichten und Ausbildungsbedingungen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-24",
@@ -5974,18 +5974,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Die Vorschriften des BBiG gelten ausnahmslos für jede schulische Ausbildung.",
+        "frage": "Warum können schulische und duale Ausbildungen unterschiedliche Probezeitregeln haben?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Schulische Ausbildungen sind grundsätzlich rechtsfrei.",
+          "Die jeweils anwendbaren Rechtsgrundlagen können unterschiedlich sein.",
+          "Jeder Betrieb darf ohne gesetzliche Grenze eigene Regeln festlegen."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Je nach Ausbildung können andere Vorschriften gelten.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Nicht jede schulische Ausbildung unterliegt dem BBiG.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-25",
@@ -6572,18 +6572,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Bei schlechter Sicht sollte man die Fahrradbeleuchtung absichtlich ausschalten.",
+        "frage": "Du fährst tagsüber bei starkem Nebel. Was ist sinnvoll?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Nur die Geschwindigkeit anpassen, da es Tag ist.",
+          "Beleuchtung einschalten und unverändert schnell fahren.",
+          "Beleuchtung einschalten und Geschwindigkeit anpassen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Beleuchtung benutzen und Tempo anpassen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Sichtbarkeit und angepasste Geschwindigkeit sind bei schlechter Sicht wichtig.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-16",
@@ -6591,18 +6591,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Beim Linksabbiegen mit dem Fahrrad darf man ohne Rücksicht diagonal abbiegen.",
+        "frage": "Wie funktioniert indirektes Linksabbiegen mit dem Fahrrad?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Zunächst geradeaus über die Kreuzung, danach die Straße von dort unter Beachtung des Verkehrs queren.",
+          "Diagonal über die Kreuzung fahren, ohne Verkehr zu beachten.",
+          "Entgegen der Fahrtrichtung zur gegenüberliegenden Ecke fahren."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Verkehr beobachten, Absicht anzeigen und Vorfahrt beachten.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Auch indirektes Abbiegen erfordert Verkehrsbeobachtung.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-17",
@@ -6610,18 +6610,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "An einer Engstelle sollte man sich durch Beschleunigen Platz erzwingen.",
+        "frage": "Eine Engstelle lässt zwei Fahrräder nicht gleichzeitig sicher passieren. Was tust du?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Mit gleicher Geschwindigkeit weiterfahren, sofern du zuerst dort bist.",
+          "Tempo reduzieren und nötigenfalls an geeigneter Stelle warten.",
+          "Eng nebeneinander passieren, wenn beide geradeaus lenken."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Vorausschauend und mit angemessenem Tempo.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Rücksicht und ausreichender Abstand gehen vor.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-18",
@@ -6629,18 +6629,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Ein rotes Lichtsignal für den Radverkehr bedeutet freie Fahrt.",
+        "frage": "Die zugeordnete Fahrradampel zeigt Rot, die Kfz-Ampel daneben Grün. Welches Signal gilt für dich?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die grüne Kfz-Ampel",
+          "Das zuletzt umgeschaltete Signal",
+          "Die rote Fahrradampel"
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Halt.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Besondere Lichtzeichen für den Radverkehr sind zu beachten.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-19",
@@ -6648,18 +6648,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Auf einem gemeinsam genutzten Weg darf man Fußgänger absichtlich bedrängen.",
+        "frage": "Auf einem gemeinsamen Geh- und Radweg gehen Menschen nebeneinander. Was ist beim Passieren nötig?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Tempo anpassen und nur mit ausreichendem Abstand passieren.",
+          "Klingeln und danach mit unveränderter Geschwindigkeit passieren.",
+          "Eine enge Lücke nutzen, bevor die Personen reagieren."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Rücksicht nehmen und nötigenfalls langsam fahren.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Gemeinsame Wege erfordern Rücksicht auf Fußgänger.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-20",
@@ -6667,18 +6667,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Ein Lastkraftwagen hat grundsätzlich keine toten Winkel.",
+        "frage": "Ein Lkw besitzt Spiegel und Kameras. Was bedeutet das für Radfahrende?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die Technik garantiert durchgehende Sicht auf alle Radfahrenden.",
+          "Sichtbereiche können besser sein, gefährliche tote Winkel können bleiben.",
+          "Gefährlich ist nur der Bereich direkt hinter dem Lkw."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Fahrende können dich übersehen, besonders beim Abbiegen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Sichtassistenz beseitigt das Risiko nicht vollständig.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-21",
@@ -6686,18 +6686,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Vor einer längeren Fahrradfahrt genügt es, die Rahmenfarbe zu prüfen.",
+        "frage": "Welche Kontrolle ist vor einer längeren Radfahrt besonders sicherheitsrelevant?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Nur Gangschaltung und Sattelhöhe",
+          "Nur Gepäckträger und Flaschenhalter",
+          "Bremsen, Reifen und vorgeschriebene Beleuchtung"
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Bremsen, Reifen und Licht kontrollieren.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Bremsen, Reifen und Licht sind wesentliche Sicherheitsmerkmale.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-22",
@@ -6705,18 +6705,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Ein Fahrradhelm verhindert jeden Unfall.",
+        "frage": "Welche Wirkung kann ein Fahrradhelm bei einem Sturz haben?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Er kann das Risiko schwerer Kopfverletzungen reduzieren.",
+          "Er verhindert einen Sturz durch nasse Straßenmarkierungen.",
+          "Er ersetzt den erforderlichen Seitenabstand."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Er kann bei einem Sturz das Risiko von Kopfverletzungen reduzieren.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Ein Helm kann Verletzungen mindern, nicht jede Unfallursache verhindern.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-23",
@@ -6724,18 +6724,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Bei Schlaglöchern darf man ohne Blick in den Gegenverkehr ausweichen.",
+        "frage": "Vor dir liegt ein Schlagloch; links nähert sich ein Fahrzeug. Wie handelst du?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Sofort nach links ausweichen, weil das Hindernis Vorrang begründet.",
+          "Geschwindigkeit reduzieren und nur sicher ausweichen.",
+          "Mit höherem Tempo über das Hindernis fahren."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Rechtzeitig Tempo anpassen und sicher ausweichen, wenn möglich.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Andere dürfen beim Ausweichen nicht gefährdet werden.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-24",
@@ -6743,18 +6743,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Nach einem Zusammenstoß sollte man grundsätzlich sofort weiterfahren.",
+        "frage": "Nach einer Kollision klagt die andere Person über Schmerzen. Was tust du?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Weiterfahren, wenn dein Fahrrad unbeschädigt ist.",
+          "Nur deine Telefonnummer hinterlassen und sofort weiterfahren.",
+          "Anhalten, Hilfe leisten und erforderliche Feststellungen ermöglichen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Anhalten und notwendige Hilfe sowie weitere Schritte veranlassen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Unfallbeteiligte müssen anhalten und notwendige Hilfe ermöglichen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-25",
@@ -7340,18 +7340,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "In einer Demokratie wird die Staatsgewalt ausschließlich vererbt.",
+        "frage": "Welches Prinzip beschreibt, dass staatliche Herrschaft vom Volk legitimiert wird?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Volkssouveränität",
+          "Richterliche Unabhängigkeit",
+          "Ressortprinzip"
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Staatsgewalt geht vom Volk aus.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Art. 20 GG bestimmt das Volk als Ursprung der Staatsgewalt.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-16",
@@ -7359,18 +7359,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Artikel 38 des Grundgesetzes regelt die Wahl privater Vereinsvorstände.",
+        "frage": "Welche Wahl regelt Art. 38 GG unmittelbar?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Wahl der Mitglieder des Bundesrates durch das Volk",
+          "Wahl der Bundestagsabgeordneten",
+          "Direktwahl des Bundespräsidenten"
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Die Wahl der Abgeordneten des Deutschen Bundestages.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Art. 38 GG betrifft die Bundestagswahl.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-17",
@@ -7378,18 +7378,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Bundestagswahlen müssen öffentlich, erzwungen und nach Einkommen gewichtet sein.",
+        "frage": "Jede gültige Stimme soll grundsätzlich den gleichen Zählwert haben. Welcher Wahlgrundsatz ist betroffen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Geheimheit",
+          "Unmittelbarkeit",
+          "Gleichheit"
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Allgemein, unmittelbar, frei, gleich und geheim.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Die Gleichheit der Wahl schützt die gleichmäßige Berücksichtigung der Stimmen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-18",
@@ -7397,18 +7397,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Der Bundestag fällt die Gerichtsurteile in allen einzelnen Gerichtsverfahren.",
+        "frage": "Wer entscheidet einen konkreten Rechtsstreit verbindlich durch ein Urteil?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Das zuständige unabhängige Gericht",
+          "Der Bundestag durch Abstimmung",
+          "Die Bundesregierung durch Beschluss"
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Gesetze beraten und beschließen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Die Rechtsprechung ist den Richtern anvertraut.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-19",
@@ -7416,18 +7416,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Der Bundesrat ersetzt sämtliche Landesparlamente.",
+        "frage": "Wer bildet nach Art. 51 GG den Bundesrat?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Direkt gewählte Landtagsabgeordnete",
+          "Mitglieder der Landesregierungen",
+          "Mitglieder der Bundesregierung"
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Mitwirkung der Länder an Bundesgesetzgebung und Verwaltung.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Die Landesregierungen entsenden ihre Mitglieder in den Bundesrat.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-20",
@@ -7435,18 +7435,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "In einem Rechtsstaat dürfen staatliche Stellen grundsätzlich willkürlich handeln.",
+        "frage": "Eine Behörde greift in Rechte ein. Was kennzeichnet einen Rechtsstaat?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Eine parlamentarische Mehrheit ersetzt jede gerichtliche Kontrolle.",
+          "Die Behörde darf unabhängig von Gesetzen entscheiden.",
+          "Staatliches Handeln ist an Recht und Gesetz gebunden."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Staatliches Handeln ist an Recht und Gesetz gebunden.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Rechtsstaatlichkeit umfasst rechtliche Bindung und Rechtsschutz.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-21",
@@ -7454,18 +7454,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Eine Petition ändert automatisch das Grundgesetz.",
+        "frage": "Eine Petition fordert eine Gesetzesänderung. Was bewirkt ihre Einreichung allein?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Sie ermöglicht die Befassung der zuständigen Stelle, ändert aber nicht das Gesetz.",
+          "Sie ändert das Gesetz bei genügend Unterschriften automatisch.",
+          "Sie verpflichtet das Parlament zur Annahme der Forderung."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Eine Bitte oder Beschwerde an zuständige Stellen oder Volksvertretungen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Das Petitionsrecht garantiert keine automatische Umsetzung.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-22",
@@ -7473,18 +7473,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Artikel 8 des Grundgesetzes gewährleistet auch jede gewaltsame Versammlung.",
+        "frage": "Welche Versammlung erfasst der Wortlaut von Art. 8 Abs. 1 GG?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Eine gewaltsame Versammlung mit Waffen",
+          "Eine friedliche Versammlung ohne Waffen",
+          "Jede Versammlung unabhängig von Friedlichkeit und Bewaffnung"
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Das Recht, sich friedlich und ohne Waffen zu versammeln.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Art. 8 GG schützt nach seinem Wortlaut friedliche Versammlungen ohne Waffen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-23",
@@ -7492,18 +7492,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Unabhängige Gerichte sind zur Wahlwerbung für Regierungsparteien verpflichtet.",
+        "frage": "Ein Minister verlangt von einem Richter ein bestimmtes Urteil. Welches Prinzip steht dem entgegen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Ministerielle Ressortverantwortung",
+          "Das parlamentarische Petitionsrecht",
+          "Richterliche Unabhängigkeit"
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Rechtsprechung.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Art. 97 GG schützt die Unabhängigkeit der Richter.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-24",
@@ -7511,18 +7511,18 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "frage": "Im Föderalismus liegen sämtliche staatlichen Zuständigkeiten bei einer einzelnen Gemeinde.",
+        "frage": "Ein Bundesland gestaltet seine Schulpolitik innerhalb des verfassungsrechtlichen Rahmens. Welches Prinzip zeigt sich?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Föderalismus",
+          "Unmittelbare Demokratie",
+          "Wahlgeheimnis"
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Staatliche Zuständigkeiten sind zwischen Bund und Ländern verteilt.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Staatliche Zuständigkeiten werden zwischen Bund und Ländern verteilt.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "demokratie-v5-25",
@@ -8108,18 +8108,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Ein Verbrauchsdatum ist lediglich eine unverbindliche Farbempfehlung.",
+        "frage": "Was unterscheidet ein Verbrauchsdatum von einem Mindesthaltbarkeitsdatum?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Beide Daten haben dieselbe Bedeutung für die Qualität.",
+          "Nach dem Verbrauchsdatum sollte das Produkt nicht mehr verzehrt werden.",
+          "Das Verbrauchsdatum kann bei gutem Geruch verlängert werden."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Nach Ablauf sollte das betreffende leicht verderbliche Lebensmittel nicht mehr verzehrt werden.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Das Verbrauchsdatum betrifft die Sicherheit leicht verderblicher Lebensmittel.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-16",
@@ -8127,18 +8127,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Jedes Lebensmittel ist unmittelbar nach Ablauf des Mindesthaltbarkeitsdatums zwingend giftig.",
+        "frage": "Ein ungeöffnetes trockenes Lebensmittel hat sein MHD überschritten. Was gilt grundsätzlich?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Es ist wie nach dem Verbrauchsdatum grundsätzlich unsicher.",
+          "Es ist aufgrund der Verpackung unbegrenzt haltbar.",
+          "Es kann bei geeigneter Lagerung noch genießbar sein und muss beurteilt werden."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Es ist kein automatisches Wegwerfdatum bei ungeöffneten richtig gelagerten Produkten.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Ein MHD ist kein automatisches Wegwerfdatum.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-17",
@@ -8146,18 +8146,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Nach Kontakt mit rohem Fleisch sollte man mit demselben ungereinigten Tuch den Esstisch abwischen.",
+        "frage": "Ein Tuch wurde zum Aufwischen von Fleischsaft verwendet. Was ist bei weiterer Verwendung problematisch?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Keime können auf andere Arbeitsflächen gelangen.",
+          "Das Tuch verändert hauptsächlich die Raumtemperatur.",
+          "Es gibt nur eine optische Beeinträchtigung."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Flächen gründlich reinigen und Hände waschen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Verunreinigte Tücher können Krankheitserreger übertragen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-18",
@@ -8165,18 +8165,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Ein verschmutztes Küchenhandtuch kann unbegrenzt weiterverwendet werden.",
+        "frage": "Welche Bedingungen im Küchenschwamm fördern Keimwachstum?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Trockenheit und niedrige Temperaturen",
+          "Feuchtigkeit und Speisereste",
+          "Kurze Nutzung und anschließendes Trocknen"
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Es wechseln und ausreichend heiß waschen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Feuchtigkeit und Nährstoffe fördern das Wachstum vieler Mikroorganismen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-19",
@@ -8184,18 +8184,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Lauwarmes Lagern gegarter Speisereste verhindert grundsätzlich Keimwachstum.",
+        "frage": "Eine große Portion gegarter Speisen soll später gegessen werden. Was ist geeignet?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Mehrere Stunden im warmen Topf lassen.",
+          "Über Nacht abgedeckt bei Raumtemperatur aufbewahren.",
+          "Zügig in kleineren Portionen abkühlen und gekühlt lagern."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Lange lauwarme Lagerung kann Keimvermehrung begünstigen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Rasche Abkühlung und Kühlung vermindern Keimwachstum.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-20",
@@ -8203,18 +8203,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Bei der Zubereitung von rohem Geflügel sollte man auf getrennte Küchenutensilien verzichten.",
+        "frage": "Ein Messer wurde für rohes Geflügel verwendet. Was ist vor der Verarbeitung verzehrfertiger Speisen nötig?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Gründlich reinigen oder geeignete getrennte Utensilien verwenden.",
+          "Das Messer mit einem trockenen Tuch abwischen.",
+          "Nur die verzehrfertigen Speisen kurz kühlen."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Abwaschen, weil Spritzwasser Keime verteilen kann.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Reinigung und getrennte Arbeitsmittel vermindern Kreuzkontamination.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-21",
@@ -8222,18 +8222,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Rohe und gegarte Lebensmittel werden getrennt verarbeitet, damit Keime gleichmäßig verteilt werden.",
+        "frage": "Warum muss ungegarter Salat besonders vor Keimübertragung geschützt werden?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Salat ist grundsätzlich gegen alle Keime resistent.",
+          "Ein späterer Erhitzungsschritt zur Keimreduktion fehlt.",
+          "Rohes Gemüse kann nach Kontakt mit Fleisch unbegrenzt lagern."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Um erneute Verunreinigung gegarter Speisen zu verhindern.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Verzehrfertige Speisen brauchen Schutz vor Verunreinigung.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-22",
@@ -8241,18 +8241,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Alle Tiefkühlprodukte können grundsätzlich ungegart verzehrt werden.",
+        "frage": "Auf einer Tiefkühlware steht, dass sie vor dem Verzehr durcherhitzt werden muss. Was gilt nach dem Auftauen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Aufgetaut gilt sie unabhängig vom Hinweis als verzehrfertig.",
+          "Erneutes Einfrieren ersetzt die Erhitzung.",
+          "Zubereitungsanweisung beachten und ausreichend erhitzen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Die Herstellerhinweise beachten.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Tiefkühlung macht Lebensmittel nicht automatisch keimfrei.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-23",
@@ -8260,18 +8260,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Beim Kochen müssen die Hände erst beim Verlassen der Küche gewaschen werden.",
+        "frage": "Du hast rohes Fleisch berührt und möchtest Gewürze aus dem Glas nehmen. Was ist vorher sinnvoll?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Hände gründlich mit Seife waschen.",
+          "Nur die Finger an einem benutzten Tuch abwischen.",
+          "Erst nach dem Würzen die Hände waschen."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Hände vor der Zubereitung und nach kritischen Kontakten waschen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Hygiene verhindert Keimübertragung auf weitere Gegenstände.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-24",
@@ -8279,18 +8279,18 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "frage": "Verdächtig verdorbene Lebensmittel sollte man absichtlich probieren, um ihre Sicherheit festzustellen.",
+        "frage": "Ein Lebensmittel weist eindeutige Verderbsanzeichen auf. Was ist angemessen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Mit einer kleinen Kostprobe die Sicherheit prüfen.",
+          "Nicht probieren und sachgerecht entsorgen.",
+          "Durch kurzes Erwärmen unabhängig von der Art wieder sicher machen."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Im Zweifel nicht verzehren.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Verdorbene Lebensmittel können trotz Erhitzen gesundheitsschädlich bleiben.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "haushalt-v5-25",
@@ -8875,18 +8875,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "In einem Treppenhaus gelagerte Gegenstände verhindern zuverlässig einen Brand.",
+        "frage": "Welche Risiken entstehen durch Kartons im Treppenhaus?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Verringerter Luftwechsel als Schutz vor Rauch",
+          "Ausschließlich Schwierigkeiten bei der Reinigung",
+          "Zusätzliche Brandlast und Behinderung von Fluchtwegen"
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Sie können als Flucht- und Rettungswege benötigt werden.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Brennbare Hindernisse können die Flucht erschweren.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-16",
@@ -8894,18 +8894,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Ein Elektrogerät mit auffälligem Brandgeruch sollte weiter betrieben werden.",
+        "frage": "Ein Elektrogerät riecht verschmort, noch ohne sichtbaren Rauch. Was ist bei gefahrloser Möglichkeit sinnvoll?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Abschalten, Stromzufuhr trennen und fachgerecht prüfen lassen.",
+          "Weiter betreiben, solange die Sicherung nicht auslöst.",
+          "Die Leistung reduzieren und den Raum verlassen."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Soweit gefahrlos außer Betrieb nehmen und Hilfe organisieren.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Brandgeruch kann einen gefährlichen Defekt anzeigen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-17",
@@ -8913,18 +8913,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Eine beschädigte Stromleitung macht ein Gerät grundsätzlich effizienter.",
+        "frage": "Welche Gefahr besteht bei beschädigter Kabelisolierung?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Ausschließlich ein höherer Stromtarif",
+          "Stromschlag oder elektrische Brandgefahr",
+          "Ausschließlich ein niedrigerer Wirkungsgrad"
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Sie können Stromschlag oder Brand verursachen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Beschädigte Isolierung kann gefährliche Kontakte und Kurzschlüsse ermöglichen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-18",
@@ -8932,18 +8932,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Dichter Brandrauch auf einem Fluchtweg sollte grundsätzlich durchquert werden.",
+        "frage": "Ein Fluchtweg ist dicht verraucht; du bist in einem noch geschützten Raum. Was ist angemessen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Den Rauch gebückt durchqueren.",
+          "Den gewöhnlichen Aufzug benutzen.",
+          "Tür schließen, 112 rufen und Aufenthaltsort melden."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Nicht in dichten Rauch hineingehen, sicheren Bereich aufsuchen und 112 informieren.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Dichten Brandrauch nicht durchqueren.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-19",
@@ -8951,18 +8951,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Bei einem Notruf wegen eines Wohnungsbrands sollte man den Brandort absichtlich verschweigen.",
+        "frage": "Du meldest einen Brand, dessen Ursache unbekannt ist. Welche Angaben sind besonders relevant?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Ort, erkennbare Gefahren und möglicherweise eingeschlossene Personen",
+          "Eine abschließende Erklärung der Ursache",
+          "Eine Schätzung sämtlicher Sachschäden"
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Adresse und Lage möglichst genau angeben.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Unbekannte Ursachen dürfen offenbleiben; die Lage ist entscheidend.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-20",
@@ -8970,18 +8970,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Ein Fettbrand in einer Pfanne sollte mit Wasser gelöscht werden.",
+        "frage": "Warum ist Wasser bei brennendem Speisefett gefährlich?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Es kühlt ausschließlich den Rand der Pfanne ab.",
+          "Es kann schlagartig verdampfen und brennendes Fett verteilen.",
+          "Es erhöht nur die elektrische Leitfähigkeit des Herds."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Kein Wasser verwenden, bei Gefahr zurückziehen und Hilfe alarmieren.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Bei einem Fettbrand kann Wasser eine Fettexplosion auslösen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-21",
@@ -8989,18 +8989,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Das Schließen einer Tür löscht einen Brand sofort.",
+        "frage": "Welchen Nutzen hat das Schließen einer Tür beim sicheren Verlassen eines Brandraums?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Der Brand wird durch jede geschlossene Tür gelöscht.",
+          "Ein Notruf wird dadurch grundsätzlich überflüssig.",
+          "Rauch- und Feuerausbreitung können verlangsamt werden."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Es kann die Ausbreitung von Feuer und Rauch verlangsamen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Geschlossene Türen können die Ausbreitung begrenzen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-22",
@@ -9008,18 +9008,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Rauchmelder funktionieren garantiert auch ohne regelmäßige Prüfung.",
+        "frage": "Ein Rauchmelder gibt beim Funktionstest kein Signal. Was ist sinnvoll?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Funktionsfähigkeit nach Anleitung wiederherstellen oder Gerät ersetzen.",
+          "Bis zur nächsten Renovierung unverändert lassen.",
+          "Das Ausbleiben des Signals als Nachweis rauchfreier Luft werten."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Damit Funktionsprobleme erkannt werden können.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Ein defekter Melder warnt nicht zuverlässig.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-23",
@@ -9027,18 +9027,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Bei einem blockierten Rettungsweg sollte man grundsätzlich aus einem hohen Fenster springen.",
+        "frage": "Du bist in einer höheren Etage eingeschlossen, die Wohnung ist noch rauchfrei. Was tust du?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die Wohnungstür öffnen, damit Helfende leichter eintreten.",
+          "112 rufen, Position melden und am sicheren Fenster bemerkbar machen.",
+          "Ohne Rücksprache versuchen, über das Fenster nach unten zu gelangen."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Notruf und Angaben zur eigenen Position.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Die Rettung muss mit der Feuerwehr abgestimmt werden.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-24",
@@ -9046,18 +9046,18 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Bei einem Brand ist eine Selbstgefährdung zur Rettung anderer immer verpflichtend.",
+        "frage": "Welche Grenze gilt für Hilfe bei einem Brand?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Jede Rettung unabhängig von der Gefahr selbst beginnen.",
+          "Erst nach eigenen Löschversuchen die Feuerwehr rufen.",
+          "Hilfe organisieren, ohne sich erheblich selbst zu gefährden."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Wenn er die eigene Sicherheit gefährdet.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Eigenschutz und rechtzeitige Alarmierung sind wesentlich.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "brandschutz-v5-25",
@@ -9663,18 +9663,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Empathie bedeutet, andere Menschen ständig zu kontrollieren.",
+        "frage": "Eine Person schildert Enttäuschung über eine Entscheidung, die du anders getroffen hättest. Was zeigt Empathie?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Gefühle nachvollziehen und nach ihrer Perspektive fragen.",
+          "Die eigene Lösung als objektiv besser darstellen.",
+          "Ihre Entscheidung stellvertretend ändern."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Sich um Verständnis für das Erleben anderer bemühen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Empathie bedeutet, Gefühle und Sichtweisen nachzuvollziehen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-16",
@@ -9682,18 +9682,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Bei einem Missverständnis sollte man ohne Nachfragen die schlimmste Absicht unterstellen.",
+        "frage": "Eine Nachricht klingt abweisend, könnte aber anders gemeint sein. Was ist sinnvoll?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Den Tonfall als Beweis der Absicht behandeln.",
+          "Nach der Bedeutung fragen, bevor du Absichten unterstellst.",
+          "Frühere Konflikte als alleinige Erklärung nutzen."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Nachfragen, statt Absichten zu unterstellen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Nachfragen trennt Interpretation von tatsächlicher Aussage.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-17",
@@ -9701,18 +9701,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine Pause im Streit garantiert die sofortige Lösung jedes Konflikts.",
+        "frage": "Bei einem Streit sind beide sehr aufgeregt. Warum kann eine Pause helfen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Sie entscheidet, welche Person recht hat.",
+          "Sie macht spätere Gespräche grundsätzlich überflüssig.",
+          "Sie ermöglicht Beruhigung vor einer späteren Klärung."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Sie kann helfen, sich zu beruhigen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Eine Pause kann deeskalieren, löst den Konflikt aber nicht automatisch.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-18",
@@ -9720,18 +9720,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine Drohung ist eine faire Vereinbarung, wenn man sie als Kompromiss bezeichnet.",
+        "frage": "Eine Vereinbarung entstand nach einer Drohung. Warum ist ihre Fairness fraglich?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Sie kann durch Druck statt freiwilliger Abwägung entstanden sein.",
+          "Faire Kompromisse sind nur schriftlich möglich.",
+          "Beide müssen exakt denselben materiellen Nutzen erhalten."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Eine verständliche Absprache, die Beteiligte freiwillig mittragen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Ein fairer Kompromiss sollte ohne Zwang zustande kommen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-19",
@@ -9739,18 +9739,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Verantwortung übernehmen bedeutet, jeden eigenen Fehler anderen zuzuschieben.",
+        "frage": "Du bemerkst deinen Fehler in einer gemeinsamen Aufgabe. Was zeigt Verantwortungsübernahme?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Den Fehler nur bei einem Nachweis zugeben.",
+          "Fehler benennen und an einer Korrektur mitwirken.",
+          "Zunächst andere Fehler als Ausgleich aufzählen."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Eigene Handlungen anerkennen und gegebenenfalls Folgen bearbeiten.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Verantwortung bedeutet, den eigenen Anteil anzuerkennen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-20",
@@ -9758,18 +9758,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Persönliche Grenzen anderer sollten absichtlich überschritten werden.",
+        "frage": "Ein Freund möchte ein Thema nicht besprechen. Was ist angemessen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Eine Begründung zur Voraussetzung machen.",
+          "Das Thema später vor anderen erneut ansprechen.",
+          "Grenze respektieren und ein anderes Thema wählen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Sie respektieren.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Grenzen benötigen nicht grundsätzlich eine Rechtfertigung.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-21",
@@ -9777,18 +9777,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine ausgegrenzte Person unterstützt man, indem man ihre Ausgrenzung öffentlich verstärkt.",
+        "frage": "Ein Gruppenmitglied wird bei Entscheidungen übergangen. Was hilft?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Gelegenheit zur eigenen Beteiligung geben und das Problem ansprechen.",
+          "Seine Meinung ohne Nachfrage stellvertretend festlegen.",
+          "Es dauerhaft von Entscheidungen entlasten."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Kontakt und Unterstützung anbieten.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Beteiligung ermöglicht eine eigene Perspektive.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-22",
@@ -9796,18 +9796,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Konstruktive Kritik dient ausschließlich der Demütigung.",
+        "frage": "Welche Rückmeldung ist konstruktiv?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Du bist für solche Aufgaben grundsätzlich ungeeignet.",
+          "Beim letzten Treffen fehlten zwei vereinbarte Aufgaben. Wie organisieren wir das künftig?",
+          "Alle anderen schaffen das, also liegt es an dir."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Sie ist konkret und auf Verbesserungsmöglichkeiten gerichtet.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Konstruktive Kritik benennt konkretes Verhalten und Verbesserung.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-23",
@@ -9815,18 +9815,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Alle vertraulichen Informationen aus persönlichen Gesprächen müssen immer veröffentlicht werden.",
+        "frage": "Jemand erzählt dir ein vertrauliches Problem. Was klärst du vor einer Weitergabe?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Ob die Information für andere interessant ist",
+          "Ob du sie mündlich statt schriftlich weitergibst",
+          "Einwilligung, Zweck und mögliche notwendige Ausnahmen bei Gefahr"
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Sie unterstützt Vertrauen, soweit keine Schutzpflichten entgegenstehen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Vertraulichkeit schützt Privatsphäre, bei Gefahr kann Hilfe notwendig sein.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-24",
@@ -9834,18 +9834,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Bei Gruppenkonflikten sollte ausschließlich die lauteste Person entscheiden.",
+        "frage": "In einem Gruppenkonflikt spricht eine Person am lautesten. Wie bereitest du eine faire Entscheidung vor?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Allen Beteiligten Gelegenheit zur Äußerung geben.",
+          "Lautstärke als Maßstab für die Wichtigkeit nehmen.",
+          "Die zuerst geäußerte Position übernehmen."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Beteiligte zu Wort kommen lassen und gemeinsam Lösungen suchen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Faire Prozesse berücksichtigen unterschiedliche Perspektiven.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "sozial-v5-25",
@@ -10410,18 +10410,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Freies Spiel hat für Kinder grundsätzlich keinen Lernwert.",
+        "frage": "Kinder bauen im Freispiel eine Brücke aus Bausteinen. Welche Lernprozesse können dabei stattfinden?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Ausschließlich motorische Wiederholung",
+          "Problemlösen, räumliches Denken und soziale Abstimmung",
+          "Nur das Einüben einer Erwachsenenlösung"
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Es ermöglicht eigene Erfahrungen und Entscheidungen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Freies Spiel ermöglicht vielfältige selbstinitiierte Lernprozesse.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-16",
@@ -10429,18 +10429,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Bei einem Streit zwischen Kindern ist Demütigung eine geeignete pädagogische Standardmaßnahme.",
+        "frage": "Zwei Kinder streiten ohne akute Verletzungsgefahr um ein Spielzeug. Welche Begleitung fördert Konfliktkompetenz?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Sofort eine feste Lösung ohne Anhörung vorgeben.",
+          "Das Spielzeug dauerhaft entziehen.",
+          "Beide Sichtweisen anhören und bei einer gemeinsamen Lösung unterstützen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Gefühle und Bedürfnisse wahrnehmen und bei einer Lösung begleiten.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Kinder können durch Begleitung lernen, Interessen auszuhandeln.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-17",
@@ -10448,18 +10448,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Altersangemessene Beteiligung bedeutet, Kinder von sämtlichen Entscheidungen auszuschließen.",
+        "frage": "Ein Kind darf zwischen Angeboten wählen, aber Sicherheitsregeln nicht aufheben. Welches Prinzip zeigt sich?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Partizipation in einem verantworteten Rahmen",
+          "Vollständige Übertragung der Aufsichtspflicht",
+          "Ausschluss von Entscheidungen"
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Kinder entsprechend ihren Fähigkeiten einbeziehen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Mitbestimmung und Schutzverantwortung können miteinander verbunden werden.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-18",
@@ -10467,18 +10467,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Eine verlässliche Bezugsperson garantiert, dass ein Kind niemals traurig wird.",
+        "frage": "Ein Kind weint beim Abschied und lässt sich später von einer Fachkraft beruhigen. Welche Bedeutung kann die Beziehung haben?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Sie beweist, dass weitere Bezugspersonen unnötig sind.",
+          "Sie kann Sicherheit und emotionale Regulation unterstützen.",
+          "Sie garantiert künftig jeden Abschied ohne Trauer."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Sicherheit und Orientierung.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Verlässliche Beziehungen unterstützen Sicherheit, ohne alle Gefühle zu verhindern.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-19",
@@ -10486,18 +10486,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Nach einem misslungenen Versuch sollte man das Kind öffentlich beschämen.",
+        "frage": "Ein Kind schafft eine Aufgabe noch nicht. Welche Rückmeldung unterstützt Lernmotivation?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Andere Kinder schaffen das in deinem Alter bereits.",
+          "Ich übernehme die Aufgabe dauerhaft für dich.",
+          "Du hast schon einen Teil geschafft. Was möchtest du als Nächstes versuchen?"
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Ermutigen und bei Bedarf Unterstützung anbieten.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Ressourcenorientierte Rückmeldung ermöglicht weitere Versuche.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-20",
@@ -10505,18 +10505,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Pädagogische Dokumentation dient dazu, unbelegte Vermutungen als Diagnosen zu veröffentlichen.",
+        "frage": "Eine Fachkraft vermutet eine Entwicklungsbesonderheit. Wie dokumentiert sie diese angemessen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Verhalten und Kontext festhalten, Vermutung als solche kennzeichnen.",
+          "Die vermutete Diagnose als gesicherte Tatsache eintragen.",
+          "Nur bestätigende Beobachtungen dokumentieren."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Beobachtungen und Entwicklungen nachvollziehbar festhalten.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Beobachtung und Interpretation sind zu unterscheiden.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-21",
@@ -10524,18 +10524,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Jedes Spiel- und Lernmaterial ist unabhängig vom Alter eines Kindes sicher.",
+        "frage": "Eine Gruppe umfasst Kinder unter drei Jahren und ältere Kinder. Worauf achtest du bei kleinen Spielteilen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Nur Beliebtheit bei älteren Kindern",
+          "Entwicklungsstand, Verschluckungsrisiko und geeignete Aufsicht",
+          "Nur bisherige Nutzungsdauer ohne Zwischenfall"
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Es soll zu Entwicklungsstand und Sicherheit passen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Spielmaterialsicherheit hängt unter anderem von Alter, Fähigkeiten und Aufsicht ab.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-22",
@@ -10543,18 +10543,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Kinder sollten unabhängig von ihrem Entwicklungsstand zu exakt denselben Leistungen gezwungen werden.",
+        "frage": "Zwei gleichaltrige Kinder haben unterschiedliche sprachliche Fähigkeiten. Welche Förderung passt?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Identische Aufgaben und dasselbe Lerntempo verlangen.",
+          "Nur das weiter entwickelte Kind als Maßstab verwenden.",
+          "An individuellen Fähigkeiten anknüpfen und nächste Lernschritte ermöglichen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Individuelle Bedürfnisse beachten.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Individuelle Förderung berücksichtigt verschiedene Voraussetzungen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-23",
@@ -10562,18 +10562,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Die Selbstständigkeit eines Kindes wird gefördert, indem Erwachsene jede Aufgabe vollständig übernehmen.",
+        "frage": "Ein Kind möchte selbst einschenken, kann den Krug aber kaum heben. Was unterstützt Selbstständigkeit?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Einen kleineren Krug bereitstellen und den Versuch begleiten.",
+          "Das Einschenken grundsätzlich übernehmen.",
+          "Den schweren Krug beibehalten und jede Hilfe verweigern."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Gelegenheit zum eigenen Handeln geben und passende Unterstützung anbieten.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Eine geeignete Umgebung ermöglicht selbstständiges Handeln.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-24",
@@ -10581,18 +10581,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Die Zusammenarbeit mit Bezugspersonen ersetzt sämtliche eigenen pädagogischen Beobachtungen.",
+        "frage": "Eltern berichten, dass ihr Kind zu Hause anders spielt als in der Kita. Wie nutzt du diese Information?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Als Ersatz für sämtliche Beobachtungen in der Kita",
+          "Als zusätzliche Perspektive neben eigenen Beobachtungen",
+          "Als Beweis, dass eine Schilderung falsch ist"
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Sie kann ein gemeinsames Verständnis der Bedürfnisse des Kindes fördern.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Verhalten kann vom Kontext abhängen; Perspektiven ergänzen sich.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "paedagogik-v5-25",
@@ -11177,18 +11177,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Bei einem Polizeinotruf sollte man unbekannte Einzelheiten erfinden.",
+        "frage": "Du meldest eine Bedrohung und weißt nicht, ob die Person bewaffnet ist. Was sagst du?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Dass die Person sicher bewaffnet ist.",
+          "Dass die Person sicher unbewaffnet ist.",
+          "Was du beobachtet hast und dass eine Bewaffnung unbekannt ist."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Ort und beobachtete Situation sachlich schildern.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Eigene Wahrnehmung und Unsicherheit sind zu trennen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-16",
@@ -11196,18 +11196,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Auf eine verdächtige Geldforderung sollte man unter Druck sofort mit einer Überweisung reagieren.",
+        "frage": "Eine Nachricht fordert sofort Geld für einen angeblichen Angehörigen. Wie prüfst du sie?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Angehörigen über eine bereits bekannte Nummer kontaktieren.",
+          "Die in der Nachricht genannte Nummer als einzigen Nachweis verwenden.",
+          "Eine kleine Testüberweisung vornehmen."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Abstand halten und Angaben unabhängig prüfen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Unabhängige Kontaktwege helfen, Betrug zu erkennen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-17",
@@ -11215,18 +11215,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Zeugen sollten Gerüchte als eigene Beobachtungen darstellen.",
+        "frage": "Zeugen berichten widersprüchliche Details. Was schilderst du bei deiner Aussage?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die am häufigsten berichtete Version als eigene Erinnerung.",
+          "Eigene Beobachtungen, Informationen Dritter getrennt kennzeichnen.",
+          "Nur Details, bei denen alle Zeugen übereinstimmen."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Eigene Wahrnehmung von Vermutungen unterscheiden.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Zeugenaussagen sollen die eigene Wahrnehmung genau wiedergeben.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-18",
@@ -11234,18 +11234,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine von einem Übergriff betroffene Person unterstützt man, indem man sie ohne Zustimmung öffentlich bloßstellt.",
+        "frage": "Eine betroffene Person möchte nach Belästigung nicht öffentlich genannt werden. Was ist angemessen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Den Vorfall unter ihrem Namen öffentlich machen.",
+          "Eine öffentliche Stellungnahme verlangen.",
+          "Privatsphäre respektieren und sichere Hilfe besprechen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Fragen, welche Unterstützung sie benötigt.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Unterstützung berücksichtigt Selbstbestimmung.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-19",
@@ -11253,18 +11253,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine unbekannte möglicherweise gefährliche Substanz sollte man absichtlich berühren oder probieren.",
+        "frage": "Eine unbekannte Flüssigkeit könnte gefährlich sein. Was ist sinnvoll?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Kontakt vermeiden, Abstand halten und gegebenenfalls geeignete Hilfe verständigen.",
+          "Den Geruch durch Annähern möglichst genau bestimmen.",
+          "Die Flüssigkeit selbst umfüllen, um sie später zu prüfen."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Abstand halten und zuständige Hilfe verständigen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Unbekannte Stoffe können gefährlich sein.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-20",
@@ -11272,18 +11272,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine vorhandene Fluchtmöglichkeit verpflichtet zur gefährlichen Konfrontation.",
+        "frage": "Ein bedrohlicher Mensch versperrt einen Weg, ein sicherer alternativer Ausgang ist erreichbar. Was tust du?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Den versperrten Weg aus Prinzip erzwingen.",
+          "Die sichere Möglichkeit zum Verlassen der Situation nutzen.",
+          "Zunächst die Person zur Erklärung auffordern."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Sie kann helfen, eine gefährliche Konfrontation zu vermeiden.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Distanz und Rückzug können Eskalation vermeiden.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-21",
@@ -11291,18 +11291,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Bei wiederholter Belästigung sollte man sich selbst die Schuld geben und grundsätzlich keine Hilfe suchen.",
+        "frage": "Eine belästigte Person zögert, Hilfe zu suchen. Welche Einordnung ist angemessen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Sie muss zuerst ihr eigenes Verhalten vollständig ändern.",
+          "Hilfe ist erst möglich, wenn sie den Vorfall allein nachgewiesen hat.",
+          "Sie kann Unterstützung suchen, ohne Verantwortung für fremdes Fehlverhalten zu übernehmen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Unterstützung suchen und Vorfälle möglichst sicher dokumentieren.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Betroffene haben ein Recht auf Unterstützung und Schutz.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-22",
@@ -11310,18 +11310,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine ernsthafte Drohung gegen andere sollte man als Unterhaltung weiterverbreiten.",
+        "frage": "Du erhältst eine konkrete ernsthafte Drohung gegen eine andere Person. Was ist sinnvoll?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Informationen sichern und bei akuter Gefahr Polizei verständigen.",
+          "Den Inhalt öffentlich zur Diskussion stellen.",
+          "Eine erneute Bestätigung abwarten, auch bei akuter Gefahr."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Bei akuter Gefahr Polizei verständigen und Eigenschutz beachten.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Ernsthafte Drohungen können schnelle professionelle Hilfe erfordern.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-23",
@@ -11329,18 +11329,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Bei einer unübersichtlichen Gewaltsituation sollte man sich selbst unüberlegt in Gefahr bringen.",
+        "frage": "Du beobachtest eine unübersichtliche Gewaltsituation. Welche Hilfe ist aus sicherer Position möglich?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Ohne Einschätzung zwischen die Beteiligten treten.",
+          "Gezielt Unterstützung organisieren und Polizei alarmieren.",
+          "Die Beteiligten erst zur Rede stellen."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Eigenschutz beachten. Bei akuter Gefahr aus sicherer Position Hilfe organisieren.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Zivilcourage ist auch durch einen sicheren Notruf möglich.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-24",
@@ -11348,18 +11348,18 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine Person, die Unterstützung ablehnt und nicht akut gefährdet ist, sollte grundsätzlich zu jeder Unterstützung gezwungen werden.",
+        "frage": "Eine nicht akut gefährdete Person lehnt Begleitung ab. Wie reagierst du?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Begleitung trotzdem ohne ihr Wissen organisieren.",
+          "Unterstützung nur bei Befolgung deiner Empfehlung anbieten.",
+          "Entscheidung respektieren und gegebenenfalls weitere Hilfe anbieten."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Ihre Entscheidung respektieren und bei Bedarf Hilfe anbieten.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Unterstützung sollte Selbstbestimmung wahren.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "selbstschutz-v5-25",
