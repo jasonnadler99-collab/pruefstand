@@ -1,4 +1,4 @@
-/* Prüfstand – Fachfragen und präzisierte Erklärungen. */
+/* Prüfstand – redaktionell überarbeiteter Fragenkatalog. */
 window.PRUEFUNG = {
   "id": "vapes",
   "titel": "Vapes und E-Zigaretten",
@@ -6,408 +6,423 @@ window.PRUEFUNG = {
   "fragen": [
     {
       "id": "vp01",
-      "frage": "Ab welchem Alter darf man Vapes und E-Zigaretten in Deutschland kaufen?",
+      "frage": "Eine 16-jährige Person möchte im Geschäft eine nikotinfreie E-Zigarette kaufen. Welche Altersgrenze gilt für die öffentliche Abgabe in Deutschland?",
       "optionen": [
-        "Ab 16 Jahren, aber nur wenn sie nikotinfrei sind",
-        "Ab 14 Jahren mit Zustimmung der Eltern",
-        "Ab 16 Jahren, egal ob mit oder ohne Nikotin",
-        "Ab 18 Jahren, auch wenn sie nikotinfrei sind"
+        "18 Jahre, auch bei nikotinfreien Produkten.",
+        "16 Jahre bei nachgewiesen fehlendem Nikotin.",
+        "14 Jahre bei Zustimmung der Personensorgeberechtigten."
       ],
       "richtig": [
-        3
+        0
       ],
-      "erklaerung": "Die Altersgrenze von 18 Jahren gilt für E-Zigaretten und Vapes mit und ohne Nikotin.",
+      "erklaerung": "§ 10 JuSchG erfasst auch nikotinfreie E-Zigaretten.",
       "quelle": {
         "name": "Jugendschutzgesetz (JuSchG) § 10, gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/juschg/__10.html"
       },
       "rechtsgrundlage": "§ 10 JuSchG",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "vp02",
-      "frage": "Woraus kann das beim Vapen entstehende Aerosol bestehen?",
+      "frage": "Beim Erhitzen eines E-Zigaretten-Liquids entsteht eine sichtbare Wolke. Welche Beschreibung ist fachlich korrekt?",
       "optionen": [
-        "Ausschließlich aus reinem gasförmigem Wasser",
-        "Nur aus Nikotin und Sauerstoff",
-        "Nur aus Aromastoffen ohne Trägerstoffe",
-        "Aus Tröpfchen, Trägerstoffen, Aromen und gegebenenfalls Nikotin sowie weiteren Stoffen"
+        "Ausschließlich gasförmiges Wasser mit dem ursprünglichen Aroma.",
+        "Ein Gemisch ausschließlich aus Nikotin und Umgebungsluft.",
+        "Ein Aerosol aus Tröpfchen, Trägerstoffen, Aromen und gegebenenfalls Nikotin sowie weiteren Stoffen."
       ],
       "richtig": [
-        3
+        2
       ],
-      "erklaerung": "Auch nikotinfreie E-Zigaretten erzeugen ein Aerosol, das weitere Stoffe enthalten kann. Beim Erhitzen können zusätzliche Stoffe entstehen.",
+      "erklaerung": "Das Aerosol ist nicht einfach reiner Wasserdampf.",
       "quelle": {
         "name": "Deutsches Krebsforschungszentrum (DKFZ): Fakten zu E-Zigaretten (Fakten zum Rauchen)",
         "url": "https://www.dkfz.de/de/krebspraevention/Downloads/pdf/FzR/FzR_2023_E-Zigaretten.pdf"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "vp03",
-      "frage": "Was kann Nikotin im Körper bewirken? (Drei Antworten sind richtig.)",
+      "frage": "Welche Kombination beschreibt mögliche Wirkungen von Nikotin auf den Körper zutreffend?",
       "optionen": [
-        "Es kann den Puls erhöhen",
-        "Es kann den Blutdruck erhöhen",
-        "Es kann schnell abhängig machen",
-        "Es macht dauerhaft klüger",
-        "Es stärkt die Lunge"
+        "Dauerhafte Senkung des Blutdrucks, Pulssenkung und gesteigerte Lungenfunktion.",
+        "Pulsanstieg, Blutdruckanstieg und Abhängigkeitspotenzial.",
+        "Ausschließlich eine lokale Wirkung im Mund ohne Einfluss auf den Kreislauf."
       ],
       "richtig": [
-        0,
-        1,
-        2
+        1
       ],
-      "erklaerung": "Nikotin wirkt auf Herz und Kreislauf und kann sehr schnell abhängig machen, vor allem bei jungen Menschen. Eine dauerhafte Leistungssteigerung oder Lungenstärkung gibt es nicht.",
+      "erklaerung": "Nikotin wirkt unter anderem auf Herz-Kreislauf-System und Gehirn.",
       "quelle": {
         "name": "Deutsches Krebsforschungszentrum (DKFZ): Fakten zu E-Zigaretten (Fakten zum Rauchen)",
         "url": "https://www.dkfz.de/de/krebspraevention/Downloads/pdf/FzR/FzR_2023_E-Zigaretten.pdf"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "vp04",
-      "frage": "Welche Aussage über nikotinfreie Vapes oder E-Shishas ist richtig?",
+      "frage": "Ein Liquid enthält laut Hersteller kein Nikotin. Welche Schlussfolgerung zur gesundheitlichen Wirkung ist zulässig?",
       "optionen": [
-        "Sie sind völlig harmlos, weil kein Nikotin enthalten ist",
-        "Sie sind sogar gut für die Lunge, weil sie befeuchten",
-        "Sie sind ohne Altersgrenze für alle erlaubt",
-        "Auch ohne Nikotin können die Atemwege belastet werden"
+        "Das Fehlen von Nikotin schließt eine Belastung der Atemwege durch andere Stoffe nicht aus.",
+        "Alle gesundheitlichen Risiken einer E-Zigarette beruhen auf Nikotin.",
+        "Nikotinfreie Aerosole bestehen grundsätzlich nur aus Wasser."
       ],
       "richtig": [
-        3
+        0
       ],
-      "erklaerung": "Auch nikotinfreie Produkte enthalten Trägerstoffe und Aromen, die beim Erhitzen und Einatmen die Atemwege belasten können. Für sie gilt dieselbe Altersgrenze.",
+      "erklaerung": "Auch andere Inhaltsstoffe und Erhitzungsprodukte können gesundheitlich relevant sein.",
       "quelle": {
         "name": "Bundesinstitut für Risikobewertung (BfR): Nikotinfreie E-Shishas bergen gesundheitliche Risiken",
         "url": "https://www.bfr.bund.de/"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "vp05",
-      "frage": "Ein 18-Jähriger gibt im Park seine Vape an einen 16-jährigen Freund weiter. Ist das erlaubt?",
+      "frage": "Ein 18-Jähriger überlässt im öffentlichen Park einem 16-jährigen Freund eine E-Zigarette zum Konsum. Welche Regel gilt?",
       "optionen": [
-        "Ja, unter Freunden ist grundsätzlich alles erlaubt",
-        "Nein, die Weitergabe an unter 18-Jährige ist verboten",
-        "Ja, wenn der Freund es unbedingt ausprobieren will",
-        "Ja, wenn die Vape komplett nikotinfrei ist"
-      ],
-      "richtig": [
-        1
-      ],
-      "erklaerung": "Das Verbot gilt für die Abgabe in der Öffentlichkeit und nicht nur im Geschäft. Auch das Weitergeben an 16-Jährige ist verboten.",
-      "quelle": {
-        "name": "Jugendschutzgesetz (JuSchG) § 10, gesetze-im-internet.de",
-        "url": "https://www.gesetze-im-internet.de/juschg/__10.html"
-      },
-      "rechtsgrundlage": "§ 10 JuSchG",
-      "pruefstatus": "B"
-    },
-    {
-      "id": "vp06",
-      "frage": "Du bist 16 und willst online eine Vape bestellen. Was gilt?",
-      "optionen": [
-        "Online gibt es für Käufer keine Altersgrenze",
-        "Ein Klick auf „Ich bin 18“ reicht völlig aus",
-        "Nein, Shops müssen das Alter wirksam prüfen",
-        "Mit der Kreditkarte der Eltern ist es erlaubt"
+        "Das Abgabeverbot erfasst nur gewerbliche Verkäufer.",
+        "Die Überlassung ist bei einem nikotinfreien Produkt zulässig.",
+        "Die öffentliche Abgabe an Minderjährige ist grundsätzlich verboten."
       ],
       "richtig": [
         2
       ],
-      "erklaerung": "Auch im Onlinehandel gilt die Altersgrenze 18. Ein bloßes Anklicken genügt nicht als Altersnachweis.",
+      "erklaerung": "§ 10 JuSchG erfasst öffentliche Abgabe auch nikotinfreier E-Zigaretten.",
       "quelle": {
         "name": "Jugendschutzgesetz (JuSchG) § 10, gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/juschg/__10.html"
       },
       "rechtsgrundlage": "§ 10 JuSchG",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
+    },
+    {
+      "id": "vp06",
+      "frage": "Eine 16-Jährige möchte eine E-Zigarette über einen Versandhändler kaufen. Welche rechtliche Anforderung gilt?",
+      "optionen": [
+        "Eine selbst angekreuzte Altersbestätigung ersetzt grundsätzlich eine geeignete Altersprüfung.",
+        "Der Versandhandel muss eine Abgabe an Minderjährige ausschließen.",
+        "Die Altersgrenze gilt im Versandhandel erst bei nikotinhaltigen Produkten."
+      ],
+      "richtig": [
+        1
+      ],
+      "erklaerung": "§ 10 JuSchG erfasst auch den Versandhandel.",
+      "quelle": {
+        "name": "Jugendschutzgesetz (JuSchG) § 10, gesetze-im-internet.de",
+        "url": "https://www.gesetze-im-internet.de/juschg/__10.html"
+      },
+      "rechtsgrundlage": "§ 10 JuSchG",
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "vp07",
-      "frage": "Ein Kiosk verkauft einem 15-Jährigen eine Vape. Wer verstößt gegen das Jugendschutzgesetz?",
+      "frage": "Ein Kiosk verkauft einer 15-jährigen Person eine E-Zigarette. Welches Verhalten verletzt unmittelbar die Abgaberegel?",
       "optionen": [
-        "Nur der Jugendliche, der sie gekauft hat",
-        "Niemand, weil es ein Kiosk und kein Supermarkt ist",
-        "Nur die Eltern, weil sie nicht aufgepasst haben",
-        "Der Verkäufer, der die Vape abgibt"
+        "Die Abgabe durch den Verkäufer an die minderjährige Person.",
+        "Allein die Kaufabsicht der minderjährigen Person.",
+        "Ausschließlich die fehlende Begleitung durch einen Erwachsenen."
       ],
       "richtig": [
-        3
+        0
       ],
-      "erklaerung": "Verantwortlich ist, wer die Vape abgibt. Verkaufsstellen müssen das Alter prüfen und können bei Verstößen mit einem Bußgeld belegt werden.",
+      "erklaerung": "Das öffentliche Abgabeverbot richtet sich insbesondere an die abgebende Person.",
       "quelle": {
         "name": "Jugendschutzgesetz (JuSchG) § 10, gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/juschg/__10.html"
       },
       "rechtsgrundlage": "§ 10, § 28 JuSchG",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "vp08",
-      "frage": "Welche Voraussetzung gilt für einen öffentlich aufgestellten Automaten, der Vapes abgibt?",
+      "frage": "Ein öffentlich zugänglicher E-Zigaretten-Automat hat lediglich einen Hinweis „ab 18“. Welche Voraussetzung muss zusätzlich erfüllt sein?",
       "optionen": [
-        "Ein Hinweisschild zur Altersgrenze genügt.",
-        "Der Betreiber muss nur die Öffnungszeiten beschränken.",
-        "Der Zugang oder die Abgabe an Minderjährige muss durch geeignete Maßnahmen ausgeschlossen sein.",
-        "Eine Sicherung ist nur für nikotinhaltige Produkte erforderlich."
+        "Eine Altersbestätigung durch Tastendruck ohne weitere Prüfung.",
+        "Eine Begrenzung auf Verkaufszeiten außerhalb des Schulbetriebs.",
+        "Geeignete Sicherung oder ständige Aufsicht, die Abgabe an Minderjährige ausschließt."
       ],
       "richtig": [
         2
       ],
-      "erklaerung": "§ 10 JuSchG erlaubt solche Automaten nur unter bestimmten Voraussetzungen: unzugänglicher Standort für Minderjährige oder Verhinderung der Abgabe durch technische Vorrichtungen oder ständige Aufsicht.",
+      "erklaerung": "§ 10 JuSchG verlangt eine geeignete Zugangssicherung beziehungsweise Aufsicht.",
       "quelle": {
         "name": "§ 10 JuSchG",
         "url": "https://www.gesetze-im-internet.de/juschg/__10.html"
       },
       "rechtsgrundlage": "§ 10 Abs. 2 JuSchG",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "vp09",
-      "frage": "Wohin gehört eine leere oder defekte Einweg-Vape mit Akku?",
+      "frage": "Eine leere Einweg-E-Zigarette besitzt einen fest eingebauten Akku. Wie ist sie zu entsorgen?",
       "optionen": [
-        "In den Restmüll, dann wird er verbrannt",
-        "In die Gelbe Tonne, weil er aus Kunststoff ist",
-        "Zur Elektroschrott-Sammlung (Handel, Wertstoffhof)",
-        "In die Papiertonne, wenn er leer ist"
+        "Über den Verpackungsmüll, wenn das Gehäuse aus Kunststoff besteht.",
+        "Über eine geeignete Rückgabe- oder Sammelstelle für Elektroaltgeräte.",
+        "Über den Restmüll, wenn kein Liquid mehr enthalten ist."
       ],
       "richtig": [
-        2
+        1
       ],
-      "erklaerung": "Vapes mit Akku sind Elektroaltgeräte. Lithium-Akkus können in Müllfahrzeugen Brände auslösen und enthalten Rohstoffe, die wiederverwertet werden sollen.",
+      "erklaerung": "E-Zigaretten sind Elektroaltgeräte; eingebaute Akkus erfordern eine sachgerechte Entsorgung.",
       "quelle": {
         "name": "Elektro- und Elektronikgerätegesetz (ElektroG), gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/elektrog_2015/"
       },
       "rechtsgrundlage": "ElektroG",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "vp10",
-      "frage": "Der Akku einer E-Zigarette ist aufgebläht und wird ungewöhnlich warm. Wie handelst du bei gefahrloser Möglichkeit?",
+      "frage": "Der Akku einer E-Zigarette ist aufgebläht und wird ungewöhnlich warm. Wie reagierst du, soweit gefahrlos möglich?",
       "optionen": [
-        "Mit verringerter Leistung weiterladen und beobachten.",
-        "Den Akku selbst öffnen, um den Druck zu verringern.",
-        "Laden und Nutzung beenden, Abstand halten und fachgerechte Entsorgung mit einer Annahmestelle klären.",
-        "Den beschädigten Akku ohne Hinweis in einen normalen Sammelbehälter legen."
+        "Nutzung und Laden beenden, Abstand halten und fachgerechte Behandlung klären.",
+        "Den Ladevorgang bei niedrigerer Leistung fortsetzen.",
+        "Den Akku in einen gewöhnlichen Sammelbehälter legen, ohne den Schaden zu melden."
       ],
       "richtig": [
-        2
+        0
       ],
-      "erklaerung": "Beschädigte Lithium-Akkus können in Brand geraten. Nicht weiter benutzen oder laden; beschädigte Geräte bei der Annahmestelle ausdrücklich melden. Bei Rauch oder Feuer Abstand halten und 112 rufen.",
+      "erklaerung": "Beschädigte Akkus können Brandgefahr verursachen; bei Rauch oder Feuer Abstand halten und 112 rufen.",
       "quelle": {
         "name": "Elektro- und Elektronikgerätegesetz (ElektroG), gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/elektrog_2015/"
       },
       "rechtsgrundlage": "ElektroG",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "vp11",
-      "frage": "Ein Kleinkind hat nikotinhaltiges Liquid verschluckt. Was ist zuerst zu tun?",
+      "frage": "Ein Kleinkind hat möglicherweise nikotinhaltiges Liquid verschluckt. Welche Reaktion ist angemessen?",
       "optionen": [
-        "Zum Erbrechen bringen, damit es herauskommt",
-        "Abwarten, ob überhaupt etwas passiert",
-        "Sofort Giftnotruf oder 112 anrufen",
-        "Viel Milch trinken lassen, um es zu verdünnen"
+        "Eine kleine Menge Wasser geben und erst bei Beschwerden medizinischen Rat einholen.",
+        "Erst abwarten, bis die tatsächlich aufgenommene Menge sicher bekannt ist.",
+        "Umgehend Giftnotruf kontaktieren; bei schweren Symptomen oder Lebensgefahr 112 rufen."
       ],
       "richtig": [
         2
       ],
-      "erklaerung": "Nikotinhaltige Liquids können besonders für Kinder gefährlich sein. Sofort ein Giftinformationszentrum oder den Notruf 112 kontaktieren und die Verpackung bereithalten. Kein Erbrechen auslösen.",
+      "erklaerung": "Nikotin kann Vergiftungen verursachen. Fachliche Hilfe sollte nicht verzögert werden.",
       "quelle": {
         "name": "Bundesinstitut für Risikobewertung (BfR): Vergiftungen und Giftinformationszentren",
         "url": "https://www.bfr.bund.de/"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "vp12",
-      "frage": "Welche Maximalmenge Nikotin darf nach EU-Regeln in nachfüllbaren E-Zigaretten-Liquids enthalten sein?",
+      "frage": "Ein nikotinhaltiger Nachfüllbehälter für E-Zigaretten wird mit verschiedenen Konzentrationen angeboten. Welche gesetzliche Höchstkonzentration gilt in der EU grundsätzlich?",
       "optionen": [
-        "5 mg/ml",
+        "10 mg/ml",
         "20 mg/ml",
-        "50 mg/ml",
-        "Es gibt keine Grenze"
+        "50 mg/ml"
       ],
       "richtig": [
         1
       ],
-      "erklaerung": "Die EU-Tabakproduktrichtlinie begrenzt Nikotin in E-Zigaretten-Liquids auf 20 mg/ml. Das heißt nicht, dass diese Menge harmlos wäre.",
+      "erklaerung": "Die Tabakproduktrichtlinie begrenzt die Nikotinkonzentration entsprechender Flüssigkeiten auf 20 mg/ml.",
       "quelle": {
         "name": "Richtlinie 2014/40/EU (Tabakproduktrichtlinie), EUR-Lex",
         "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32014L0040"
       },
       "rechtsgrundlage": "Richtlinie 2014/40/EU, Art. 20",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "vp13",
-      "frage": "Welche Aussage zur Belastung von Umstehenden durch E-Zigaretten-Aerosol trifft zu?",
+      "frage": "In einem Innenraum wird eine E-Zigarette verwendet, während weitere Personen anwesend sind. Welche Aussage zur Exposition stimmt?",
       "optionen": [
-        "Sie ist grundsätzlich ausgeschlossen, wenn das Liquid nikotinfrei ist.",
-        "Umstehende können weiteren Stoffen und bei nikotinhaltigem Aerosol auch Nikotin ausgesetzt sein.",
-        "Ein geöffnetes Fenster schließt jede Belastung aus.",
-        "Nur sichtbarer dichter Nebel kann eine Belastung verursachen."
+        "Auch Umstehende können Stoffen aus dem Aerosol ausgesetzt sein; bei nikotinhaltigem Aerosol auch Nikotin.",
+        "Eine Belastung ist ausschließlich bei sichtbarem dichtem Nebel möglich.",
+        "Ein geöffnetes Fenster schließt jede Belastung aus."
       ],
       "richtig": [
-        1
+        0
       ],
-      "erklaerung": "Auch nikotinfreies Aerosol kann Stoffe enthalten, denen Umstehende ausgesetzt werden. Nikotinhaltiges Aerosol kann zusätzlich Nikotin enthalten.",
+      "erklaerung": "Aerosolbestandteile können in die Raumluft gelangen.",
       "quelle": {
         "name": "Deutsches Krebsforschungszentrum (DKFZ): Fakten zu E-Zigaretten (Fakten zum Rauchen)",
         "url": "https://www.dkfz.de/de/krebspraevention/Downloads/pdf/FzR/FzR_2023_E-Zigaretten.pdf"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "vp14",
-      "frage": "Welche Aussage über Nikotin in E-Zigaretten stimmt?",
+      "frage": "Zwei Produkte enthalten Nikotin, eines ist eine Tabakzigarette und eines eine E-Zigarette. Welche Aussage zum Abhängigkeitspotenzial stimmt?",
       "optionen": [
-        "Nikotin aus E-Zigaretten macht nicht abhängig",
-        "Nikotin kann abhängig machen, auch wenn es aus einer E-Zigarette stammt",
-        "Nikotin ist nur in Tabakzigaretten enthalten",
-        "Für Jugendliche ist Nikotin aus E-Zigaretten unbedenklich"
-      ],
-      "richtig": [
-        1
-      ],
-      "erklaerung": "Nikotinhaltige Liquids enthalten den suchterzeugenden Stoff Nikotin. Abhängigkeit ist daher auch beim Vapen möglich.",
-      "quelle": {
-        "name": "Deutsches Krebsforschungszentrum (DKFZ): Fakten zu E-Zigaretten (Fakten zum Rauchen)",
-        "url": "https://www.dkfz.de/de/krebspraevention/Downloads/pdf/FzR/FzR_2023_E-Zigaretten.pdf"
-      },
-      "rechtsgrundlage": "–",
-      "pruefstatus": "B"
-    },
-    {
-      "id": "vp15",
-      "frage": "Welche Folgen kann häufiges Vapen haben?",
-      "optionen": [
-        "Keine Folgen, wenn man es nur gelegentlich macht",
-        "Gereizte Atemwege, Husten und Abhängigkeit",
-        "Eine deutlich bessere Ausdauer beim Sport",
-        "Bessere Konzentration beim Lernen und Arbeiten"
-      ],
-      "richtig": [
-        1
-      ],
-      "erklaerung": "Mögliche Folgen sind gereizte Atemwege, Husten, Herzklopfen und Nikotinabhängigkeit. Wie stark, hängt von Menge, Dauer und Inhaltsstoffen ab.",
-      "quelle": {
-        "name": "Deutsches Krebsforschungszentrum (DKFZ): Fakten zu E-Zigaretten (Fakten zum Rauchen)",
-        "url": "https://www.dkfz.de/de/krebspraevention/Downloads/pdf/FzR/FzR_2023_E-Zigaretten.pdf"
-      },
-      "rechtsgrundlage": "–",
-      "pruefstatus": "A"
-    },
-    {
-      "id": "vp16",
-      "frage": "Welche Entzugsanzeichen sind beim Aufhören mit Nikotin möglich? (Zwei Antworten sind richtig.)",
-      "optionen": [
-        "Starkes Verlangen nach Nikotin",
-        "Gereiztheit und Unruhe",
-        "Plötzlich besseres Hörvermögen",
-        "Sofortiger Muskelaufbau"
-      ],
-      "richtig": [
-        0,
-        1
-      ],
-      "erklaerung": "Verlangen, Unruhe, Reizbarkeit und Konzentrationsprobleme sind häufige Entzugsanzeichen. Sie lassen meist nach einigen Wochen nach.",
-      "quelle": {
-        "name": "Bundesinstitut für Öffentliche Gesundheit (Informationen zu Rauchen und Aufhören)",
-        "url": "https://www.bioeg.de/"
-      },
-      "rechtsgrundlage": "–",
-      "pruefstatus": "B"
-    },
-    {
-      "id": "vp17",
-      "frage": "Du willst mit dem Vapen aufhören. Was hilft am besten?",
-      "optionen": [
-        "Auf ein stärkeres Nikotin-Liquid umsteigen",
-        "Es heimlich und allein durchziehen",
-        "Hilfe holen, z. B. Beratung oder Arzt",
-        "Einfach auf eine andere Marke wechseln"
+        "Nikotin macht nur in Verbindung mit verbranntem Tabak abhängig.",
+        "Die Aufnahme über E-Zigaretten schließt eine Abhängigkeit grundsätzlich aus.",
+        "Nikotin kann unabhängig von der Aufnahme über beide Produkte abhängig machen."
       ],
       "richtig": [
         2
       ],
-      "erklaerung": "Mit Unterstützung klappt das Aufhören besser. Es gibt kostenlose Beratungsangebote. Auslöser wie Stress oder Gruppen zu erkennen, hilft.",
-      "quelle": {
-        "name": "Bundesinstitut für Öffentliche Gesundheit (Informationen zu Rauchen und Aufhören)",
-        "url": "https://www.bioeg.de/"
-      },
-      "rechtsgrundlage": "–",
-      "pruefstatus": "B"
-    },
-    {
-      "id": "vp18",
-      "frage": "Dein Freund sagt: „Fruchtige Vapes sind besser für die Lunge als Zigaretten, also kann ich ruhig viel vapen.“ Was ist richtig?",
-      "optionen": [
-        "Das stimmt, Früchte sind ja gesund für den Körper",
-        "Nicht unschädlich, Nikotin macht abhängig",
-        "Das stimmt, Vapes sind für niemanden schädlich",
-        "Vapes enthalten grundsätzlich niemals Nikotin"
-      ],
-      "richtig": [
-        1
-      ],
-      "erklaerung": "Selbst wenn manche Schadstoffe im Aerosol geringer sind als im Zigarettenrauch, ist Vapen nicht unschädlich. Nikotin macht abhängig, und Langzeitfolgen sind nicht abschließend geklärt.",
+      "erklaerung": "Das Abhängigkeitspotenzial beruht auf der Wirkung von Nikotin.",
       "quelle": {
         "name": "Deutsches Krebsforschungszentrum (DKFZ): Fakten zu E-Zigaretten (Fakten zum Rauchen)",
         "url": "https://www.dkfz.de/de/krebspraevention/Downloads/pdf/FzR/FzR_2023_E-Zigaretten.pdf"
       },
       "rechtsgrundlage": "–",
-      "pruefstatus": "A"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
+    },
+    {
+      "id": "vp15",
+      "frage": "Eine Person verwendet regelmäßig E-Zigaretten und entwickelt Husten. Welche Einordnung ist angemessen?",
+      "optionen": [
+        "Husten belegt, dass sich die Lunge erfolgreich an das Aerosol angepasst hat.",
+        "Das Aerosol kann die Atemwege belasten; anhaltende Beschwerden sollten fachlich abgeklärt werden.",
+        "Husten schließt eine gesundheitliche Wirkung der E-Zigarette grundsätzlich aus."
+      ],
+      "richtig": [
+        1
+      ],
+      "erklaerung": "E-Zigaretten können Atemwegsreizungen verursachen; Beschwerden können auch andere Ursachen haben.",
+      "quelle": {
+        "name": "Deutsches Krebsforschungszentrum (DKFZ): Fakten zu E-Zigaretten (Fakten zum Rauchen)",
+        "url": "https://www.dkfz.de/de/krebspraevention/Downloads/pdf/FzR/FzR_2023_E-Zigaretten.pdf"
+      },
+      "rechtsgrundlage": "–",
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
+    },
+    {
+      "id": "vp16",
+      "frage": "Eine Person reduziert nach regelmäßigem Nikotinkonsum die Einnahme und erlebt starkes Verlangen und Unruhe. Was ist eine mögliche Erklärung?",
+      "optionen": [
+        "Nikotinentzug.",
+        "Eine sicher nachgewiesene Nikotinvergiftung.",
+        "Eine ausschließlich durch Aromastoffe bedingte Reaktion."
+      ],
+      "richtig": [
+        0
+      ],
+      "erklaerung": "Verlangen, Gereiztheit und Unruhe können beim Nikotinentzug auftreten.",
+      "quelle": {
+        "name": "Bundesinstitut für Öffentliche Gesundheit (Informationen zu Rauchen und Aufhören)",
+        "url": "https://www.bioeg.de/"
+      },
+      "rechtsgrundlage": "–",
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
+    },
+    {
+      "id": "vp17",
+      "frage": "Eine Person möchte ihren regelmäßigen Nikotinkonsum beenden, scheitert aber wiederholt an selbst gesetzten Zielen. Welche Unterstützung ist sinnvoll?",
+      "optionen": [
+        "Ausschließlich der Wechsel zu einer anderen E-Zigaretten-Marke.",
+        "Ein selbst gewähltes stärkeres Nikotinprodukt als alleinige Lösung.",
+        "Qualifizierte Beratung zum Nikotinstopp und gegebenenfalls ärztliche Begleitung."
+      ],
+      "richtig": [
+        2
+      ],
+      "erklaerung": "Professionelle Beratung kann bei der Planung und Bewältigung eines Nikotinstopps helfen.",
+      "quelle": {
+        "name": "Bundesinstitut für Öffentliche Gesundheit (Informationen zu Rauchen und Aufhören)",
+        "url": "https://www.bioeg.de/"
+      },
+      "rechtsgrundlage": "–",
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
+    },
+    {
+      "id": "vp18",
+      "frage": "Ein Freund leitet aus einem möglichen geringeren Schadstoffgehalt von E-Zigaretten gegenüber Tabakzigaretten ab, dass Vapen harmlos sei. Was stimmt?",
+      "optionen": [
+        "Geringere Belastung durch einzelne Stoffe schließt sämtliche Gesundheitsrisiken aus.",
+        "Ein relativer Risikounterschied bedeutet keine gesundheitliche Unbedenklichkeit.",
+        "Die Gesundheitswirkung lässt sich ausschließlich anhand des Geschmacks beurteilen."
+      ],
+      "richtig": [
+        1
+      ],
+      "erklaerung": "Auch E-Zigaretten können gesundheitliche Risiken und Abhängigkeit verursachen.",
+      "quelle": {
+        "name": "Deutsches Krebsforschungszentrum (DKFZ): Fakten zu E-Zigaretten (Fakten zum Rauchen)",
+        "url": "https://www.dkfz.de/de/krebspraevention/Downloads/pdf/FzR/FzR_2023_E-Zigaretten.pdf"
+      },
+      "rechtsgrundlage": "–",
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "vp19",
-      "frage": "Lena (14) und Tim (17) haben jeder eine Vape. Wer von beiden darf sie legal kaufen?",
+      "frage": "Lena ist 14, Tim 17. Beide möchten je eine nikotinfreie Einweg-E-Zigarette im Geschäft kaufen. Wem darf sie abgegeben werden?",
       "optionen": [
-        "Nur Lena",
-        "Nur Tim",
-        "Lena und Tim beide",
-        "Keiner von beiden"
+        "Keiner der beiden Personen.",
+        "Nur Tim, da er mindestens 16 ist.",
+        "Beiden, sofern das Produkt nikotinfrei ist."
       ],
       "richtig": [
-        3
+        0
       ],
-      "erklaerung": "Erst ab 18 Jahren dürfen Vapes und E-Zigaretten gekauft werden. Lena (14) und Tim (17) sind beide noch minderjährig.",
+      "erklaerung": "Die öffentliche Abgabe ist unter 18 auch bei nikotinfreien E-Zigaretten verboten.",
       "quelle": {
         "name": "Jugendschutzgesetz (JuSchG) § 10, gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/juschg/__10.html"
       },
       "rechtsgrundlage": "§ 10 JuSchG",
-      "pruefstatus": "B"
+      "pruefstatus": "B",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     },
     {
       "id": "vp20",
-      "frage": "Welche Aussagen über Einweg-Vapes sind richtig? (Zwei Antworten sind richtig.)",
+      "frage": "Eine Einweg-E-Zigarette ist verbraucht. Warum muss sie separat als Elektroaltgerät entsorgt werden?",
       "optionen": [
-        "Sie enthalten meist einen Lithium-Akku",
-        "Sie gehören nach Gebrauch in den Elektroschrott",
-        "Sie können einfach in den Gelben Sack",
-        "Sie sind für den Boden unbedenklich"
+        "Sie gilt wegen des Kunststoffgehäuses grundsätzlich als Verpackung.",
+        "Das Ende der Nutzungsdauer macht den Akku für den Restmüll geeignet.",
+        "Sie enthält elektronische Bauteile und üblicherweise einen Akku, die sachgerecht behandelt werden müssen."
       ],
       "richtig": [
-        0,
-        1
+        2
       ],
-      "erklaerung": "Einweg-Vapes enthalten Akkus und Elektronik und werden als Elektroschrott gesammelt. Weggeworfen in der Natur gelangen Nikotin, Plastik und Metalle in die Umwelt.",
+      "erklaerung": "Elektroaltgeräte und Akkus dürfen nicht in den gewöhnlichen Hausmüll gelangen.",
       "quelle": {
         "name": "Elektro- und Elektronikgerätegesetz (ElektroG), gesetze-im-internet.de",
         "url": "https://www.gesetze-im-internet.de/elektrog_2015/"
       },
       "rechtsgrundlage": "ElektroG",
-      "pruefstatus": "A"
+      "pruefstatus": "A",
+      "typ": "wahl",
+      "schwierigkeit": "anwendung"
     }
   ]
 };
