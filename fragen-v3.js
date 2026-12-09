@@ -1,4 +1,4 @@
-/* Prüfstand – überprüfte Fallfragen und plausible Antwortalternativen. */
+/* Prüfstand – Fallfragen mit plausiblen Antwortalternativen und drei Schwierigkeitsstufen. */
 window.PS_TOPICS = [
   {
     "id": "erste-hilfe",
@@ -22,7 +22,7 @@ window.PS_TOPICS = [
           "name": "DRK – Bewusstlosigkeit und Erste Hilfe",
           "url": "https://www.kv-nr.drk.de/angebote/erste-hilfe/kleiner-lebensretter/bewusstlosigkeit.html"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -60,7 +60,7 @@ window.PS_TOPICS = [
           "name": "DRK – Bewusstlosigkeit und Erste Hilfe",
           "url": "https://www.kv-nr.drk.de/angebote/erste-hilfe/kleiner-lebensretter/bewusstlosigkeit.html"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -137,7 +137,7 @@ window.PS_TOPICS = [
           "url": "https://www.kv-nr.drk.de/angebote/erste-hilfe/kleiner-lebensretter/bewusstlosigkeit.html"
         },
         "typ": "wahl",
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "grundlagen"
       },
       {
         "id": "erste-hilfe-v4-tf-1",
@@ -156,7 +156,7 @@ window.PS_TOPICS = [
           "url": "https://www.kv-nr.drk.de/angebote/erste-hilfe/kleiner-lebensretter/bewusstlosigkeit.html"
         },
         "typ": "wahl",
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "vertiefung"
       },
       {
         "id": "erste-hilfe-v5-01",
@@ -174,7 +174,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Mit einer möglichst genauen Ortsangabe kann die Leitstelle Hilfe gezielt entsenden.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -193,7 +193,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Die Leitstelle bestimmt, wann das Gespräch beendet werden kann.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -212,7 +212,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Ein AED analysiert den Herzrhythmus und unterstützt die Defibrillation.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -269,7 +269,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Strom kann auch Helfende gefährden. Bei Hochspannung Abstand halten und Fachkräfte alarmieren.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -288,7 +288,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Großflächiges Kühlen kann gefährliche Unterkühlung verursachen; festhaftende Kleidung nicht abreißen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -326,7 +326,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Ein Schlaganfallverdacht ist ein zeitkritischer Notfall.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -402,7 +402,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Auch Orientierungspunkte können helfen; der Notruf sollte nicht unnötig verzögert werden.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -440,7 +440,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Kein empfohlener Schock bedeutet nicht, dass der Kreislauf wieder funktioniert.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -478,7 +478,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Druck soll möglichst nicht unterbrochen werden; starke Blutung erfordert medizinische Hilfe.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -497,7 +497,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Bei möglicherweise hoher Spannung kann bereits die Annäherung gefährlich sein.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -554,7 +554,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Auch vorübergehende Symptome können auf einen dringenden Gefäßnotfall hindeuten.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -649,7 +649,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Handschuhe reduzieren Kontakt, ersetzen aber keine Händehygiene.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -677,17 +677,19 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Bei einer bewusstlosen Person in Seitenlage verändert sich die Atmung zu vereinzeltem Schnappen. Was musst du tun?",
+        "frage": "Eine bewusstlose erwachsene Person liegt in stabiler Seitenlage. Bei erneuter Atemkontrolle zeigt sie nur vereinzelte schnappende Atemzüge. Welche zwei Schritte sind jetzt erforderlich?",
         "optionen": [
-          "Die Seitenlage beibehalten und erst bei völlig ausbleibender Atmung handeln.",
-          "Nur die Kopfposition ändern und den Rettungsdienst abwarten.",
-          "Die Person auf den Rücken bringen und sofort Wiederbelebung beginnen."
+          "Die Seitenlage beibehalten, weil weiterhin einzelne Atemzüge erkennbar sind.",
+          "Die Person auf den Rücken bringen und unverzüglich die Wiederbelebung beginnen.",
+          "Den Notruf veranlassen beziehungsweise die Leitstelle über die Veränderung informieren.",
+          "Mit der Wiederbelebung bis zum Eintreffen eines AED warten."
         ],
         "richtig": [
+          1,
           2
         ],
-        "erklaerung": "Schnappatmung ist keine normale Atmung und erfordert Wiederbelebung.",
-        "schwierigkeit": "anwendung",
+        "erklaerung": "Schnappatmung ist keine normale Atmung. Bei Bewusstlosigkeit und fehlender normaler Atmung sind der Notruf und sofortige Wiederbelebung erforderlich.",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -706,7 +708,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Mehrere konkrete Ortsinformationen können das Auffinden erleichtern.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -790,7 +792,7 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Haushaltsbuch",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -809,7 +811,7 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Haushaltsbuch",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -847,7 +849,7 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Haushaltsbuch",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -924,7 +926,7 @@ window.PS_TOPICS = [
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179"
         },
         "typ": "wahl",
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "grundlagen"
       },
       {
         "id": "finanzen-v4-gap-0",
@@ -962,7 +964,7 @@ window.PS_TOPICS = [
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
         },
         "typ": "wahl",
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "grundlagen"
       },
       {
         "id": "finanzen-v4-gap-2",
@@ -1000,7 +1002,7 @@ window.PS_TOPICS = [
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
         },
         "typ": "wahl",
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "grundlagen"
       },
       {
         "id": "finanzen-v4-gap-4",
@@ -1038,7 +1040,7 @@ window.PS_TOPICS = [
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
         },
         "typ": "wahl",
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "vertiefung"
       },
       {
         "id": "finanzen-v4-gap-6",
@@ -1057,7 +1059,7 @@ window.PS_TOPICS = [
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
         },
         "typ": "wahl",
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "vertiefung"
       },
       {
         "id": "finanzen-v4-gap-7",
@@ -1152,7 +1154,7 @@ window.PS_TOPICS = [
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wie-viel-geld-ist-am-monatsende-uebrig-unser-interaktiver-budgetplaner-101497"
         },
         "typ": "wahl",
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "vertiefung"
       },
       {
         "id": "finanzen-v4-order",
@@ -1208,7 +1210,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Ein Dauerauftrag führt regelmäßige Überweisungen nach Vorgabe aus.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -1227,7 +1229,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Ein Dispo ist ein Kredit, kein Guthaben.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -1255,17 +1257,19 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "Du hast 250 € Notgroschen und 200 € für eine bereits geplante Jahresrechnung zurückgelegt. Eine ungeplante Reparatur kostet 180 €. Was ist nach Zahlung aus dem Notgroschen übrig?",
+        "frage": "Du hast 250 € Notgroschen und 200 € für eine bereits geplante Jahresrechnung zurückgelegt. Eine ungeplante Reparatur kostet 180 €, die du vollständig aus dem Notgroschen bezahlst. Welche zwei Aussagen treffen anschließend zu?",
         "optionen": [
-          "70 € Notgroschen und 200 € zweckgebundene Rücklage.",
-          "270 € frei verfügbares Geld ohne weitere Verpflichtung.",
-          "250 € Notgroschen und 20 € Rücklage für die Jahresrechnung."
+          "Für die Jahresrechnung bleiben 200 € reserviert.",
+          "Der Notgroschen beträgt anschließend 270 €.",
+          "Der Notgroschen beträgt anschließend 70 €.",
+          "Die Jahresrechnung ist durch die Reparatur bereits teilweise bezahlt."
         ],
         "richtig": [
-          0
+          0,
+          2
         ],
-        "erklaerung": "Der Notgroschen sinkt um 180 €; die geplante Rücklage bleibt für die Rechnung reserviert.",
-        "schwierigkeit": "anwendung",
+        "erklaerung": "Die Reparatur vermindert ausschließlich den Notgroschen: 250 € − 180 € = 70 €. Die zweckgebundene Rücklage von 200 € bleibt unverändert.",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -1284,7 +1288,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "270 € geteilt durch sechs ergibt 45 €.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -1303,7 +1307,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "A kostet 216 €, B 228 €.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -1341,7 +1345,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "980 − 1.040 ergibt −60 €.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -1417,7 +1421,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Daueraufträge können üblicherweise angepasst oder beendet werden.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -1455,7 +1459,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "A kostet 504 €, B kostet 493 €. Die Differenz beträgt 11 €.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -1512,7 +1516,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "4 € monatliche Differenz gleichen nach 15 Monaten 60 € aus.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -1555,10 +1559,10 @@ window.PS_TOPICS = [
         ],
         "erklaerung": "§ 535 BGB regelt insbesondere die Pflicht zur Mietzahlung.",
         "quelle": {
-          "name": "BGB § 535",
+          "name": "BGB § 535 – Gesetze im Internet",
           "url": "https://www.gesetze-im-internet.de/bgb/__535.html"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -1574,7 +1578,7 @@ window.PS_TOPICS = [
         ],
         "erklaerung": "§ 535 BGB verpflichtet grundsätzlich zur Erhaltung des vertragsgemäßen Zustands.",
         "quelle": {
-          "name": "BGB § 535",
+          "name": "BGB § 535 – Gesetze im Internet",
           "url": "https://www.gesetze-im-internet.de/bgb/__535.html"
         },
         "schwierigkeit": "anwendung",
@@ -1593,10 +1597,10 @@ window.PS_TOPICS = [
         ],
         "erklaerung": "Die Grenze beträgt drei Monatsmieten ohne ausgewiesene Betriebskosten: 3 × 480 €.",
         "quelle": {
-          "name": "§ 551 BGB",
+          "name": "BGB § 551 – Gesetze im Internet",
           "url": "https://www.gesetze-im-internet.de/bgb/__551.html"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -1612,10 +1616,10 @@ window.PS_TOPICS = [
         ],
         "erklaerung": "§ 551 BGB erlaubt drei gleiche monatliche Teilzahlungen; die erste ist zu Beginn des Mietverhältnisses fällig.",
         "quelle": {
-          "name": "§ 551 BGB",
+          "name": "BGB § 551 – Gesetze im Internet",
           "url": "https://www.gesetze-im-internet.de/bgb/__551.html"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -1634,7 +1638,7 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Haushaltsbuch",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -1658,22 +1662,24 @@ window.PS_TOPICS = [
       },
       {
         "id": "wohnung-v4-tf-0",
-        "frage": "Die Monatsmiete setzt sich aus 500 € Nettokaltmiete und 180 € gesondert ausgewiesenen Betriebskosten zusammen. Der Vermieter fordert 2.040 € Geldkaution. Welche Aussage trifft grundsätzlich zu?",
+        "frage": "Eine Wohnung kostet monatlich 500 € Nettokaltmiete und 180 € gesondert ausgewiesene Betriebskosten. Die Vermietung fordert eine Geldkaution von 2.040 € vollständig vor Mietbeginn. Welche zwei Aussagen gelten grundsätzlich nach § 551 BGB?",
         "optionen": [
-          "Die gesetzliche Höchstgrenze liegt bei 2.040 €.",
-          "Die gesetzliche Höchstgrenze liegt bei 1.500 €.",
-          "Die gesetzliche Höchstgrenze liegt bei 1.860 €."
+          "Die Kaution darf bis zu 2.040 € betragen, da die gesamte Monatszahlung maßgeblich ist.",
+          "Die zulässige Höchstgrenze liegt bei 1.500 €.",
+          "Eine zulässige Geldkaution kann in drei gleichen monatlichen Teilzahlungen entrichtet werden.",
+          "Das Ratenzahlungsrecht gilt nur, wenn der Mietvertrag es ausdrücklich vorsieht."
         ],
         "richtig": [
-          1
+          1,
+          2
         ],
-        "erklaerung": "Drei Monatsmieten ohne ausgewiesene Betriebskosten sind die grundsätzliche Obergrenze.",
+        "erklaerung": "Die Kaution ist grundsätzlich auf drei Nettokaltmieten begrenzt. Bei einer Geldkaution besteht ein gesetzliches Recht auf drei gleiche monatliche Teilzahlungen.",
         "quelle": {
-          "name": "BGB § 535",
-          "url": "https://www.gesetze-im-internet.de/bgb/__535.html"
+          "name": "BGB § 551 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bgb/__551.html"
         },
         "typ": "wahl",
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "vertiefung"
       },
       {
         "id": "wohnung-v4-tf-1",
@@ -1692,7 +1698,7 @@ window.PS_TOPICS = [
           "url": "https://www.gesetze-im-internet.de/bgb/__535.html"
         },
         "typ": "wahl",
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "grundlagen"
       },
       {
         "id": "wohnung-v5-01",
@@ -1710,7 +1716,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Ein Protokoll ist ein Beweismittel, entscheidet aber nicht automatisch jeden Streit.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -1735,8 +1741,8 @@ window.PS_TOPICS = [
       {
         "id": "wohnung-v5-03",
         "quelle": {
-          "name": "BGB – Mietrecht",
-          "url": "https://www.gesetze-im-internet.de/bgb/"
+          "name": "BGB § 556 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bgb/__556.html"
         },
         "frage": "Du zahlst monatlich 140 € auf vereinbarte Betriebskosten. Nach Jahresende erhältst du eine Abrechnung. Welche Funktion haben die 140 €?",
         "optionen": [
@@ -1748,14 +1754,14 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Vorauszahlungen werden grundsätzlich im Rahmen der Betriebskostenabrechnung verrechnet.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
         "id": "wohnung-v5-04",
         "quelle": {
-          "name": "BGB – Mietrecht",
-          "url": "https://www.gesetze-im-internet.de/bgb/"
+          "name": "BGB § 536c – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bgb/__536c.html"
         },
         "frage": "Du bemerkst Wasserflecken an der Decke, deren Ursache du nicht kennst. Welche Reaktion ist sinnvoll?",
         "optionen": [
@@ -1786,7 +1792,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Die Hausratversicherung schützt versicherte bewegliche Haushaltsgegenstände gegen vereinbarte Gefahren.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -1824,7 +1830,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Die Nettokaltmiete enthält hier weder die ausgewiesenen Betriebs- noch Heizkosten.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -1919,7 +1925,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Feuchttücher können Abwasserleitungen verstopfen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -1957,14 +1963,14 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Der Verbrauch entspricht der Differenz beider Zählerstände.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
         "id": "wohnung-v5-15",
         "quelle": {
-          "name": "BGB – Mietrecht",
-          "url": "https://www.gesetze-im-internet.de/bgb/"
+          "name": "BGB § 556 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bgb/__556.html"
         },
         "frage": "Du zahlst zwölf Monate je 100 € Betriebskostenvorauszahlung. Die ordnungsgemäße Abrechnung weist 1.080 € Kosten aus. Was ergibt sich?",
         "optionen": [
@@ -1976,14 +1982,14 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "1.200 € Vorauszahlungen minus 1.080 € Kosten ergeben 120 € Guthaben.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
         "id": "wohnung-v5-16",
         "quelle": {
-          "name": "BGB – Mietrecht",
-          "url": "https://www.gesetze-im-internet.de/bgb/"
+          "name": "BGB § 536c – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bgb/__536c.html"
         },
         "frage": "Du bemerkst Schimmel an einer Außenwand. Welche Information sollte eine Mängelanzeige enthalten?",
         "optionen": [
@@ -2014,7 +2020,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Die Privathaftpflicht kann versicherte Schadenersatzansprüche Dritter abdecken.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -2058,8 +2064,8 @@ window.PS_TOPICS = [
       {
         "id": "wohnung-v5-20",
         "quelle": {
-          "name": "BGB – Mietrecht",
-          "url": "https://www.gesetze-im-internet.de/bgb/"
+          "name": "BGB § 551 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bgb/__551.html"
         },
         "frage": "Du kannst eine Kaution von 900 € in drei zulässigen Teilzahlungen leisten. Die erste Miete beträgt 600 €, notwendige Einrichtung 250 €. Wie viel ist dafür zu Mietbeginn einzuplanen?",
         "optionen": [
@@ -2071,7 +2077,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "300 € erste Kautionsrate + 600 € Miete + 250 € Einrichtung.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -2191,8 +2197,8 @@ window.PS_TOPICS = [
       {
         "id": "wohnung-v5-27",
         "quelle": {
-          "name": "BGB – Mietrecht",
-          "url": "https://www.gesetze-im-internet.de/bgb/"
+          "name": "BGB § 556 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bgb/__556.html"
         },
         "frage": "Du zahlst monatlich 125 € Betriebskostenvorauszahlung. Die ordnungsgemäße Jahresabrechnung weist für deinen Zeitraum 1.740 € umlagefähige Betriebskosten aus. Wie hoch ist der Saldo?",
         "optionen": [
@@ -2204,7 +2210,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "12 × 125 € sind 1.500 €. 1.740 − 1.500 = 240 € Nachzahlung.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -2223,14 +2229,14 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Anschaffungen beim Einzug sind von laufenden Verpflichtungen zu unterscheiden.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
         "id": "wohnung-v5-29",
         "quelle": {
-          "name": "BGB – Mietrecht",
-          "url": "https://www.gesetze-im-internet.de/bgb/"
+          "name": "BGB § 536c – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bgb/__536c.html"
         },
         "frage": "Du entdeckst erstmals Feuchtigkeit hinter einem Schrank und weißt nicht, ob die Ursache baulich ist. Was ist sinnvoll?",
         "optionen": [
@@ -2299,7 +2305,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "144 € Grundpreis plus 360 € Verbrauchskosten ergeben 504 €.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       }
     ]
@@ -2326,7 +2332,7 @@ window.PS_TOPICS = [
           "name": "Bürgerliches Gesetzbuch",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -2364,7 +2370,7 @@ window.PS_TOPICS = [
           "name": "Bürgerliches Gesetzbuch",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -2402,7 +2408,7 @@ window.PS_TOPICS = [
           "name": "Bürgerliches Gesetzbuch",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -2441,7 +2447,7 @@ window.PS_TOPICS = [
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
         "typ": "wahl",
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "vertiefung"
       },
       {
         "id": "rechte-v4-tf-1",
@@ -2478,7 +2484,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Eine Willenserklärung zielt auf eine Rechtsfolge ab.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -2497,7 +2503,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Nach § 104 BGB sind Kinder unter sieben Jahren geschäftsunfähig.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -2516,7 +2522,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "§§ 106 ff. BGB regeln die beschränkte Geschäftsfähigkeit.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -2560,8 +2566,8 @@ window.PS_TOPICS = [
       {
         "id": "rechte-v5-06",
         "quelle": {
-          "name": "BGB und allgemeines Zivilrecht",
-          "url": "https://www.gesetze-im-internet.de/bgb/"
+          "name": "BGB § 286 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bgb/__286.html"
         },
         "frage": "Eine bereits fällige Forderung wird schriftlich erneut zur Zahlung verlangt. Welcher Begriff passt?",
         "optionen": [
@@ -2573,7 +2579,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Eine Mahnung ist eine Aufforderung zur Leistung.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -2630,14 +2636,14 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Beschluss, Verkündung und Inkrafttreten können zeitlich auseinanderfallen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
         "id": "rechte-v5-10",
         "quelle": {
-          "name": "BGB und allgemeines Zivilrecht",
-          "url": "https://www.gesetze-im-internet.de/bgb/"
+          "name": "BGB § 194 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bgb/__194.html"
         },
         "frage": "Eine Käuferin kann vom Verkäufer die vereinbarte Lieferung verlangen. Welcher Begriff beschreibt dieses Recht?",
         "optionen": [
@@ -2649,7 +2655,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Ein Anspruch ist nach § 194 BGB das Recht, von einem anderen ein Tun oder Unterlassen zu verlangen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -2706,7 +2712,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Willenserklärungen können sich auch aus Verhalten ergeben.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -2744,14 +2750,14 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Bei beschränkter Geschäftsfähigkeit sind die Voraussetzungen der §§ 107 ff. BGB zu beachten.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
         "id": "rechte-v5-16",
         "quelle": {
-          "name": "BGB und allgemeines Zivilrecht",
-          "url": "https://www.gesetze-im-internet.de/bgb/"
+          "name": "BGB § 433 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bgb/__433.html"
         },
         "frage": "Du kaufst ein Smartphone, der Kaufpreis ist in zwei Wochen fällig. Was schuldet der Käufer grundsätzlich?",
         "optionen": [
@@ -2769,8 +2775,8 @@ window.PS_TOPICS = [
       {
         "id": "rechte-v5-17",
         "quelle": {
-          "name": "BGB und allgemeines Zivilrecht",
-          "url": "https://www.gesetze-im-internet.de/bgb/"
+          "name": "BGB § 854 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bgb/__854.html"
         },
         "frage": "Ein Freund leiht dir sein Werkzeug. Du verkaufst es nicht und gibst es später zurück. Was hat sich durch die Leihe grundsätzlich geändert?",
         "optionen": [
@@ -2782,14 +2788,14 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Eine Leihe überträgt regelmäßig nur die Nutzung und den unmittelbaren Besitz.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
         "id": "rechte-v5-18",
         "quelle": {
-          "name": "BGB und allgemeines Zivilrecht",
-          "url": "https://www.gesetze-im-internet.de/bgb/"
+          "name": "BGB § 286 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bgb/__286.html"
         },
         "frage": "Ein Gläubiger fordert nach Fälligkeit erneut Zahlung. Welche rechtliche Folge kann eine wirksame Mahnung haben?",
         "optionen": [
@@ -2801,7 +2807,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "§ 286 BGB regelt den Verzug, der unter anderem durch Mahnung eintreten kann.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -2864,8 +2870,8 @@ window.PS_TOPICS = [
       {
         "id": "rechte-v5-22",
         "quelle": {
-          "name": "BGB und allgemeines Zivilrecht",
-          "url": "https://www.gesetze-im-internet.de/bgb/"
+          "name": "BGB § 433 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bgb/__433.html"
         },
         "frage": "Ein Verkäufer muss eine vereinbarte Sache liefern. Welche Aussage zum Anspruch des Käufers ist richtig?",
         "optionen": [
@@ -2940,8 +2946,8 @@ window.PS_TOPICS = [
       {
         "id": "rechte-v5-26",
         "quelle": {
-          "name": "BGB und allgemeines Zivilrecht",
-          "url": "https://www.gesetze-im-internet.de/bgb/"
+          "name": "BGB § 854 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bgb/__854.html"
         },
         "frage": "Du leihst dir ein Fahrrad für ein Wochenende und hast es in deiner Wohnung. Welche Stellung hast du während der Leihe grundsätzlich?",
         "optionen": [
@@ -2953,7 +2959,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Besitz ist die tatsächliche Sachherrschaft; Eigentum ist die rechtliche Zuordnung.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -2978,8 +2984,8 @@ window.PS_TOPICS = [
       {
         "id": "rechte-v5-28",
         "quelle": {
-          "name": "BGB und allgemeines Zivilrecht",
-          "url": "https://www.gesetze-im-internet.de/bgb/"
+          "name": "BGB § 368 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bgb/__368.html"
         },
         "frage": "Du bezahlst eine Rechnung bar. Welches Dokument bestätigt üblicherweise die bereits erfolgte Zahlung?",
         "optionen": [
@@ -2991,7 +2997,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Eine Quittung bestätigt den Empfang einer Leistung.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -3010,14 +3016,14 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Kündigungen können form- und fristgebunden sein.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
         "id": "rechte-v5-30",
         "quelle": {
-          "name": "BGB und allgemeines Zivilrecht",
-          "url": "https://www.gesetze-im-internet.de/bgb/"
+          "name": "BGB § 535 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bgb/__535.html"
         },
         "frage": "Du mietest für einen Monat eine Waschmaschine. Welche Hauptwirkung unterscheidet die Miete vom Kauf?",
         "optionen": [
@@ -3067,7 +3073,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Ausnahmen gelten nur bei ihren jeweiligen Voraussetzungen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       }
     ]
@@ -3151,7 +3157,7 @@ window.PS_TOPICS = [
           "name": "BSI – Verbraucherschutz",
           "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -3170,7 +3176,7 @@ window.PS_TOPICS = [
           "name": "BSI – Verbraucherschutz",
           "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -3209,7 +3215,7 @@ window.PS_TOPICS = [
           "url": "https://www.klicksafe.de/cybermobbing"
         },
         "typ": "wahl",
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "grundlagen"
       },
       {
         "id": "medien-v4-tf-1",
@@ -3247,7 +3253,7 @@ window.PS_TOPICS = [
           "url": "https://www.klicksafe.de/cybermobbing"
         },
         "typ": "wahl",
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "vertiefung"
       },
       {
         "id": "medien-v5-01",
@@ -3265,7 +3271,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Nachricht und Kommentar erfüllen unterschiedliche journalistische Funktionen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -3322,7 +3328,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Deepfakes können mittels KI erzeugtes oder verändertes Bild-, Video- oder Audiomaterial sein.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -3360,7 +3366,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Personalisierung kann verschiedene Daten und Signale nutzen; das konkrete Verfahren ist zu prüfen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -3379,7 +3385,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Ein finanzieller Anreiz kann die Unabhängigkeit einer Empfehlung beeinflussen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -3436,7 +3442,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Verantwortlichkeit und Zuverlässigkeit sind getrennt zu bewerten.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -3455,7 +3461,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Clickbait setzt auf Aufmerksamkeit und Klicks, auch wenn der Inhalt die Ankündigung nicht erfüllt.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -3493,7 +3499,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Meinungsbeiträge können Fakten enthalten, die unabhängig überprüft werden können.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -3531,7 +3537,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Ein Ausschnitt belegt nicht automatisch Vorgeschichte oder Motive.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -3550,7 +3556,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Künstlich nachgebildete Stimmen können täuschend echt sein.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -3607,7 +3613,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Ein Interessenkonflikt ist ein Prüfhinweis, kein automatischer Beweis falscher Inhalte.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -3740,7 +3746,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Entscheidend ist die Herkunft, nicht die Anzahl der Kopien.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -3759,7 +3765,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Ein älterer Fund widerlegt die behauptete Aktualität des Materials, nicht zwangsläufig das Ereignis selbst.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -3816,7 +3822,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Ein Original mit Kontext lässt erkennen, ob die Aussage authentisch und vollständig ist.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -3835,7 +3841,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Andere Bildversionen können Kontext liefern, beweisen aber nicht automatisch Manipulation.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       }
     ]
@@ -3862,7 +3868,7 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -3919,7 +3925,7 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -3938,7 +3944,7 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -3957,7 +3963,7 @@ window.PS_TOPICS = [
           "name": "DRK – Bewusstlosigkeit und Erste Hilfe",
           "url": "https://www.kv-nr.drk.de/angebote/erste-hilfe/kleiner-lebensretter/bewusstlosigkeit.html"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -4014,7 +4020,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Mehrere länger anhaltende Symptome können Anlass für professionelle Abklärung sein.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -4033,7 +4039,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Professionelle Anlaufstellen können den weiteren Hilfebedarf klären.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -4052,7 +4058,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Zuhören bedeutet, die Perspektive des anderen zu verstehen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -4071,7 +4077,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Tagesstruktur kann unterstützen, ist aber keine Heilungsgarantie.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -4109,7 +4115,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Symptome müssen im Gesamtzusammenhang beurteilt werden.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -4166,7 +4172,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Unterstützende Maßnahmen und fachliche Behandlung können sich ergänzen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -4185,7 +4191,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Bei akuter Selbstgefährdung ist rasche professionelle Hilfe wichtig.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -4204,7 +4210,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Unterstützung kann Zugänge erleichtern, ohne Selbstbestimmung zu ersetzen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -4223,7 +4229,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Medikamentenänderungen sollten fachlich begleitet werden; bei schweren akuten Beschwerden Notfallhilfe.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -4242,7 +4248,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Symptome können schwanken.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -4261,7 +4267,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Hausarztpraxen können eine erste medizinische Abklärung durchführen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -4394,7 +4400,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Vorübergehende Besserung schließt weiteren Hilfebedarf nicht aus.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -4413,7 +4419,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Suizidgedanken verdienen ernsthafte Unterstützung und bei akuter Gefahr Notfallhilfe.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -4603,7 +4609,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Frühzeitige professionelle Hilfe kann entlasten; akute Gefahr erfordert Notfallhilfe.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       }
     ]
@@ -4630,7 +4636,7 @@ window.PS_TOPICS = [
           "name": "LIEBESLEBEN – Schutz und Grenzen",
           "url": "https://www.liebesleben.de/fuer-alle/safer-sex-und-schutz/sexpraktiken-und-schutz/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -4649,7 +4655,7 @@ window.PS_TOPICS = [
           "name": "LIEBESLEBEN – Schutz und Grenzen",
           "url": "https://www.liebesleben.de/fuer-alle/safer-sex-und-schutz/sexpraktiken-und-schutz/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -4668,7 +4674,7 @@ window.PS_TOPICS = [
           "name": "LIEBESLEBEN – Schutz und Grenzen",
           "url": "https://www.liebesleben.de/fuer-alle/safer-sex-und-schutz/sexpraktiken-und-schutz/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -4687,7 +4693,7 @@ window.PS_TOPICS = [
           "name": "LIEBESLEBEN – Schutz und Grenzen",
           "url": "https://www.liebesleben.de/fuer-alle/safer-sex-und-schutz/sexpraktiken-und-schutz/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -4764,7 +4770,7 @@ window.PS_TOPICS = [
           "url": "https://www.liebesleben.de/fuer-alle/safer-sex-und-schutz/sexpraktiken-und-schutz/"
         },
         "typ": "wahl",
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "grundlagen"
       },
       {
         "id": "beziehungen-v5-01",
@@ -4782,7 +4788,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Ein Nein muss unabhängig von einer Begründung respektiert werden.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -4820,7 +4826,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Schlaf ist kein Ausdruck aktueller Einwilligung.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -4839,7 +4845,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Einige Maßnahmen sind zeitkritisch; Tests haben unterschiedliche Zeitfenster.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -4858,7 +4864,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Kondome bieten wichtigen, aber keinen vollständigen Schutz.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -4877,7 +4883,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Hormonelle Verhütung schützt nicht vor sexuell übertragbaren Infektionen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -4896,7 +4902,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "STI können symptomlos verlaufen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -4972,7 +4978,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Kontrollierendes und bedrohliches Verhalten kann Unterstützung und Sicherheitsplanung erfordern.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -5067,7 +5073,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Risiken können ohne unmittelbare Symptome bestehen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -5086,7 +5092,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Kondome reduzieren viele Risiken, bieten jedoch keinen absoluten Schutz.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -5162,7 +5168,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Die Einwilligung in private Zusendung umfasst nicht automatisch Veröffentlichung.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -5276,7 +5282,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Passform und unbeschädigte, haltbare Produkte sind wichtig.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -5295,7 +5301,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Infektionen können symptomlos sein. Geeigneter Test und Zeitpunkt hängen vom Erreger ab.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -5352,7 +5358,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Notfallverhütung ist zeitabhängig; ein sofortiger Schwangerschaftstest kann eine gerade entstandene Schwangerschaft nicht nachweisen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -5395,10 +5401,10 @@ window.PS_TOPICS = [
         ],
         "erklaerung": "Ausbildung dient dem Erwerb beruflicher Handlungsfähigkeit. Aufgaben müssen dem Ausbildungszweck dienen.",
         "quelle": {
-          "name": "Bundesagentur für Arbeit – Ausbildungsvertrag",
-          "url": "https://www.arbeitsagentur.de/bildung/ausbildung/ausbildungsvertrag"
+          "name": "BBiG § 14 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bbig_2005/__14.html"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -5414,10 +5420,10 @@ window.PS_TOPICS = [
         ],
         "erklaerung": "Die vereinbarte Ausbildungsvergütung ist Vertragsinhalt.",
         "quelle": {
-          "name": "Bundesagentur für Arbeit – Ausbildungsvertrag",
-          "url": "https://www.arbeitsagentur.de/bildung/ausbildung/ausbildungsvertrag"
+          "name": "BBiG § 11 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bbig_2005/__11.html"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -5436,7 +5442,7 @@ window.PS_TOPICS = [
           "name": "Bundesagentur für Arbeit – Ausbildungsvertrag",
           "url": "https://www.arbeitsagentur.de/bildung/ausbildung/ausbildungsvertrag"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -5474,7 +5480,7 @@ window.PS_TOPICS = [
           "name": "Bundesagentur für Arbeit – Rechte und Pflichten",
           "url": "https://web.arbeitsagentur.de/bildung/einfach-erklaert/rechte-pflichten-ausbildung-einfach"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -5490,10 +5496,10 @@ window.PS_TOPICS = [
         ],
         "erklaerung": "Berufsausbildung vermittelt umfassende berufliche Handlungsfähigkeit.",
         "quelle": {
-          "name": "Bundesagentur für Arbeit – Ausbildungsvertrag",
-          "url": "https://www.arbeitsagentur.de/bildung/ausbildung/ausbildungsvertrag"
+          "name": "BBiG § 1 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bbig_2005/__1.html"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -5537,7 +5543,7 @@ window.PS_TOPICS = [
       {
         "id": "arbeitswelt-v5-01",
         "quelle": {
-          "name": "§ 20 BBiG",
+          "name": "BBiG § 20 – Gesetze im Internet",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/__20.html"
         },
         "frage": "Welche der folgenden Probezeiten ist bei einer Berufsausbildung nach § 20 BBiG grundsätzlich zulässig?",
@@ -5550,13 +5556,13 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Die Probezeit muss mindestens einen und darf höchstens vier Monate betragen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-02",
         "quelle": {
-          "name": "§ 20 BBiG",
+          "name": "BBiG § 20 – Gesetze im Internet",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/__20.html"
         },
         "frage": "Ein Betrieb will für eine BBiG-Berufsausbildung sechs Monate Probezeit festlegen. Welcher Zeitraum ist gesetzlich grundsätzlich höchstens zulässig?",
@@ -5569,14 +5575,14 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "§ 20 BBiG begrenzt die Probezeit grundsätzlich auf vier Monate.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-03",
         "quelle": {
-          "name": "Berufsbildungsgesetz (BBiG)",
-          "url": "https://www.gesetze-im-internet.de/bbig_2005/"
+          "name": "BBiG § 1 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bbig_2005/__1.html"
         },
         "frage": "Eine Auszubildende kann ein Verfahren erklären, aber noch nicht eigenständig anwenden. Welches Ziel ist noch nicht vollständig erreicht?",
         "optionen": [
@@ -5594,8 +5600,8 @@ window.PS_TOPICS = [
       {
         "id": "arbeitswelt-v5-04",
         "quelle": {
-          "name": "Berufsbildungsgesetz (BBiG)",
-          "url": "https://www.gesetze-im-internet.de/bbig_2005/"
+          "name": "BBiG § 14 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bbig_2005/__14.html"
         },
         "frage": "Ein Auszubildender soll eine neue berufstypische Aufgabe erlernen. Was muss der Betrieb im Rahmen der Ausbildung gewährleisten?",
         "optionen": [
@@ -5626,14 +5632,14 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Ein Ausbildungsnachweis dokumentiert den Verlauf und die Inhalte.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-06",
         "quelle": {
-          "name": "Berufsbildungsgesetz (BBiG)",
-          "url": "https://www.gesetze-im-internet.de/bbig_2005/"
+          "name": "BBiG § 14 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bbig_2005/__14.html"
         },
         "frage": "Für eine betriebliche Ausbildungsaufgabe wird spezielles Werkzeug benötigt. Wer stellt notwendige Ausbildungsmittel nach § 14 BBiG grundsätzlich bereit?",
         "optionen": [
@@ -5645,7 +5651,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Erforderliche Ausbildungsmittel sind grundsätzlich kostenlos zur Verfügung zu stellen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -5702,7 +5708,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Die Lernorte erfüllen unterschiedliche, aufeinander bezogene Bildungsaufgaben.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -5759,14 +5765,14 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Je nach Ausbildungsform gelten unterschiedliche Rechtsgrundlagen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-13",
         "quelle": {
-          "name": "Berufsbildungsgesetz (BBiG)",
-          "url": "https://www.gesetze-im-internet.de/bbig_2005/"
+          "name": "BBiG § 20 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bbig_2005/__20.html"
         },
         "frage": "Ein Betrieb legt für eine Berufsausbildung nach BBiG zwei Wochen Probezeit fest. Welche gesetzliche Mindestdauer gilt grundsätzlich?",
         "optionen": [
@@ -5778,14 +5784,14 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "§ 20 BBiG schreibt mindestens einen Monat vor.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-14",
         "quelle": {
-          "name": "Berufsbildungsgesetz (BBiG)",
-          "url": "https://www.gesetze-im-internet.de/bbig_2005/"
+          "name": "BBiG § 20 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bbig_2005/__20.html"
         },
         "frage": "Eine BBiG-Ausbildung beginnt am 1. September mit vier Monaten Probezeit. Wann endet diese regulär ohne besondere Unterbrechung?",
         "optionen": [
@@ -5797,14 +5803,14 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Vier Kalendermonate ab September enden mit Ablauf des Dezembers.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-15",
         "quelle": {
-          "name": "Berufsbildungsgesetz (BBiG)",
-          "url": "https://www.gesetze-im-internet.de/bbig_2005/"
+          "name": "BBiG § 14 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bbig_2005/__14.html"
         },
         "frage": "Eine Auszubildende wird täglich für private Besorgungen des Vorgesetzten eingesetzt. Welcher Maßstab ist besonders relevant?",
         "optionen": [
@@ -5816,14 +5822,14 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "§ 14 BBiG begrenzt Aufgaben auf solche, die dem Ausbildungszweck dienen und den Kräften angemessen sind.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-16",
         "quelle": {
-          "name": "Berufsbildungsgesetz (BBiG)",
-          "url": "https://www.gesetze-im-internet.de/bbig_2005/"
+          "name": "BBiG § 14 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bbig_2005/__14.html"
         },
         "frage": "Ein Betrieb überträgt neue Ausbildungsinhalte ohne fachliche Anleitung, obwohl selbstständiges Arbeiten noch nicht möglich ist. Was ist die relevante Pflicht?",
         "optionen": [
@@ -5860,20 +5866,22 @@ window.PS_TOPICS = [
       {
         "id": "arbeitswelt-v5-18",
         "quelle": {
-          "name": "Berufsbildungsgesetz (BBiG)",
-          "url": "https://www.gesetze-im-internet.de/bbig_2005/"
+          "name": "BBiG § 14 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bbig_2005/__14.html"
         },
-        "frage": "Ein Betrieb verlangt, dass ein Auszubildender notwendige Werkstoffe für betriebliche Ausbildungsaufgaben bezahlt. Welche Regel ist einschlägig?",
+        "frage": "Eine duale Ausbildung nach BBiG setzt voraus, dass eine Person notwendige Werkstoffe für betriebliche Ausbildungsaufgaben selbst bezahlt und regelmäßig private Besorgungen ohne Ausbildungsbezug erledigt. Welche zwei Grundsätze sind einschlägig?",
         "optionen": [
-          "Werkstoffe müssen grundsätzlich von Auszubildenden bezahlt werden, Werkzeug nicht.",
-          "Erforderliche Ausbildungsmittel sind nach BBiG grundsätzlich kostenlos bereitzustellen.",
-          "Nur bei höherer Ausbildungsvergütung ist die Bereitstellung kostenlos."
+          "Erforderliche Ausbildungsmittel sind grundsätzlich kostenlos bereitzustellen.",
+          "Private Besorgungen werden bei Einhaltung der Arbeitszeit automatisch zu Ausbildungsaufgaben.",
+          "Übertragene Aufgaben müssen grundsätzlich dem Ausbildungszweck dienen.",
+          "Eine vereinbarte Ausbildungsvergütung ersetzt stets die Pflicht zur Bereitstellung erforderlicher Werkstoffe."
         ],
         "richtig": [
-          1
+          0,
+          2
         ],
-        "erklaerung": "§ 14 BBiG erfasst unter anderem Werkzeug und Werkstoffe.",
-        "schwierigkeit": "anwendung",
+        "erklaerung": "§ 14 BBiG verlangt die kostenlose Bereitstellung erforderlicher Ausbildungsmittel und beschränkt übertragene Aufgaben auf solche, die dem Ausbildungszweck dienen und den körperlichen Kräften angemessen sind.",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -5987,7 +5995,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Die Ausbildungsform und einschlägigen Regelungen bestimmen die Rechtslage.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -6088,8 +6096,8 @@ window.PS_TOPICS = [
       {
         "id": "arbeitswelt-v5-30",
         "quelle": {
-          "name": "Berufsbildungsgesetz (BBiG)",
-          "url": "https://www.gesetze-im-internet.de/bbig_2005/"
+          "name": "BBiG § 20 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/bbig_2005/__20.html"
         },
         "frage": "Eine Auszubildende und ihr Betrieb stellen während der Probezeit fest, dass die Ausbildung nicht passt. Welche Aussage zur Funktion der Probezeit stimmt?",
         "optionen": [
@@ -6101,7 +6109,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Die Probezeit ermöglicht gegenseitiges Kennenlernen und Prüfung.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -6139,7 +6147,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Schulische und duale Ausbildungen können unterschiedlichen Rechtsvorschriften unterliegen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       }
     ]
@@ -6166,7 +6174,7 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -6185,7 +6193,7 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -6204,7 +6212,7 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -6223,7 +6231,7 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -6318,7 +6326,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Fahrräder benötigen funktionierende vorgeschriebene Bremsen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -6337,7 +6345,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Beim Anfahren dürfen andere Verkehrsteilnehmer nicht gefährdet werden.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -6356,7 +6364,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Straßenlaternen ersetzen die vorgeschriebene Fahrzeugbeleuchtung nicht.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -6375,7 +6383,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Abbiegen erfordert Verkehrsbeobachtung und Beachtung des Vorrangs.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -6413,7 +6421,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Besondere Lichtzeichen für den Radverkehr sind für diesen maßgeblich.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -6489,7 +6497,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Ein Helm kann Verletzungsrisiken verringern, verhindert aber nicht jeden Unfall.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -6565,7 +6573,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "§ 10 StVO verlangt besondere Sorgfalt beim Anfahren.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -6603,7 +6611,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Indirektes Linksabbiegen entbindet nicht von den übrigen Verkehrsregeln.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -6679,7 +6687,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Eine sichtbare Spiegelfläche garantiert keine gegenseitige Wahrnehmung.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -6717,7 +6725,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Aufpralle können das Schutzmaterial unsichtbar beschädigen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -6755,7 +6763,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Auch Sachschäden können Unfallpflichten auslösen; § 34 StVO ist zu beachten.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -6774,7 +6782,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Vorrang schützt nicht vor Unfällen. Große Fahrzeuge können Personen im toten Winkel übersehen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -6869,7 +6877,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Vorgeschriebene Beleuchtung bleibt erforderlich.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -6907,7 +6915,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Nach § 23 StVO darf das Gehör durch Geräte nicht beeinträchtigt werden.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       }
     ]
@@ -6934,7 +6942,7 @@ window.PS_TOPICS = [
           "name": "Grundgesetz",
           "url": "https://www.gesetze-im-internet.de/gg/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -6950,10 +6958,10 @@ window.PS_TOPICS = [
         ],
         "erklaerung": "Art. 20 Abs. 2 GG bestimmt das Volk als Ursprung der Staatsgewalt.",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 20 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_20.html"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -6969,8 +6977,8 @@ window.PS_TOPICS = [
         ],
         "erklaerung": "Die geheime Wahl schützt die individuelle Wahlentscheidung vor Kenntnisnahme durch andere.",
         "quelle": {
-          "name": "bpb – Wahlen und Demokratie",
-          "url": "https://www.bpb.de/themen/politisches-system/wahlen-in-deutschland/336001/wahlen-und-demokratie/"
+          "name": "GG Art. 38 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_38.html"
         },
         "schwierigkeit": "anwendung",
         "typ": "wahl"
@@ -6988,10 +6996,10 @@ window.PS_TOPICS = [
         ],
         "erklaerung": "Die beiden anderen Aussagen stammen aus Art. 3 bzw. Art. 2 GG.",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 1 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_1.html"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -7007,8 +7015,8 @@ window.PS_TOPICS = [
         ],
         "erklaerung": "Gesetzgebung, vollziehende Gewalt und Rechtsprechung sind unterschiedliche staatliche Funktionen.",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 20 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_20.html"
         },
         "schwierigkeit": "anwendung",
         "typ": "wahl"
@@ -7026,10 +7034,10 @@ window.PS_TOPICS = [
         ],
         "erklaerung": "Art. 3 Abs. 1 GG schützt die Gleichheit vor dem Gesetz.",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 3 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_3.html"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -7045,11 +7053,11 @@ window.PS_TOPICS = [
         ],
         "erklaerung": "Das Bundesstaatsprinzip verteilt staatliche Zuständigkeiten zwischen Bund und Ländern.",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 20 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_20.html"
         },
         "typ": "wahl",
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "vertiefung"
       },
       {
         "id": "demokratie-v4-tf-1",
@@ -7064,8 +7072,8 @@ window.PS_TOPICS = [
         ],
         "erklaerung": "Geheim ist die individuelle Wahlentscheidung, nicht das Gesamtergebnis.",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 38 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_38.html"
         },
         "typ": "wahl",
         "schwierigkeit": "anwendung"
@@ -7073,8 +7081,8 @@ window.PS_TOPICS = [
       {
         "id": "demokratie-v5-01",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 5 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_5.html"
         },
         "frage": "Eine Person äußert öffentlich eine kritische Meinung über eine politische Entscheidung. Welches Grundrecht ist besonders betroffen?",
         "optionen": [
@@ -7086,14 +7094,14 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Art. 5 GG schützt insbesondere die Meinungsfreiheit innerhalb ihrer Schranken.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
         "id": "demokratie-v5-02",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 4 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_4.html"
         },
         "frage": "Eine Person entscheidet sich aus Gewissensgründen gegen eine bestimmte Handlung. Welches Grundrecht ist besonders einschlägig?",
         "optionen": [
@@ -7105,14 +7113,14 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Art. 4 GG schützt Glauben und Gewissen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
         "id": "demokratie-v5-03",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 20 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_20.html"
         },
         "frage": "Bei einer Bundestagswahl wählen Bürger Abgeordnete, die staatliche Aufgaben wahrnehmen. Was verdeutlicht das?",
         "optionen": [
@@ -7124,14 +7132,14 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Art. 20 Abs. 2 GG beschreibt die demokratische Ausübung der Staatsgewalt.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
         "id": "demokratie-v5-04",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 38 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_38.html"
         },
         "frage": "Welche Wahl unterliegt unmittelbar den Wahlgrundsätzen des Art. 38 Abs. 1 GG?",
         "optionen": [
@@ -7143,14 +7151,14 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Art. 38 GG betrifft die Bundestagswahl.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
         "id": "demokratie-v5-05",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 38 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_38.html"
         },
         "frage": "Welche Kombination nennt die fünf Wahlgrundsätze des Art. 38 Abs. 1 GG vollständig?",
         "optionen": [
@@ -7162,7 +7170,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Die fünf Grundsätze stehen ausdrücklich in Art. 38 Abs. 1 GG.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -7187,8 +7195,8 @@ window.PS_TOPICS = [
       {
         "id": "demokratie-v5-07",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 50 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_50.html"
         },
         "frage": "Die Landesregierungen wirken an einer bundesgesetzlichen Regelung mit. Über welches Organ geschieht das insbesondere?",
         "optionen": [
@@ -7200,14 +7208,14 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Der Bundesrat ermöglicht die Mitwirkung der Länder an Bundesgesetzgebung und Verwaltung.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
         "id": "demokratie-v5-08",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 20 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_20.html"
         },
         "frage": "Eine Behörde möchte eine Maßnahme ohne ausreichende gesetzliche Grundlage durchführen. Welches Prinzip begrenzt sie insbesondere?",
         "optionen": [
@@ -7219,14 +7227,14 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Art. 20 Abs. 3 GG bindet die vollziehende Gewalt an Gesetz und Recht.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
         "id": "demokratie-v5-09",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 17 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_17.html"
         },
         "frage": "Eine Bürgerinitiative reicht eine schriftliche Bitte an eine zuständige Volksvertretung ein. Wie wird dieses Instrument bezeichnet?",
         "optionen": [
@@ -7244,8 +7252,8 @@ window.PS_TOPICS = [
       {
         "id": "demokratie-v5-10",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 8 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_8.html"
         },
         "frage": "Eine Gruppe deutscher Staatsangehöriger versammelt sich friedlich und ohne Waffen, um öffentlich ein Anliegen zu vertreten. Welches Grundrecht schützt dies besonders?",
         "optionen": [
@@ -7276,14 +7284,14 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Gerichte üben die rechtsprechende Gewalt aus.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
         "id": "demokratie-v5-12",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 20 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_20.html"
         },
         "frage": "Schulrecht wird in Deutschland wesentlich durch die Länder geregelt. Welches Prinzip erklärt diese Aufgabenverteilung besonders?",
         "optionen": [
@@ -7301,8 +7309,8 @@ window.PS_TOPICS = [
       {
         "id": "demokratie-v5-13",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 5 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_5.html"
         },
         "frage": "Eine Zeitung veröffentlicht eine kritische politische Bewertung. Welches Grundrecht ist unmittelbar relevant?",
         "optionen": [
@@ -7320,8 +7328,8 @@ window.PS_TOPICS = [
       {
         "id": "demokratie-v5-14",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 4 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_4.html"
         },
         "frage": "Eine Person möchte ihren religiösen Glauben ohne staatlichen Zwang ausüben. Welches Grundrecht steht im Mittelpunkt?",
         "optionen": [
@@ -7339,8 +7347,8 @@ window.PS_TOPICS = [
       {
         "id": "demokratie-v5-15",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 20 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_20.html"
         },
         "frage": "Ein politisches Amt wird durch eine Wahl besetzt statt durch erbliche Nachfolge. Welche Aussage passt zur demokratischen Legitimation?",
         "optionen": [
@@ -7358,8 +7366,8 @@ window.PS_TOPICS = [
       {
         "id": "demokratie-v5-16",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 38 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_38.html"
         },
         "frage": "Ein Verein wählt intern seinen Vorstand. Welche Aussage zu Art. 38 GG ist korrekt?",
         "optionen": [
@@ -7371,26 +7379,28 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Der Anwendungsbereich des Artikels ist die Wahl der Bundestagsabgeordneten.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
         "id": "demokratie-v5-17",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 38 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_38.html"
         },
-        "frage": "Bei einer Bundestagswahl würden Stimmen abhängig vom Einkommen unterschiedlich stark zählen. Welcher Wahlgrundsatz wäre unmittelbar betroffen?",
+        "frage": "Bei einer Bundestagswahl sollen Personen mit höherem Einkommen mehr Stimmen erhalten. Außerdem sollen Wahlhelfer die individuelle Stimmabgabe jeder Person dokumentieren. Welche zwei Wahlgrundsätze wären dadurch besonders betroffen?",
         "optionen": [
-          "Geheimheit der Wahl",
+          "Allgemeinheit der Wahl",
           "Gleichheit der Wahl",
-          "Unmittelbarkeit der Wahl"
+          "Unmittelbarkeit der Wahl",
+          "Geheimheit der Wahl"
         ],
         "richtig": [
-          1
+          1,
+          3
         ],
-        "erklaerung": "Die Wahlgleichheit schützt grundsätzlich die Gleichwertigkeit der Stimmen.",
-        "schwierigkeit": "anwendung",
+        "erklaerung": "Die unterschiedliche Stimmengewichtung verletzt die Wahlgleichheit. Die Zuordnung einer Stimmabgabe zu einer bestimmten Person gefährdet das Wahlgeheimnis.",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -7415,8 +7425,8 @@ window.PS_TOPICS = [
       {
         "id": "demokratie-v5-19",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 50 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_50.html"
         },
         "frage": "Der Bundesrat stimmt über ein Bundesgesetz ab, ein Landesparlament verabschiedet ein Landesgesetz. Was folgt daraus?",
         "optionen": [
@@ -7434,8 +7444,8 @@ window.PS_TOPICS = [
       {
         "id": "demokratie-v5-20",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 20 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_20.html"
         },
         "frage": "Eine staatliche Stelle begründet eine Entscheidung ausschließlich mit persönlichen Vorlieben eines Beamten. Welches Prinzip ist besonders relevant?",
         "optionen": [
@@ -7447,14 +7457,14 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Rechtsstaatlichkeit begrenzt staatliche Willkür.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
         "id": "demokratie-v5-21",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 17 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_17.html"
         },
         "frage": "Eine Bürgergruppe reicht eine Petition zur Änderung eines Gesetzes ein. Welche Rechtswirkung hat das Einreichen grundsätzlich?",
         "optionen": [
@@ -7472,8 +7482,8 @@ window.PS_TOPICS = [
       {
         "id": "demokratie-v5-22",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 8 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_8.html"
         },
         "frage": "Eine Versammlung soll nach ihrer Planung gewaltsam durchgeführt werden. Welche Aussage zu Art. 8 GG trifft zu?",
         "optionen": [
@@ -7491,8 +7501,8 @@ window.PS_TOPICS = [
       {
         "id": "demokratie-v5-23",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 97 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_97.html"
         },
         "frage": "Ein Minister verlangt von einem Richter ein bestimmtes Urteil in einem laufenden Verfahren. Welcher Grundsatz ist betroffen?",
         "optionen": [
@@ -7510,8 +7520,8 @@ window.PS_TOPICS = [
       {
         "id": "demokratie-v5-24",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 20 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_20.html"
         },
         "frage": "Ein Landtag entscheidet über eine landesrechtliche Angelegenheit, der Bundestag über eine Bundesangelegenheit. Welche Struktur zeigt das?",
         "optionen": [
@@ -7529,8 +7539,8 @@ window.PS_TOPICS = [
       {
         "id": "demokratie-v5-25",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 17 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_17.html"
         },
         "frage": "Eine Bürgerin richtet eine schriftliche Beschwerde an eine zuständige Behörde. Auf welches Grundrecht kann sie sich für das Einreichen berufen?",
         "optionen": [
@@ -7548,8 +7558,8 @@ window.PS_TOPICS = [
       {
         "id": "demokratie-v5-26",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 38 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_38.html"
         },
         "frage": "Eine Person wird mit Nachteilen bedroht, wenn sie nicht eine bestimmte Partei wählt. Welcher Wahlgrundsatz ist besonders gefährdet?",
         "optionen": [
@@ -7599,14 +7609,14 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Die Verfassung regelt, wer für welche Gesetzgebung zuständig ist.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
         "id": "demokratie-v5-29",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 97 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_97.html"
         },
         "frage": "Ein Gericht entscheidet entgegen dem Wunsch einer Regierungsmehrheit. Welche Eigenschaft schützt diese Entscheidungsfreiheit?",
         "optionen": [
@@ -7624,8 +7634,8 @@ window.PS_TOPICS = [
       {
         "id": "demokratie-v5-30",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 3 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_3.html"
         },
         "frage": "Zwei Personen befinden sich rechtlich in einer vergleichbaren Situation. Welcher Maßstab folgt aus Art. 3 Abs. 1 GG?",
         "optionen": [
@@ -7637,7 +7647,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Der Gleichheitssatz verlangt sachlich begründete Differenzierungen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -7662,8 +7672,8 @@ window.PS_TOPICS = [
       {
         "id": "demokratie-v5-32",
         "quelle": {
-          "name": "Grundgesetz",
-          "url": "https://www.gesetze-im-internet.de/gg/"
+          "name": "GG Art. 20 – Gesetze im Internet",
+          "url": "https://www.gesetze-im-internet.de/gg/art_20.html"
         },
         "frage": "Ein Staat gestaltet Sozialversicherungen und Unterstützungsleistungen zur sozialen Absicherung. Welches Staatsstrukturprinzip steht dabei besonders im Vordergrund?",
         "optionen": [
@@ -7702,7 +7712,7 @@ window.PS_TOPICS = [
           "name": "BfR – Küchenhygiene",
           "url": "https://www.bfr.bund.de/presse/infografiken/kuechenhygiene/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -7721,7 +7731,7 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -7740,7 +7750,7 @@ window.PS_TOPICS = [
           "name": "BfR – Küchenhygiene",
           "url": "https://www.bfr.bund.de/presse/infografiken/kuechenhygiene/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -7778,7 +7788,7 @@ window.PS_TOPICS = [
           "name": "BfR – Küchenhygiene",
           "url": "https://www.bfr.bund.de/presse/infografiken/kuechenhygiene/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -7797,7 +7807,7 @@ window.PS_TOPICS = [
           "name": "BfR – Lebensmittelinfektionen",
           "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -7817,7 +7827,7 @@ window.PS_TOPICS = [
           "url": "https://www.bfr.bund.de/presse/infografiken/kuechenhygiene/"
         },
         "typ": "wahl",
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "grundlagen"
       },
       {
         "id": "haushalt-v4-tf-1",
@@ -7873,7 +7883,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Kühlung begrenzt die Vermehrung vieler Erreger, macht Lebensmittel aber nicht steril.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -7892,7 +7902,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Das Verbrauchsdatum kennzeichnet eine sicherheitsbezogene Frist.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -7911,7 +7921,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Das Mindesthaltbarkeitsdatum ist kein automatisches Wegwerfdatum.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -7968,7 +7978,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Lange lauwarme Lagerung kann Keimvermehrung fördern.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -7987,7 +7997,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Rohes Geflügel sollte wegen möglicher Keimverteilung nicht abgewaschen werden.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -8006,7 +8016,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Auch nach dem Garen ist Kreuzkontamination möglich.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -8044,7 +8054,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Auch unsichtbare Verunreinigungen können übertragen werden.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -8082,7 +8092,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Fleischsaft kann Krankheitserreger übertragen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -8120,7 +8130,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Nach dem Verbrauchsdatum sollte ein leicht verderbliches Produkt nicht mehr gegessen werden.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -8139,7 +8149,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Das MHD beschreibt garantierte Eigenschaften bei richtiger Lagerung, nicht absolute Verderbgrenzen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -8253,7 +8263,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Tiefkühlen macht rohes Geflügel nicht verzehrfertig.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -8367,7 +8377,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Nach Ablauf des Verbrauchsdatums sollte das Lebensmittel nicht mehr gegessen werden.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -8470,7 +8480,7 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -8527,7 +8537,7 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -8565,7 +8575,7 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -8622,7 +8632,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Rauchmelder warnen frühzeitig; sie ersetzen weder Lagebeurteilung noch Feuerwehr.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -8641,7 +8651,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Auch kurzzeitig unbeaufsichtigte offene Flammen können einen Brand verursachen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -8660,7 +8670,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Fluchtwege müssen nutzbar bleiben; Hindernisse können Evakuierung und Rettung erschweren.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -8698,7 +8708,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Auch funktionierende Geräte können gefährliche elektrische Mängel aufweisen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -8717,7 +8727,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Dichten Brandrauch nicht betreten; Feuerwehr über den Aufenthaltsort informieren.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -8755,7 +8765,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Kein Wasser auf brennendes Fett; die Pfanne nicht unnötig bewegen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -8774,7 +8784,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Türen können eine Barriere bilden, löschen den Brand aber nicht.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -8793,7 +8803,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Regelmäßige Prüfung kann Störungen oder erforderlichen Austausch erkennen lassen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -8831,7 +8841,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Ein fortgeschrittener Brand kann sich schnell ausbreiten und Helfende gefährden.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -8945,7 +8955,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Brandrauch ist lebensgefährlich; einfache Tücher ersetzen keinen Atemschutz.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -8983,7 +8993,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Die explosionsartige Verdampfung kann den Brand stark ausbreiten.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -9040,7 +9050,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Die Feuerwehr kann eine geeignete Rettung organisieren; gefährliche Eigenversuche vermeiden.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -9059,7 +9069,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Eigenschutz ermöglicht wirksame Hilfe und verhindert zusätzliche Opfer.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -9097,7 +9107,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Dichten Brandrauch nicht durchqueren. Die geschlossene Tür kann vor Rauch schützen; die Feuerwehr muss den Aufenthaltsort kennen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -9116,7 +9126,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Offene Flammen brauchen ausreichend Abstand zu brennbaren Gegenständen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -9257,7 +9267,7 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -9276,7 +9286,7 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -9353,7 +9363,7 @@ window.PS_TOPICS = [
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
         "typ": "wahl",
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "vertiefung"
       },
       {
         "id": "sozial-v4-tf-1",
@@ -9372,7 +9382,7 @@ window.PS_TOPICS = [
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
         "typ": "wahl",
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "grundlagen"
       },
       {
         "id": "sozial-v4-order",
@@ -9391,7 +9401,7 @@ window.PS_TOPICS = [
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
         "typ": "wahl",
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "vertiefung"
       },
       {
         "id": "sozial-v5-01",
@@ -9409,7 +9419,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Paraphrasieren und Nachfragen helfen, Missverständnisse zu erkennen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -9447,7 +9457,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Empathie bedeutet, sich um Verständnis für das Erleben anderer zu bemühen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -9485,7 +9495,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Eine Pause kann die Gesprächsfähigkeit verbessern, ersetzt aber keine Lösung.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -9504,7 +9514,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Fairness berücksichtigt Freiwilligkeit, Verständlichkeit und die Situation.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -9542,7 +9552,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Persönliche Grenzen benötigen keine Rechtfertigung.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -9580,7 +9590,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Konstruktive Kritik nennt konkrete Punkte und zeigt Verbesserungswege.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -9599,7 +9609,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Vertraulichkeit und Schutzbedarf müssen angemessen berücksichtigt werden.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -9636,8 +9646,8 @@ window.PS_TOPICS = [
         "richtig": [
           0
         ],
-        "erklaerung": "Die erste Reaktion spiegelt das Gehörte, ohne eine weitergehende Absicht zu unterstellen.",
-        "schwierigkeit": "anwendung",
+        "erklaerung": "Eine passende Paraphrase spiegelt das Gehörte, ohne eine weitergehende Absicht zu unterstellen.",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -9732,7 +9742,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Eine Drohung beeinträchtigt die freie Entscheidung.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -9827,7 +9837,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Vertrauliche Informationen dürfen nicht ohne passenden Grund beliebig weitergegeben werden.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -9846,7 +9856,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Faire Beteiligung erfordert Möglichkeiten, unterschiedliche Perspektiven einzubringen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -9941,7 +9951,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Eine Entschuldigung verpflichtet niemanden zur sofortigen Vergebung.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -9960,7 +9970,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Nachvollziehen und Zustimmen sind unterschiedliche Dinge.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -10006,7 +10016,7 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/entwicklungsgrundlagen/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -10044,7 +10054,7 @@ window.PS_TOPICS = [
           "name": "BIÖG – Soziale Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/soziale-entwicklung/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -10063,7 +10073,7 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/entwicklungsgrundlagen/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -10101,7 +10111,7 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/entwicklungsgrundlagen/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -10121,7 +10131,7 @@ window.PS_TOPICS = [
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/entwicklungsgrundlagen/"
         },
         "typ": "wahl",
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "vertiefung"
       },
       {
         "id": "paedagogik-v4-tf-1",
@@ -10158,7 +10168,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Beobachtung beschreibt wahrnehmbare Vorgänge; Motive müssen gesondert interpretiert werden.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -10177,7 +10187,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Sprachförderung braucht dialogische Gelegenheiten und Zeit.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -10196,7 +10206,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Freies Spiel bietet vielfältige Lern- und Entwicklungsmöglichkeiten.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -10215,7 +10225,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Begleitung kann Kinder beim Verstehen und Aushandeln unterstützen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -10234,7 +10244,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Partizipation berücksichtigt Entwicklungsstand, Rahmen und Fähigkeiten.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -10253,7 +10263,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Verlässliche Bezugspersonen können Sicherheit und Exploration unterstützen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -10291,7 +10301,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Dokumentation unterstützt eine differenzierte Entwicklungsbeobachtung.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -10310,7 +10320,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Material muss zum Entwicklungsstand und zur Sicherheit passen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -10367,7 +10377,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Austausch kann ein differenzierteres Bild der Bedürfnisse ermöglichen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -10443,7 +10453,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Grenzen und Schutz sind mit unterstützender Konfliktbegleitung zu verbinden.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -10519,7 +10529,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Sachliche Beobachtung unterscheidet Verhalten von Zuschreibungen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -10690,7 +10700,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Partizipation sollte an Fähigkeiten und Kommunikationsmöglichkeiten angepasst werden.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -10709,7 +10719,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Situationsbezogene Beobachtungen helfen, vorschnelle und einseitige Schlussfolgerungen zu vermeiden.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -10774,7 +10784,7 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -10793,7 +10803,7 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -10850,7 +10860,7 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -10889,7 +10899,7 @@ window.PS_TOPICS = [
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
         "typ": "wahl",
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "vertiefung"
       },
       {
         "id": "selbstschutz-v4-tf-1",
@@ -10908,7 +10918,7 @@ window.PS_TOPICS = [
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
         },
         "typ": "wahl",
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "grundlagen"
       },
       {
         "id": "selbstschutz-v5-01",
@@ -10945,7 +10955,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Eine konkrete Person und ein klarer Auftrag erleichtern die Verantwortungsübernahme.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -10964,7 +10974,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Sachliche Lage- und Ortsangaben unterstützen die Einsatzentscheidung.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -11002,7 +11012,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Unsicherheiten gehören zu einer wahrheitsgemäßen Aussage.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -11040,7 +11050,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Unbekannte Gefahren sollten Fachkräften überlassen werden.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -11059,7 +11069,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Fluchtmöglichkeiten können die persönliche Sicherheit verbessern.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -11097,7 +11107,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Akute Bedrohungen erfordern schnelle geeignete Hilfe.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -11135,7 +11145,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Ohne akute Schutznotwendigkeit ist Selbstbestimmung zu respektieren.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -11192,7 +11202,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Unzutreffende Angaben können eine Suche erschweren.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -11230,7 +11240,7 @@ window.PS_TOPICS = [
           1
         ],
         "erklaerung": "Eigene Wahrnehmung und Mitteilungen Dritter müssen unterschieden werden.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -11268,7 +11278,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Unbekannte Gefahren sollen nicht durch eigene Versuche untersucht werden.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -11325,7 +11335,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Konkrete Gefahren sollten zuständigen Stellen gemeldet werden; Belege können helfen.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -11420,7 +11430,7 @@ window.PS_TOPICS = [
           0
         ],
         "erklaerung": "Zeugenaussagen sollten eigene Beobachtungen klar von Informationen Dritter unterscheiden.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -11439,7 +11449,7 @@ window.PS_TOPICS = [
           2
         ],
         "erklaerung": "Hilfe sollte die Selbstbestimmung und den Schutz der betroffenen Person respektieren.",
-        "schwierigkeit": "anwendung",
+        "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
       {
@@ -11748,7 +11758,7 @@ window.PS_EXTRAS = {
         0
       ],
       "erklaerung": "Versicherungsplakette und Betriebserlaubnis haben unterschiedliche Funktionen.",
-      "schwierigkeit": "anwendung",
+      "schwierigkeit": "grundlagen",
       "typ": "wahl"
     },
     {
@@ -11978,7 +11988,7 @@ window.PS_EXTRAS = {
         2
       ],
       "erklaerung": "Jugendliche sind 14, aber noch nicht 18 Jahre alt.",
-      "schwierigkeit": "anwendung",
+      "schwierigkeit": "grundlagen",
       "typ": "wahl"
     },
     {
@@ -12149,7 +12159,7 @@ window.PS_EXTRAS = {
         2
       ],
       "erklaerung": "Kind ist, wer noch nicht 14 Jahre alt ist.",
-      "schwierigkeit": "anwendung",
+      "schwierigkeit": "grundlagen",
       "typ": "wahl"
     },
     {
@@ -12187,7 +12197,7 @@ window.PS_EXTRAS = {
         0
       ],
       "erklaerung": "Begleit- und Zeitregelungen ersetzen die Filmfreigabe nicht.",
-      "schwierigkeit": "anwendung",
+      "schwierigkeit": "vertiefung",
       "typ": "wahl"
     },
     {
@@ -12360,7 +12370,7 @@ window.PS_EXTRAS = {
         0
       ],
       "erklaerung": "Toleranz bedeutet, dass die Wirkung einer gleichbleibenden Menge nach wiederholtem Konsum abnehmen kann.",
-      "schwierigkeit": "anwendung",
+      "schwierigkeit": "grundlagen",
       "typ": "wahl"
     },
     {
@@ -12398,7 +12408,7 @@ window.PS_EXTRAS = {
         1
       ],
       "erklaerung": "Wiederholt nicht eingehaltene Konsumgrenzen können auf Kontrollverlust hinweisen, begründen allein aber keine Diagnose.",
-      "schwierigkeit": "anwendung",
+      "schwierigkeit": "vertiefung",
       "typ": "wahl"
     },
     {
@@ -12474,7 +12484,7 @@ window.PS_EXTRAS = {
         2
       ],
       "erklaerung": "Beratung ist auch bei Unsicherheit und frühen Problemen möglich.",
-      "schwierigkeit": "anwendung",
+      "schwierigkeit": "grundlagen",
       "typ": "wahl"
     },
     {
@@ -12493,7 +12503,7 @@ window.PS_EXTRAS = {
         1
       ],
       "erklaerung": "Rechtlicher Status und gesundheitliche Risiken sind unterschiedliche Kriterien.",
-      "schwierigkeit": "anwendung",
+      "schwierigkeit": "grundlagen",
       "typ": "wahl"
     },
     {
@@ -12780,7 +12790,7 @@ window.PS_EXTRAS = {
         2
       ],
       "erklaerung": "Die Inhaltsstoffliste allein ersetzt keine gesundheitliche Bewertung des Aerosols.",
-      "schwierigkeit": "anwendung",
+      "schwierigkeit": "vertiefung",
       "typ": "wahl"
     },
     {
@@ -12875,7 +12885,7 @@ window.PS_EXTRAS = {
         0
       ],
       "erklaerung": "Bei einer möglichen Nikotinaufnahme sollte fachlicher Rat nicht verzögert werden.",
-      "schwierigkeit": "anwendung",
+      "schwierigkeit": "vertiefung",
       "typ": "wahl"
     },
     {
@@ -12894,7 +12904,7 @@ window.PS_EXTRAS = {
         2
       ],
       "erklaerung": "Subjektives Empfinden allein erlaubt keine allgemeine gesundheitliche Bewertung.",
-      "schwierigkeit": "anwendung",
+      "schwierigkeit": "vertiefung",
       "typ": "wahl"
     },
     {
@@ -13086,7 +13096,7 @@ window.PS_EXTRAS = {
         1
       ],
       "erklaerung": "Passwortmanager erleichtern die Nutzung starker, einzigartiger Passwörter.",
-      "schwierigkeit": "anwendung",
+      "schwierigkeit": "grundlagen",
       "typ": "wahl"
     },
     {
@@ -13124,7 +13134,7 @@ window.PS_EXTRAS = {
         2
       ],
       "erklaerung": "Synchronisierung kann auch Löschungen übertragen. Unabhängige Sicherungen oder geeignete Versionierung ermöglichen Wiederherstellung.",
-      "schwierigkeit": "anwendung",
+      "schwierigkeit": "vertiefung",
       "typ": "wahl"
     },
     {
@@ -13285,17 +13295,19 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Eine gelöschte Datei verschwindet wegen automatischer Synchronisierung auch von anderen Geräten. Welche Sicherungsstrategie bietet zusätzlichen Schutz?",
+      "frage": "Eine Datei befindet sich in einem automatisch synchronisierten Ordner. Versehentlich wird sie gelöscht, und die Löschung wird auf alle verbundenen Geräte übertragen. Welche zwei Funktionen ermöglichen grundsätzlich eine Wiederherstellung, sofern sie vorher eingerichtet wurden und funktionieren?",
       "optionen": [
-        "Eine getrennte wiederherstellbare Datensicherung oder geeignete Versionierung.",
-        "Ein weiterer synchronisierter Ordner ohne frühere Versionen.",
-        "Ein zweites Gerät, das jede Löschung unmittelbar übernimmt."
+        "Ein separates Backup mit einer noch vorhandenen Kopie.",
+        "Ein weiteres Gerät mit genau derselben bereits synchronisierten Löschung.",
+        "Eine Dateiversionshistorie, aus der gelöschte Dateien wiederherstellbar sind.",
+        "Eine stärkere Bildschirmsperre ohne zusätzliche Datensicherung."
       ],
       "richtig": [
-        0
+        0,
+        2
       ],
-      "erklaerung": "Synchronisierung ersetzt nicht zwingend eine unabhängige Datensicherung.",
-      "schwierigkeit": "anwendung",
+      "erklaerung": "Ein unabhängiges Backup oder eine geeignete Versionshistorie kann den früheren Dateizustand wiederherstellbar machen. Reine Synchronisierung ist kein vollständiger Ersatz für eine Datensicherung.",
+      "schwierigkeit": "vertiefung",
       "typ": "wahl"
     }
   ],
@@ -13335,7 +13347,7 @@ window.PS_EXTRAS = {
         "name": "StVO – Anlagen zu Verkehrszeichen",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "schwierigkeit": "anwendung",
+      "schwierigkeit": "grundlagen",
       "typ": "wahl"
     },
     {
@@ -13393,7 +13405,7 @@ window.PS_EXTRAS = {
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "verkehrszeichen-v5-01",
@@ -13506,7 +13518,7 @@ window.PS_EXTRAS = {
         2
       ],
       "erklaerung": "Zeichen 206 verlangt Anhalten und Vorfahrtgewähren. Die vorhandene Haltlinie ist zu beachten.",
-      "schwierigkeit": "anwendung",
+      "schwierigkeit": "vertiefung",
       "typ": "wahl"
     },
     {
@@ -13525,7 +13537,7 @@ window.PS_EXTRAS = {
         1
       ],
       "erklaerung": "Zeichen 239 kennzeichnet einen Gehweg; Freigaben können durch Zusatzzeichen erfolgen.",
-      "schwierigkeit": "anwendung",
+      "schwierigkeit": "grundlagen",
       "typ": "wahl"
     },
     {
