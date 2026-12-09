@@ -1,4 +1,3 @@
-/* Prüfstand – redaktionell überarbeiteter Fragenkatalog. */
 window.PRUEFUNG = {
   "id": "datenschutz",
   "titel": "Datenschutz-Grundlagen für Jugendliche",
@@ -23,7 +22,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "–",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "ds02",
@@ -44,7 +43,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "–",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "ds03",
@@ -65,7 +64,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "–",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "ds04",
@@ -128,7 +127,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "Art. 8 DSGVO",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "ds07",
@@ -149,7 +148,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "Art. 4 Nr. 1 DSGVO",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "ds08",
@@ -170,7 +169,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "Art. 4 Nr. 1 DSGVO",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "ds09",
@@ -191,7 +190,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 22 KUG",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "ds10",
@@ -212,7 +211,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 23 Abs. 1 Nr. 2 KUG",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "ds11",
@@ -233,7 +232,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 201a StGB, §§ 184b, 184c StGB",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "ds12",
@@ -275,7 +274,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "Art. 15 DSGVO",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "ds14",
@@ -296,7 +295,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "Art. 16, 17 DSGVO",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "ds15",
@@ -317,7 +316,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "Art. 7 Abs. 3 DSGVO",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "ds16",
@@ -338,7 +337,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "Art. 77 DSGVO",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "ds17",
@@ -359,7 +358,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "§ 25 TDDDG",
       "pruefstatus": "B",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "vertiefung"
     },
     {
       "id": "ds18",
@@ -443,7 +442,7 @@ window.PRUEFUNG = {
       "rechtsgrundlage": "–",
       "pruefstatus": "A",
       "typ": "wahl",
-      "schwierigkeit": "anwendung"
+      "schwierigkeit": "grundlagen"
     },
     {
       "id": "ds22",
