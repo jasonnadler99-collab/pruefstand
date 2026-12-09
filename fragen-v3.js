@@ -1,4 +1,4 @@
-/* Prüfstand – überarbeitete Fallfragen und plausible Antwortalternativen. */
+/* Prüfstand – überprüfte Fallfragen und plausible Antwortalternativen. */
 window.PS_TOPICS = [
   {
     "id": "erste-hilfe",
@@ -2331,21 +2331,22 @@ window.PS_TOPICS = [
       },
       {
         "id": "rechte-v3-2",
-        "frage": "Welche Aussage über Verträge ist richtig?",
+        "frage": "Ein Kaufvertrag wurde wirksam abgeschlossen, die Ware aber noch nicht geliefert. Welche Aussage trifft zu?",
         "optionen": [
-          "Ein wirksamer Vertrag kann Pflichten begründen",
-          "Verträge sind immer unverbindlich",
-          "Verträge gelten nur bei Bargeldzahlung"
+          "Die Zahlungspflicht entsteht erst durch Eigentumsübertragung.",
+          "Der Vertrag kann bereits gegenseitige Ansprüche begründen.",
+          "Der Vertrag entsteht erst durch tatsächliche Übergabe."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Verträge können Rechte und Pflichten für Beteiligte schaffen.",
+        "erklaerung": "Der Vertrag begründet Verpflichtungen unabhängig von der späteren Erfüllung.",
         "quelle": {
           "name": "Bürgerliches Gesetzbuch",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "rechte-v3-3",
@@ -2368,39 +2369,41 @@ window.PS_TOPICS = [
       },
       {
         "id": "rechte-v3-4",
-        "frage": "Was ist vor einer Unterschrift sinnvoll?",
+        "frage": "Du sollst einen Vertrag unterschreiben, dessen Kündigungsklausel du nicht verstehst. Wie gehst du vor?",
         "optionen": [
-          "Inhalt verstehen und Unklarheiten klären",
-          "Blind unterschreiben",
-          "Leere Felder stets ignorieren"
+          "Unterschreiben und die Klausel erst bei Kündigung prüfen.",
+          "Klausel und Folgen vor der Unterschrift klären.",
+          "Nur mündlich erklären, dass du die Klausel nicht gelesen hast."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Wer Verpflichtungen eingeht, sollte ihre Bedeutung kennen.",
+        "erklaerung": "Unverstandene Vertragsbedingungen können erhebliche Folgen haben.",
         "quelle": {
           "name": "Bürgerliches Gesetzbuch",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "rechte-v3-5",
-        "frage": "Wo findest du den amtlich bereitgestellten Wortlaut vieler Bundesgesetze?",
+        "frage": "Ein Blog zitiert einen Bundesgesetzesparagraphen aus dem Jahr 2018. Wo prüfst du den aktuell bereitgestellten Gesetzestext?",
         "optionen": [
           "Gesetze im Internet",
-          "In beliebigen Social-Media-Kommentaren",
-          "In Werbeprospekten"
+          "Ein privates Vertragsmusterportal",
+          "Eine ältere Zusammenfassung in einem Lehrbuch"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Gesetze im Internet stellt Bundesrecht bereit.",
+        "erklaerung": "Gesetze im Internet stellt konsolidierte Bundesgesetze bereit.",
         "quelle": {
           "name": "Bürgerliches Gesetzbuch",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "rechte-v3-6",
@@ -2423,39 +2426,41 @@ window.PS_TOPICS = [
       },
       {
         "id": "rechte-v4-tf-0",
-        "frage": "Ein wirksamer Vertrag kann auch Verpflichtungen begründen.",
+        "frage": "Ein wirksamer Mietvertrag kommt zustande, der Einzug ist erst nächsten Monat. Welche Wirkung kann schon jetzt bestehen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Vertragliche Pflichten zur späteren Gebrauchsüberlassung und Mietzahlung.",
+          "Eigentum des Mieters an der Wohnung ab Unterschrift.",
+          "Keine Bindung bis zum tatsächlichen Einzug."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Verträge können Rechte und Pflichten schaffen.",
+        "erklaerung": "Verpflichtungen können vor ihrer Fälligkeit entstehen.",
         "quelle": {
           "name": "Bürgerliches Gesetzbuch",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "rechte-v4-tf-1",
-        "frage": "Eine Unterschrift unter einen Vertrag ist grundsätzlich bedeutungslos.",
+        "frage": "Du unterschreibst bewusst eine vertragliche Vereinbarung. Welche Bedeutung kann die Unterschrift haben?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Sie bestätigt nur den Empfang des Papiers.",
+          "Sie wird erst mit behördlicher Beglaubigung rechtlich bedeutsam.",
+          "Sie kann die eigene rechtlich bindende Erklärung dokumentieren."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Eine Unterschrift kann rechtlich erhebliche Folgen haben.",
+        "erklaerung": "Eine Unterschrift kann eine Willenserklärung festhalten.",
         "quelle": {
           "name": "Bürgerliches Gesetzbuch",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "rechte-v5-01",
@@ -2463,18 +2468,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Was bedeutet eine Willenserklärung vereinfacht?",
+        "frage": "Eine Person erklärt einem Händler: „Ich kaufe das Fahrrad für die genannten 200 €.“ Was ist diese Erklärung grundsätzlich?",
         "optionen": [
-          "Eine Erklärung, die auf eine rechtliche Wirkung gerichtet ist.",
-          "Eine Erklärung ohne jeden möglichen Rechtsbezug."
+          "Eine bloße Wissensmitteilung über den Marktpreis.",
+          "Eine auf einen rechtlichen Erfolg gerichtete Willenserklärung.",
+          "Ein Nachweis über bereits erfolgte Eigentumsübertragung."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Eine Erklärung, die auf eine rechtliche Wirkung gerichtet ist.",
+        "erklaerung": "Eine Willenserklärung zielt auf eine Rechtsfolge ab.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-02",
@@ -2482,18 +2487,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Wie ist ein Kind unter sieben Jahren im BGB grundsätzlich eingeordnet?",
+        "frage": "Ein sechsjähriges Kind schließt allein einen Kaufvertrag über ein Spielzeug. Wie ist seine Geschäftsfähigkeit grundsätzlich einzuordnen?",
         "optionen": [
-          "Geschäftsunfähig.",
-          "Uneingeschränkt geschäftsfähig."
+          "Geschäftsunfähig",
+          "Beschränkt geschäftsfähig",
+          "Für geringwertige Käufe voll geschäftsfähig"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Geschäftsunfähig.",
+        "erklaerung": "Nach § 104 BGB sind Kinder unter sieben Jahren geschäftsunfähig.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-03",
@@ -2501,18 +2506,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Was ist die grundsätzliche Geschäftsfähigkeit zwischen sieben und siebzehn Jahren?",
+        "frage": "Eine 15-jährige Person möchte einen kostenpflichtigen Vertrag abschließen. Welche Ausgangslage gilt grundsätzlich?",
         "optionen": [
-          "Beschränkte Geschäftsfähigkeit.",
-          "Uneingeschränkte Geschäftsfähigkeit."
+          "Sie ist seit dem 14. Geburtstag voll geschäftsfähig.",
+          "Sie ist bis zum 18. Geburtstag geschäftsunfähig.",
+          "Sie ist beschränkt geschäftsfähig; die Wirksamkeit hängt von den gesetzlichen Voraussetzungen ab."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Beschränkte Geschäftsfähigkeit.",
+        "erklaerung": "§§ 106 ff. BGB regeln die beschränkte Geschäftsfähigkeit.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-04",
@@ -2520,18 +2525,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Was kann ein Kaufvertrag begründen?",
+        "frage": "Ein Händler verkauft dir ein gebrauchtes Fahrrad. Welche Pflichten entstehen typischerweise aus dem Kaufvertrag?",
         "optionen": [
-          "Pflichten zur Übergabe und Kaufpreiszahlung.",
-          "Nur eine Pflicht des Verkäufers, niemals eine des Käufers."
+          "Nur Überlassung zur Nutzung durch den Verkäufer; regelmäßige Mietzahlung durch den Käufer.",
+          "Übergabe und Eigentumsverschaffung durch den Verkäufer; Kaufpreiszahlung und Abnahme durch den Käufer.",
+          "Eigentumsverschaffung durch den Käufer; Kaufpreiszahlung durch den Verkäufer."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Pflichten zur Übergabe und Kaufpreiszahlung.",
+        "erklaerung": "§ 433 BGB bestimmt die Hauptpflichten eines Kaufvertrags.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-05",
@@ -2539,18 +2544,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Was bedeutet Eigentum im Unterschied zu Besitz?",
+        "frage": "Du besitzt ein ausgeliehenes Buch, das deiner Freundin gehört. Welche Zuordnung trifft zu?",
         "optionen": [
-          "Eigentum ist die rechtliche Zuordnung einer Sache, Besitz die tatsächliche Sachherrschaft.",
-          "Beide Begriffe sind rechtlich immer identisch."
+          "Du bist Besitzer; deine Freundin ist Eigentümerin.",
+          "Du bist Eigentümer; deine Freundin bleibt Besitzerin.",
+          "Ihr seid durch die Ausleihe beide Eigentümer."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Eigentum ist die rechtliche Zuordnung einer Sache, Besitz die tatsächliche Sachherrschaft.",
+        "erklaerung": "Besitz bezeichnet tatsächliche Sachherrschaft, Eigentum die rechtliche Zuordnung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-06",
@@ -2558,18 +2563,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Was ist eine Mahnung im Zusammenhang mit einer Forderung?",
+        "frage": "Eine bereits fällige Forderung wird schriftlich erneut zur Zahlung verlangt. Welcher Begriff passt?",
         "optionen": [
-          "Eine Aufforderung zur Leistung.",
-          "Eine automatische Schenkung."
+          "Quittung",
+          "Gutschrift",
+          "Mahnung"
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Eine Aufforderung zur Leistung.",
+        "erklaerung": "Eine Mahnung ist eine Aufforderung zur Leistung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-07",
@@ -2577,18 +2582,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Warum sind Vertragsunterlagen wichtig?",
+        "frage": "Ein Unternehmen behauptet, du hättest eine kostenpflichtige Zusatzleistung gebucht. Welche Unterlagen helfen besonders?",
         "optionen": [
-          "Sie können Absprachen und Verpflichtungen dokumentieren.",
-          "Sie heben alle Pflichten auf."
+          "Ausschließlich die aktuelle Preisliste des Unternehmens.",
+          "Vertragsbestätigung, Leistungsbeschreibung und dokumentierte Kommunikation.",
+          "Eine Werbeanzeige eines anderen Anbieters."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Sie können Absprachen und Verpflichtungen dokumentieren.",
+        "erklaerung": "Vertragsunterlagen können zeigen, was vereinbart wurde.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-08",
@@ -2596,18 +2601,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Was macht eine Frist bedeutsam?",
+        "frage": "Ein Vertrag verlangt eine Kündigung bis zu einem bestimmten Datum. Warum ist die Frist wichtig?",
         "optionen": [
-          "Ihr Ablauf kann rechtliche Folgen haben.",
-          "Fristen sind niemals relevant."
+          "Ein verspäteter Zugang kann die Beendigung zum gewünschten Zeitpunkt verhindern.",
+          "Die Frist beeinflusst ausschließlich die Form der Kündigung.",
+          "Der Vertrag endet unabhängig vom Kündigungsdatum stets sofort."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Ihr Ablauf kann rechtliche Folgen haben.",
+        "erklaerung": "Fristen können den Eintritt einer Rechtsfolge beeinflussen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-09",
@@ -2615,18 +2620,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Wo prüfst du den aktuellen Wortlaut eines Bundesgesetzes?",
+        "frage": "Eine Gesetzesänderung wurde angekündigt, soll aber erst später gelten. Was prüfst du für einen aktuellen Fall?",
         "optionen": [
-          "Auf Gesetze im Internet.",
-          "In beliebigen Kommentaren ohne Quellen."
+          "Ausschließlich die zuletzt angekündigte Gesetzesfassung.",
+          "Die Fassung mit dem längsten Gesetzestext.",
+          "Die geltende Fassung und gegebenenfalls das Inkrafttretensdatum."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Auf Gesetze im Internet.",
+        "erklaerung": "Beschluss, Verkündung und Inkrafttreten können zeitlich auseinanderfallen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-10",
@@ -2634,18 +2639,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Was bedeutet ein Anspruch im Zivilrecht vereinfacht?",
+        "frage": "Eine Käuferin kann vom Verkäufer die vereinbarte Lieferung verlangen. Welcher Begriff beschreibt dieses Recht?",
         "optionen": [
-          "Das Recht, von jemand anderem ein Tun oder Unterlassen zu verlangen.",
-          "Ein Wunsch, der niemals rechtlich durchsetzbar sein kann."
+          "Besitz",
+          "Anspruch",
+          "Rechtsfähigkeit"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Das Recht, von jemand anderem ein Tun oder Unterlassen zu verlangen.",
+        "erklaerung": "Ein Anspruch ist nach § 194 BGB das Recht, von einem anderen ein Tun oder Unterlassen zu verlangen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-11",
@@ -2653,18 +2658,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Was ist bei einem Online-Kauf vor dem Bestellen sinnvoll?",
+        "frage": "Ein Onlineshop zeigt einen niedrigen Produktpreis, im letzten Bestellschritt erscheinen Versandkosten. Was prüfst du vor der Bestellung?",
         "optionen": [
-          "Preis und Vertragsbedingungen kontrollieren.",
-          "Jede Checkbox ohne Lesen aktivieren."
+          "Gesamtpreis, Zahlungsbedingungen und Vertragsinhalt.",
+          "Nur den ursprünglich beworbenen Einzelpreis.",
+          "Nur die spätere Bestellnummer."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Preis und Vertragsbedingungen kontrollieren.",
+        "erklaerung": "Der Gesamtpreis und die Vertragsbedingungen bestimmen die tatsächliche Verpflichtung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-12",
@@ -2672,18 +2677,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Was unterscheidet eine Rechtsberatung von einem allgemeinen Quiz?",
+        "frage": "Ein allgemeiner Online-Ratgeber beantwortet eine Rechtsfrage. Welche Information ist für individuelle Beratung zusätzlich entscheidend?",
         "optionen": [
-          "Sie berücksichtigt den konkreten Einzelfall.",
-          "Beide liefern immer dieselbe verbindliche Einzelfallentscheidung."
+          "Nur das Alter des Ratgebers.",
+          "Die Zahl ähnlicher Fragen im Internet.",
+          "Die konkreten Umstände und Dokumente des eigenen Falls."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Sie berücksichtigt den konkreten Einzelfall.",
+        "erklaerung": "Die rechtliche Beurteilung hängt vom Sachverhalt ab.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-13",
@@ -2691,18 +2696,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Eine Willenserklärung ist auf eine Rechtswirkung gerichtet.",
+        "frage": "Ein Kunde legt Ware auf das Kassenband. Welche Frage ist bei der rechtlichen Einordnung entscheidend?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Ob der Kunde seine Absicht bereits schriftlich bestätigt hat.",
+          "Ob das Verhalten nach seinem objektiven Erklärungswert auf einen Vertragsschluss gerichtet ist.",
+          "Ob die Ware bereits sein Eigentum ist."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Eine Erklärung, die auf eine rechtliche Wirkung gerichtet ist.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Willenserklärungen können sich auch aus Verhalten ergeben.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-14",
@@ -2710,18 +2715,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Kinder unter sieben Jahren sind nach dem BGB grundsätzlich geschäftsunfähig.",
+        "frage": "Eine sechsjährige Person erhält ein Sparguthaben als Erbschaft. Welche Aussage ist richtig?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Sie kann Rechte erwerben, bleibt aber grundsätzlich geschäftsunfähig.",
+          "Sie wird durch den Vermögenserwerb voll geschäftsfähig.",
+          "Sie kann erst ab sieben Jahren Eigentum erwerben."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Geschäftsunfähig.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Rechtsfähigkeit und Geschäftsfähigkeit sind unterschiedliche Begriffe.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-15",
@@ -2729,16 +2734,16 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Ein 15-Jähriger bestellt ohne Zustimmung ein Gerät auf Raten. Welche Einordnung trifft grundsätzlich zu?",
+        "frage": "Ein 16-Jähriger schließt ohne Zustimmung einen Vertrag mit monatlichen Zahlungsverpflichtungen. Was gilt grundsätzlich?",
         "optionen": [
-          "Wirksamkeit kann von der Genehmigung seiner gesetzlichen Vertreter abhängen.",
-          "Der Vertrag ist allein durch die Bestellung wirksam.",
-          "Der Taschengeldparagraph macht sämtliche Ratenkäufe wirksam."
+          "Jeder Vertrag ab 16 ist allein wegen des Alters wirksam.",
+          "Der Vertrag wird mit der ersten Monatszahlung zwingend wirksam.",
+          "Die Wirksamkeit hängt regelmäßig von der erforderlichen Einwilligung oder Genehmigung ab."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Beschränkte Geschäftsfähigkeit und noch offene Zahlungsverpflichtungen sind zu beachten.",
+        "erklaerung": "Bei beschränkter Geschäftsfähigkeit sind die Voraussetzungen der §§ 107 ff. BGB zu beachten.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -2748,16 +2753,16 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Welche Hauptpflicht hat ein Käufer nach § 433 BGB?",
+        "frage": "Du kaufst ein Smartphone, der Kaufpreis ist in zwei Wochen fällig. Was schuldet der Käufer grundsätzlich?",
         "optionen": [
-          "Kaufgegenstand bis zur Zahlung versichern",
-          "Kaufpreis zahlen und Sache abnehmen",
-          "Kaufpreis und eine Kaution hinterlegen"
+          "Nur die Rückgabe des Smartphones nach zwei Wochen.",
+          "Den vereinbarten Kaufpreis bei Fälligkeit und die Abnahme.",
+          "Ausschließlich eine Nutzungsgebühr bis zur Eigentumsübertragung."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Der Kaufvertrag verpflichtet den Käufer zur Zahlung und Abnahme.",
+        "erklaerung": "Der Kaufvertrag begründet insbesondere die Kaufpreiszahlungspflicht.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -2767,16 +2772,16 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Du leihst dir ein Fahrrad. Welche rechtliche Stellung entsteht durch die Übergabe?",
+        "frage": "Ein Freund leiht dir sein Werkzeug. Du verkaufst es nicht und gibst es später zurück. Was hat sich durch die Leihe grundsätzlich geändert?",
         "optionen": [
-          "Eigentum ohne Besitz",
-          "Eigentum bis zur Rückgabe",
-          "Besitz ohne Eigentumsübergang"
+          "Der unmittelbare Besitz für die Dauer der Leihe.",
+          "Das Eigentum für die Dauer der Leihe.",
+          "Das Eigentum dauerhaft bis zur Rückübertragung."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Die Leihe überträgt regelmäßig nur den Gebrauch, nicht das Eigentum.",
+        "erklaerung": "Eine Leihe überträgt regelmäßig nur die Nutzung und den unmittelbaren Besitz.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -2786,16 +2791,16 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Was kann eine Mahnung bei einer fälligen Forderung bewirken?",
+        "frage": "Ein Gläubiger fordert nach Fälligkeit erneut Zahlung. Welche rechtliche Folge kann eine wirksame Mahnung haben?",
         "optionen": [
-          "Unter den gesetzlichen Voraussetzungen Verzug begründen",
-          "Unmittelbar einen Vollstreckungstitel schaffen",
-          "Die Zahlungsforderung in eine Vertragsstrafe umwandeln"
+          "Sie wandelt die Forderung in eine Schenkung um.",
+          "Sie ersetzt automatisch einen vollstreckbaren Gerichtstitel.",
+          "Sie kann unter den gesetzlichen Voraussetzungen Schuldnerverzug begründen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Mahnung und gerichtlicher Vollstreckungstitel sind verschiedene Dinge.",
+        "erklaerung": "§ 286 BGB regelt den Verzug, der unter anderem durch Mahnung eintreten kann.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -2805,16 +2810,16 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Du kündigst einen Vertrag. Welcher Nachweis hilft bei einem Streit über den Zugang?",
+        "frage": "Ein Vertrag wurde per E-Mail bestätigt. Warum solltest du die Nachricht aufbewahren?",
         "optionen": [
-          "Ein Screenshot der Vertragsüberschrift",
-          "Nachweis über den Zugang der Kündigung",
-          "Eine Kopie der letzten Rechnung"
+          "Sie ersetzt automatisch jede noch ausstehende Zahlung.",
+          "Sie kann den Inhalt und Zeitpunkt einer Vereinbarung belegen.",
+          "Sie macht spätere Vertragsänderungen unwirksam."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Der Zugang der Erklärung kann für die Wirksamkeit entscheidend sein.",
+        "erklaerung": "Dokumente können im Streitfall als Nachweis dienen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -2824,16 +2829,16 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Ein Schreiben setzt eine Frist ab Zustellung. Welche Information brauchst du für die Berechnung?",
+        "frage": "In einer Zahlungsaufforderung steht ein Datum, bis zu dem du reagieren sollst. Was ist sinnvoll?",
         "optionen": [
-          "Nur das Ausstellungsdatum",
-          "Nur das Datum deiner Antwort",
-          "Zustelldatum und anzuwendende Fristenregelung"
+          "Prüfen, welche Art Frist vorliegt, was verlangt wird und welche Folgen der Ablauf hat.",
+          "Jede genannte Frist als freiwillige Empfehlung einordnen.",
+          "Jede genannte Frist ohne Prüfung als gerichtliche Frist ansehen."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Fristbeginn und Berechnungsregeln richten sich nach dem konkreten Fall.",
+        "erklaerung": "Fristen unterscheiden sich in Grundlage und Rechtswirkung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -2843,16 +2848,16 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Eine Rechtsfrage hängt von einer Gesetzesänderung ab. Welche Quelle ist maßgeblich?",
+        "frage": "Zwei Webseiten nennen unterschiedliche Fassungen derselben Norm. Welche Vorgehensweise ist am zuverlässigsten?",
         "optionen": [
-          "Aktuelle Gesetzesfassung samt Übergangsvorschriften",
-          "Ältere Gesetzesfassung mit gleicher Überschrift",
-          "Meistgelesener privater Ratgeber"
+          "Die Fassung auswählen, die öfter zitiert wird.",
+          "Die kürzere Fassung als aktuelle ansehen.",
+          "Amtlich bereitgestellten aktuellen Gesetzestext und Inkrafttreten prüfen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Rechtsänderungen können zeitlich gestaffelt wirksam werden.",
+        "erklaerung": "Häufigkeit und Textlänge belegen keine Aktualität.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -2862,16 +2867,16 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Was bedeutet Anspruch im Sinne des § 194 BGB?",
+        "frage": "Ein Verkäufer muss eine vereinbarte Sache liefern. Welche Aussage zum Anspruch des Käufers ist richtig?",
         "optionen": [
-          "Recht, eine fremde Sache tatsächlich zu besitzen",
-          "Recht, von einem anderen ein Tun oder Unterlassen zu verlangen",
-          "Recht, einen Vertrag ohne Zustimmung zu ändern"
+          "Er hat lediglich einen unverbindlichen Wunsch ohne Rechtswirkung.",
+          "Er kann die geschuldete Leistung grundsätzlich verlangen.",
+          "Er erhält durch den Anspruch bereits zwingend das Eigentum."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Ansprüche richten sich auf ein Tun oder Unterlassen.",
+        "erklaerung": "Ansprüche und bereits erfüllte Leistungen sind zu unterscheiden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -2881,16 +2886,16 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Ein Online-Kauf bietet eine kostenpflichtige Zusatzleistung an. Was prüfst du vor Abschluss?",
+        "frage": "Eine Bestellung enthält ein vorausgewähltes Zusatzangebot mit monatlichen Kosten. Welche Reaktion ist sinnvoll?",
         "optionen": [
-          "Nur den Grundpreis des Produkts",
-          "Nur die Dauer der gesetzlichen Gewährleistung",
-          "Preis und Bedingungen der Zusatzleistung"
+          "Prüfen, welche Leistung tatsächlich bestellt werden soll und ob die Zusatzoption entfernt werden kann.",
+          "Nur den ersten Preis auf der Produktseite berücksichtigen.",
+          "Die Auswahl nach Vertragsschluss ohne Prüfung der Bedingungen korrigieren wollen."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Zusatzleistungen können eigenständige Kosten verursachen.",
+        "erklaerung": "Zusatzleistungen können die Vertragskosten verändern.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -2900,16 +2905,16 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Zwei Verträge haben unterschiedliche Kündigungsklauseln. Weshalb kann eine Musterlösung unzureichend sein?",
+        "frage": "Ein Onlinequiz erklärt die allgemeine Rechtslage zu einem Kaufvertrag. Was fehlt für eine belastbare Bewertung eines konkreten Streits?",
         "optionen": [
-          "Vertragswortlaut und gesetzliche Vorgaben können das Ergebnis beeinflussen.",
-          "Verträge derselben Produktgruppe müssen gleich behandelt werden.",
-          "Nur der Zeitpunkt der Unterschrift entscheidet."
+          "Eine höhere Punktzahl im Quiz.",
+          "Eine zweite allgemeine Definition desselben Begriffs.",
+          "Die Prüfung des Sachverhalts, der Vereinbarungen und einschlägiger Ausnahmen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Eine rechtliche Bewertung hängt vom konkreten Sachverhalt ab.",
+        "erklaerung": "Allgemeine Informationen ersetzen keine individuelle rechtliche Prüfung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -2919,19 +2924,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Du hast eine Frist in einem Schreiben entdeckt. Was solltest du zuerst klären?",
+        "frage": "Ein Schreiben fordert eine Stellungnahme innerhalb von zwei Wochen. Was klärst du zuerst?",
         "optionen": [
-          "Welche Handlung bis wann erforderlich ist.",
-          "Ob das Papier eine schöne Farbe hat.",
-          "Ob du sie ohne Prüfung ignorieren kannst."
+          "Nur das Datum, an dem das Schreiben verfasst wurde.",
+          "Ab wann die Frist läuft, wann sie endet und welche Antwort erforderlich ist.",
+          "Nur, ob eine Antwort per Telefon möglich wäre."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Welche Handlung bis wann erforderlich ist.",
+        "erklaerung": "Für fristgerechtes Handeln sind Beginn, Ende und geforderte Handlung relevant.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-26",
@@ -2958,19 +2962,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Was kann bei einer unklaren Forderung hilfreich sein?",
+        "frage": "Ein Inkassoschreiben nennt einen Betrag, aber keinen nachvollziehbaren Vertragsgrund. Was ist sinnvoll?",
         "optionen": [
-          "Eine nachvollziehbare Aufstellung und Vertragsgrundlage anfordern.",
-          "Die Forderung ohne Prüfung anerkennen.",
-          "Alle Unterlagen wegwerfen."
+          "Den Betrag sofort anerkennen, um eine Prüfung zu ermöglichen.",
+          "Forderungsgrund und Aufschlüsselung verlangen und bei Bedarf Beratung suchen.",
+          "Nur die Höhe der Inkassogebühr verhandeln."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Eine nachvollziehbare Aufstellung und Vertragsgrundlage anfordern.",
+        "erklaerung": "Eine Forderung sollte auf Grundlage und Höhe geprüft werden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-28",
@@ -2978,19 +2981,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Wozu dient eine Quittung typischerweise?",
+        "frage": "Du bezahlst eine Rechnung bar. Welches Dokument bestätigt üblicherweise die bereits erfolgte Zahlung?",
         "optionen": [
-          "Sie bestätigt den Erhalt einer Leistung, etwa einer Zahlung.",
-          "Sie macht alle zukünftigen Verträge unwirksam.",
-          "Sie ersetzt jede Vertragsbedingung."
+          "Quittung",
+          "Angebot",
+          "Mahnung"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Sie bestätigt den Erhalt einer Leistung, etwa einer Zahlung.",
+        "erklaerung": "Eine Quittung bestätigt den Empfang einer Leistung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-29",
@@ -2998,19 +3000,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Was ist bei einer Kündigung sinnvoll?",
+        "frage": "Du willst einen laufenden Vertrag beenden. Welche Punkte bestimmen, ob die Kündigung rechtzeitig wirkt?",
         "optionen": [
-          "Die geltenden Fristen und die erforderliche Form prüfen.",
-          "Nur eine mündliche Vermutung über den Kündigungstermin notieren.",
-          "Unabhängig vom Vertrag jede Frist ignorieren."
+          "Nur das Datum deiner Unterschrift.",
+          "Nur das Absendedatum unabhängig von der Zugangsregel.",
+          "Anwendbare Frist, Form und Zugang der Erklärung."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Die geltenden Fristen und die erforderliche Form prüfen.",
+        "erklaerung": "Kündigungen können form- und fristgebunden sein.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-30",
@@ -3037,19 +3038,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Ein Unternehmen verlangt Geld für eine Leistung, die du nicht bestellt hast. Was ist sinnvoll?",
+        "frage": "Du erhältst eine Forderung für eine angeblich bestellte Leistung, an die du dich nicht erinnerst. Wie gehst du vor?",
         "optionen": [
-          "Die Forderung und den behaupteten Vertrag prüfen und bei Bedarf Beratung suchen.",
-          "Alle zukünftigen Forderungen automatisch akzeptieren.",
-          "Deine Bankzugangsdaten an das Unternehmen senden."
+          "Die Forderung durch Zahlung zunächst anerkennen.",
+          "Die Nachricht ungelesen löschen, ohne mögliche Fristen zu prüfen.",
+          "Vertragsgrundlage und Belege prüfen, gegebenenfalls begründet widersprechen und Beratung suchen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Die Forderung und den behaupteten Vertrag prüfen und bei Bedarf Beratung suchen.",
+        "erklaerung": "Prüfung und angemessene Reaktion verhindern unnötige Nachteile.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "rechte-v5-32",
@@ -3057,19 +3057,18 @@ window.PS_TOPICS = [
           "name": "BGB und allgemeines Zivilrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Warum kann der genaue Wortlaut eines Gesetzes wichtig sein?",
+        "frage": "Eine Norm enthält eine allgemeine Regel und im folgenden Absatz eine Ausnahme. Was ist für die Anwendung entscheidend?",
         "optionen": [
-          "Ausnahmen und Voraussetzungen können für die Anwendung entscheidend sein.",
-          "Gesetze bestehen grundsätzlich nur aus Empfehlungen.",
-          "Die Überschrift entscheidet immer allein über den Einzelfall."
+          "Nur die Überschrift und den ersten Satz anwenden.",
+          "Prüfen, ob der Sachverhalt die Voraussetzungen der Regel oder Ausnahme erfüllt.",
+          "Immer die Ausnahme anwenden, da sie konkreter formuliert ist."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Ausnahmen und Voraussetzungen können für die Anwendung entscheidend sein.",
+        "erklaerung": "Ausnahmen gelten nur bei ihren jeweiligen Voraussetzungen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       }
     ]
   },
@@ -3081,39 +3080,41 @@ window.PS_TOPICS = [
     "fragen": [
       {
         "id": "medien-v3-1",
-        "frage": "Jemand wird in einer Klassengruppe wiederholt beleidigt. Was hilft?",
+        "frage": "In einer Klassengruppe werden wiederholt abwertende Nachrichten über dieselbe Person geteilt. Wie unterstützt du sie sinnvoll?",
         "optionen": [
-          "Unterstützen, melden und eine Vertrauensperson einbeziehen",
-          "Beleidigungen weiterleiten",
-          "Das Opfer verantwortlich machen"
+          "Die Nachrichten zur Abschreckung in weitere Gruppen kopieren.",
+          "Nur die Verfasser öffentlich auffordern, ihre Absicht zu erklären.",
+          "Betroffene Person unterstützen, Belege sicher aufbewahren und geeignete Vertrauenspersonen oder Meldewege einbeziehen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Unterstützung kann die Isolation durchbrechen.",
+        "erklaerung": "Unterstützung und sichere Dokumentation können helfen, ohne die Verbreitung zu verstärken.",
         "quelle": {
           "name": "klicksafe – Cybermobbing",
           "url": "https://www.klicksafe.de/cybermobbing"
         },
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "medien-v3-2",
-        "frage": "Was solltest du mit einem erniedrigenden Foto einer anderen Person tun?",
+        "frage": "Ein erniedrigendes Foto einer Mitschülerin kursiert in einer Chatgruppe. Was ist angemessen?",
         "optionen": [
-          "Nicht weiterverbreiten und Hilfe holen",
-          "In weiteren Gruppen posten",
-          "Als Profilbild nutzen"
+          "Das Foto mit einer kritischen Bildunterschrift öffentlich teilen.",
+          "Nicht weiterleiten, die betroffene Person unterstützen und gegebenenfalls melden.",
+          "Das Foto als Beleg ohne Rücksprache in sämtlichen Gruppen posten."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Weiterverbreitung kann den Schaden vergrößern.",
+        "erklaerung": "Weiterverbreitung kann die Verletzung der Privatsphäre verstärken.",
         "quelle": {
           "name": "klicksafe – Cybermobbing",
           "url": "https://www.klicksafe.de/cybermobbing"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "medien-v3-3",
@@ -3174,78 +3175,79 @@ window.PS_TOPICS = [
       },
       {
         "id": "medien-v3-6",
-        "frage": "Warum solltest du private Informationen nicht unnötig öffentlich posten?",
+        "frage": "Du postest ein Foto deiner Fahrkarte mit lesbarem Namen und Buchungscode. Welche Gefahr ist besonders relevant?",
         "optionen": [
-          "Sie können missbraucht oder weitergegeben werden",
-          "Sie werden automatisch immer gelöscht",
-          "Niemand kann öffentliche Beiträge sehen"
+          "Andere können die sichtbaren Daten missbrauchen oder weiterverbreiten.",
+          "Die Daten werden nach Ablauf der Fahrkarte automatisch aus allen Kopien gelöscht.",
+          "Ein privates Profil verhindert grundsätzlich jedes Kopieren."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Öffentliche Informationen können sich der eigenen Kontrolle entziehen.",
+        "erklaerung": "Auch scheinbar harmlose Details können persönliche Daten offenlegen.",
         "quelle": {
           "name": "klicksafe – Cybermobbing",
           "url": "https://www.klicksafe.de/cybermobbing"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "medien-v4-tf-0",
-        "frage": "Viele Likes beweisen die Richtigkeit einer Nachricht.",
+        "frage": "Ein Nachrichtenbeitrag hat 200.000 Likes, nennt aber keine überprüfbare Quelle. Was lässt sich daraus ableiten?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die Zahl der Likes ersetzt bei aktuellen Ereignissen einen Quellenbeleg.",
+          "Die Meldung ist wegen der fehlenden Quelle zwingend falsch.",
+          "Die Reichweite ist hoch, die Richtigkeit dadurch aber nicht belegt."
+        ],
+        "richtig": [
+          2
+        ],
+        "erklaerung": "Popularität und Wahrheitsgehalt sind unterschiedliche Eigenschaften.",
+        "quelle": {
+          "name": "klicksafe – Cybermobbing",
+          "url": "https://www.klicksafe.de/cybermobbing"
+        },
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
+      },
+      {
+        "id": "medien-v4-tf-1",
+        "frage": "Eine KI beantwortet dieselbe Frage zweimal mit widersprüchlichen Zahlen. Wie prüfst du die richtige Angabe?",
+        "optionen": [
+          "Die zuletzt genannte Zahl verwenden, weil sie neuer erzeugt wurde.",
+          "Eine geeignete Primärquelle suchen und beide Zahlen im Kontext überprüfen.",
+          "Die beiden Zahlen mitteln, um den Fehler auszugleichen."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Reichweite ersetzt keine Quellenprüfung.",
+        "erklaerung": "KI-Ausgaben müssen anhand verlässlicher Quellen geprüft werden.",
         "quelle": {
           "name": "klicksafe – Cybermobbing",
           "url": "https://www.klicksafe.de/cybermobbing"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
-        "id": "medien-v4-tf-1",
-        "frage": "Eine überzeugend klingende KI-Antwort kann Fehler enthalten.",
+        "id": "medien-v4-order",
+        "frage": "Ein viraler Beitrag behauptet, ein neues Gesetz sei bereits gültig. Welche Prüfstrategie ist am sinnvollsten?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Behauptung präzisieren, amtliche Quelle und Geltungsdatum prüfen, Ergebnis bewerten.",
+          "Zuerst ähnliche Beiträge teilen, dann ihre Kommentare vergleichen.",
+          "Die Überschrift mit einem KI-Text abgleichen und bei Übereinstimmung teilen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Wichtige Informationen sollten überprüft werden.",
+        "erklaerung": "Quellenprüfung beginnt mit einer präzisen Behauptung und unabhängigen Belegen.",
         "quelle": {
           "name": "klicksafe – Cybermobbing",
           "url": "https://www.klicksafe.de/cybermobbing"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
-      },
-      {
-        "id": "medien-v4-order",
-        "frage": "Ordne die Schritte einer Quellenprüfung.",
-        "optionen": [
-          "Behauptung identifizieren",
-          "Unabhängige Quellen prüfen",
-          "Vor dem Weiterleiten bewerten"
-        ],
-        "richtig": [
-          0,
-          1,
-          2
-        ],
-        "erklaerung": "Erst die Behauptung verstehen, dann prüfen und bewerten.",
-        "quelle": {
-          "name": "klicksafe – Cybermobbing",
-          "url": "https://www.klicksafe.de/cybermobbing"
-        },
-        "typ": "order",
-        "schwierigkeit": "vertiefung"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "medien-v5-01",
@@ -3253,18 +3255,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Was ist der Unterschied zwischen Nachricht und Kommentar?",
+        "frage": "Ein Artikel beschreibt ein Ereignis und ein weiterer Text bewertet es ausdrücklich. Welche Unterscheidung ist zutreffend?",
         "optionen": [
-          "Eine Nachricht berichtet, ein Kommentar bewertet.",
-          "Ein Kommentar enthält niemals eine Meinung."
+          "Beide Texte sind wegen ihrer Veröffentlichung automatisch reine Meinungen.",
+          "Ein Kommentar darf ausschließlich überprüfte Daten ohne Bewertung enthalten.",
+          "Berichterstattung informiert über Tatsachen; ein Kommentar enthält eine begründete Bewertung."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Eine Nachricht berichtet, ein Kommentar bewertet.",
+        "erklaerung": "Nachricht und Kommentar erfüllen unterschiedliche journalistische Funktionen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-02",
@@ -3272,18 +3274,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Was prüfst du bei einem alten Foto in einem aktuellen Beitrag?",
+        "frage": "Ein Foto wird als Aufnahme von heute geteilt. Eine ältere Veröffentlichung zeigt dasselbe Motiv. Was prüfst du?",
         "optionen": [
-          "Ob Datum und Kontext zur Behauptung passen.",
-          "Nur die Helligkeit des Bildes."
+          "Nur die Auflösung und den Bildausschnitt.",
+          "Aufnahmezeitpunkt und ursprünglichen Kontext des Fotos.",
+          "Die Zahl der aktuellen Kommentare zum Foto."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Ob Datum und Kontext zur Behauptung passen.",
+        "erklaerung": "Ein echtes Foto kann durch falschen zeitlichen Kontext irreführen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-03",
@@ -3291,18 +3293,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Warum können zugeschnittene Videos irreführen?",
+        "frage": "Ein zwölf Sekunden langer Ausschnitt zeigt eine hitzige Aussage, aber nicht die Frage davor. Was ist vor einer Bewertung wichtig?",
         "optionen": [
-          "Wichtiger Kontext kann fehlen.",
-          "Ein Ausschnitt zeigt garantiert das ganze Ereignis."
+          "Das vollständige Material und den Gesprächszusammenhang suchen.",
+          "Die Aussage ausschließlich nach ihrer Lautstärke beurteilen.",
+          "Den Ausschnitt als vollständigen Beleg nutzen, sofern er ungeschnitten wirkt."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Wichtiger Kontext kann fehlen.",
+        "erklaerung": "Fehlender Kontext kann die Bedeutung einer Aussage verändern.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-04",
@@ -3310,18 +3312,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Was ist ein Deepfake?",
+        "frage": "Ein Video zeigt eine Person, deren Gesicht und Stimme künstlich nachgebildet wurden. Welche Bezeichnung passt?",
         "optionen": [
-          "Künstlich erzeugtes oder manipuliertes Bild-, Video- oder Audiomaterial.",
-          "Eine grundsätzlich amtlich bestätigte Originalaufnahme."
+          "Unbearbeitete Originalaufnahme",
+          "Reine Textmontage",
+          "Deepfake"
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Künstlich erzeugtes oder manipuliertes Bild-, Video- oder Audiomaterial.",
+        "erklaerung": "Deepfakes können mittels KI erzeugtes oder verändertes Bild-, Video- oder Audiomaterial sein.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-05",
@@ -3329,18 +3331,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Was hilft bei einer zweifelhaften Bildquelle?",
+        "frage": "Eine Aufnahme wird von einem anonymen Konto verbreitet. Welcher Prüfweg hilft bei der Herkunft?",
         "optionen": [
-          "Die Herkunft und andere Veröffentlichungen prüfen.",
-          "Die Anzahl der Emojis zählen."
+          "Nur die Bildqualität und Dateigröße vergleichen.",
+          "Frühere Veröffentlichungen per Rückwärtssuche und verlässliche Quellen vergleichen.",
+          "Das Konto anhand seiner Followerzahl bewerten."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Die Herkunft und andere Veröffentlichungen prüfen.",
+        "erklaerung": "Die Rückwärtssuche kann ältere Kontexte und mögliche Originale finden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-06",
@@ -3348,18 +3350,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Was ist personalisierte Werbung?",
+        "frage": "Nach mehreren Produktsuchen siehst du ähnliche Anzeigen auf einer anderen Webseite. Welche Erklärung passt am ehesten?",
         "optionen": [
-          "Werbung, die unter anderem an vermutete Interessen angepasst ist.",
-          "Werbung, die niemals Daten oder Interessen berücksichtigt."
+          "Werbung kann anhand von Nutzungsdaten oder vermuteten Interessen personalisiert sein.",
+          "Jede Anzeige wird ausschließlich nach dem Inhalt der gerade offenen Seite ausgewählt.",
+          "Die Wiederholung beweist, dass der Shop dein Mikrofon benutzt."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Werbung, die unter anderem an vermutete Interessen angepasst ist.",
+        "erklaerung": "Personalisierung kann verschiedene Daten und Signale nutzen; das konkrete Verfahren ist zu prüfen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-07",
@@ -3367,18 +3369,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Was ist ein Interessenkonflikt bei einer Empfehlung?",
+        "frage": "Ein Influencer erhält Provision, wenn Zuschauer ein empfohlenes Produkt kaufen. Welche Information ist für die Bewertung besonders relevant?",
         "optionen": [
-          "Eigene Vorteile können die Empfehlung beeinflussen.",
-          "Empfehlungen können grundsätzlich keine finanziellen Interessen enthalten."
+          "Nur die Qualität der Videoaufnahme.",
+          "Die Zahl der veröffentlichten Produktbilder.",
+          "Das finanzielle Interesse an der Empfehlung."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Eigene Vorteile können die Empfehlung beeinflussen.",
+        "erklaerung": "Ein finanzieller Anreiz kann die Unabhängigkeit einer Empfehlung beeinflussen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-08",
@@ -3386,18 +3388,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Wie reagierst du auf Hasskommentare gegen eine Person?",
+        "frage": "Unter dem Beitrag einer Person stehen zahlreiche beleidigende Kommentare. Was ist eine sinnvolle Reaktion?",
         "optionen": [
-          "Nicht verstärken, melden und Unterstützung anbieten.",
-          "Die Kommentare möglichst weit verbreiten."
+          "Die Beleidigungen zitieren, um in weiteren Gruppen Aufmerksamkeit zu erzeugen.",
+          "Nicht unnötig verstärken, geeignete Kommentare melden und Unterstützung anbieten.",
+          "Alle Kommentare mit demselben Text beantworten, unabhängig vom Inhalt."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Nicht verstärken, melden und Unterstützung anbieten.",
+        "erklaerung": "Melden und Unterstützung können helfen, ohne Hass weiterzuverbreiten.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-09",
@@ -3405,18 +3407,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Was ist ein sinnvoller Umgang mit einem KI-generierten Zitat?",
+        "frage": "Ein KI-Text enthält ein angebliches wörtliches Zitat aus einer Rede. Was muss vor dem Zitieren überprüft werden?",
         "optionen": [
-          "Originalquelle und Wortlaut überprüfen.",
-          "Jedes Zitat ohne Prüfung als echt übernehmen."
+          "Existenz der Rede, Originalwortlaut und Zusammenhang.",
+          "Nur die Schreibweise des Namens der sprechenden Person.",
+          "Ob andere KI-Systeme dasselbe Zitat erzeugen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Originalquelle und Wortlaut überprüfen.",
+        "erklaerung": "KI kann Zitate erfinden oder ungenau wiedergeben.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-10",
@@ -3424,18 +3426,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Warum lohnt sich die Prüfung eines Impressums?",
+        "frage": "Eine Website hat ein vollständiges Impressum, veröffentlicht aber unbelegte Behauptungen. Welche Schlussfolgerung ist zulässig?",
         "optionen": [
-          "Es kann Hinweise auf Verantwortliche eines Angebots geben.",
-          "Es beweist automatisch die Richtigkeit jedes Beitrags."
+          "Das Impressum bestätigt die Prüfung aller Aussagen durch eine Behörde.",
+          "Ein vollständiges Impressum ersetzt die Überprüfung der Quellen.",
+          "Das Impressum erleichtert die Zuordnung der Verantwortlichen, beweist aber keine inhaltliche Richtigkeit."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Es kann Hinweise auf Verantwortliche eines Angebots geben.",
+        "erklaerung": "Verantwortlichkeit und Zuverlässigkeit sind getrennt zu bewerten.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-11",
@@ -3443,18 +3445,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Was bedeutet Clickbait?",
+        "frage": "Eine Überschrift kündigt eine sensationelle Enthüllung an, der Artikel liefert aber kaum passende Informationen. Welches Konzept erklärt die Gestaltung?",
         "optionen": [
-          "Eine stark auf Klicks ausgerichtete Aufmachung.",
-          "Eine amtliche Auszeichnung für geprüfte Informationen."
+          "Quellentransparenz",
+          "Clickbait",
+          "Sachliche Zusammenfassung"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Eine stark auf Klicks ausgerichtete Aufmachung.",
+        "erklaerung": "Clickbait setzt auf Aufmerksamkeit und Klicks, auch wenn der Inhalt die Ankündigung nicht erfüllt.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-12",
@@ -3462,18 +3464,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Was solltest du beim Teilen einer Nachricht beachten?",
+        "frage": "Du möchtest eine aktuelle Meldung weiterleiten, deren Inhalt Folgen für andere haben könnte. Was prüfst du zuerst?",
         "optionen": [
-          "Ob sie belegt und für andere relevant ist.",
-          "Ob sie möglichst empörend klingt."
+          "Verlässlichkeit, Kontext und mögliche Auswirkungen des Teilens.",
+          "Ob die Meldung besonders schnell Empörung auslöst.",
+          "Ob der Beitrag genügend kurze Sätze enthält."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Ob sie belegt und für andere relevant ist.",
+        "erklaerung": "Verantwortliches Teilen erfordert eine Prüfung von Inhalt und Folgen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-13",
@@ -3481,18 +3483,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Ein journalistischer Kommentar kann eine persönliche Bewertung enthalten.",
+        "frage": "Ein Kommentar verwendet überprüfbare Fakten, zieht daraus aber eine politische Bewertung. Wie ordnest du ihn ein?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Als reine Nachricht, weil Fakten enthalten sind.",
+          "Als unbeprüfbare Meinung ohne jede Tatsachenbehauptung.",
+          "Als bewertenden Beitrag, dessen Tatsachenbehauptungen weiterhin prüfbar sein müssen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Eine Nachricht berichtet, ein Kommentar bewertet.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Meinungsbeiträge können Fakten enthalten, die unabhängig überprüft werden können.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-14",
@@ -3500,18 +3502,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Datum und Zusammenhang eines Fotos können bei der Quellenprüfung wichtig sein.",
+        "frage": "Ein echtes Foto wird aus dem Jahr 2019 genommen und als heutiges Ereignis ausgegeben. Was ist daran irreführend?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Das Bild muss dadurch technisch manipuliert sein.",
+          "Der zeitliche Kontext ist falsch, auch wenn das Bild authentisch sein kann.",
+          "Das ursprüngliche Ereignis wird durch die Wiederverwendung widerlegt."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Ob Datum und Kontext zur Behauptung passen.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Authentisches Material kann durch eine falsche Einordnung täuschen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-15",
@@ -3519,16 +3521,16 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Ein Video beginnt mitten in einem Streit. Was belegt es über dessen Beginn?",
+        "frage": "Ein Video beginnt mitten in einer Auseinandersetzung. Was lässt sich aus dem Ausschnitt allein zuverlässig beurteilen?",
         "optionen": [
-          "Die zuerst sichtbare Person hat ihn ausgelöst.",
-          "Ohne weiteren Kontext nicht zuverlässig, wer ihn ausgelöst hat.",
-          "Der lautere Beteiligte hat ihn ausgelöst."
+          "Nur die tatsächlich sichtbaren und hörbaren Vorgänge im gezeigten Zeitraum.",
+          "Der vollständige Verlauf einschließlich des Auslösers.",
+          "Die Absichten aller Beteiligten vor Beginn der Aufnahme."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Ein Ausschnitt kann wesentliche Vorgeschichte auslassen.",
+        "erklaerung": "Ein Ausschnitt belegt nicht automatisch Vorgeschichte oder Motive.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -3538,16 +3540,16 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Was unterscheidet einen Deepfake von einem unveränderten Original?",
+        "frage": "Eine KI-generierte Stimme imitiert eine bekannte Person und fordert Geld. Was ist besonders wichtig?",
         "optionen": [
-          "Die Auflösung der Datei ist grundsätzlich niedriger.",
-          "Die Datei wurde lediglich in ein anderes Format konvertiert.",
-          "Synthetisch erzeugte oder manipulierte Inhalte können authentisch erscheinen."
+          "Die Stimme als Beleg der Identität ansehen, wenn sie vertraut klingt.",
+          "Nur die Qualität der Audioaufnahme prüfen.",
+          "Identität und Forderung über einen unabhängigen Kanal prüfen."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Deepfakes verändern oder erzeugen überzeugend wirkende Medieninhalte.",
+        "erklaerung": "Künstlich nachgebildete Stimmen können täuschend echt sein.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -3557,16 +3559,16 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Ein Foto wird mit verschiedenen Ortsangaben geteilt. Welche Prüfung hilft?",
+        "frage": "Mehrere Konten veröffentlichen dasselbe Foto ohne Urheberangabe. Was hilft bei der Suche nach seiner ursprünglichen Herkunft?",
         "optionen": [
-          "Frühere Fundstellen durch Rückwärtssuche suchen.",
-          "Die Zahl der Aufrufe vergleichen.",
-          "Die Dateigröße der Beiträge vergleichen."
+          "Die Anzahl der Reaktionen unter allen Kopien addieren.",
+          "Bildrückwärtssuche und Vergleich datierter Veröffentlichungen.",
+          "Die Kopie mit dem größten Dateiumfang als Original bestimmen."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Frühere Veröffentlichungen können den ursprünglichen Kontext zeigen.",
+        "erklaerung": "Datierte Funde können Hinweise auf frühere Veröffentlichungen liefern.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -3576,16 +3578,16 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Nach einer Produktsuche erscheinen ähnliche Anzeigen. Welche Erklärung ist möglich?",
+        "frage": "Ein Onlineshop nutzt deinen bisherigen Warenkorb, um passende Werbung auszuspielen. Welche Aussage ist richtig?",
         "optionen": [
-          "Anzeigen werden ausschließlich nach Uhrzeit ausgewählt.",
-          "Nutzungsdaten oder abgeleitete Interessen beeinflussen die Auswahl.",
-          "Der Werbende muss deinen Namen persönlich kennen."
+          "Nutzungsdaten können zur Personalisierung von Werbung verwendet werden.",
+          "Personalisierte Werbung basiert grundsätzlich nur auf zufälliger Auswahl.",
+          "Der Warenkorb beweist, dass sämtliche externen Webseiten Zugriff darauf haben."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Personalisierung kann auf verschiedenen Nutzungsdaten beruhen.",
+        "erklaerung": "Personalisierung kann auf Daten beruhen, ohne dass daraus jede konkrete Datenweitergabe folgt.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -3595,16 +3597,16 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Ein Rezensent erhält Provision für Käufe über seinen Link. Was folgt daraus?",
+        "frage": "Ein Testbericht enthält Affiliate-Links. Welche Bewertung ist sinnvoll?",
         "optionen": [
-          "Die Bewertung ist dadurch nachweislich falsch.",
-          "Die Provision garantiert eine unabhängige Prüfung.",
-          "Ein mögliches wirtschaftliches Interesse ist bei der Bewertung zu berücksichtigen."
+          "Jeden Bericht mit Affiliate-Link als zwingend falsch bewerten.",
+          "Affiliate-Links als Nachweis einer unabhängigen Prüfung betrachten.",
+          "Finanzielle Interessen berücksichtigen und die Bewertung anhand weiterer Quellen prüfen."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Ein Interessenkonflikt ist kein Beweis einer Falschaussage.",
+        "erklaerung": "Ein Interessenkonflikt ist ein Prüfhinweis, kein automatischer Beweis falscher Inhalte.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -3614,16 +3616,16 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Eine beleidigende Nachricht soll als Beleg dienen. Wie vermeidest du weitere Verbreitung?",
+        "frage": "Du willst gegen einen Hasskommentar vorgehen. Was kann die Sichtbarkeit unbeabsichtigt erhöhen?",
         "optionen": [
-          "Beleg privat sichern und gegebenenfalls melden.",
-          "Den vollständigen Inhalt öffentlich zur Diskussion stellen.",
-          "Den Inhalt an möglichst viele Gruppen weiterleiten."
+          "Eine Meldung über die vorgesehene Plattformfunktion abschicken.",
+          "Den Originalkommentar mehrfach öffentlich zitieren und verbreiten.",
+          "Die betroffene Person privat nach ihrem Unterstützungsbedarf fragen."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Beweissicherung muss nicht öffentlich erfolgen.",
+        "erklaerung": "Öffentliches Wiederholen kann die Reichweite schädlicher Inhalte vergrößern.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -3633,16 +3635,16 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Eine KI schreibt einem Autor ein Zitat zu. Was ist vor der Übernahme erforderlich?",
+        "frage": "Eine KI schreibt einem Autor eine Aussage zu, liefert aber keine Fundstelle. Wie gehst du mit dem angeblichen Zitat um?",
         "optionen": [
-          "Die Antwort von einer zweiten KI bestätigen lassen.",
-          "Den Wortlaut in einer überprüfbaren Originalquelle finden.",
-          "Den Satzbau mit anderen Texten des Autors vergleichen."
+          "Erst nach Prüfung einer belastbaren Originalquelle als Zitat verwenden.",
+          "Bei plausibler Formulierung den Autor ohne Einschränkung zitieren.",
+          "Die Aussage mit Anführungszeichen und dem Hinweis KI als Originalzitat veröffentlichen."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Sprachliche Plausibilität ersetzt keinen Quellenbeleg.",
+        "erklaerung": "Ohne Originalbeleg bleibt die Zuschreibung unbestätigt.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -3652,16 +3654,16 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Eine Website hat ein Impressum. Welche Aussage ist dadurch belegt?",
+        "frage": "Eine Nachrichtenseite veröffentlicht einen Artikel mit Impressum und Autorennamen. Welche zusätzliche Prüfung bleibt nötig?",
         "optionen": [
-          "Jeder Artikel ist von einer unabhängigen Stelle geprüft.",
-          "Alle Inhalte sind wissenschaftlich abgesichert.",
-          "Verantwortliche sind benannt; die Richtigkeit des Artikels ist damit nicht bewiesen."
+          "Ob die Schriftart mit anderen seriösen Seiten übereinstimmt.",
+          "Ob der Artikel auch ohne Quellenangaben öffentlich erreichbar ist.",
+          "Ob die Behauptungen durch nachvollziehbare Belege gestützt werden."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Ein Impressum dient der Zuordnung, nicht dem Faktencheck.",
+        "erklaerung": "Transparente Verantwortliche garantieren keine fachliche Richtigkeit.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -3671,16 +3673,16 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Eine Überschrift verspricht eine Enthüllung, die der Artikel nicht liefert. Welches Muster liegt nahe?",
+        "frage": "Eine reißerische Überschrift verspricht eine Überraschung, die im Artikel nicht vorkommt. Wie bewertest du die Überschrift?",
         "optionen": [
-          "Clickbait",
-          "Quellenkorrektur",
-          "Gegendarstellung"
+          "Als Quellenangabe, die den Inhalt wissenschaftlich absichert.",
+          "Als möglicherweise irreführende, klickorientierte Aufmachung.",
+          "Als Beleg, dass der gesamte Artikel ohne Prüfung falsch ist."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Clickbait setzt auf Aufmerksamkeit durch zugespitzte Überschriften.",
+        "erklaerung": "Clickbait kann Erwartungen verzerren, ohne allein den gesamten Inhalt zu widerlegen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -3690,16 +3692,16 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Eine alarmierende Meldung hat keine auffindbare Quelle. Was ist vor dem Teilen sinnvoll?",
+        "frage": "Ein Beitrag macht dich wütend und bittet um sofortiges Teilen. Welche Reaktion reduziert das Risiko einer Falschmeldung?",
         "optionen": [
-          "Reichweite als vorläufigen Wahrheitsnachweis nutzen.",
-          "Originalquelle und belastbare Bestätigung suchen.",
-          "Die Meldung mit einem Fragezeichen versehen und teilen."
+          "Kurz innehalten, Belege und Kontext prüfen und erst dann entscheiden.",
+          "Zuerst teilen und bei späteren Zweifeln eine Korrektur posten.",
+          "Nur Kommentare lesen, die deine eigene Einschätzung bestätigen."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Auch fragend weitergegebene Inhalte können Falschinformationen verbreiten.",
+        "erklaerung": "Emotionen und Zeitdruck können sorgfältige Prüfung erschweren.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -3709,19 +3711,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Ein Beitrag nennt eine Studie, verlinkt aber nur Werbung. Wie prüfst du die Behauptung?",
+        "frage": "Eine Werbung beruft sich auf eine wissenschaftliche Studie, verlinkt jedoch nur den Shop. Was suchst du für die Prüfung?",
         "optionen": [
-          "Die Originalstudie oder eine seriöse Zusammenfassung suchen.",
-          "Die Werbung als wissenschaftlichen Beleg ansehen.",
-          "Die Behauptung allein anhand der Überschrift übernehmen."
+          "Weitere Werbetexte desselben Produkts.",
+          "Kundenbewertungen, die sich auf die Werbung beziehen.",
+          "Originalstudie oder belastbare fachliche Darstellung ihrer Ergebnisse."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Die Originalstudie oder eine seriöse Zusammenfassung suchen.",
+        "erklaerung": "Eine Werbeaussage muss durch tatsächlich passende Belege gestützt sein.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-26",
@@ -3729,19 +3730,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Was bedeutet es, wenn zwei Webseiten denselben Bericht kopieren?",
+        "frage": "Zwei Portale veröffentlichen wortgleich eine Agenturmeldung. Was bedeutet ihre Übereinstimmung?",
         "optionen": [
-          "Sie sind nicht automatisch zwei unabhängige Quellen.",
-          "Die Nachricht ist dadurch sicher richtig.",
-          "Die Herkunft des Berichts ist unwichtig."
+          "Es liegen zwingend zwei voneinander unabhängige Recherchen vor.",
+          "Die Texte sind nicht automatisch unabhängige Bestätigungen.",
+          "Die Agenturmeldung ist wegen der Wiederholung unzuverlässig."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Sie sind nicht automatisch zwei unabhängige Quellen.",
+        "erklaerung": "Entscheidend ist die Herkunft, nicht die Anzahl der Kopien.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-27",
@@ -3768,19 +3768,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Was hilft beim Erkennen bezahlter Produktempfehlungen?",
+        "frage": "Ein Produkttest enthält einen Rabattcode mit Provision. Welche Information hilft bei der Einordnung?",
         "optionen": [
-          "Auf Werbekennzeichnung und mögliche Interessen achten.",
-          "Die Zahl der Aufrufe als Beweis der Unabhängigkeit nehmen.",
-          "Jeden Beitrag ohne Kennzeichnung für unabhängig halten."
+          "Nur der Prozentsatz des Rabatts.",
+          "Werbekennzeichnung, Vergütungsmodell und unabhängige Vergleichsquellen.",
+          "Nur die Anzahl positiver Kommentare."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Auf Werbekennzeichnung und mögliche Interessen achten.",
+        "erklaerung": "Vergütung kann einen Interessenkonflikt begründen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-29",
@@ -3788,19 +3787,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Warum solltest du eine gelöschte oder korrigierte Meldung nicht einfach weiterteilen?",
+        "frage": "Eine Redaktion korrigiert später eine falsche Zahl in ihrer Meldung. Welche Version solltest du verwenden?",
         "optionen": [
-          "Eine spätere Korrektur kann die ursprüngliche Aussage verändern.",
-          "Korrekturen bestätigen immer den ursprünglichen Inhalt.",
-          "Gelöschte Inhalte sind automatisch wahr."
+          "Die korrigierte Fassung mit Beachtung des Korrekturhinweises.",
+          "Die frühere Fassung, weil sie zuerst veröffentlicht wurde.",
+          "Den Mittelwert aus beiden Angaben."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Eine spätere Korrektur kann die ursprüngliche Aussage verändern.",
+        "erklaerung": "Korrekturen können falsche Angaben berichtigen und sollten berücksichtigt werden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "medien-v5-30",
@@ -3827,19 +3825,18 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Wozu dient eine Rückwärtssuche nach Bildern?",
+        "frage": "Eine Rückwärtssuche findet eine ältere Version eines Fotos mit anderem Bildausschnitt. Was lässt sich sinnvoll prüfen?",
         "optionen": [
-          "Sie kann frühere Veröffentlichungen und andere Bildkontexte auffinden.",
-          "Sie beweist automatisch, dass ein Foto echt ist.",
-          "Sie löscht das Bild aus dem Internet."
+          "Ob der ursprüngliche Ausschnitt zusätzlichen Kontext enthält.",
+          "Ob das Foto allein deshalb künstlich erzeugt wurde.",
+          "Ob die jüngere Version zwingend rechtswidrig veröffentlicht wurde."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Sie kann frühere Veröffentlichungen und andere Bildkontexte auffinden.",
+        "erklaerung": "Andere Bildversionen können Kontext liefern, beweisen aber nicht automatisch Manipulation.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       }
     ]
   },
@@ -3870,39 +3867,41 @@ window.PS_TOPICS = [
       },
       {
         "id": "psyche-v3-2",
-        "frage": "Eine Freundin wirkt seit Wochen niedergeschlagen. Was ist sinnvoll?",
+        "frage": "Eine Freundin zieht sich seit Wochen zurück und sagt, sie könne ihren Alltag kaum bewältigen. Wie unterstützt du sie angemessen?",
         "optionen": [
-          "Zuhören und professionelle Hilfe ermutigen",
-          "Ihr die Schuld geben",
-          "Diagnosen ohne Untersuchung stellen"
+          "Ihre Beschwerden anhand einer Checkliste selbst abschließend diagnostizieren.",
+          "Alle Aufgaben dauerhaft übernehmen, ohne ihren Unterstützungswunsch zu klären.",
+          "Zuhören, ihre Beschwerden ernst nehmen und professionelle Unterstützung anregen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Unterstützung und fachliche Abklärung können helfen.",
+        "erklaerung": "Fachliche Abklärung und selbstbestimmte Unterstützung sind sinnvoll.",
         "quelle": {
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "psyche-v3-3",
-        "frage": "Welche Aussage über Depressionen stimmt?",
+        "frage": "Zwei Menschen mit Depression erhalten unterschiedliche Behandlungen. Wie ist das zu erklären?",
         "optionen": [
-          "Es gibt verschiedene Behandlungsmöglichkeiten",
-          "Es gibt grundsätzlich keine Behandlung",
-          "Betroffene müssen das allein lösen"
+          "Die Behandlung ist nur bei identischen Symptomen wirksam.",
+          "Die Behandlung kann an Beschwerden, Schweregrad und persönliche Situation angepasst werden.",
+          "Unterschiedliche Behandlungen zeigen, dass eine Diagnose falsch sein muss."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Psychotherapie und gegebenenfalls Medikamente sind mögliche Behandlungen.",
+        "erklaerung": "Es gibt unterschiedliche fachlich geeignete Behandlungswege.",
         "quelle": {
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "psyche-v3-4",
@@ -3925,75 +3924,79 @@ window.PS_TOPICS = [
       },
       {
         "id": "psyche-v3-5",
-        "frage": "Was kann zu depressiven Beschwerden gehören?",
+        "frage": "Eine Person berichtet, dass sie seit Wochen kaum Freude an früher wichtigen Hobbys empfindet. Welches Merkmal kann das sein?",
         "optionen": [
-          "Länger anhaltender Interessenverlust",
-          "Nur ein gebrochener Arm",
-          "Ausschließlich Fieber"
+          "Ein eindeutiger Nachweis einer bestimmten Persönlichkeitsstörung",
+          "Interessen- oder Freudverlust",
+          "Eine normale Folge ausschließlich von körperlicher Überlastung"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Interessenverlust kann ein Symptom sein, ist allein aber keine Diagnose.",
+        "erklaerung": "Anhaltender Interessenverlust kann ein depressives Symptom sein; eine Diagnose erfordert weitere Prüfung.",
         "quelle": {
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "psyche-v3-6",
-        "frage": "Was ist bei akuter Lebensgefahr angemessen?",
+        "frage": "Eine Person ist in einer akuten psychischen Krise unmittelbar lebensgefährdet. Welche Anlaufstelle hat Vorrang?",
         "optionen": [
-          "112 rufen",
-          "Die betroffene Person allein lassen",
-          "Auf eine Antwort im Internet warten"
+          "Rettungsdienst über 112",
+          "Ein regulärer Beratungstermin in einigen Wochen",
+          "Eine allgemeine Online-Selbsthilfegruppe"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Bei akuter Lebensgefahr ist der Rettungsdienst zuständig.",
+        "erklaerung": "Bei unmittelbarer Lebensgefahr ist der Notruf angemessen.",
         "quelle": {
           "name": "DRK – Bewusstlosigkeit und Erste Hilfe",
           "url": "https://www.kv-nr.drk.de/angebote/erste-hilfe/kleiner-lebensretter/bewusstlosigkeit.html"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "psyche-v4-tf-0",
-        "frage": "Eine psychische Erkrankung ist grundsätzlich persönliches Versagen.",
+        "frage": "Eine psychisch erkrankte Person schafft zeitweise alltägliche Aufgaben nicht. Welche Einordnung ist angemessen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die Erkrankung ist nur dann ernst, wenn überhaupt keine Aufgaben mehr gelingen.",
+          "Die Leistungsfähigkeit lässt sich allein aus der Motivation ableiten.",
+          "Beschwerden können die Leistungsfähigkeit beeinträchtigen und sind kein Beweis mangelnder Anstrengung."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Psychische Erkrankungen sind gesundheitliche Probleme und keine moralischen Fehler.",
+        "erklaerung": "Psychische Erkrankungen können Funktionsfähigkeit und Antrieb beeinflussen.",
         "quelle": {
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "psyche-v4-tf-1",
-        "frage": "Ein Online-Quiz ersetzt eine fachliche Diagnose.",
+        "frage": "Ein Online-Fragebogen zeigt erhöhte Hinweise auf depressive Beschwerden. Was bedeutet das?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Das Ergebnis bestätigt eigenständig eine medizinische Diagnose.",
+          "Das Ergebnis kann Anlass für eine fachliche Abklärung sein.",
+          "Das Ergebnis legt bereits die passende Behandlung fest."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Eine Diagnose erfordert eine geeignete fachliche Beurteilung.",
+        "erklaerung": "Ein Screening ist keine abschließende Diagnose.",
         "quelle": {
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "psyche-v5-01",
@@ -4001,18 +4004,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Was ist eine mögliche depressive Beschwerde?",
+        "frage": "Eine Person erlebt seit Wochen gedrückte Stimmung, Schlafprobleme und weniger Antrieb. Was ist angemessen?",
         "optionen": [
-          "Anhaltende Niedergeschlagenheit.",
-          "Eine bestimmte Augenfarbe."
+          "Die Beschwerden können zu einer Depression passen und sollten fachlich eingeordnet werden.",
+          "Die Beschwerden beweisen unabhängig von anderen Faktoren eine Depression.",
+          "Schlafprobleme schließen eine psychische Ursache grundsätzlich aus."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Anhaltende Niedergeschlagenheit.",
+        "erklaerung": "Mehrere länger anhaltende Symptome können Anlass für professionelle Abklärung sein.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-02",
@@ -4020,18 +4023,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Was kann bei psychischen Beschwerden ein erster professioneller Ansprechpartner sein?",
+        "frage": "Jemand bemerkt anhaltende psychische Belastung und weiß nicht, welche Hilfe passt. Welche erste Anlaufstelle ist sinnvoll?",
         "optionen": [
-          "Eine Hausarztpraxis oder psychotherapeutische Sprechstunde.",
-          "Eine beliebige Person, die online eine sichere Diagnose verspricht."
+          "Ausschließlich eine Medikamentenberatung ohne Anamnese",
+          "Ein allgemeines Internetforum als alleinige Diagnosestelle",
+          "Hausarztpraxis oder psychotherapeutische Sprechstunde"
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Eine Hausarztpraxis oder psychotherapeutische Sprechstunde.",
+        "erklaerung": "Professionelle Anlaufstellen können den weiteren Hilfebedarf klären.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-03",
@@ -4039,18 +4042,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Wie kannst du einem belasteten Menschen zuhören?",
+        "frage": "Ein Freund erzählt von Belastungen, du verstehst seine Reaktion zunächst nicht. Wie zeigst du unterstützendes Zuhören?",
         "optionen": [
-          "Aufmerksam und ohne vorschnelle Bewertung.",
-          "Indem du jedes Gefühl sofort abwertest."
+          "Die Situation sofort mit deinen eigenen Erfahrungen gleichsetzen.",
+          "Seine Gefühle ernst nehmen, nachfragen und vorschnelle Bewertungen vermeiden.",
+          "Die Ursachen erklären, bevor er seine Sicht schildern kann."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Aufmerksam und ohne vorschnelle Bewertung.",
+        "erklaerung": "Zuhören bedeutet, die Perspektive des anderen zu verstehen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-04",
@@ -4058,18 +4061,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Warum ist eine regelmäßige Tagesstruktur manchmal hilfreich?",
+        "frage": "Eine Person verliert in einer belastenden Phase ihren Tagesrhythmus. Welche Wirkung kann eine passende Struktur haben?",
         "optionen": [
-          "Sie kann Orientierung und Halt bieten.",
-          "Sie garantiert Heilung jeder Erkrankung."
+          "Sie kann Orientierung und Halt geben, ersetzt aber keine erforderliche Behandlung.",
+          "Sie stellt unabhängig von der Erkrankung die Gesundheit vollständig wieder her.",
+          "Sie ist nur wirksam, wenn jeder Tag ohne Abweichung geplant ist."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Sie kann Orientierung und Halt bieten.",
+        "erklaerung": "Tagesstruktur kann unterstützen, ist aber keine Heilungsgarantie.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-05",
@@ -4077,18 +4080,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Was ist eine sinnvolle Reaktion auf länger anhaltende starke Beschwerden?",
+        "frage": "Starke psychische Beschwerden bestehen seit mehreren Wochen und beeinträchtigen Schule oder Arbeit. Was ist sinnvoll?",
         "optionen": [
-          "Fachliche Unterstützung suchen.",
-          "Beschwerden grundsätzlich geheim halten und niemals Hilfe suchen."
+          "Erst ab vollständiger Arbeitsunfähigkeit Unterstützung suchen.",
+          "Ausschließlich die Belastung durch mehr Verpflichtungen ausgleichen.",
+          "Fachliche Hilfe zeitnah in Anspruch nehmen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Fachliche Unterstützung suchen.",
+        "erklaerung": "Anhaltende Beeinträchtigungen rechtfertigen frühzeitige Abklärung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-06",
@@ -4096,18 +4099,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Was kann sich bei einer Depression verändern?",
+        "frage": "Eine Person schläft deutlich mehr als früher und hat kaum Antrieb. Was ist bei der Einordnung wichtig?",
         "optionen": [
-          "Schlaf oder Antrieb.",
-          "Die gesetzliche Staatsangehörigkeit."
+          "Viel Schlaf schließt eine Depression aus.",
+          "Beides kann mit Depression zusammenhängen, aber auch andere Ursachen haben.",
+          "Geringer Antrieb allein bestätigt die Diagnose."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Schlaf oder Antrieb.",
+        "erklaerung": "Symptome müssen im Gesamtzusammenhang beurteilt werden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-07",
@@ -4115,18 +4118,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Warum sind psychische Erkrankungen nicht am Aussehen sicher erkennbar?",
+        "frage": "Eine Person wirkt im Gespräch freundlich und gepflegt. Welche Schlussfolgerung zur psychischen Gesundheit ist möglich?",
         "optionen": [
-          "Beschwerden sind nicht immer äußerlich sichtbar.",
-          "Jede Erkrankung lässt sich am Gesicht sicher diagnostizieren."
+          "Das äußere Auftreten allein erlaubt keine sichere Diagnose oder Entwarnung.",
+          "Ein freundliches Auftreten widerlegt anhaltende psychische Belastung.",
+          "Gepflegtes Aussehen zeigt zuverlässig eine abgeschlossene Behandlung."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Beschwerden sind nicht immer äußerlich sichtbar.",
+        "erklaerung": "Viele psychische Beschwerden sind nicht unmittelbar sichtbar.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-08",
@@ -4134,18 +4137,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Was bedeutet eine fachliche Behandlung?",
+        "frage": "Eine Fachperson bespricht mit einem Patienten mehrere Behandlungsmöglichkeiten. Was ist ein Ziel dieser Abstimmung?",
         "optionen": [
-          "Individuell passende Unterstützung nach professioneller Beurteilung.",
-          "Ein für alle Menschen identischer Online-Tipp."
+          "Für alle Patienten denselben Behandlungsplan auswählen.",
+          "Die Behandlung allein nach der Dauer der Beschwerden festlegen.",
+          "Eine zur individuellen Situation und zum Hilfebedarf passende Behandlung finden."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Individuell passende Unterstützung nach professioneller Beurteilung.",
+        "erklaerung": "Fachliche Behandlung berücksichtigt unterschiedliche Voraussetzungen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-09",
@@ -4153,18 +4156,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Was ist eine angemessene Aussage über Erholung?",
+        "frage": "Nach einer stressreichen Phase hilft einer Person Erholung, die starken Beschwerden bleiben aber bestehen. Was folgt daraus?",
         "optionen": [
-          "Erholung kann Wohlbefinden unterstützen.",
-          "Erholung ersetzt garantiert jede medizinische Behandlung."
+          "Die zeitweise Besserung schließt jeden weiteren Hilfebedarf aus.",
+          "Erholung kann unterstützen, anhaltende Beschwerden können trotzdem fachliche Hilfe erfordern.",
+          "Erholung ist bei psychischen Beschwerden nur wirksam, wenn sie sofort vollständig verschwinden."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Erholung kann Wohlbefinden unterstützen.",
+        "erklaerung": "Unterstützende Maßnahmen und fachliche Behandlung können sich ergänzen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-10",
@@ -4172,18 +4175,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Wie reagierst du, wenn eine Person über akute Selbstgefährdung spricht?",
+        "frage": "Ein Freund äußert, er könne sich unmittelbar etwas antun. Welche Reaktion hat Vorrang?",
         "optionen": [
-          "Ernst nehmen und bei akuter Gefahr 112 veranlassen.",
-          "Die Aussage grundsätzlich als Scherz behandeln."
+          "Die Aussage ernst nehmen, bei ihm bleiben soweit sicher und 112 verständigen.",
+          "Zunächst ein Versprechen verlangen und die Lage allein weiter beobachten.",
+          "Einen regulären Termin vereinbaren und bis dahin Abstand halten."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Ernst nehmen und bei akuter Gefahr 112 veranlassen.",
+        "erklaerung": "Bei akuter Selbstgefährdung ist rasche professionelle Hilfe wichtig.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-11",
@@ -4191,18 +4194,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Warum ist ein unterstützendes Umfeld wertvoll?",
+        "frage": "Eine Person möchte Hilfe, ist aber mit der Terminorganisation überfordert. Was kann ihr Umfeld beitragen?",
         "optionen": [
-          "Es kann den Zugang zu Hilfe erleichtern.",
-          "Es muss jede professionelle Hilfe verhindern."
+          "Ohne Rücksprache sämtliche Termine und Behandlungen festlegen.",
+          "Den Kontakt zur Fachperson ausschließlich selbst übernehmen.",
+          "Mit Zustimmung bei Kontaktaufnahme und Organisation unterstützen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Es kann den Zugang zu Hilfe erleichtern.",
+        "erklaerung": "Unterstützung kann Zugänge erleichtern, ohne Selbstbestimmung zu ersetzen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-12",
@@ -4210,18 +4213,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Was solltest du bei verschriebenen Medikamenten beachten?",
+        "frage": "Eine verschriebene Medikation verursacht unerwartete Nebenwirkungen. Was ist eine angemessene Reaktion?",
         "optionen": [
-          "Änderungen mit behandelnden Fachpersonen besprechen.",
-          "Dosis eigenmächtig ohne Rücksprache verändern."
+          "Die Dosierung anhand ähnlicher Erfahrungsberichte selbst anpassen.",
+          "Behandelnde Fachperson oder Apotheke zeitnah kontaktieren und Änderungen absprechen.",
+          "Das Präparat bei jeder Nebenwirkung durch ein anderes Medikament ersetzen."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Änderungen mit behandelnden Fachpersonen besprechen.",
+        "erklaerung": "Medikamentenänderungen sollten fachlich begleitet werden; bei schweren akuten Beschwerden Notfallhilfe.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-13",
@@ -4229,18 +4232,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Anhaltende Niedergeschlagenheit kann zu den Beschwerden einer Depression gehören.",
+        "frage": "Eine Person berichtet über anhaltende Niedergeschlagenheit, kann aber gelegentlich lachen. Welche Aussage ist fachlich angemessen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Positive Momente können neben depressiven Beschwerden bestehen.",
+          "Gelegentliches Lachen schließt depressive Beschwerden zuverlässig aus.",
+          "Niedergeschlagenheit gilt nur bei vollständigem Verlust jeder positiven Emotion als relevant."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Anhaltende Niedergeschlagenheit.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Symptome können schwanken.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-14",
@@ -4248,18 +4251,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Bei psychischen Beschwerden kann eine Hausarztpraxis ein erster professioneller Ansprechpartner sein.",
+        "frage": "Eine Person mit psychischen Beschwerden hat noch keine Diagnose. Welche Aufgabe kann die Hausarztpraxis übernehmen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Nur bestehende Diagnosen anderer Stellen übernehmen.",
+          "Jede psychotherapeutische Behandlung ausschließlich durch Medikamente ersetzen.",
+          "Erste Einschätzung, mögliche körperliche Ursachen prüfen und weitere Hilfe vermitteln."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Eine Hausarztpraxis oder psychotherapeutische Sprechstunde.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "erklaerung": "Hausarztpraxen können eine erste medizinische Abklärung durchführen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-15",
@@ -4267,16 +4270,16 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Eine Freundin berichtet von Überforderung. Welche Antwort unterstützt sie am ehesten?",
+        "frage": "Ein belasteter Mensch sagt: „Ich fühle mich gerade überfordert.“ Welche Antwort zeigt Verständnis?",
         "optionen": [
-          "Ich erkläre dir, warum andere es schwieriger haben.",
-          "Ich entscheide für dich, was du jetzt brauchst.",
-          "Das klingt belastend. Was würde dir gerade helfen?"
+          "Du solltest deine Lage mit schwereren Fällen vergleichen.",
+          "Was belastet dich im Moment am meisten? Ich höre dir zu.",
+          "Ich erkläre dir zuerst, warum deine Reaktion übertrieben ist."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Gefühle anerkennen und Wünsche erfragen kann Unterstützung ermöglichen.",
+        "erklaerung": "Offene Fragen helfen, ohne Gefühle abzuwerten.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -4286,16 +4289,16 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Eine Person hat trotz geregeltem Alltag depressive Beschwerden. Was folgt daraus?",
+        "frage": "Eine Person führt erfolgreich wieder einen Tagesplan, leidet aber weiterhin stark. Welche Bewertung trifft zu?",
         "optionen": [
-          "Tagesstruktur kann helfen, ersetzt aber nicht automatisch eine Behandlung.",
-          "Die Tagesstruktur ist bei Depressionen grundsätzlich ungeeignet.",
-          "Die Person muss ihren Alltag nur strenger organisieren."
+          "Eine bessere Struktur kann hilfreich sein, ohne die Erkrankung vollständig zu beheben.",
+          "Die anhaltenden Beschwerden beweisen, dass die Tagesstruktur sinnlos ist.",
+          "Der Tagesplan genügt als Nachweis, dass keine Behandlung mehr nötig ist."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Psychische Erkrankungen benötigen individuell passende Hilfe.",
+        "erklaerung": "Tagesstruktur ist eine unterstützende Maßnahme.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -4305,16 +4308,16 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Beschwerden beeinträchtigen seit Wochen Arbeit und Schlaf. Was ist sinnvoll?",
+        "frage": "Eine Person verschiebt seit Monaten eine fachliche Abklärung aus Scham. Was kann eine hilfreiche Unterstützung sein?",
         "optionen": [
-          "Zunächst ausschließlich Online-Tests wiederholen.",
-          "Zeitnah eine fachliche Abklärung vereinbaren.",
-          "Erst bei vollständiger Arbeitsunfähigkeit Hilfe suchen."
+          "Die Beschwerden erst anerkennen, sobald ein Attest vorliegt.",
+          "Alle persönlichen Entscheidungen stellvertretend treffen.",
+          "Die Belastung ernst nehmen und bei einer selbstbestimmten Kontaktaufnahme unterstützen."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Anhaltende belastende Beschwerden können professionell abgeklärt werden.",
+        "erklaerung": "Scham kann den Zugang zu Hilfe erschweren; Unterstützung soll Eigenständigkeit respektieren.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -4324,16 +4327,16 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Welche Schlafveränderungen können bei einer Depression vorkommen?",
+        "frage": "Eine Person mit psychischer Erkrankung arbeitet an manchen Tagen gut, an anderen kaum. Welche Einordnung ist angemessen?",
         "optionen": [
-          "Nur ein erhöhtes Schlafbedürfnis",
-          "Nur eine verkürzte Schlafdauer",
-          "Sowohl vermehrtes Schlafbedürfnis als auch Schlafstörungen"
+          "Die Erkrankung muss an leistungsfähigen Tagen vollständig verschwunden sein.",
+          "Die Leistungsfähigkeit kann im Verlauf schwanken.",
+          "Wechselnde Leistungsfähigkeit beweist absichtliches Verhalten."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Beschwerden können sich individuell unterscheiden.",
+        "erklaerung": "Psychische Beschwerden können unterschiedlich stark ausgeprägt sein.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -4343,16 +4346,16 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Eine Person wirkt nach außen leistungsfähig. Was lässt sich über ihre psychische Gesundheit sagen?",
+        "frage": "Ein kurzer Blick auf ein Profilfoto soll den psychischen Zustand einer Person erkennen lassen. Was ist verlässlich?",
         "optionen": [
-          "Äußeres Verhalten allein reicht für eine fachliche Beurteilung nicht aus.",
-          "Regelmäßige Arbeitsleistung schließt eine Depression aus.",
-          "Freundliches Auftreten erlaubt eine sichere Diagnose."
+          "Ein Foto allein ermöglicht keine sichere diagnostische Einschätzung.",
+          "Mimik genügt zur sicheren Unterscheidung verschiedener Erkrankungen.",
+          "Ein aktuelles Foto ersetzt eine fachliche Befragung."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Psychische Belastungen sind nicht immer sichtbar.",
+        "erklaerung": "Diagnosen erfordern geeignete fachliche Beurteilung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -4362,16 +4365,16 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Zwei Menschen reagieren unterschiedlich auf denselben allgemeinen Ratschlag. Warum?",
+        "frage": "Zwei Personen reagieren unterschiedlich auf dieselbe Selbsthilfemethode. Was bedeutet das?",
         "optionen": [
-          "Psychische Beschwerden erfordern grundsätzlich identische Maßnahmen.",
-          "Lebensumstände und Bedürfnisse können sich unterscheiden.",
-          "Die Reaktion zeigt ausschließlich die Motivation der Person."
+          "Eine Methode muss für beide gleich wirken, wenn sie richtig angewendet wird.",
+          "Die Person mit geringerer Wirkung benötigt grundsätzlich keine weitere Hilfe.",
+          "Unterstützungsbedarf und Wirkung können individuell variieren."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Unterstützung sollte zur individuellen Situation passen.",
+        "erklaerung": "Hilfen sollten zur individuellen Situation passen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -4381,16 +4384,16 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Nach einem erholsamen Wochenende geht es einer Person besser. Was folgt daraus?",
+        "frage": "Eine Person fühlt sich nach einem Urlaub besser, erlebt zu Hause aber erneut starke Beschwerden. Was ist sinnvoll?",
         "optionen": [
-          "Eine vorherige Depression ist damit ausgeschlossen.",
-          "Eine laufende Behandlung kann ohne Rücksprache beendet werden.",
-          "Die Besserung erlaubt keine sichere Aussage über den weiteren Verlauf."
+          "Die Behandlung allein aufgrund der Besserung im Urlaub beenden.",
+          "Die Besserung und die wiederkehrenden Beschwerden fachlich besprechen.",
+          "Die Beschwerden nur auf die Arbeitsumgebung zurückführen."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Vorübergehende Besserung ist nicht gleichbedeutend mit Heilung.",
+        "erklaerung": "Vorübergehende Besserung schließt weiteren Hilfebedarf nicht aus.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -4400,16 +4403,16 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Eine Person kündigt an, sich unmittelbar etwas anzutun. Was ist angemessen?",
+        "frage": "Eine Person äußert wiederholt Suizidgedanken, du bist dir über die Dringlichkeit unsicher. Wie reagierst du angemessen?",
         "optionen": [
-          "Ernst nehmen, bei akuter Gefahr 112 rufen und soweit sicher bei ihr bleiben.",
-          "Erst auf eine erneute Ankündigung warten.",
-          "Einen regulären Termin für die folgende Woche empfehlen."
+          "Ernst nehmen, nach aktueller Gefahr fragen und bei akuter Gefahr 112 verständigen.",
+          "Die Äußerung erst bei einem sichtbaren Verletzungszeichen ernst nehmen.",
+          "Nur dann professionelle Hilfe einbeziehen, wenn die Person einen schriftlichen Nachweis vorlegt."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Akute Selbstgefährdung erfordert unmittelbare Hilfe.",
+        "erklaerung": "Suizidgedanken verdienen ernsthafte Unterstützung und bei akuter Gefahr Notfallhilfe.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -4419,16 +4422,16 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Ein Freund vertraut dir eine schwere Belastung an. Was ist deine mögliche Rolle?",
+        "frage": "Ein Freund bietet Hilfe an, möchte aber jeden Kontakt zu Fachpersonen verhindern. Welche Einschätzung ist angemessen?",
         "optionen": [
-          "Eine fachliche Behandlung vollständig selbst übernehmen.",
-          "Zuhören und bei Bedarf Zugang zu professioneller Hilfe unterstützen.",
-          "Professionelle Hilfe erst nach Abschluss aller privaten Gespräche erwägen."
+          "Enge Freundschaft ersetzt fachliche Hilfe bei allen Beschwerden.",
+          "Professionelle Hilfe ist nur dann sinnvoll, wenn niemand privat unterstützen kann.",
+          "Persönliche Unterstützung kann professionelle Hilfe ergänzen, sollte sie nicht verhindern."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Persönlicher Beistand kann professionelle Hilfe ergänzen.",
+        "erklaerung": "Ein tragfähiges Hilfenetz kann verschiedene Formen von Unterstützung verbinden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -4438,16 +4441,16 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Ein verschriebenes Medikament verursacht unangenehme Nebenwirkungen. Was ist angemessen?",
+        "frage": "Eine Person fühlt sich nach Medikamenteneinnahme besser und möchte sofort selbstständig aufhören. Was ist sinnvoll?",
         "optionen": [
-          "Die Dosis anhand eigener Erfahrungen reduzieren.",
-          "Die Einnahme ohne Rücksprache beliebig verändern.",
-          "Zeitnah fachlich beraten lassen und Änderungen abstimmen."
+          "Die Einnahme ohne Rücksprache nach dem ersten guten Tag beenden.",
+          "Das weitere Vorgehen mit der behandelnden Fachperson besprechen.",
+          "Die Dosierung eigenständig halbieren, sobald eine Besserung eintritt."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Medikamentenanpassungen sollten fachlich abgestimmt werden.",
+        "erklaerung": "Medikamentenänderungen erfordern fachliche Begleitung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -4476,19 +4479,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Was bedeutet es, wenn eine Person nach einem belastenden Ereignis traurig ist?",
+        "frage": "Eine Person ist nach einer Trennung stark traurig. Welche Schlussfolgerung ist angemessen?",
         "optionen": [
-          "Traurigkeit kann eine verständliche Reaktion sein und allein keine Diagnose begründen.",
-          "Sie hat sicher eine Depression.",
-          "Sie darf keine Unterstützung in Anspruch nehmen."
+          "Ein erkennbarer Auslöser bestätigt automatisch eine Depression.",
+          "Traurigkeit kann eine nachvollziehbare Reaktion sein; Dauer und weitere Symptome sind bei Bedarf abzuklären.",
+          "Eine nachvollziehbare Reaktion kann niemals behandlungsbedürftig werden."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Traurigkeit kann eine verständliche Reaktion sein und allein keine Diagnose begründen.",
+        "erklaerung": "Ein Ereignis allein begründet oder widerlegt keine Diagnose.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-27",
@@ -4496,19 +4498,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Warum kann eine psychotherapeutische Sprechstunde sinnvoll sein?",
+        "frage": "Jemand weiß nicht, ob seine Beschwerden eine Psychotherapie erfordern. Was kann eine psychotherapeutische Sprechstunde leisten?",
         "optionen": [
-          "Sie kann Beschwerden und weiteren Hilfebedarf fachlich einordnen.",
-          "Sie garantiert eine sofortige Heilung.",
-          "Sie ersetzt jeden medizinischen Notruf."
+          "Beschwerden und Behandlungsbedarf fachlich einschätzen und weitere Schritte empfehlen.",
+          "Einen festen Therapieerfolg bereits im ersten Gespräch garantieren.",
+          "Eine vollständige Behandlung durch ein einziges Orientierungsgespräch ersetzen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Sie kann Beschwerden und weiteren Hilfebedarf fachlich einordnen.",
+        "erklaerung": "Die Sprechstunde dient der Abklärung und Orientierung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-28",
@@ -4516,19 +4517,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Welche Rolle können Schlafprobleme bei psychischen Beschwerden spielen?",
+        "frage": "Schlafprobleme treten sowohl bei Stress als auch bei einer Depression auf. Was bedeutet das für ihre Einordnung?",
         "optionen": [
-          "Sie können dazugehören, aber auch andere Ursachen haben.",
-          "Sie beweisen allein eine bestimmte Erkrankung.",
-          "Sie sind nie relevant."
+          "Sie lassen sich allein anhand der Schlafdauer eindeutig einer Erkrankung zuordnen.",
+          "Sie sind nur relevant, wenn gleichzeitig körperliche Schmerzen bestehen.",
+          "Sie sind ein unspezifisches Symptom, das im Zusammenhang mit weiteren Beschwerden betrachtet wird."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Sie können dazugehören, aber auch andere Ursachen haben.",
+        "erklaerung": "Schlafstörungen können mehrere Ursachen haben.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-29",
@@ -4555,19 +4555,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Was kann einer Person helfen, professionelle Unterstützung zu erreichen?",
+        "frage": "Eine Person möchte Hilfe suchen, fürchtet aber den ersten Termin. Welche Unterstützung wahrt ihre Selbstbestimmung?",
         "optionen": [
-          "Bei Bedarf Begleitung oder Hilfe bei der Kontaktaufnahme anbieten.",
-          "Sie ohne Zustimmung öffentlich bloßstellen.",
-          "Ihr jede Entscheidung abnehmen."
+          "Den Termin ohne ihre Kenntnis vereinbaren und sie überraschend dorthin bringen.",
+          "Ihre Beschwerden gegenüber allen Bekannten offenlegen.",
+          "Mit Zustimmung bei der Terminvereinbarung helfen oder Begleitung anbieten."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Bei Bedarf Begleitung oder Hilfe bei der Kontaktaufnahme anbieten.",
+        "erklaerung": "Unterstützung sollte an Bedürfnissen und Einwilligung orientiert sein.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "psyche-v5-31",
@@ -4594,19 +4593,18 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Was ist bei einer psychischen Krise ohne unmittelbare Lebensgefahr sinnvoll?",
+        "frage": "Eine Person befindet sich in einer psychischen Krise, eine unmittelbare Lebensgefahr ist nicht erkennbar. Was ist angemessen?",
         "optionen": [
-          "Zeitnah geeignete fachliche Hilfe kontaktieren.",
-          "Bis zur Lebensgefahr grundsätzlich jede Hilfe verweigern.",
-          "Alle Medikamente eigenmächtig absetzen."
+          "Erst bei unmittelbarer Lebensgefahr überhaupt Unterstützung suchen.",
+          "Die Beschwerden ausschließlich über ein Selbsttest-Ergebnis beurteilen.",
+          "Zeitnah eine geeignete professionelle Anlaufstelle kontaktieren und die Lage bei Veränderungen neu bewerten."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Zeitnah geeignete fachliche Hilfe kontaktieren.",
+        "erklaerung": "Frühzeitige professionelle Hilfe kann entlasten; akute Gefahr erfordert Notfallhilfe.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       }
     ]
   },
@@ -4637,21 +4635,22 @@ window.PS_TOPICS = [
       },
       {
         "id": "beziehungen-v3-2",
-        "frage": "Darf jemand seine Zustimmung zurücknehmen?",
+        "frage": "Eine Person hat einer intimen Handlung zugestimmt und möchte währenddessen aufhören. Welche Regel gilt?",
         "optionen": [
-          "Ja, jederzeit",
-          "Nein, niemals",
-          "Nur am nächsten Tag"
+          "Die Zustimmung gilt bis zum Ende der begonnenen Handlung.",
+          "Die Zustimmung kann jederzeit zurückgenommen werden.",
+          "Die Zustimmung kann nur mit einer nachvollziehbaren Begründung widerrufen werden."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Grenzen können sich jederzeit ändern.",
+        "erklaerung": "Einvernehmlichkeit muss fortlaufend bestehen.",
         "quelle": {
           "name": "LIEBESLEBEN – Schutz und Grenzen",
           "url": "https://www.liebesleben.de/fuer-alle/safer-sex-und-schutz/sexpraktiken-und-schutz/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v3-3",
@@ -4693,75 +4692,79 @@ window.PS_TOPICS = [
       },
       {
         "id": "beziehungen-v3-5",
-        "frage": "Was ist bei Unsicherheit über Verhütung sinnvoll?",
+        "frage": "Ein Paar ist unsicher, welche Verhütungsmethode zu Gesundheit und Lebenssituation passt. Was ist geeignet?",
         "optionen": [
-          "Eine qualifizierte Beratungsstelle oder Arztpraxis fragen",
-          "Gerüchte als sicher ansehen",
-          "Schutz ganz ignorieren"
+          "Ausschließlich die Methode anderer Paare übernehmen.",
+          "Nur nach dem niedrigsten Anschaffungspreis entscheiden.",
+          "Fachliche Beratung zu Wirksamkeit, Risiken und Schutzumfang einholen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Fachliche Beratung kann die passende Methode klären.",
+        "erklaerung": "Methoden haben unterschiedliche Voraussetzungen und Schutzwirkungen.",
         "quelle": {
           "name": "LIEBESLEBEN – Schutz und Grenzen",
           "url": "https://www.liebesleben.de/fuer-alle/safer-sex-und-schutz/sexpraktiken-und-schutz/"
         },
-        "schwierigkeit": "anwendung"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v3-6",
-        "frage": "Was bedeutet respektvolle Kommunikation über Nähe?",
+        "frage": "Zwei Partner wünschen sich unterschiedlich viel körperliche Nähe. Welche Gesprächsweise ist respektvoll?",
         "optionen": [
-          "Wünsche und Grenzen offen besprechen",
-          "Gedanken erraten müssen",
-          "Den anderen beschämen"
-        ],
-        "richtig": [
-          0
-        ],
-        "erklaerung": "Ein offenes Gespräch unterstützt gegenseitigen Respekt.",
-        "quelle": {
-          "name": "LIEBESLEBEN – Schutz und Grenzen",
-          "url": "https://www.liebesleben.de/fuer-alle/safer-sex-und-schutz/sexpraktiken-und-schutz/"
-        },
-        "schwierigkeit": "anwendung"
-      },
-      {
-        "id": "beziehungen-v4-tf-0",
-        "frage": "Zustimmung zu einer intimen Handlung kann jederzeit zurückgenommen werden.",
-        "optionen": [
-          "Richtig",
-          "Falsch"
-        ],
-        "richtig": [
-          0
-        ],
-        "erklaerung": "Freiwilligkeit und persönliche Grenzen sind zentral.",
-        "quelle": {
-          "name": "LIEBESLEBEN – Schutz und Grenzen",
-          "url": "https://www.liebesleben.de/fuer-alle/safer-sex-und-schutz/sexpraktiken-und-schutz/"
-        },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
-      },
-      {
-        "id": "beziehungen-v4-tf-1",
-        "frage": "Eine Beziehung bedeutet automatisch Zustimmung zu jeder Handlung.",
-        "optionen": [
-          "Richtig",
-          "Falsch"
+          "Eine feste Mindestmenge an Nähe vereinbaren, die unabhängig vom aktuellen Wunsch gilt.",
+          "Wünsche und Grenzen beider Personen besprechen und ein Nein akzeptieren.",
+          "Die Person mit dem stärkeren Wunsch über die Grenzen entscheiden lassen."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Einverständnis muss freiwillig sein.",
+        "erklaerung": "Nähe setzt freiwillige Entscheidungen beider Beteiligten voraus.",
         "quelle": {
           "name": "LIEBESLEBEN – Schutz und Grenzen",
           "url": "https://www.liebesleben.de/fuer-alle/safer-sex-und-schutz/sexpraktiken-und-schutz/"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
+      },
+      {
+        "id": "beziehungen-v4-tf-0",
+        "frage": "Ein Partner will zunächst kuscheln, zieht sich aber später zurück. Wie ist seine frühere Zustimmung zu verstehen?",
+        "optionen": [
+          "Sie ersetzt nicht die aktuelle Zustimmung zur weiteren Handlung.",
+          "Sie bleibt für den gesamten gemeinsamen Abend verbindlich.",
+          "Sie kann nur vor dem ersten Körperkontakt zurückgenommen werden."
+        ],
+        "richtig": [
+          0
+        ],
+        "erklaerung": "Zustimmung kann sich jederzeit ändern.",
+        "quelle": {
+          "name": "LIEBESLEBEN – Schutz und Grenzen",
+          "url": "https://www.liebesleben.de/fuer-alle/safer-sex-und-schutz/sexpraktiken-und-schutz/"
+        },
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
+      },
+      {
+        "id": "beziehungen-v4-tf-1",
+        "frage": "Zwei Personen sind seit Jahren ein Paar. Welche Aussage gilt für die Zustimmung zu sexuellen Handlungen?",
+        "optionen": [
+          "Die Dauer der Beziehung ersetzt die Zustimmung bei vertrauten Handlungen.",
+          "Eine Zustimmung gilt grundsätzlich, solange keine Trennung ausgesprochen wurde.",
+          "Auch innerhalb einer Beziehung muss Zustimmung zur konkreten Handlung freiwillig sein."
+        ],
+        "richtig": [
+          2
+        ],
+        "erklaerung": "Eine Beziehung begründet keine pauschale Zustimmung.",
+        "quelle": {
+          "name": "LIEBESLEBEN – Schutz und Grenzen",
+          "url": "https://www.liebesleben.de/fuer-alle/safer-sex-und-schutz/sexpraktiken-und-schutz/"
+        },
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "beziehungen-v5-01",
@@ -4769,18 +4772,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Was ist ein respektvoller Umgang mit persönlichen Grenzen?",
+        "frage": "Eine Person sagt, sie wolle nicht berührt werden. Welche Reaktion respektiert die Grenze?",
         "optionen": [
-          "Ein Nein ohne Druck akzeptieren.",
-          "So lange drängen, bis die Person nachgibt."
+          "Zunächst eine Erklärung verlangen, bevor die Berührung beendet wird.",
+          "Berührung beenden und die Entscheidung ohne Druck akzeptieren.",
+          "Die Grenze nach einiger Zeit ohne Rückfrage erneut testen."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Ein Nein ohne Druck akzeptieren.",
+        "erklaerung": "Ein Nein muss unabhängig von einer Begründung respektiert werden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v5-02",
@@ -4788,18 +4791,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Was bedeutet Privatsphäre in einer Beziehung?",
+        "frage": "Dein Partner möchte jederzeit Zugriff auf dein Handy. Welche Aussage zur Privatsphäre ist angemessen?",
         "optionen": [
-          "Beide behalten ein Recht auf persönliche Bereiche.",
-          "Beide müssen alle Passwörter offenlegen."
+          "Auch in einer Partnerschaft dürfen persönliche Bereiche und Zugangsdaten privat bleiben.",
+          "Eine Beziehung begründet automatisch ein Recht auf sämtliche Nachrichten.",
+          "Privatsphäre gilt nur bei Gesprächen mit fremden Personen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Beide behalten ein Recht auf persönliche Bereiche.",
+        "erklaerung": "Persönliche Grenzen und Privatsphäre bestehen auch in Partnerschaften.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v5-03",
@@ -4807,18 +4810,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Was gilt für Einwilligung bei einer schlafenden Person?",
+        "frage": "Eine Person schläft, nachdem sie vorher Nähe erlaubt hatte. Was gilt für eine weitere sexuelle Handlung?",
         "optionen": [
-          "Eine schlafende Person kann nicht aktuell freiwillig zustimmen.",
-          "Schlaf gilt automatisch als Zustimmung."
+          "Die vorherige Zustimmung zu Nähe genügt für alle weiteren Handlungen.",
+          "Die Zustimmung kann aus einer ausbleibenden Reaktion abgeleitet werden.",
+          "Eine schlafende Person kann nicht aktuell freiwillig zustimmen; nicht beginnen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Eine schlafende Person kann nicht aktuell freiwillig zustimmen.",
+        "erklaerung": "Schlaf ist kein Ausdruck aktueller Einwilligung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v5-04",
@@ -4826,18 +4829,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Was ist bei einer Verhütungspanne sinnvoll?",
+        "frage": "Nach einer Verhütungspanne sind mögliche Schwangerschaft und Infektion unklar. Welche Beratung ist sinnvoll?",
         "optionen": [
-          "Zeitnah fachliche Beratung einholen.",
-          "Davon ausgehen, dass grundsätzlich nichts passieren kann."
+          "Nur unmittelbar einen Schwangerschaftstest machen und jede weitere Beratung davon abhängig machen.",
+          "Zeitnah nach möglichen Maßnahmen und geeigneten Testzeitpunkten fragen.",
+          "Ausschließlich auf erste Symptome warten."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Zeitnah fachliche Beratung einholen.",
+        "erklaerung": "Einige Maßnahmen sind zeitkritisch; Tests haben unterschiedliche Zeitfenster.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v5-05",
@@ -4845,18 +4848,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Wovor schützt ein Kondom bei korrekter Anwendung unter anderem?",
+        "frage": "Ein Paar verwendet ein Kondom korrekt. Welche Aussage zum Schutzumfang stimmt?",
         "optionen": [
-          "Vor vielen sexuell übertragbaren Infektionen.",
-          "Vor jeder Infektion mit absoluter Sicherheit."
+          "Es senkt das Risiko vieler STI und einer Schwangerschaft, bietet aber keinen absoluten Schutz.",
+          "Es schützt nur vor Schwangerschaft, nicht vor Infektionen.",
+          "Es schließt jede Infektion aus, auch bei Kontakt außerhalb des bedeckten Bereichs."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Vor vielen sexuell übertragbaren Infektionen.",
+        "erklaerung": "Kondome bieten wichtigen, aber keinen vollständigen Schutz.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v5-06",
@@ -4864,18 +4867,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Was gilt für die Antibabypille?",
+        "frage": "Eine Person nimmt die Antibabypille zuverlässig und möchte zusätzlich STI-Risiken senken. Was ist zu beachten?",
         "optionen": [
-          "Sie schützt nicht vor sexuell übertragbaren Infektionen.",
-          "Sie verhindert jede sexuell übertragbare Infektion."
+          "Die Pille schützt zusätzlich vor bakteriellen STI.",
+          "Der STI-Schutz der Pille hängt hauptsächlich vom Einnahmezeitpunkt ab.",
+          "Die Pille dient der Schwangerschaftsverhütung, nicht dem STI-Schutz."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Sie schützt nicht vor sexuell übertragbaren Infektionen.",
+        "erklaerung": "Hormonelle Verhütung schützt nicht vor sexuell übertragbaren Infektionen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v5-07",
@@ -4883,239 +4886,11 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Wie kann eine sexuell übertragbare Infektion verlaufen?",
+        "frage": "Eine Person fühlt sich nach möglichem Kontakt mit einer STI gesund. Was lässt sich daraus schließen?",
         "optionen": [
-          "Auch ohne erkennbare Beschwerden.",
-          "Immer mit sofort sichtbaren Symptomen."
-        ],
-        "richtig": [
-          0
-        ],
-        "erklaerung": "Auch ohne erkennbare Beschwerden.",
-        "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
-      },
-      {
-        "id": "beziehungen-v5-08",
-        "quelle": {
-          "name": "BIÖG – LIEBESLEBEN",
-          "url": "https://www.liebesleben.de/"
-        },
-        "frage": "Was ist bei Verdacht auf eine Infektion sinnvoll?",
-        "optionen": [
-          "Medizinische Abklärung und Beratung.",
-          "Eine Diagnose allein anhand eines Gerüchts."
-        ],
-        "richtig": [
-          0
-        ],
-        "erklaerung": "Medizinische Abklärung und Beratung.",
-        "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
-      },
-      {
-        "id": "beziehungen-v5-09",
-        "quelle": {
-          "name": "BIÖG – LIEBESLEBEN",
-          "url": "https://www.liebesleben.de/"
-        },
-        "frage": "Warum sollte ein intimes Foto nicht ungefragt weitergegeben werden?",
-        "optionen": [
-          "Es betrifft die Privatsphäre und Rechte der abgebildeten Person.",
-          "Das Verschicken an eine Person ist Zustimmung zur weltweiten Verbreitung."
-        ],
-        "richtig": [
-          0
-        ],
-        "erklaerung": "Es betrifft die Privatsphäre und Rechte der abgebildeten Person.",
-        "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
-      },
-      {
-        "id": "beziehungen-v5-10",
-        "quelle": {
-          "name": "BIÖG – LIEBESLEBEN",
-          "url": "https://www.liebesleben.de/"
-        },
-        "frage": "Was hilft bei einem Konflikt über Nähe?",
-        "optionen": [
-          "Wünsche und Grenzen in Ruhe besprechen.",
-          "Der Person mit einer Trennung drohen, um Zustimmung zu erzwingen."
-        ],
-        "richtig": [
-          0
-        ],
-        "erklaerung": "Wünsche und Grenzen in Ruhe besprechen.",
-        "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
-      },
-      {
-        "id": "beziehungen-v5-11",
-        "quelle": {
-          "name": "BIÖG – LIEBESLEBEN",
-          "url": "https://www.liebesleben.de/"
-        },
-        "frage": "Was ist bei einer kontrollierenden oder bedrohlichen Beziehung sinnvoll?",
-        "optionen": [
-          "Unterstützung bei einer geeigneten Beratungsstelle suchen.",
-          "Bedrohungen grundsätzlich als Liebesbeweis betrachten."
-        ],
-        "richtig": [
-          0
-        ],
-        "erklaerung": "Unterstützung bei einer geeigneten Beratungsstelle suchen.",
-        "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
-      },
-      {
-        "id": "beziehungen-v5-12",
-        "quelle": {
-          "name": "BIÖG – LIEBESLEBEN",
-          "url": "https://www.liebesleben.de/"
-        },
-        "frage": "Was ist bei Fragen zur sexuellen Gesundheit sinnvoll?",
-        "optionen": [
-          "Qualifizierte Beratung nutzen.",
-          "Ungeprüfte Internetgerüchte als Diagnose verwenden."
-        ],
-        "richtig": [
-          0
-        ],
-        "erklaerung": "Qualifizierte Beratung nutzen.",
-        "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
-      },
-      {
-        "id": "beziehungen-v5-13",
-        "quelle": {
-          "name": "BIÖG – LIEBESLEBEN",
-          "url": "https://www.liebesleben.de/"
-        },
-        "frage": "Ein Nein zu einer intimen Handlung muss respektiert werden.",
-        "optionen": [
-          "Richtig",
-          "Falsch"
-        ],
-        "richtig": [
-          0
-        ],
-        "erklaerung": "Ein Nein ohne Druck akzeptieren.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
-      },
-      {
-        "id": "beziehungen-v5-14",
-        "quelle": {
-          "name": "BIÖG – LIEBESLEBEN",
-          "url": "https://www.liebesleben.de/"
-        },
-        "frage": "Auch in einer Partnerschaft haben Menschen ein Recht auf Privatsphäre.",
-        "optionen": [
-          "Richtig",
-          "Falsch"
-        ],
-        "richtig": [
-          0
-        ],
-        "erklaerung": "Beide behalten ein Recht auf persönliche Bereiche.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
-      },
-      {
-        "id": "beziehungen-v5-15",
-        "quelle": {
-          "name": "BIÖG – LIEBESLEBEN",
-          "url": "https://www.liebesleben.de/"
-        },
-        "frage": "Eine Person schläft nach einer zuvor einvernehmlichen Umarmung ein. Was gilt für eine neue intime Handlung?",
-        "optionen": [
-          "Schlaf ist keine aktuelle Einwilligung in die neue Handlung.",
-          "Die Zustimmung zur Umarmung gilt für alle weiteren Handlungen.",
-          "Eine bestehende Beziehung ersetzt die Zustimmung."
-        ],
-        "richtig": [
-          0
-        ],
-        "erklaerung": "Einwilligung muss freiwillig sein und sich auf die konkrete Handlung beziehen.",
-        "schwierigkeit": "anwendung",
-        "typ": "wahl"
-      },
-      {
-        "id": "beziehungen-v5-16",
-        "quelle": {
-          "name": "BIÖG – LIEBESLEBEN",
-          "url": "https://www.liebesleben.de/"
-        },
-        "frage": "Ein Kondom ist gerissen. Welche Risiken können abhängig von der Situation bestehen?",
-        "optionen": [
-          "Ausschließlich Schwangerschaft",
-          "Schwangerschaft und sexuell übertragbare Infektionen",
-          "Ausschließlich Infektionen"
-        ],
-        "richtig": [
-          1
-        ],
-        "erklaerung": "Eine fachliche Beratung kann beide Risiken berücksichtigen.",
-        "schwierigkeit": "anwendung",
-        "typ": "wahl"
-      },
-      {
-        "id": "beziehungen-v5-17",
-        "quelle": {
-          "name": "BIÖG – LIEBESLEBEN",
-          "url": "https://www.liebesleben.de/"
-        },
-        "frage": "Ein Kondom wurde korrekt angewendet. Welche Aussage zum Infektionsschutz ist zutreffend?",
-        "optionen": [
-          "Jede STI wird sicher verhindert.",
-          "Das Kondom schützt ausschließlich vor Schwangerschaft.",
-          "Das Risiko vieler STI wird reduziert, aber nicht vollständig ausgeschlossen."
-        ],
-        "richtig": [
-          2
-        ],
-        "erklaerung": "Einige Infektionen können auch durch Hautkontakt übertragen werden.",
-        "schwierigkeit": "anwendung",
-        "typ": "wahl"
-      },
-      {
-        "id": "beziehungen-v5-18",
-        "quelle": {
-          "name": "BIÖG – LIEBESLEBEN",
-          "url": "https://www.liebesleben.de/"
-        },
-        "frage": "Eine Person nutzt die Antibabypille. Was gilt für den STI-Schutz?",
-        "optionen": [
-          "Die Pille schützt nicht vor STI; eine Barrieremethode kann zusätzlich schützen.",
-          "Die Pille schützt vor bakteriellen STI.",
-          "Die Pille schützt vor viralen STI."
-        ],
-        "richtig": [
-          0
-        ],
-        "erklaerung": "Hormonelle Verhütung bietet keinen STI-Schutz.",
-        "schwierigkeit": "anwendung",
-        "typ": "wahl"
-      },
-      {
-        "id": "beziehungen-v5-19",
-        "quelle": {
-          "name": "BIÖG – LIEBESLEBEN",
-          "url": "https://www.liebesleben.de/"
-        },
-        "frage": "Eine STI verläuft ohne Beschwerden. Was ist dennoch möglich?",
-        "optionen": [
-          "Übertragung erst nach sichtbaren Symptomen",
-          "Infektion und Übertragung",
-          "Infektion ohne jede mögliche Übertragung"
+          "Eine Infektion ist ohne sofortige Beschwerden ausgeschlossen.",
+          "Fehlende Symptome schließen eine Infektion nicht sicher aus.",
+          "Eine Infektion lässt sich durch das eigene Wohlbefinden zuverlässig bestimmen."
         ],
         "richtig": [
           1
@@ -5125,21 +4900,249 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
+        "id": "beziehungen-v5-08",
+        "quelle": {
+          "name": "BIÖG – LIEBESLEBEN",
+          "url": "https://www.liebesleben.de/"
+        },
+        "frage": "Nach einem möglichen Infektionsrisiko möchte eine Person Gewissheit. Welcher Weg ist geeignet?",
+        "optionen": [
+          "Medizinische Beratung zu passenden Tests und Zeitpunkt.",
+          "Ein beliebiger sofortiger Test als Ausschluss aller STI.",
+          "Eine Einschätzung ausschließlich anhand öffentlich verfügbarer Bilder."
+        ],
+        "richtig": [
+          0
+        ],
+        "erklaerung": "Testverfahren und Zeitfenster unterscheiden sich je nach Erreger.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
+      },
+      {
+        "id": "beziehungen-v5-09",
+        "quelle": {
+          "name": "BIÖG – LIEBESLEBEN",
+          "url": "https://www.liebesleben.de/"
+        },
+        "frage": "Ein Partner hat dir freiwillig ein intimes Foto geschickt. Welche Aussage über eine Weitergabe trifft zu?",
+        "optionen": [
+          "Die Zusendung überträgt grundsätzlich alle Veröffentlichungsrechte.",
+          "Eine Weitergabe an wenige Freunde ist ohne Zustimmung immer zulässig.",
+          "Die private Zusendung bedeutet nicht automatisch Zustimmung zur Weiterverbreitung."
+        ],
+        "richtig": [
+          2
+        ],
+        "erklaerung": "Einwilligungen sind zweckbezogen; Privatsphäre ist zu beachten.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
+      },
+      {
+        "id": "beziehungen-v5-10",
+        "quelle": {
+          "name": "BIÖG – LIEBESLEBEN",
+          "url": "https://www.liebesleben.de/"
+        },
+        "frage": "Zwei Personen geraten über unterschiedliche Wünsche nach Nähe in Streit. Was ist eine angemessene Lösung?",
+        "optionen": [
+          "Die Nähe unabhängig von der Zustimmung durch einen festen Kompromiss erzwingen.",
+          "In Ruhe über Wünsche sprechen und Grenzen beider Personen respektieren.",
+          "Die Entscheidung dauerhaft an die Person mit mehr Beziehungserfahrung übertragen."
+        ],
+        "richtig": [
+          1
+        ],
+        "erklaerung": "Ein Kompromiss darf freiwillige Zustimmung nicht ersetzen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
+      },
+      {
+        "id": "beziehungen-v5-11",
+        "quelle": {
+          "name": "BIÖG – LIEBESLEBEN",
+          "url": "https://www.liebesleben.de/"
+        },
+        "frage": "Ein Partner kontrolliert Kontakte und droht bei Widerspruch. Welche Unterstützung ist sinnvoll?",
+        "optionen": [
+          "Eine geeignete Beratungsstelle oder vertraute Person einbeziehen und Sicherheit berücksichtigen.",
+          "Die Kontrolle als Beweis der Zuneigung akzeptieren.",
+          "Alle Kontakte ohne Unterstützung sofort öffentlich mit dem Konflikt konfrontieren."
+        ],
+        "richtig": [
+          0
+        ],
+        "erklaerung": "Kontrollierendes und bedrohliches Verhalten kann Unterstützung und Sicherheitsplanung erfordern.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
+      },
+      {
+        "id": "beziehungen-v5-12",
+        "quelle": {
+          "name": "BIÖG – LIEBESLEBEN",
+          "url": "https://www.liebesleben.de/"
+        },
+        "frage": "Eine Person hat widersprüchliche Informationen zur sexuellen Gesundheit erhalten. Welcher Weg ist am zuverlässigsten?",
+        "optionen": [
+          "Ausschließlich Erfahrungsberichte ohne medizinische Einordnung vergleichen.",
+          "Die am häufigsten geteilte Antwort übernehmen.",
+          "Eine fachlich geeignete Beratungsstelle oder Arztpraxis aufsuchen."
+        ],
+        "richtig": [
+          2
+        ],
+        "erklaerung": "Fachliche Beratung kann die persönliche Situation berücksichtigen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
+      },
+      {
+        "id": "beziehungen-v5-13",
+        "quelle": {
+          "name": "BIÖG – LIEBESLEBEN",
+          "url": "https://www.liebesleben.de/"
+        },
+        "frage": "Eine Person lehnt eine intime Handlung ab, ist aber weiterhin liebevoll. Was folgt daraus?",
+        "optionen": [
+          "Die liebevolle Stimmung hebt die Ablehnung auf.",
+          "Die Ablehnung der konkreten Handlung ist zu respektieren.",
+          "Die Ablehnung gilt nur, wenn auch andere Formen der Nähe abgelehnt werden."
+        ],
+        "richtig": [
+          1
+        ],
+        "erklaerung": "Ein Nein bezieht sich auf die jeweilige Handlung und ist verbindlich.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
+      },
+      {
+        "id": "beziehungen-v5-14",
+        "quelle": {
+          "name": "BIÖG – LIEBESLEBEN",
+          "url": "https://www.liebesleben.de/"
+        },
+        "frage": "Ein Paar teilt freiwillig einige Passwörter. Welche Aussage gilt weiterhin?",
+        "optionen": [
+          "Ein freiwilliger Einblick bedeutet keinen unbegrenzten Anspruch auf zukünftigen Zugriff.",
+          "Geteilte Passwörter heben jede persönliche Privatsphäre auf.",
+          "Ein einmal geteilter Zugang darf grundsätzlich nie wieder entzogen werden."
+        ],
+        "richtig": [
+          0
+        ],
+        "erklaerung": "Freiwillige Absprachen können geändert werden; Grenzen bleiben bestehen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
+      },
+      {
+        "id": "beziehungen-v5-15",
+        "quelle": {
+          "name": "BIÖG – LIEBESLEBEN",
+          "url": "https://www.liebesleben.de/"
+        },
+        "frage": "Eine Person ist eingeschlafen und reagiert nicht auf Ansprache. Welche Einordnung der Zustimmung ist korrekt?",
+        "optionen": [
+          "Die fehlende Reaktion gilt bei bestehender Partnerschaft als Zustimmung.",
+          "Eine fehlende Ablehnung genügt, wenn vorher Nähe bestand.",
+          "Die fehlende Reaktion ist keine Zustimmung."
+        ],
+        "richtig": [
+          2
+        ],
+        "erklaerung": "Einwilligung erfordert eine freiwillige, aktuelle Entscheidung.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
+      },
+      {
+        "id": "beziehungen-v5-16",
+        "quelle": {
+          "name": "BIÖG – LIEBESLEBEN",
+          "url": "https://www.liebesleben.de/"
+        },
+        "frage": "Nach einer Verhütungspanne treten zunächst keine Beschwerden auf. Was bedeutet das?",
+        "optionen": [
+          "Das Ausbleiben von Beschwerden schließt eine Schwangerschaft aus.",
+          "Schwangerschaft und STI lassen sich daraus nicht ausschließen.",
+          "Das Ausbleiben von Beschwerden schließt alle STI aus."
+        ],
+        "richtig": [
+          1
+        ],
+        "erklaerung": "Risiken können ohne unmittelbare Symptome bestehen.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
+      },
+      {
+        "id": "beziehungen-v5-17",
+        "quelle": {
+          "name": "BIÖG – LIEBESLEBEN",
+          "url": "https://www.liebesleben.de/"
+        },
+        "frage": "Ein Kondom bedeckt nicht alle Hautbereiche, die bei einer sexuellen Handlung Kontakt haben. Was folgt daraus?",
+        "optionen": [
+          "Ein Risiko für bestimmte durch Hautkontakt übertragbare Infektionen kann bestehen bleiben.",
+          "Der Schutz vor jeder STI ist dadurch vollständig aufgehoben.",
+          "Kondome schützen nur, wenn zusätzlich hormonell verhütet wird."
+        ],
+        "richtig": [
+          0
+        ],
+        "erklaerung": "Kondome reduzieren viele Risiken, bieten jedoch keinen absoluten Schutz.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
+      },
+      {
+        "id": "beziehungen-v5-18",
+        "quelle": {
+          "name": "BIÖG – LIEBESLEBEN",
+          "url": "https://www.liebesleben.de/"
+        },
+        "frage": "Eine Person wechselt von Kondomen zur Pille. Welcher Schutz muss gegebenenfalls zusätzlich bedacht werden?",
+        "optionen": [
+          "Schutz vor Schwangerschaft, weil die Pille ausschließlich gegen STI wirkt.",
+          "Schutz vor STI nur während der ersten Einnahmewoche.",
+          "Schutz vor sexuell übertragbaren Infektionen."
+        ],
+        "richtig": [
+          2
+        ],
+        "erklaerung": "Die Pille schützt nicht vor STI.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
+      },
+      {
+        "id": "beziehungen-v5-19",
+        "quelle": {
+          "name": "BIÖG – LIEBESLEBEN",
+          "url": "https://www.liebesleben.de/"
+        },
+        "frage": "Eine Infektion verläuft zunächst symptomlos. Welche Aussage ist richtig?",
+        "optionen": [
+          "Sie wird erst nach sichtbaren Symptomen grundsätzlich übertragbar.",
+          "Sie kann unter Umständen trotzdem übertragen werden.",
+          "Sie ist allein wegen fehlender Symptome medizinisch ausgeschlossen."
+        ],
+        "richtig": [
+          1
+        ],
+        "erklaerung": "Viele Infektionen können auch ohne erkennbare Beschwerden bestehen und übertragbar sein.",
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
+      },
+      {
         "id": "beziehungen-v5-20",
         "quelle": {
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Welche Methode kann eine vermutete STI fachlich abklären?",
+        "frage": "Eine Person hört ein Gerücht über eine angebliche STI bei einem Bekannten. Welche Bewertung ist angemessen?",
         "optionen": [
-          "Vergleich äußerer Merkmale mit Online-Fotos",
-          "Übereinstimmende Berichte im Freundeskreis",
-          "Geeignete medizinische Untersuchung oder Tests"
+          "Ein Gerücht belegt keine Diagnose; medizinische Abklärung betrifft die jeweilige Person.",
+          "Übereinstimmende Gerüchte mehrerer Freunde ersetzen einen Test.",
+          "Ein Gerücht ist ausreichend, wenn es mit einer Vermutung über Symptome verbunden ist."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Eine Diagnose benötigt eine geeignete fachliche Abklärung.",
+        "erklaerung": "Diagnosen erfordern geeignete fachliche Untersuchung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5149,16 +5152,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Ein privates intimes Foto wurde freiwillig an den Partner geschickt. Was gilt für Weitergabe?",
+        "frage": "Ein privates Foto wird innerhalb einer Beziehung versendet. Welche zusätzliche Entscheidung ist vor Veröffentlichung nötig?",
         "optionen": [
-          "Der Empfang beinhaltet keine Zustimmung zur Weiterverbreitung.",
-          "Weitergabe ohne sichtbaren Namen ist automatisch erlaubt.",
-          "Mit dem Empfang entsteht ein Veröffentlichungsrecht."
+          "Nur eine technische Prüfung der Bildauflösung.",
+          "Keine, wenn das Foto ursprünglich freiwillig versendet wurde.",
+          "Eine gesonderte freiwillige Einwilligung der abgebildeten Person."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Die Einwilligung zur privaten Nutzung ist nicht automatisch eine Einwilligung zur Veröffentlichung.",
+        "erklaerung": "Die Einwilligung in private Zusendung umfasst nicht automatisch Veröffentlichung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5168,16 +5171,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Eine Person möchte erst später über eine intime Handlung entscheiden. Was wahrt Freiwilligkeit?",
+        "frage": "Eine Person wird mit Beziehungsabbruch unter Druck gesetzt, einer intimen Handlung zuzustimmen. Was ist daran problematisch?",
         "optionen": [
-          "Eine sofortige Entscheidung verlangen.",
-          "Ohne Druck abwarten und ihre Entscheidung respektieren.",
-          "Eine Gegenleistung für schnelle Zustimmung anbieten."
+          "Die Zustimmung bleibt unabhängig von der Drohung freiwillig, solange sie ausgesprochen wird.",
+          "Die Entscheidungsfreiheit kann durch den Druck beeinträchtigt sein.",
+          "Die Drohung ist unproblematisch, wenn beide bereits länger zusammen sind."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Freiwilligkeit umfasst Ablehnung und Aufschub.",
+        "erklaerung": "Einvernehmlichkeit setzt Freiwilligkeit ohne Druck voraus.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5187,16 +5190,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Ein Partner droht mit Nachteilen, wenn die andere Person Freunde trifft. Was kann das anzeigen?",
+        "frage": "Ein Partner droht, private Informationen preiszugeben, wenn der andere Freunde trifft. Was beschreibt die Situation am ehesten?",
         "optionen": [
-          "Eine einvernehmliche Grenze unabhängig vom Gegenüber",
-          "Eine notwendige Voraussetzung gegenseitigen Vertrauens",
-          "Kontrollierendes und möglicherweise gewaltsames Verhalten"
+          "Kontrollierendes und bedrohliches Verhalten.",
+          "Eine gewöhnliche freiwillige Absprache über gemeinsame Zeit.",
+          "Eine gleichberechtigte Lösung eines Interessenkonflikts."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Drohungen und soziale Isolation können Warnzeichen von Beziehungsgewalt sein.",
+        "erklaerung": "Drohungen und Kontrolle sind keine gleichberechtigte Kommunikation.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5206,16 +5209,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Zwei Internetforen widersprechen sich bei einer persönlichen Gesundheitsfrage. Welche Quelle ist geeignet?",
+        "frage": "Ein Internetforum behauptet, eine bestimmte STI lasse sich anhand eines einzelnen Symptoms erkennen. Was ist richtig?",
         "optionen": [
-          "Qualifizierte Beratung oder Arztpraxis",
-          "Das Forum mit mehr Mitgliedern",
-          "Der Beitrag, der die eigene Vermutung bestätigt"
+          "Ein häufig berichtetes Symptom bestätigt die Diagnose.",
+          "Fehlt das Symptom, ist die Infektion zuverlässig ausgeschlossen.",
+          "Symptome können Hinweise sein, ersetzen aber keine geeignete medizinische Abklärung."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Fachliche Beratung kann den konkreten Fall berücksichtigen.",
+        "erklaerung": "Viele Symptome sind unspezifisch oder fehlen ganz.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5225,19 +5228,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Dein Partner möchte eine Umarmung nicht. Was ist angemessen?",
+        "frage": "Dein Partner möchte gerade keine Umarmung. Welche Antwort respektiert diese Entscheidung?",
         "optionen": [
-          "Die Grenze respektieren.",
-          "Die Umarmung erzwingen.",
-          "Das Nein als Beleidigung behandeln."
+          "Wir haben uns lange nicht gesehen, deshalb solltest du trotzdem zustimmen.",
+          "In Ordnung, sag mir gern, wenn du später Nähe möchtest.",
+          "Erkläre zuerst, warum du keine Umarmung möchtest, dann entscheide ich."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Die Grenze respektieren.",
+        "erklaerung": "Körperliche Grenzen sind ohne Rechtfertigungsdruck zu akzeptieren.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v5-26",
@@ -5245,19 +5247,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Eine Person sagt zunächst Ja und später Nein. Was gilt dann?",
+        "frage": "Zwei Personen haben einer Handlung zugestimmt. Eine sagt plötzlich, sie möchte aufhören. Welche Handlung ist erforderlich?",
         "optionen": [
-          "Die Handlung muss beendet werden.",
-          "Die frühere Zustimmung gilt unverändert weiter.",
-          "Die Person muss ihre Änderung begründen."
+          "Sofort aufhören und die Entscheidung respektieren.",
+          "Erst nach einem zweiten ausdrücklichen Nein aufhören.",
+          "Die Handlung bis zu einer vorher vereinbarten Zeit fortsetzen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Die Handlung muss beendet werden.",
+        "erklaerung": "Zustimmung kann jederzeit widerrufen werden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v5-27",
@@ -5265,19 +5266,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Was ist beim Kauf von Kondomen sinnvoll?",
+        "frage": "Beim Kauf eines Kondoms stehen verschiedene Größen und Haltbarkeitsdaten zur Auswahl. Was ist für die sichere Anwendung wichtig?",
         "optionen": [
-          "Passende Größe, Haltbarkeit und unbeschädigte Verpackung beachten.",
-          "Nur die Farbe prüfen.",
-          "Beschädigte Verpackungen grundsätzlich verwenden."
+          "Nur die größte verfügbare Größe, damit es nicht reißt.",
+          "Nur das Material, unabhängig von Verpackung und Haltbarkeit.",
+          "Passende Größe, intakte Verpackung und gültiges Haltbarkeitsdatum."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Passende Größe, Haltbarkeit und unbeschädigte Verpackung beachten.",
+        "erklaerung": "Passform und unbeschädigte, haltbare Produkte sind wichtig.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v5-28",
@@ -5304,19 +5304,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Warum sollte man ein privates Gespräch über Verhütung vor sexuellen Handlungen führen?",
+        "frage": "Ein Paar möchte Verhütung besprechen. Warum ist ein Gespräch vor sexuellen Handlungen hilfreich?",
         "optionen": [
-          "Damit Schutz und Wünsche gemeinsam besprochen werden können.",
-          "Damit eine Person alle Entscheidungen allein trifft.",
-          "Damit spätere Zustimmung überflüssig wird."
+          "Eine vorherige Absprache ersetzt alle späteren Zustimmungsfragen.",
+          "Die Person mit mehr Erfahrung kann dadurch allein entscheiden.",
+          "Schutzmaßnahmen, Wünsche und Grenzen können ohne unmittelbaren Handlungsdruck geklärt werden."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Damit Schutz und Wünsche gemeinsam besprochen werden können.",
+        "erklaerung": "Vorbereitung erleichtert gemeinsame Entscheidungen, ersetzt aber keine aktuelle Einwilligung.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v5-30",
@@ -5324,19 +5323,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Was kennzeichnet eine freiwillige Entscheidung in einer Beziehung?",
+        "frage": "Eine Person kann ohne Nachteile Nein sagen und ihre Entscheidung später ändern. Welches Merkmal ist hier besonders erfüllt?",
         "optionen": [
-          "Sie kann ohne Druck getroffen und geändert werden.",
-          "Sie ist nur gültig, wenn der Partner sie erzwingt.",
-          "Sie muss immer durch ein Geschenk erkauft werden."
+          "Rechtliche Unwiderruflichkeit der Entscheidung.",
+          "Freiwilligkeit der Entscheidung.",
+          "Zustimmung zu sämtlichen zukünftigen Handlungen."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Sie kann ohne Druck getroffen und geändert werden.",
+        "erklaerung": "Freiwillige Entscheidungen können geändert oder zurückgenommen werden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "beziehungen-v5-31",
@@ -5363,19 +5361,18 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Wie kannst du auf eine vertrauliche Mitteilung über Grenzverletzungen reagieren?",
+        "frage": "Eine Freundin erzählt vertraulich von einer Grenzverletzung und möchte zunächst nur reden. Wie reagierst du angemessen?",
         "optionen": [
-          "Zuhören, ernst nehmen und passende Hilfe anbieten.",
-          "Die Person zur öffentlichen Bekanntgabe drängen.",
-          "Die Verantwortung der betroffenen Person zuschreiben."
+          "Ohne Rücksprache alle Einzelheiten veröffentlichen.",
+          "Zuhören, ernst nehmen, nach gewünschter Hilfe fragen und bei akuter Gefahr Schutz organisieren.",
+          "Sie zur sofortigen Konfrontation mit der anderen Person drängen."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Zuhören, ernst nehmen und passende Hilfe anbieten.",
+        "erklaerung": "Unterstützung soll Sicherheit und Selbstbestimmung berücksichtigen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       }
     ]
   },
