@@ -1,4 +1,4 @@
-/* Prüfstand – überprüfte Fallfragen und plausible Antwortalternativen. */
+/* Prüfstand – überarbeitete Fallfragen und plausible Antwortalternativen. */
 window.PS_TOPICS = [
   {
     "id": "erste-hilfe",
@@ -3656,7 +3656,7 @@ window.PS_TOPICS = [
         },
         "frage": "Eine Nachrichtenseite veröffentlicht einen Artikel mit Impressum und Autorennamen. Welche zusätzliche Prüfung bleibt nötig?",
         "optionen": [
-          "Ob die Schriftart mit anderen seriösen Seiten übereinstimmt.",
+          "Ob die angegebenen Autorennamen auch auf anderen Artikeln der Seite erscheinen.",
           "Ob der Artikel auch ohne Quellenangaben öffentlich erreichbar ist.",
           "Ob die Behauptungen durch nachvollziehbare Belege gestützt werden."
         ],
@@ -4331,7 +4331,7 @@ window.PS_TOPICS = [
         "optionen": [
           "Die Erkrankung muss an leistungsfähigen Tagen vollständig verschwunden sein.",
           "Die Leistungsfähigkeit kann im Verlauf schwanken.",
-          "Wechselnde Leistungsfähigkeit beweist absichtliches Verhalten."
+          "Wechselnde Leistungsfähigkeit schließt anhaltende psychische Beschwerden aus."
         ],
         "richtig": [
           1
@@ -8342,7 +8342,7 @@ window.PS_TOPICS = [
         "optionen": [
           "Austretende Flüssigkeit kann darunterliegende Lebensmittel verunreinigen.",
           "Kalte Luft kann nur von oben nach unten zirkulieren, wenn Geflügel offen ist.",
-          "Die Gefahr hängt ausschließlich von der Verpackungsfarbe ab."
+          "Die Kühlung verhindert unabhängig von der Verpackung jede Keimübertragung."
         ],
         "richtig": [
           0
@@ -8494,16 +8494,16 @@ window.PS_TOPICS = [
       },
       {
         "id": "brandschutz-v3-3",
-        "frage": "In einem Zimmer entwickelt sich ein Brand rasch weiter. Der Fluchtweg ist noch frei. Welche Reihenfolge ist angemessen?",
+        "frage": "Ein Brand hat sich bereits auf mehrere Gegenstände ausgebreitet. Welche Priorität ist richtig?",
         "optionen": [
-          "Zuerst wichtige Unterlagen sammeln, dann die Ausbreitung prüfen.",
-          "Zunächst einen längeren Löschversuch durchführen und erst danach andere informieren.",
-          "Gefährdete warnen, sich über einen sicheren Weg in Sicherheit bringen und 112 alarmieren."
+          "Menschen warnen, sicheren Rückzug ermöglichen und Feuerwehr alarmieren.",
+          "Zunächst tragbare Wertgegenstände aus dem Brandbereich holen.",
+          "Erst die Brandursache vollständig feststellen, bevor Hilfe gerufen wird."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Menschenrettung und Eigenschutz haben Vorrang; Alarmierung darf nicht unnötig verzögert werden.",
+        "erklaerung": "Bei einem größeren Brand gehen Menschenleben, Eigenschutz und ein rechtzeitiger Notruf vor.",
         "quelle": {
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
@@ -8513,7 +8513,7 @@ window.PS_TOPICS = [
       },
       {
         "id": "brandschutz-v3-4",
-        "frage": "Du bemerkst Rauch und Flammen in einer Wohnung, Personen könnten gefährdet sein. Welche Rufnummer ist für Feuerwehr und Rettungsdienst zuständig?",
+        "frage": "In einer Küche hat sich ein Brand entwickelt, der sich nicht sicher löschen lässt. Welche Rufnummer erreichst du für die Feuerwehr in Deutschland?",
         "optionen": [
           "110",
           "112",
@@ -8532,16 +8532,16 @@ window.PS_TOPICS = [
       },
       {
         "id": "brandschutz-v3-5",
-        "frage": "Du verlässt einen brennenden Raum über einen freien Fluchtweg. Was kann die Rauchausbreitung verlangsamen, sofern es gefahrlos möglich ist?",
+        "frage": "Du verlässt einen Brandraum über einen noch sicheren Fluchtweg. Was tust du mit der Tür, wenn dies gefahrlos möglich ist?",
         "optionen": [
-          "Die Tür hinter dir schließen, ohne sie abzuschließen.",
-          "Die Tür offen lassen, damit der Rauch leichter ins Treppenhaus abziehen kann.",
-          "Die Tür abschließen und den Schlüssel mitnehmen."
+          "Offen stehen lassen, damit der Rauch leichter in den Flur entweicht.",
+          "Erst abschließen und den Schlüssel an einem anderen Ort verwahren.",
+          "Hinter dir schließen, ohne sie abzuschließen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Geschlossene Türen können Rauch und Feuer vorübergehend zurückhalten und sollen Rettung nicht behindern.",
+        "erklaerung": "Eine geschlossene Tür kann Rauch- und Feuerausbreitung verlangsamen.",
         "quelle": {
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
@@ -8551,16 +8551,16 @@ window.PS_TOPICS = [
       },
       {
         "id": "brandschutz-v3-6",
-        "frage": "Du versuchst einen kleinen Entstehungsbrand zu löschen. Der Rauch nimmt zu und dein Rückweg könnte gefährdet werden. Was ist jetzt richtig?",
+        "frage": "Bei einem kleinen Entstehungsbrand wird der Raum zunehmend verraucht. Wann ist ein eigener Löschversuch abzubrechen?",
         "optionen": [
-          "Den Löschversuch fortsetzen, solange das Löschmittel noch ausreicht.",
-          "Erst abbrechen, wenn die Flammen den Rückweg tatsächlich versperren.",
-          "Löschversuch abbrechen, sicheren Bereich aufsuchen und Feuerwehr alarmieren."
+          "Sobald ein sicherer Rückzugsweg oder die eigene Sicherheit nicht gewährleistet ist.",
+          "Erst wenn der Feuerlöscher vollständig leer ist.",
+          "Erst wenn die Flammen den nächsten Raum erreicht haben."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Ein Löschversuch darf den Eigenschutz nicht gefährden.",
+        "erklaerung": "Eigenschutz hat Vorrang. Bei zunehmender Gefahr zurückziehen und Hilfe alarmieren.",
         "quelle": {
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
@@ -9068,16 +9068,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Ein Rauchmelder weckt dich nachts, aus dem Flur riecht es verbrannt. Wie reagierst du?",
+        "frage": "Ein Rauchwarnmelder löst nachts aus. Du bemerkst Rauch im Flur. Welche Priorität ist richtig?",
         "optionen": [
-          "Melder abstellen und erst nach vollständiger Identifizierung des Brandherds reagieren.",
-          "Zunächst alle Zimmer öffnen, auch wenn Rauch in die Wohnung eindringen könnte.",
-          "Lage aus sicherer Position beurteilen, andere warnen und bei Brandgefahr 112 alarmieren; rauchfreie Fluchtwege nutzen."
+          "Zunächst sämtliche Räume nach der Brandursache absuchen.",
+          "Sichere Fluchtmöglichkeit prüfen, bei Gefahr warnen und 112 rufen, ohne in dichten Rauch zu gehen.",
+          "Den Alarm quittieren und zunächst abwarten, ob er erneut auslöst."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Eine rasche sichere Reaktion ist wichtig; verrauchte Bereiche meiden.",
+        "erklaerung": "Ein Alarm muss ernst genommen werden. Dichten Brandrauch nicht durchqueren; sicher bleiben und Hilfe alarmieren.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9106,16 +9106,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Eine brennende Kerze steht unmittelbar neben Papierdekoration. Warum ist der Abstand entscheidend?",
+        "frage": "Neben einer brennenden Kerze steht ein Vorhang, der sich bei Luftzug bewegen kann. Welche Gefahr ist entscheidend?",
         "optionen": [
-          "Papier kann nur bei vollständigem Eintauchen in flüssiges Wachs brennen.",
-          "Dekoration ist erst gefährlich, wenn die Kerze fast abgebrannt ist.",
-          "Strahlungswärme oder direkter Flammenkontakt können die Dekoration entzünden."
+          "Der Vorhang kann nur bei direktem Kontakt mit flüssigem Wachs brennen.",
+          "Ein ausreichender Abstand bei geschlossenem Fenster schließt jede Gefahr bei späterem Luftzug aus.",
+          "Der Vorhang kann durch Bewegung oder Wärmeeinwirkung entzündet werden."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Brennbare Materialien können sich durch Hitze oder Flammen entzünden.",
+        "erklaerung": "Offene Flammen brauchen ausreichend Abstand zu brennbaren Gegenständen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9144,16 +9144,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Bei einer Mehrfachsteckdose ist das Gehäuse beschädigt und ein Metallteil sichtbar. Was ist angemessen?",
+        "frage": "An einem Elektrogerät ist die Kabelisolierung sichtbar beschädigt. Welche Entscheidung ist sicher?",
         "optionen": [
-          "Die Steckdose weiterverwenden, wenn nur Geräte mit geringer Leistung angeschlossen sind.",
-          "Das beschädigte Gehäuse im angeschlossenen Zustand zusammendrücken.",
-          "Nicht weiter benutzen, nur gefahrlos vom Strom trennen und ersetzen oder prüfen lassen."
+          "Gerät nicht weiter benutzen und fachgerecht prüfen oder ersetzen lassen.",
+          "Mit verringerter Leistung weiterverwenden, wenn keine Sicherung auslöst.",
+          "Die beschädigte Stelle bei laufendem Betrieb provisorisch abdecken."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Beschädigte elektrische Betriebsmittel bergen Stromschlag- und Brandgefahr.",
+        "erklaerung": "Beschädigte Isolierung kann Stromschläge und Brände verursachen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9182,16 +9182,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Du bist aus einem brennenden Gebäude geflohen, möchtest aber einen Haustürschlüssel holen. Warum solltest du nicht zurückgehen?",
+        "frage": "Du hast ein brennendes Gebäude sicher verlassen, vermisst aber dein Handy. Weshalb darfst du nicht zurückkehren?",
         "optionen": [
-          "Nur sichtbare Flammen wären ein Grund, den Rückweg zu vermeiden.",
-          "Ein kurzer Aufenthalt ist sicher, wenn du die Wohnung gut kennst.",
-          "Rauch und Brandentwicklung können sich inzwischen verändert haben; Rettungskräfte übernehmen weitere Maßnahmen."
+          "Ein Rückweg ist nur dann gefährlich, wenn du bereits Flammen siehst.",
+          "Rauch und Feuer können sich inzwischen unbemerkt ausgebreitet haben.",
+          "Die Gefahr besteht nur im Stockwerk, in dem das Feuer entstanden ist."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Gefahren können sich rasch ändern und auch ohne sichtbare Flammen lebensbedrohlich sein.",
+        "erklaerung": "Ein vermeintlich freier Weg kann schnell lebensgefährlich werden. Die Rettungskräfte übernehmen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9201,16 +9201,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Du siehst aus sicherer Entfernung Rauch aus einem Gebäude und kannst die Ursache nicht eindeutig erkennen. Was ist sinnvoll?",
+        "frage": "Du bemerkst starke Rauchentwicklung und kannst die Brandlage nicht sicher beurteilen. Was hat Vorrang?",
         "optionen": [
-          "Erst in das Gebäude gehen, um den Brandverdacht sicher zu bestätigen.",
-          "Bei begründetem Brandverdacht 112 informieren und Beobachtungen aus sicherer Position schildern.",
-          "Nur dann Hilfe holen, wenn bereits Flammen aus einem Fenster schlagen."
+          "Eine genaue Erkundung des Brandortes vor dem Notruf.",
+          "Ein Löschversuch unabhängig von Rauchentwicklung und Rückzugsweg.",
+          "Eigenschutz, sicherer Rückzug und Alarmierung der Feuerwehr."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Ein begründeter Brandverdacht rechtfertigt Alarmierung ohne eigene Gefährdung.",
+        "erklaerung": "Unübersichtliche Brandlagen dürfen nicht auf Kosten der eigenen Sicherheit erkundet werden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       }
@@ -9224,16 +9224,16 @@ window.PS_TOPICS = [
     "fragen": [
       {
         "id": "sozial-v3-1",
-        "frage": "Eine Person wird vor einer Gruppe wiederholt abgewertet. Du kannst sie gefahrlos ansprechen. Welche Unterstützung ist sinnvoll?",
+        "frage": "Eine Person wird vor einer Gruppe abgewertet. Sie möchte die Situation verlassen. Was ist angemessen?",
         "optionen": [
-          "Die Situation ohne Rücksprache öffentlich filmen und verbreiten.",
-          "Die Person zum sofortigen Gegenangriff auffordern.",
-          "Ihr Unterstützung anbieten und bei Bedarf weitere Hilfe einbeziehen."
+          "Ihre Entscheidung respektieren und sichere Unterstützung anbieten.",
+          "Sie zunächst zur öffentlichen Aussprache mit der Gruppe bewegen.",
+          "Ohne Rücksprache stellvertretend eine Erklärung für sie abgeben."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Unterstützung sollte die betroffene Person stärken und keine weitere Gefahr schaffen.",
+        "erklaerung": "Unterstützung sollte Selbstbestimmung und Eigenschutz berücksichtigen.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
@@ -9262,16 +9262,16 @@ window.PS_TOPICS = [
       },
       {
         "id": "sozial-v3-3",
-        "frage": "Jemand erzählt dir von einem Problem, für das du bereits eine Lösung vermutest. Was zeigt aktives Zuhören?",
+        "frage": "Jemand erzählt dir von einem Problem. Du glaubst, die Lösung zu kennen. Welche Gesprächsreaktion zeigt Aufmerksamkeit?",
         "optionen": [
-          "Den vermuteten Lösungsvorschlag sofort erläutern und anschließend nach Details fragen.",
-          "Die Schilderung durch eigene ähnliche Erlebnisse ersetzen.",
-          "Zunächst ausreden lassen, Verständnis durch Nachfragen überprüfen und erst dann Rat anbieten."
+          "Den nächsten Satz unterbrechen, um die Lösung sofort mitzuteilen.",
+          "Ausreden lassen, Verständnis überprüfen und erst dann gegebenenfalls Rat anbieten.",
+          "Das Gespräch direkt auf ein eigenes ähnliches Erlebnis lenken."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Aktives Zuhören stellt das Erleben der anderen Person in den Mittelpunkt.",
+        "erklaerung": "Aktives Zuhören stellt das Anliegen des Gegenübers in den Mittelpunkt.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
@@ -9300,16 +9300,16 @@ window.PS_TOPICS = [
       },
       {
         "id": "sozial-v3-5",
-        "frage": "Du beobachtest eine gefährliche Auseinandersetzung. Welche Handlung ist ein Beispiel für Zivilcourage mit Eigenschutz?",
+        "frage": "Welche Handlung entspricht verantwortungsvoller Zivilcourage am wenigsten?",
         "optionen": [
-          "Ohne Lagebeurteilung allein körperlich eingreifen.",
-          "Sich selbst in die gefährliche Situation begeben, um die eigene Entschlossenheit zu zeigen.",
-          "Aus sicherer Position Hilfe organisieren und gezielt Umstehende ansprechen."
+          "Aus sicherer Entfernung gezielt Hilfe organisieren.",
+          "Eine bedrohte Person bei einer sicheren Rückzugsmöglichkeit unterstützen.",
+          "Ohne Lageeinschätzung unmittelbar in eine gefährliche Auseinandersetzung eingreifen."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Zivilcourage bedeutet verantwortliches Handeln, nicht unnötige Selbstgefährdung.",
+        "erklaerung": "Zivilcourage verlangt keine unüberlegte Selbstgefährdung.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
@@ -9319,16 +9319,16 @@ window.PS_TOPICS = [
       },
       {
         "id": "sozial-v3-6",
-        "frage": "Bei einem Übergriff stehen mehrere Menschen untätig daneben. Wie kannst du aus sicherer Entfernung Hilfe organisieren?",
+        "frage": "Du beobachtest einen Übergriff, kannst aber nicht sicher eingreifen. Wie kannst du wirksam helfen?",
         "optionen": [
-          "Ungezielt in die Menge rufen und davon ausgehen, dass bereits jemand angerufen hat.",
-          "Eine bestimmte Person um einen Notruf bitten und die Lage sachlich melden.",
-          "Die Umstehenden zur direkten körperlichen Konfrontation auffordern."
+          "Eine bestimmte Person um Unterstützung bitten und bei akuter Gefahr die Polizei alarmieren.",
+          "Den Beteiligten zunächst aus unmittelbarer Nähe die eigene Meinung erklären.",
+          "Erst eine Gruppe bilden und gemeinsam entscheiden, ob ein Notruf nötig ist."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Konkrete Aufträge und Eigenschutz verbessern die Hilfe.",
+        "erklaerung": "Gezielte Hilfe aus sicherer Position kann wirksam sein.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
@@ -9855,16 +9855,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine Gesprächspartnerin widerspricht deiner Aussage mit einem nachvollziehbaren Beispiel. Wie reagierst du konstruktiv?",
+        "frage": "Ein Gesprächspartner widerspricht deiner Einschätzung. Wie lässt sich ein sachlicher Austausch fortsetzen?",
         "optionen": [
-          "Nach ihrem Argument fragen, die eigene Sicht prüfen und sachlich erklären.",
-          "Den Widerspruch als persönlichen Angriff behandeln und das Gespräch beenden.",
-          "Das Beispiel akzeptieren, ohne die unterschiedlichen Aussagen zu klären."
+          "Die eigene Begründung wiederholen, bis er zustimmt.",
+          "Seine Begründung erfragen und die eigene Sicht ohne persönliche Abwertung erläutern.",
+          "Die weitere Aussprache von seiner Zustimmung abhängig machen."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Ein sachlicher Austausch kann verschiedene Sichtweisen und Erkenntnisse berücksichtigen.",
+        "erklaerung": "Konstruktiver Austausch ermöglicht unterschiedliche Sichtweisen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9893,16 +9893,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Welche Formulierung verbindet eine eigene Wahrnehmung mit einem konkreten Bedürfnis?",
+        "frage": "Welche Ich-Botschaft beschreibt die konkrete Wirkung einer Unterbrechung?",
         "optionen": [
-          "Ich verliere beim Unterbrechen den Faden und möchte den Satz beenden.",
-          "Ich finde, dass du absichtlich jedes Gespräch störst.",
-          "Ich fühle mich schlecht, weil du ein respektloser Mensch bist."
+          "Ich finde, dass du einfach unfähig bist zuzuhören.",
+          "Ich fühle, dass du immer absichtlich respektlos bist.",
+          "Ich verliere den Faden, wenn ich unterbrochen werde, und möchte ausreden."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Eine Ich-Botschaft vermeidet pauschale Bewertungen der anderen Person.",
+        "erklaerung": "Eine Ich-Botschaft beschreibt eigene Wahrnehmung, Wirkung und Bedürfnis.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9912,16 +9912,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine Gruppe hat bereits entschieden, ohne eine betroffene Person einzubeziehen. Welche Reaktion ist fair?",
+        "frage": "Eine Gruppenentscheidung wurde getroffen, bevor ein Mitglied seine Meinung äußern konnte. Was ist fair?",
         "optionen": [
-          "Ihr die Entscheidung erklären, ohne weitere Stellungnahme zuzulassen.",
-          "Die Entscheidung allein ihr überlassen, unabhängig von den übrigen Beteiligten.",
-          "Die betroffene Person anhören und prüfen, ob die Entscheidung angepasst werden muss."
+          "Die Entscheidung bei Bedarf erneut beraten und seine Sicht berücksichtigen.",
+          "Die bereits getroffene Entscheidung grundsätzlich als unveränderlich behandeln.",
+          "Die Meinung des Mitglieds anhand früherer Aussagen selbst ergänzen."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Beteiligung bedeutet, relevante Perspektiven angemessen zu berücksichtigen.",
+        "erklaerung": "Faire Beteiligung ermöglicht, eigene Interessen einzubringen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9969,16 +9969,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Nach einem Streit habt ihr euch über Gefühle ausgesprochen. Warum ist eine konkrete Vereinbarung für die Zukunft zusätzlich sinnvoll?",
+        "frage": "Zwei Personen haben ihren Streit geklärt. Weshalb kann eine konkrete gemeinsame Vereinbarung helfen?",
         "optionen": [
-          "Sie macht Erwartungen und mögliche Verhaltensänderungen überprüfbar.",
-          "Sie garantiert, dass nie wieder unterschiedliche Interessen entstehen.",
-          "Sie macht spätere Gespräche über veränderte Bedürfnisse unnötig."
+          "Sie garantiert, dass jede künftige Meinungsverschiedenheit ausbleibt.",
+          "Sie macht Erwartungen und mögliche nächste Schritte nachvollziehbar.",
+          "Sie ersetzt die Möglichkeit, später erneut über Bedürfnisse zu sprechen."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Konkrete Absprachen erleichtern Orientierung, sind aber bei Bedarf anzupassen.",
+        "erklaerung": "Vereinbarungen können Orientierung geben, ohne weitere Kommunikation überflüssig zu machen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       }
@@ -10011,16 +10011,16 @@ window.PS_TOPICS = [
       },
       {
         "id": "paedagogik-v3-2",
-        "frage": "Ein Kind möchte selbstständig ein altersgerechtes Puzzle lösen und probiert verschiedene Teile aus. Wie unterstützt du es?",
+        "frage": "Ein Kind möchte eine neue Aufgabe selbst ausprobieren, die innerhalb eines sicheren Rahmens liegt. Welche Unterstützung ist entwicklungsfördernd?",
         "optionen": [
-          "Alle Teile sofort an die richtige Position legen, damit das Kind das fertige Bild sieht.",
-          "Das Kind ausschließlich durch eine feste Schritt-für-Schritt-Anweisung führen.",
-          "Zeit zum Erproben geben und bei Bedarf einen kleinen Hinweis anbieten."
+          "Jeden Arbeitsschritt vorgeben, bevor das Kind selbst handeln darf.",
+          "Die Aufgabe sofort übernehmen, damit das Ergebnis möglichst fehlerfrei ist.",
+          "Material zugänglich machen, Zeit geben und Hilfe am Bedarf ausrichten."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Eigene Lösungsversuche fördern Selbstwirksamkeit und Problemlösen.",
+        "erklaerung": "Eigenständige Erfahrungen fördern Lernen; Unterstützung soll sich am Bedarf orientieren.",
         "quelle": {
           "name": "BIÖG – Entwicklung begleiten",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/entwicklungsfoerderung/"
@@ -10030,16 +10030,16 @@ window.PS_TOPICS = [
       },
       {
         "id": "paedagogik-v3-3",
-        "frage": "Zwei Kinder verhandeln im gemeinsamen Rollenspiel, wer welche Figur spielt. Welche Lerngelegenheit entsteht besonders?",
+        "frage": "Kinder verhandeln im gemeinsamen Rollenspiel, wer welche Rolle übernimmt. Welche Kompetenz wird dabei besonders sichtbar?",
         "optionen": [
-          "Ausschließlich das Training feinmotorischer Fähigkeiten.",
-          "Soziale Aushandlung, Perspektivübernahme und Kommunikation.",
-          "Nur das Einüben einer von Erwachsenen vorgegebenen Lösung."
+          "Soziale Aushandlung und Perspektivübernahme",
+          "Ausschließlich Auge-Hand-Koordination",
+          "Ausschließlich mathematisches Mengenverständnis"
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Gemeinsames Spiel schafft vielfältige soziale Lernerfahrungen.",
+        "erklaerung": "Gemeinsames Spiel ermöglicht soziale Lernerfahrungen.",
         "quelle": {
           "name": "BIÖG – Soziale Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/soziale-entwicklung/"
@@ -10049,16 +10049,16 @@ window.PS_TOPICS = [
       },
       {
         "id": "paedagogik-v3-4",
-        "frage": "Ein Kind fragt wiederholt, warum ein Gegenstand im Wasser schwimmt. Welche Begleitung fördert seine Neugier?",
+        "frage": "Ein Kind fragt wiederholt, wie ein Alltagsgegenstand funktioniert. Welche Reaktion greift seine Neugier pädagogisch auf?",
         "optionen": [
-          "Mit dem Kind Vermutungen sammeln und gefahrloses Ausprobieren ermöglichen.",
-          "Nur die fertige Antwort nennen und weitere Fragen beenden.",
-          "Die Frage erst behandeln, wenn das Kind die physikalischen Begriffe auswendig kennt."
+          "Nur die richtige Antwort nennen und weitere Fragen beenden.",
+          "Gemeinsam eine sichere Erkundungsmöglichkeit anbieten und eigene Fragen zulassen.",
+          "Die Frage ausschließlich auf ein späteres festes Lernangebot verschieben."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Neugier kann Ausgangspunkt für selbstständiges Entdecken und Lernen sein.",
+        "erklaerung": "Neugier kann selbstinitiierte Lernprozesse unterstützen.",
         "quelle": {
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/entwicklungsgrundlagen/"
@@ -10087,16 +10087,16 @@ window.PS_TOPICS = [
       },
       {
         "id": "paedagogik-v3-6",
-        "frage": "Ein Kind zeigt beim Basteln weniger Ausdauer als Gleichaltrige, bei Konstruktionsspielen aber viel Konzentration. Was ist angemessen?",
+        "frage": "Ein Kind benötigt beim Basteln mehr Zeit als gleichaltrige Kinder. Welche Bewertung ist angemessen?",
         "optionen": [
-          "Unterschiedliche Situationen und Interessen beobachten, bevor Schlüsse zum Entwicklungsstand gezogen werden.",
-          "Die Bastelbeobachtung als alleinigen Maßstab der Konzentrationsfähigkeit verwenden.",
-          "Die Unterschiede als Beweis für einen allgemeinen Entwicklungsrückstand bewerten."
+          "Allein aus der Bearbeitungsdauer eine Entwicklungsverzögerung ableiten.",
+          "Die durchschnittliche Bearbeitungszeit als einziges Förderziel festlegen.",
+          "Entwicklungsverläufe und verschiedene Beobachtungssituationen berücksichtigen."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Entwicklung und Verhalten können situationsabhängig sein.",
+        "erklaerung": "Entwicklung verläuft individuell; eine einzelne Beobachtung genügt nicht.",
         "quelle": {
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/entwicklungsgrundlagen/"
@@ -10604,16 +10604,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Beim selbstständigen Eingießen verschüttet ein Kind Wasser. Welche Reaktion unterstützt Lernen?",
+        "frage": "Ein Kind verschüttet beim selbstständigen Einschenken Wasser. Wie unterstützt du es, ohne ihm die Aufgabe abzunehmen?",
         "optionen": [
-          "Ruhig beim Aufwischen begleiten und einen weiteren sicheren Versuch ermöglichen.",
-          "Das Eingießen dauerhaft übernehmen, damit kein Wasser mehr verschüttet wird.",
-          "Den Versuch als Fehlverhalten bewerten und andere Kinder zum Vergleich heranziehen."
+          "Beim Aufwischen begleiten, gegebenenfalls Material anpassen und einen neuen Versuch ermöglichen.",
+          "Das Wasser selbst aufwischen und künftig grundsätzlich einschenken.",
+          "Das Kind zunächst von weiteren Versuchen ausschließen, bis es die Bewegung sicher beherrscht."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Fehler können Lerngelegenheiten sein; angemessene Hilfe fördert Selbstständigkeit.",
+        "erklaerung": "Fehler können Lerngelegenheiten sein. Bedarfsgerechte Unterstützung stärkt Selbstständigkeit.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10642,16 +10642,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Bei einer Eingewöhnung begleitet eine vertraute Person das Kind zunächst in die Einrichtung. Welche Funktion hat dies?",
+        "frage": "Ein Kind erlebt beim Beginn der Kita einen Übergang in eine neue Umgebung. Welchen Nutzen kann die Begleitung durch vertraute Bezugspersonen haben?",
         "optionen": [
-          "Sie kann Sicherheit bieten, während neue Beziehungen und Routinen aufgebaut werden.",
-          "Sie ersetzt den Aufbau einer Beziehung zur pädagogischen Fachkraft.",
-          "Sie garantiert, dass das Kind den Übergang ohne Belastung erlebt."
+          "Die Bindung zur neuen Fachkraft ohne eigene Kontaktaufnahme ersetzen.",
+          "Sicherheit vermitteln und den schrittweisen Beziehungsaufbau erleichtern.",
+          "Sicherstellen, dass das Kind nie Trennungsgefühle erlebt."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Vertraute Beziehungen können Übergänge erleichtern.",
+        "erklaerung": "Eingewöhnung kann Übergänge unterstützen, ohne Belastungen vollständig auszuschließen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10661,16 +10661,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Ein Kind weiß nicht, wie es eine Bastelaufgabe beginnen soll. Welche Hilfe ist bedarfsgerecht?",
+        "frage": "Ein Kind kann eine Bastelaufgabe noch nicht beginnen, möchte den Rest aber selbst schaffen. Welche Hilfe passt?",
         "optionen": [
-          "Die gesamte Aufgabe nach eigener Vorstellung fertigstellen.",
-          "Das Kind zur bloßen Wiederholung einer vollständigen Vorlage verpflichten.",
-          "Einen möglichen ersten Schritt zeigen und Raum für eigene Entscheidungen lassen."
+          "Den gesamten Ablauf vollständig vormachen und anschließend selbst ausführen.",
+          "Die Aufgabe erst wieder anbieten, wenn das Kind sie ohne Hilfe beherrscht.",
+          "Einen ersten Schritt gemeinsam klären und den weiteren Versuch selbst ermöglichen."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Unterstützung soll Handlungsfähigkeit ermöglichen, nicht die Aufgabe übernehmen.",
+        "erklaerung": "Passende Unterstützung setzt am konkreten Bedarf an und lässt Eigenaktivität zu.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10718,16 +10718,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Welche Frage regt ein Kind an, über seinen eigenen Lösungsweg nachzudenken?",
+        "frage": "Ein Kind zeigt dir ein selbst gebautes Haus. Welche Frage regt seine Reflexion wertschätzend an?",
         "optionen": [
-          "Wie hast du herausgefunden, dass dieser Baustein passt?",
-          "Warum hast du es nicht genauso gemacht wie ich?",
-          "War das Ergebnis richtig oder falsch, ohne dass du es erklärst?"
+          "Wie hast du entschieden, welche Steine du verwendest?",
+          "Warum hast du das Haus nicht wie die anderen Kinder gebaut?",
+          "Findest du nicht, dass die Fachkraft es besser hätte bauen können?"
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Offene Fragen können Reflexion und sprachliche Darstellung fördern.",
+        "erklaerung": "Offene Fragen interessieren sich für den eigenen Lernprozess des Kindes.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10737,16 +10737,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Eine Fachkraft prüft Spielmaterial vor einem Angebot für Kinder unterschiedlichen Alters. Welcher Grund ist besonders relevant?",
+        "frage": "Eine Kita bietet Bausteine mit sehr kleinen Einzelteilen an. Welche Abwägung ist nötig?",
         "optionen": [
-          "Die Prüfung dient ausschließlich der einheitlichen optischen Gestaltung.",
-          "Sicherheitsanforderungen sind bei als Spielzeug verkauftem Material unabhängig vom Alter identisch.",
-          "Materialzustand und mögliche Gefährdungen hängen auch vom Entwicklungsstand ab."
+          "Nur das vom Hersteller angegebene Alter berücksichtigen, unabhängig von der Gruppe.",
+          "Alter, Entwicklungsstand, Verschluckungsgefahr und erforderliche Aufsicht berücksichtigen.",
+          "Nur prüfen, ob ältere Kinder bereits sicher damit gespielt haben."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Kleine Teile, Beschädigungen und Nutzungsmöglichkeiten können unterschiedliche Risiken bergen.",
+        "erklaerung": "Materialauswahl muss zu Entwicklungsstand und konkreten Sicherheitsbedingungen passen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       }
@@ -10779,16 +10779,16 @@ window.PS_TOPICS = [
       },
       {
         "id": "selbstschutz-v3-2",
-        "frage": "Du beobachtest eine akute Bedrohung durch eine Straftat, es ist noch keine medizinische Versorgung erforderlich. Welche Nummer ist für die Polizei richtig?",
+        "frage": "Du bist in Deutschland Zeuge einer akuten Bedrohung durch eine Straftat und befindest dich in Sicherheit. Welche Nummer erreichst du für die Polizei?",
         "optionen": [
           "112",
-          "110",
-          "116117"
+          "116117",
+          "110"
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "110 ist der Polizeinotruf in Deutschland; 112 ist für Feuerwehr und Rettungsdienst.",
+        "erklaerung": "110 erreicht den Polizeinotruf; bei medizinischen Notfällen ist 112 zuständig.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
@@ -10817,16 +10817,16 @@ window.PS_TOPICS = [
       },
       {
         "id": "selbstschutz-v3-4",
-        "frage": "Nach einem Übergriff fragt die Polizei nach dem genauen Ablauf. Welche Angaben sind für deine Zeugenaussage am wichtigsten?",
+        "frage": "Du hast bei einem Übergriff nur einen Teil des Ablaufs gesehen. Wie schilderst du dies als Zeuge?",
         "optionen": [
-          "Eine möglichst vollständige Geschichte einschließlich angenommener Motive.",
-          "Eigene Beobachtungen mit erkennbaren Unsicherheiten und zeitlicher Einordnung.",
-          "Eine Darstellung, die mit den Aussagen anderer Zeugen möglichst genau übereinstimmt."
+          "Eigene Wahrnehmung genau schildern und unbekannte Abschnitte als solche kennzeichnen.",
+          "Lücken anhand der plausibelsten Vermutung schließen.",
+          "Nur solche Details nennen, die eine bestimmte Erklärung stützen."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Zeugen sollen eigene Wahrnehmungen von Vermutungen unterscheiden.",
+        "erklaerung": "Eigene Beobachtung, Schlussfolgerungen und Informationen Dritter sind zu trennen.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
@@ -10836,16 +10836,16 @@ window.PS_TOPICS = [
       },
       {
         "id": "selbstschutz-v3-5",
-        "frage": "Eine unbekannte Person folgt dir und belästigt dich, ein belebtes Geschäft ist erreichbar. Was ist sinnvoll?",
+        "frage": "Jemand belästigt dich und ein sicherer Rückzugsweg ist frei. Welche Reaktion senkt das Risiko einer Eskalation am ehesten?",
         "optionen": [
-          "Abstand schaffen, einen sicheren belebten Ort aufsuchen und bei Bedarf Hilfe rufen.",
-          "An einem abgelegenen Ort stehen bleiben, um die Absicht der Person zu klären.",
-          "Die Person allein konfrontieren, bevor du einen sicheren Ort aufsuchst."
+          "In unmittelbarer Nähe bleiben, bis die Person eine Erklärung gibt.",
+          "Abstand schaffen, einen sicheren Ort aufsuchen und bei Bedarf Hilfe holen.",
+          "Zunächst die Situation aus der Nähe dokumentieren, obwohl der Rückzug möglich ist."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Ein erreichbarer sicherer Ort kann Gefährdung verringern.",
+        "erklaerung": "Sicherer Rückzug und gezielte Hilfe können gefährliche Konfrontationen vermeiden.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
@@ -10855,16 +10855,16 @@ window.PS_TOPICS = [
       },
       {
         "id": "selbstschutz-v3-6",
-        "frage": "Eine betroffene Person ist nach einem Vorfall ansprechbar und nicht akut gefährdet. Wie bietest du Hilfe an?",
+        "frage": "Eine betroffene Person möchte Hilfe, ist aber unsicher, welche Schritte sie gehen soll. Was ist angemessen?",
         "optionen": [
-          "Ohne Rücksprache festlegen, welche Schritte sie ausführen muss.",
-          "Nur dann Unterstützung anbieten, wenn sie sofort Anzeige erstatten möchte.",
-          "Nach ihrem Bedarf fragen, Wahlmöglichkeiten anbieten und Entscheidungen respektieren."
+          "Alle Entscheidungen ohne ihre Beteiligung übernehmen.",
+          "Die Unterstützung von der Zustimmung zu deiner bevorzugten Lösung abhängig machen.",
+          "Möglichkeiten erklären und ihre Wünsche berücksichtigen, sofern keine akute Gefahr anderes erfordert."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Unterstützung soll Bedürfnisse und Selbstbestimmung berücksichtigen.",
+        "erklaerung": "Hilfe sollte Selbstbestimmung und Sicherheit berücksichtigen.",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/sechs-regeln-fuer-mehr-zivilcourage-im-alltag/"
@@ -11372,16 +11372,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "In einer Menschenmenge hörst du Hilferufe und erkennst eine mögliche Bedrohung. Was ist sinnvoll?",
+        "frage": "Du beobachtest eine Bedrohung in einer Menschenmenge. Du befindest dich in sicherer Entfernung. Was hilft?",
         "optionen": [
-          "Dich zunächst bis zur Mitte der Auseinandersetzung durchdrängen.",
-          "Nur dann einen Notruf veranlassen, wenn du sämtliche Beteiligten kennst.",
-          "Aus sicherer Position Lage erfassen, gezielt Hilfe organisieren und bei akuter Gefahr 110 rufen."
+          "Eine konkrete Person ansprechen und bei akuter Gefahr die Polizei alarmieren.",
+          "Zunächst näher herangehen, um alle Beteiligten sicher identifizieren zu können.",
+          "Die Situation erst mit Umstehenden ausdiskutieren, bevor ein Notruf erwogen wird."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Schnelle Hilfe und Eigenschutz sind vereinbar.",
+        "erklaerung": "Gezielte Unterstützung und ein rechtzeitiger Notruf sind auch aus sicherer Position möglich.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11391,16 +11391,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine unbekannte Person behauptet, eine Zahlung müsse innerhalb weniger Minuten erfolgen. Was ist besonders wichtig?",
+        "frage": "Eine unbekannte Person fordert unter Zeitdruck Geld. Welche Handlung ermöglicht eine unabhängige Prüfung?",
         "optionen": [
-          "Den Zeitdruck durch sofortige Teilzahlung verringern.",
-          "Zeitdruck als Warnsignal erkennen und Forderung über unabhängige Wege prüfen.",
-          "Die Forderung allein anhand eines vorgezeigten Screenshots akzeptieren."
+          "Die vom Fordernden genannte Telefonnummer als einzigen Nachweis verwenden.",
+          "Situation sicher verlassen und die Forderung über bekannte unabhängige Kontaktwege prüfen.",
+          "Eine kleine Zahlung zur Überprüfung der Forderung leisten."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Dringlichkeit ersetzt keinen Nachweis einer berechtigten Forderung.",
+        "erklaerung": "Zeitdruck kann ein Warnzeichen sein. Forderungen sollten unabhängig geprüft werden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11429,16 +11429,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Nach einer Belästigung möchte die betroffene Person an einen ruhigen Ort. Wie unterstützt du sie?",
+        "frage": "Eine Person bittet nach einer Belästigung um Begleitung an einen sicheren Ort. Was ist sinnvoll?",
         "optionen": [
-          "Ohne Rücksprache einen abgelegenen Ort auswählen, an dem niemand erreichbar ist.",
-          "Einen sicheren Ort gemeinsam aufsuchen, sofern sie dies wünscht, und weitere Hilfe anbieten.",
-          "Zunächst die belästigende Person zur gemeinsamen Aussprache hinzuholen."
+          "Sie zunächst zurück zur Person begleiten, die sie belästigt hat, um die Situation zu klären.",
+          "Vor der Begleitung verlangen, dass sie den vollständigen Vorfall öffentlich schildert.",
+          "Ihre Wünsche berücksichtigen und sie dorthin begleiten, wenn dies sicher möglich ist."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Ein geschützter Ort und abgestimmte Begleitung können entlasten.",
+        "erklaerung": "Hilfe sollte die Selbstbestimmung und den Schutz der betroffenen Person respektieren.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11467,16 +11467,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Eine Bedrohung findet in einem Raum mit mehreren Ausgängen statt. Welche Überlegung dient dem Eigenschutz?",
+        "frage": "Warum sollte bei einer Bedrohung ein erreichbarer sicherer Ausgang beachtet werden?",
         "optionen": [
-          "Sich so positionieren, dass die andere Person keinen Ausgang mehr erreichen kann.",
-          "Einen erreichbaren sicheren Rückweg kennen und eine Eskalation vermeiden.",
-          "Den Rückweg erst prüfen, nachdem die Auseinandersetzung begonnen hat."
+          "Er ermöglicht einen Rückzug, ohne eine Konfrontation erzwingen zu müssen.",
+          "Er macht jeden möglicherweise notwendigen Notruf entbehrlich.",
+          "Er sollte erst genutzt werden, nachdem der Konflikt vor Ort geklärt ist."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Sichere Rückzugsmöglichkeiten können bei einer Eskalation entscheidend sein.",
+        "erklaerung": "Ein sicherer Rückzugsweg kann Eskalation und Selbstgefährdung vermeiden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11505,16 +11505,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Welche Handlung zeigt Zivilcourage, wenn ein direktes Eingreifen gefährlich wäre?",
+        "frage": "Welche Handlung verbindet Zivilcourage und Eigenschutz in einer gefährlichen Lage?",
         "optionen": [
-          "Die eigene Sicherheit zurückstellen, um die Gefahr allein zu beenden.",
-          "Gefährdung aus sicherer Position melden, Hilfe organisieren und Betroffene soweit möglich unterstützen.",
-          "Die Situation ausschließlich filmen, ohne geeignete Hilfe zu veranlassen."
+          "Ohne Lageeinschätzung zwischen gewalttätige Beteiligte treten.",
+          "Aus sicherer Position Hilfe organisieren und Betroffene soweit möglich unterstützen.",
+          "Sich erst nach einem eigenen Eingreifen um professionelle Hilfe bemühen."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Zivilcourage umfasst verantwortungsvolles Handeln und Eigenschutz.",
+        "erklaerung": "Zivilcourage kann durch sichere Hilfe und rechtzeitige Alarmierung wirksam werden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       }
