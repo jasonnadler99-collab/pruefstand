@@ -10669,7 +10669,7 @@ window.PS_TOPICS = [
         "richtig": [
           1
         ],
-        "erklaerung": "Die erste Notiz beschreibt sichtbares Verhalten. Die anderen deuten Ursachen oder Eigenschaften.",
+        "erklaerung": "Die Notiz über das Ablegen des Stifts und Verlassen des Maltischs beschreibt sichtbares Verhalten. Die anderen Aussagen deuten Ursachen oder Eigenschaften.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
