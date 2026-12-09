@@ -1,4 +1,4 @@
-/* Prüfstand – überprüfte Fallfragen und plausible Antwortalternativen. */
+/* Prüfstand – überarbeitete Fallfragen und plausible Antwortalternativen. */
 window.PS_TOPICS = [
   {
     "id": "erste-hilfe",
@@ -5494,10 +5494,11 @@ window.PS_TOPICS = [
       },
       {
         "id": "arbeitswelt-v4-tf-0",
-        "frage": "Bei einer unklaren Arbeitsanweisung ist Nachfragen sinnvoll.",
+        "frage": "Eine Arbeitsanweisung lässt offen, wie eine Aufgabe sicher durchgeführt wird. Was ist sinnvoll?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Vor der Ausführung die Anweisung und Schutzmaßnahmen klären.",
+          "Die schnellste eigene Methode ausprobieren.",
+          "Die Frage erst nach der Ausführung stellen."
         ],
         "richtig": [
           0
@@ -5507,15 +5508,16 @@ window.PS_TOPICS = [
           "name": "Bundesagentur für Arbeit – Ausbildungsvertrag",
           "url": "https://www.arbeitsagentur.de/bildung/ausbildung/ausbildungsvertrag"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "arbeitswelt-v4-tf-1",
-        "frage": "Bei Krankheit sollte man grundsätzlich erst bei der Rückkehr Bescheid geben.",
+        "frage": "Du wirst morgens krank und kannst nicht in den Ausbildungsbetrieb. Was ist wichtig?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Die Meldung erst nach der Genesung abgeben.",
+          "Die zuständige Stelle rechtzeitig nach geltenden Meldewegen informieren.",
+          "Nur einen anderen Azubi informieren, unabhängig von den betrieblichen Regeln."
         ],
         "richtig": [
           1
@@ -5525,8 +5527,8 @@ window.PS_TOPICS = [
           "name": "Bundesagentur für Arbeit – Ausbildungsvertrag",
           "url": "https://www.arbeitsagentur.de/bildung/ausbildung/ausbildungsvertrag"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "arbeitswelt-v5-01",
@@ -5572,18 +5574,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Was gehört zum Zweck der Berufsausbildung?",
+        "frage": "Was ist das übergeordnete Ziel einer Berufsausbildung nach dem BBiG?",
         "optionen": [
-          "Berufliche Handlungsfähigkeit erwerben.",
-          "Ausschließlich private Besorgungen erledigen."
+          "Ausschließlich das Erledigen wiederkehrender Hilfsarbeiten",
+          "Ausschließlich das Ablegen schriftlicher Prüfungen",
+          "Erwerb beruflicher Handlungsfähigkeit"
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Berufliche Handlungsfähigkeit erwerben.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-04",
@@ -5591,18 +5593,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Was ist eine Aufgabe der Ausbildenden?",
+        "frage": "Eine vorgesehene Fertigkeit wird im Betrieb nicht vermittelt. Welche Aufgabe der Ausbildenden ist betroffen?",
         "optionen": [
-          "Die beruflichen Fähigkeiten entsprechend dem Ausbildungsziel vermitteln.",
-          "Auszubildenden grundsätzlich jede Anleitung verweigern."
+          "Die planmäßige Vermittlung der beruflichen Handlungsfähigkeit",
+          "Die Wahl der Freizeitbeschäftigung des Azubis",
+          "Die ausschließliche Vorbereitung auf die theoretische Abschlussprüfung"
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Die beruflichen Fähigkeiten entsprechend dem Ausbildungsziel vermitteln.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-05",
@@ -5610,18 +5612,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Warum ist ein Ausbildungsnachweis wichtig?",
+        "frage": "Welche Funktion erfüllt ein Ausbildungsnachweis?",
         "optionen": [
+          "Er ersetzt den Ausbildungsvertrag.",
           "Er dokumentiert Ausbildungsinhalte und Verlauf.",
-          "Er ersetzt jede praktische Tätigkeit."
+          "Er ersetzt jede praktische Überprüfung der Fertigkeiten."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Er dokumentiert Ausbildungsinhalte und Verlauf.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-06",
@@ -5629,18 +5631,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Was gilt für notwendige Ausbildungsmittel nach BBiG grundsätzlich?",
+        "frage": "Welche Werkzeuge muss ein BBiG-Ausbildender grundsätzlich kostenlos bereitstellen?",
         "optionen": [
-          "Ausbildende stellen sie kostenlos bereit.",
-          "Auszubildende müssen grundsätzlich sämtliche notwendigen Mittel selbst kaufen."
+          "Sämtliche privat gewünschten Werkzeuge",
+          "Nur Werkzeuge, die der Auszubildende bei Vertragsbeginn bereits besitzt",
+          "Die für die Ausbildung und Prüfungen erforderlichen Ausbildungsmittel"
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Ausbildende stellen sie kostenlos bereit.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-07",
@@ -5648,18 +5650,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Was ist ein sinnvoller Umgang mit Geschäftsgeheimnissen?",
+        "frage": "Ein Azubi soll vertrauliche Kundeninformationen für eine Präsentation verwenden. Was ist vorher zu klären?",
         "optionen": [
-          "Vertrauliche Informationen schützen.",
-          "Sie ohne Berechtigung veröffentlichen."
+          "Berechtigung, Zweck und notwendiger Umfang",
+          "Nur ob die Präsentation im Betrieb stattfindet",
+          "Nur ob die Daten mündlich oder schriftlich weitergegeben werden"
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Vertrauliche Informationen schützen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-08",
@@ -5667,18 +5669,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Was machst du bei einer gefährlichen unbekannten Tätigkeit?",
+        "frage": "Du kennst eine gefährliche Tätigkeit noch nicht. Welche Voraussetzung ist vor Arbeitsbeginn besonders wichtig?",
         "optionen": [
-          "Anleitung und Sicherheitsinformationen einholen.",
-          "Ohne Einweisung beginnen."
+          "Ein kurzer Blick auf das Ergebnis anderer",
+          "Geeignete Anleitung und Sicherheitsunterweisung",
+          "Eine möglichst schnelle selbstständige Durchführung"
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Anleitung und Sicherheitsinformationen einholen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-09",
@@ -5686,18 +5688,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Warum gibt es Berufsschulunterricht in der dualen Ausbildung?",
+        "frage": "Welche Rolle hat die Berufsschule in einer dualen Ausbildung?",
         "optionen": [
-          "Er vermittelt ergänzende berufliche und allgemeine Kenntnisse.",
-          "Er dient grundsätzlich nur der Freizeitgestaltung."
+          "Sie ersetzt sämtliche praktische Ausbildung.",
+          "Sie vermittelt ausschließlich allgemeine Kenntnisse ohne Berufsbezug.",
+          "Sie vermittelt ergänzende berufliche und allgemeine Kenntnisse."
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Er vermittelt ergänzende berufliche und allgemeine Kenntnisse.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-10",
@@ -5705,18 +5707,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Was gehört zur Vorbereitung auf ein Feedbackgespräch?",
+        "frage": "Welche Vorbereitung macht ein Feedbackgespräch besonders nützlich?",
         "optionen": [
-          "Konkrete Erfahrungen und Fragen notieren.",
-          "Alle Rückmeldungen von vornherein ablehnen."
+          "Konkrete Erfahrungen, Fragen und eigene Lernziele notieren.",
+          "Nur die bisher erhaltenen Noten zusammenzählen.",
+          "Ausschließlich die Meinung anderer Azubis sammeln."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Konkrete Erfahrungen und Fragen notieren.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-11",
@@ -5724,18 +5726,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Was ist vor Unterzeichnung eines Ausbildungsvertrags wichtig?",
+        "frage": "Zwei Betriebe bieten dieselbe Ausbildung an. Welche Vertragsbedingungen sollten verglichen werden?",
         "optionen": [
-          "Ausbildungsdauer, Vergütung und Bedingungen prüfen.",
-          "Nur die Schriftart beurteilen."
+          "Nur die Vertragslänge in Seiten",
+          "Dauer, Vergütung, Arbeitszeit und weitere Bedingungen",
+          "Nur der erste Arbeitstag"
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Ausbildungsdauer, Vergütung und Bedingungen prüfen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-12",
@@ -5743,18 +5745,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Was unterscheidet eine schulische Ausbildung vom BBiG-Ausbildungsverhältnis?",
+        "frage": "Welche Aussage über schulische Berufsausbildungen ist richtig?",
         "optionen": [
-          "Je nach Ausbildung können andere Vorschriften gelten.",
-          "Das BBiG gilt ausnahmslos für jede schulische Ausbildung."
+          "Jede schulische Ausbildung unterliegt ausnahmslos dem BBiG.",
+          "Schulische Ausbildungen haben grundsätzlich keine rechtlichen Vorgaben.",
+          "Je nach Ausbildung können andere Rechtsvorschriften als im BBiG gelten."
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Je nach Ausbildung können andere Vorschriften gelten.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-13",
@@ -5762,18 +5764,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Die Probezeit einer Berufsausbildung nach dem BBiG muss grundsätzlich mindestens einen Monat betragen.",
+        "frage": "Eine BBiG-Ausbildung soll mit zwei Wochen Probezeit beginnen. Welche gesetzliche Mindestdauer ist zu beachten?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Ein Monat",
+          "Zwei Wochen",
+          "Drei Monate"
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Einen Monat.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-14",
@@ -5781,18 +5783,18 @@ window.PS_TOPICS = [
           "name": "Berufsbildungsgesetz (BBiG)",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/"
         },
-        "frage": "Die Probezeit einer Berufsausbildung nach dem BBiG darf grundsätzlich höchstens vier Monate betragen.",
+        "frage": "Eine BBiG-Ausbildung enthält eine Probezeit von fünf Monaten. Welche Höchstgrenze gilt grundsätzlich?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Fünf Monate",
+          "Vier Monate",
+          "Sechs Monate"
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Vier Monate.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "arbeitswelt-v5-15",
@@ -6263,28 +6265,30 @@ window.PS_TOPICS = [
       },
       {
         "id": "fahrrad-v4-tf-0",
-        "frage": "Eine grüne Ampel hebt jede Pflicht zur Rücksichtnahme auf.",
+        "frage": "Du hast Grün, die Kreuzung ist jedoch blockiert. Welche Bedeutung hat das Signal?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Grün verpflichtet immer zum sofortigen Einfahren.",
+          "Grün setzt andere Regeln zur Kreuzung außer Kraft.",
+          "Grün erlaubt grundsätzlich die Fahrt, entbindet aber nicht von Rücksicht und den übrigen Regeln."
         ],
         "richtig": [
-          1
+          2
         ],
         "erklaerung": "Auch bei Grün gilt die Pflicht zur Rücksichtnahme.",
         "quelle": {
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "fahrrad-v4-tf-1",
-        "frage": "Geöffnete Autotüren können eine Gefahr für Radfahrende sein.",
+        "frage": "Ein Auto steht am Fahrbahnrand, eine Person sitzt darin. Welche Gefahr solltest du berücksichtigen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Eine Tür kann plötzlich in den Fahrweg geöffnet werden.",
+          "Die Gefahr besteht nur bei laufendem Motor.",
+          "Die Gefahr besteht nur, wenn das Auto rückwärts fährt."
         ],
         "richtig": [
           0
@@ -6294,8 +6298,8 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "typ": "tf",
-        "schwierigkeit": "grundlagen"
+        "typ": "wahl",
+        "schwierigkeit": "anwendung"
       },
       {
         "id": "fahrrad-v5-01",
@@ -6303,18 +6307,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Wozu dienen funktionierende Fahrradbremsen?",
+        "frage": "Bei einer Bremsprobe reagiert die Bremse erst sehr spät. Welche Folgerung ist richtig?",
         "optionen": [
-          "Zum sicheren Verzögern und Anhalten.",
-          "Zum Beschleunigen."
+          "Die Beleuchtung gleicht die verringerte Bremswirkung aus.",
+          "Die Verkehrssicherheit ist zu prüfen und der Mangel vor der Fahrt zu beheben.",
+          "Die Bremse ist nur bei Bergabfahrten relevant."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Zum sicheren Verzögern und Anhalten.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-02",
@@ -6322,18 +6326,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Was ist vor dem Anfahren vom Fahrbahnrand wichtig?",
+        "frage": "Du willst vom Fahrbahnrand in den Verkehr einfahren. Was ist vorher erforderlich?",
         "optionen": [
-          "Verkehr beobachten und Gefährdungen vermeiden.",
-          "Ohne Blick in den Verkehr fahren."
+          "Nur die Richtung anzeigen und sofort anfahren.",
+          "Erst in die Fahrbahn einfahren und dann zurückblicken.",
+          "Verkehr beobachten und Gefährdungen beim Anfahren ausschließen."
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Verkehr beobachten und Gefährdungen vermeiden.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-03",
@@ -6341,18 +6345,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Wie verhältst du dich bei schlechter Sicht?",
+        "frage": "Bei Dämmerung wird die Sicht schlechter. Welche Anpassung ist sinnvoll?",
         "optionen": [
-          "Beleuchtung benutzen und Tempo anpassen.",
-          "Beleuchtung absichtlich ausschalten."
+          "Beleuchtung benutzen und Geschwindigkeit der Sicht anpassen.",
+          "Nur auffällige Kleidung tragen und das Licht ausgeschaltet lassen.",
+          "Licht einschalten und unabhängig von der Sicht gleich schnell fahren."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Beleuchtung benutzen und Tempo anpassen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-04",
@@ -6360,18 +6364,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Was ist beim Linksabbiegen wichtig?",
+        "frage": "Welche Handlung gehört zum sicheren direkten Linksabbiegen?",
         "optionen": [
-          "Verkehr beobachten, Absicht anzeigen und Vorfahrt beachten.",
-          "Ohne Rücksicht diagonal abbiegen."
+          "Zuerst einordnen und erst dann den rückwärtigen Verkehr beobachten.",
+          "Verkehr beobachten, Absicht anzeigen und sicher einordnen.",
+          "Nur ein Handzeichen geben, da dieses Vorrang begründet."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Verkehr beobachten, Absicht anzeigen und Vorfahrt beachten.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-05",
@@ -6379,18 +6383,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Wie fährst du an einer Engstelle?",
+        "frage": "Warum sollte an einer schlecht einsehbaren Engstelle das Tempo angepasst werden?",
         "optionen": [
-          "Vorausschauend und mit angemessenem Tempo.",
-          "Du erzwingst Platz durch Beschleunigen."
+          "Damit der zuerst Einfahrende automatisch Vorfahrt erhält.",
+          "Damit ein ausreichender Seitenabstand nicht mehr erforderlich ist.",
+          "Damit bei Gegenverkehr rechtzeitig reagiert werden kann."
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Vorausschauend und mit angemessenem Tempo.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-06",
@@ -6398,18 +6402,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Was bedeutet ein rotes Lichtsignal für den Radverkehr?",
+        "frage": "Deine Fahrradampel zeigt Rot, die Fußgängerampel Grün. Welches Signal ist für dich maßgeblich?",
         "optionen": [
-          "Halt.",
-          "Freie Fahrt für jedes Fahrrad."
+          "Das für den Radverkehr geltende rote Signal",
+          "Das grüne Fußgängersignal",
+          "Das Signal, das kürzer Rot zeigt"
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Halt.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-07",
@@ -6417,18 +6421,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Wie reagierst du auf einen Fußgänger auf einem gemeinsam benutzten Weg?",
+        "frage": "Auf einem gemeinsamen Weg geht eine Person langsam vor dir. Was gilt beim Überholen?",
         "optionen": [
-          "Rücksicht nehmen und nötigenfalls langsam fahren.",
-          "Den Fußgänger absichtlich bedrängen."
+          "Nach einem Klingelzeichen besteht unabhängig vom Abstand Vorrang.",
+          "Rücksicht nehmen, gegebenenfalls warnen und sicher mit Abstand vorbeifahren.",
+          "Fußgänger müssen dem Fahrrad grundsätzlich sofort Platz machen."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Rücksicht nehmen und nötigenfalls langsam fahren.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-08",
@@ -6436,18 +6440,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Warum ist ein ausreichender Abstand zu einem Lkw wichtig?",
+        "frage": "Warum ist ein rechts abbiegender Lkw trotz Spiegeln für Radfahrende gefährlich?",
         "optionen": [
-          "Fahrende können dich übersehen, besonders beim Abbiegen.",
-          "Ein Lkw hat grundsätzlich keine toten Winkel."
+          "Die Gefahr besteht nur bei einem geparkten Lkw.",
+          "Spiegel gewährleisten jederzeit vollständige Sicht auf beide Fahrzeugseiten.",
+          "Der Fahrer kann Radfahrende in bestimmten Sichtbereichen übersehen."
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Fahrende können dich übersehen, besonders beim Abbiegen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-09",
@@ -6455,18 +6459,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Wie prüfst du dein Fahrrad vor einer längeren Fahrt?",
+        "frage": "Welche Mängel solltest du vor der Fahrt besonders beachten?",
         "optionen": [
-          "Bremsen, Reifen und Licht kontrollieren.",
-          "Nur die Farbe des Rahmens prüfen."
+          "Schwache Bremswirkung, beschädigte Reifen und defektes Licht",
+          "Nur eine verschmutzte Fahrradkette",
+          "Nur eine schlecht lesbare Herstellerkennzeichnung"
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Bremsen, Reifen und Licht kontrollieren.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-10",
@@ -6474,18 +6478,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Wozu dient ein passender Helm?",
+        "frage": "Welche Aussage zur Schutzwirkung eines Fahrradhelms ist richtig?",
         "optionen": [
-          "Er kann bei einem Sturz das Risiko von Kopfverletzungen reduzieren.",
-          "Er verhindert jeden Unfall."
+          "Ein Helm verhindert automatisch das Wegrutschen des Fahrrads.",
+          "Ein passender Helm kann Kopfverletzungen bei einem Sturz mindern.",
+          "Mit einem Helm ist ein geringerer Sicherheitsabstand ausreichend."
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Er kann bei einem Sturz das Risiko von Kopfverletzungen reduzieren.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-11",
@@ -6493,18 +6497,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Was ist bei Schlaglöchern sinnvoll?",
+        "frage": "Ein Schlagloch liegt kurz vor einer Kreuzung. Wie reagierst du vorausschauend?",
         "optionen": [
-          "Rechtzeitig Tempo anpassen und sicher ausweichen, wenn möglich.",
-          "Ohne Blick abrupt in den Gegenverkehr fahren."
+          "Das Hindernis ohne Verkehrsbeobachtung umfahren.",
+          "Erst unmittelbar am Schlagloch stark lenken.",
+          "Frühzeitig Tempo anpassen und nur sicher ausweichen."
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Rechtzeitig Tempo anpassen und sicher ausweichen, wenn möglich.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-12",
@@ -6512,18 +6516,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Wie verhältst du dich nach einem Zusammenstoß?",
+        "frage": "Nach einer Kollision mit einem Fahrrad ist noch unklar, ob jemand verletzt ist. Was ist zu tun?",
         "optionen": [
-          "Anhalten und notwendige Hilfe sowie weitere Schritte veranlassen.",
-          "Grundsätzlich sofort weiterfahren."
+          "Anhalten, Lage prüfen und erforderliche Hilfe leisten.",
+          "Weiterfahren, wenn das eigene Rad funktionsfähig bleibt.",
+          "Nur dann anhalten, wenn ein Fahrzeugteil beschädigt wurde."
         ],
         "richtig": [
           0
         ],
         "erklaerung": "Anhalten und notwendige Hilfe sowie weitere Schritte veranlassen.",
         "schwierigkeit": "anwendung",
-        "typ": "wahl",
-        "lernvariante": false
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-13",
@@ -6531,18 +6535,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Funktionierende Fahrradbremsen dienen dem sicheren Verzögern und Anhalten.",
+        "frage": "Welche Aufgabe erfüllen funktionsfähige Bremsen beim Annähern an ein Hindernis?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Automatisches Ausweichen ohne Lenkbewegung",
+          "Kontrolliertes Verzögern und Anhalten",
+          "Verkürzung jeder Reaktionszeit auf null"
         ],
         "richtig": [
-          0
+          1
         ],
         "erklaerung": "Zum sicheren Verzögern und Anhalten.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-14",
@@ -6550,18 +6554,18 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Vor dem Anfahren vom Fahrbahnrand muss man auf den übrigen Verkehr achten.",
+        "frage": "Du willst zwischen geparkten Autos vom Fahrbahnrand anfahren. Welche Gefahr ist zu berücksichtigen?",
         "optionen": [
-          "Richtig",
-          "Falsch"
+          "Geparkte Autos begründen automatisch Vorrang beim Anfahren.",
+          "Andere Verkehrsteilnehmer müssen allein auf dein Anfahren achten.",
+          "Fließender Verkehr kann sich außerhalb des ersten Blickfeldes nähern."
         ],
         "richtig": [
-          0
+          2
         ],
         "erklaerung": "Verkehr beobachten und Gefährdungen vermeiden.",
-        "schwierigkeit": "grundlagen",
-        "typ": "tf",
-        "lernvariante": true
+        "schwierigkeit": "anwendung",
+        "typ": "wahl"
       },
       {
         "id": "fahrrad-v5-15",
