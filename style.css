@@ -278,3 +278,22 @@ h2{font-size:clamp(1.3rem,3vw,1.8rem);letter-spacing:-.025em}
 
 /* 5.0.1: accent tokens, including dark mode and touch layout */
 :root{--accent-on:#fff;--accent-soft:#e5f5ee;--accent-hero:#b7f5d6}:root[data-accent=blue]{--accent-soft:#e6efff;--accent-hero:#a4c7ff}:root[data-accent=violet]{--accent-soft:#f0e9fc;--accent-hero:#d6baff}:root[data-accent=orange]{--accent-soft:#fcece0;--accent-hero:#ffc399}.dark-v3{--accent-on:#10292e;--accent-soft:#285553}.dark-v3[data-accent=blue]{--accent-soft:#263e63}.dark-v3[data-accent=violet]{--accent-soft:#48355f}.dark-v3[data-accent=orange]{--accent-soft:#573a28}.btn:not(.zweit),.chip.beantwortet,.filter.aktiv,.marke::before,.balken i{background:var(--blau);color:var(--accent-on);border-color:var(--blau)}.btn.zweit,.btn-text,.themen-link,.themen-kategorie,.section-label{color:var(--blau)}.btn.zweit{border-color:var(--blau);background:var(--karte)}.nav a:hover,.nav a[aria-current=page],.opt:has(input:checked){background:var(--accent-soft);color:var(--text)}.hero .btn,.meister-promo .btn{background:var(--accent-hero);border-color:var(--accent-hero);color:#10292e}.hero h1 span,.hero .eyebrow,.hero-board .board-label,.board-row span,.meister-promo .eyebrow{color:var(--accent-hero)}input[type=radio],input[type=checkbox],progress{accent-color:var(--blau)}.settings-preview{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px;padding:16px;border:1px solid var(--linie);border-radius:12px}.settings-preview progress{flex-basis:100%}.settings-preview .btn{pointer-events:none}.settings-preview strong{flex-basis:100%}.mobile-nav a{min-height:44px}.nav-reihe{scroll-margin-bottom:100px}@media(max-width:700px){html{scroll-padding-bottom:100px}.wrap{padding-bottom:90px}body{padding-bottom:calc(80px + env(safe-area-inset-bottom))}.mobile-nav{padding-bottom:calc(8px + env(safe-area-inset-bottom))}}@media print{body{padding-bottom:0}.wrap{padding-bottom:0}}
+
+
+/* Maintenance status screen */
+.maintenance-page{min-height:100vh;min-height:100dvh;background:var(--papier);padding:0!important}
+.maintenance-page .mobile-nav{display:none!important}
+.maintenance-main{display:grid;place-items:center;padding:clamp(20px,5vw,64px) 18px}
+.maintenance-card{width:min(100%,620px);text-align:center;background:var(--karte);color:var(--text);border:1px solid var(--linie);border-radius:24px;padding:clamp(24px,6vw,52px);box-shadow:0 12px 40px #00000012}
+.maintenance-brand{font-weight:850;font-size:1.2rem;color:var(--text);text-decoration:none}
+.maintenance-brand small{font-size:.75rem;opacity:.7}
+.maintenance-symbol{display:grid;place-items:center;width:104px;height:104px;border-radius:28px;background:#ffe9b9;color:#795000;margin:30px auto 24px}
+.maintenance-eyebrow{font-size:.76rem;font-weight:800;letter-spacing:.11em}
+.maintenance-dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#c07a00;margin-right:5px}
+.maintenance-card h1{font-size:clamp(1.7rem,5vw,2.7rem);line-height:1.12;margin:16px 0}
+#maintenance-message{color:var(--text-2);white-space:pre-line}
+#maintenance-end{font-weight:650}
+.maintenance-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:28px 0 16px}
+#maintenance-status,.maintenance-note{font-size:.85rem;color:var(--text-2)}
+.maintenance-footer{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;padding:16px 18px 28px;font-size:.85rem}
+.maintenance-footer a{color:var(--text-2)}
