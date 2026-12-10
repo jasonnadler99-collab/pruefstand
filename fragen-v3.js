@@ -655,19 +655,19 @@ window.PS_TOPICS = [
       {
         "id": "erste-hilfe-v5-27",
         "quelle": {
-          "name": "DRK – Erste Hilfe",
-          "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
+          "name": "Deutsche Epilepsievereinigung – Erste Hilfe",
+          "url": "https://www.epilepsie-vereinigung.de/erste-hilfe/"
         },
-        "frage": "Ein Krampfanfall hält mehrere Minuten an. Welche Handlung ist sinnvoll?",
+        "frage": "Eine erwachsene Person hat seit fünf Minuten einen fortdauernden Krampfanfall. Welche Handlung ist jetzt richtig?",
         "optionen": [
-          "Die Dauer beobachten, vor Verletzungen schützen und bei anhaltendem Anfall den Notruf veranlassen.",
-          "Die Person festhalten, bis die Bewegungen aufhören.",
-          "Den Anfall durch Trinken oder Essen zu unterbrechen versuchen."
+          "Sofort 112 rufen, weiter vor Verletzungen schützen und die Atmung nach dem Anfall kontrollieren.",
+          "Die Person festhalten und warten, bis sie sich nicht mehr bewegt.",
+          "Nur die Dauer notieren und unabhängig vom Verlauf zunächst weitere fünf Minuten abwarten."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Ein länger anhaltender Anfall kann ein Notfall sein; bei Unsicherheit 112 kontaktieren.",
+        "erklaerung": "Ein Krampfanfall, der nach fünf Minuten noch anhält, ist ein Notfall. Auch bei einem ersten Anfall, Atemproblemen, Verletzungen oder anderen besonderen Risiken ist frühzeitig der Notruf nötig.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -695,20 +695,20 @@ window.PS_TOPICS = [
       {
         "id": "erste-hilfe-v5-29",
         "quelle": {
-          "name": "DRK – Erste Hilfe",
-          "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
+          "name": "DRK – Maßnahmen zur Wiederbelebung",
+          "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/erste-hilfe-massnahmen-zur-wiederbelebung-pruefen-rufen-druecken/"
         },
-        "frage": "Bei einem Notruf in einer fremden Stadt kennt dein Handy die Kartenposition, du siehst außerdem ein Geschäft. Was meldest du?",
+        "frage": "Du beginnst die Herzdruckmassage bei einer erwachsenen Person ohne normale Atmung. Welche Kombination aus Druckfrequenz und Drucktiefe ist empfohlen?",
         "optionen": [
-          "Nur die Entfernung von deinem Wohnort zum Unfall.",
-          "Beide verfügbaren Orientierungshilfen und die erkennbare Lage.",
-          "Ausschließlich den Namen des Geschäfts ohne Hinweis auf die Straße."
+          "80–100 pro Minute und 3–4 cm tief.",
+          "100–120 pro Minute und etwa 5–6 cm tief.",
+          "140–160 pro Minute und etwa 7–8 cm tief."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Mehrere konkrete Ortsinformationen können das Auffinden erleichtern.",
-        "schwierigkeit": "grundlagen",
+        "erklaerung": "Bei Erwachsenen wird in der Mitte des Brustkorbs mit 100–120 Kompressionen pro Minute und ungefähr 5–6 cm Drucktiefe gedrückt. Nach jedem Druck den Brustkorb vollständig entlasten und Unterbrechungen möglichst kurz halten.",
+        "schwierigkeit": "vertiefung",
         "typ": "wahl"
       },
       {
@@ -1411,16 +1411,16 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "Du überweist jeden Monat 25 € auf ein Sparkonto und möchtest den Betrag gelegentlich ändern. Welche Funktion eignet sich?",
+        "frage": "Du willst ein monatliches Abo über Lastschrift bezahlen. Was unterscheidet diese Zahlungsart von einem Dauerauftrag?",
         "optionen": [
-          "Ein unveränderbares Lastschriftmandat.",
-          "Ein anpassbarer Dauerauftrag.",
-          "Eine einmalige Überweisung ohne Wiederholung."
+          "Bei der Lastschrift löst der Zahlungsempfänger auf Grundlage eines Mandats den Einzug aus; beim Dauerauftrag erteilst du deiner Bank eine wiederkehrende Überweisung.",
+          "Bei beiden Verfahren legt grundsätzlich der Zahlungsempfänger den Überweisungsbetrag fest.",
+          "Beim Dauerauftrag benötigt der Zahlungsempfänger ein Lastschriftmandat, bei der Lastschrift nicht."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Daueraufträge können üblicherweise angepasst oder beendet werden.",
+        "erklaerung": "Ein Dauerauftrag ist eine vom Kontoinhaber veranlasste regelmäßige Überweisung. Bei der SEPA-Lastschrift veranlasst der Zahlungsempfänger den Einzug auf Basis eines Mandats.",
         "schwierigkeit": "grundlagen",
         "typ": "wahl"
       },
@@ -2276,16 +2276,16 @@ window.PS_TOPICS = [
           "name": "BGB – Mietrecht",
           "url": "https://www.gesetze-im-internet.de/bgb/"
         },
-        "frage": "Ein Besucher verletzt sich durch einen von dir fahrlässig verursachten Vorfall. Welche Versicherung kann bei einem versicherten Schaden Ansprüche des Besuchers abdecken?",
+        "frage": "Dein eigener Laptop wird durch einen vertraglich versicherten Einbruchdiebstahl aus deiner Wohnung gestohlen. Welche Versicherung ist typischerweise einschlägig?",
         "optionen": [
           "Privathaftpflichtversicherung",
-          "Hausratversicherung des Verursachers",
-          "Wohngebäudeversicherung des Vermieters"
+          "Hausratversicherung",
+          "Wohngebäudeversicherung"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Die Privathaftpflicht betrifft versicherte Ansprüche Dritter.",
+        "erklaerung": "Eine Hausratversicherung kann den versicherten Verlust eigener beweglicher Haushaltsgegenstände durch Einbruchdiebstahl abdecken. Eine Privathaftpflicht betrifft dagegen Ansprüche Dritter.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9903,16 +9903,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Welche Ich-Botschaft beschreibt die konkrete Wirkung einer Unterbrechung?",
+        "frage": "In einer Diskussion möchtest du eine Entscheidung kritisieren, ohne die andere Person persönlich abzuwerten. Welche Formulierung ist am ehesten konstruktiv?",
         "optionen": [
-          "Ich finde, dass du einfach unfähig bist zuzuhören.",
-          "Ich fühle, dass du immer absichtlich respektlos bist.",
-          "Ich verliere den Faden, wenn ich unterbrochen werde, und möchte ausreden."
+          "Ich sehe bei der Entscheidung ein Problem: Zwei Beteiligte konnten ihre Sicht noch nicht erklären.",
+          "Ich habe das Gefühl, dass du immer absichtlich unfair entscheidest.",
+          "Ich finde, dass die Entscheidung schon zeigt, wie wenig du von Zusammenarbeit verstehst."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Eine Ich-Botschaft beschreibt eigene Wahrnehmung, Wirkung und Bedürfnis.",
+        "erklaerung": "Konstruktive Kritik benennt eine konkrete Beobachtung und trennt die Sache von der Bewertung einer Person.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -12531,16 +12531,16 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Dieselbe Substanzmenge wirkt nach wiederholtem Konsum schwächer. Welcher Begriff passt?",
+      "frage": "Eine Person erlebt bei einer Konsumpause nach längerem regelmäßigem Substanzkonsum körperliche Unruhe und Schlafprobleme. Welcher Begriff beschreibt solche Beschwerden, wenn sie durch die Konsumpause bedingt sind?",
       "optionen": [
-        "Entzugserscheinung während einer Konsumpause",
-        "Akute Überempfindlichkeit",
-        "Toleranzentwicklung"
+        "Toleranzentwicklung",
+        "Entzugssymptome",
+        "Akute Intoxikation"
       ],
       "richtig": [
-        2
+        1
       ],
-      "erklaerung": "Toleranz beschreibt abnehmende Wirkung bei wiederholter Exposition.",
+      "erklaerung": "Entzugssymptome können nach Reduktion oder Beendigung regelmäßigen Konsums auftreten. Welche Beschwerden entstehen und wie gefährlich sie sind, hängt unter anderem von der Substanz ab.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12872,19 +12872,19 @@ window.PS_EXTRAS = {
     {
       "id": "vapes-v5-11",
       "quelle": {
-        "name": "BIÖG – Vapes und E-Zigaretten",
-        "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
+        "name": "BIÖG – Giftinformationszentralen",
+        "url": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/giftinformationszentralen-giftnotruf/"
       },
       "frage": "Ein Kind hat möglicherweise nikotinhaltiges Liquid aufgenommen, zeigt aber noch keine Beschwerden. Was gilt?",
       "optionen": [
-        "Zeitnah Giftnotruf kontaktieren; bei schweren Symptomen oder Lebensgefahr 112.",
+        "Sofort den Giftnotruf kontaktieren; bei schweren Symptomen oder Lebensgefahr 112.",
         "Fehlende Beschwerden schließen eine Vergiftung aus.",
         "Erst bei Erbrechen kann eine fachliche Abklärung sinnvoll sein."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Bei einer möglichen Nikotinaufnahme sollte fachlicher Rat nicht verzögert werden.",
+      "erklaerung": "Auch ohne Beschwerden darf bei möglicher Nikotinaufnahme eines Kindes nicht abgewartet werden. Giftnotruf sofort kontaktieren, bei lebensbedrohlichen Symptomen 112.",
       "schwierigkeit": "vertiefung",
       "typ": "wahl"
     },
@@ -13181,7 +13181,7 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Dein entsperrtes Smartphone enthält private Nachrichten und Kontoinformationen. Welche Schutzfunktion bietet eine sichere Bildschirmsperre bei Verlust?",
+      "frage": "Dein Smartphone wird im entsperrten Zustand gestohlen. Welche Aussage zu einer eingerichteten sicheren Bildschirmsperre ist richtig?",
       "optionen": [
         "Sie erschwert unberechtigten Zugriff, sobald das Gerät gesperrt ist.",
         "Sie löscht automatisch alle Daten bei jedem Verlust.",
@@ -13190,7 +13190,7 @@ window.PS_EXTRAS = {
       "richtig": [
         0
       ],
-      "erklaerung": "Eine Bildschirmsperre ist ein wichtiger Schutz für lokalen Gerätezugriff.",
+      "erklaerung": "Eine Bildschirmsperre schützt erst, wenn das Gerät tatsächlich gesperrt ist. Bei Diebstahl im entsperrten Zustand kann der Zugriff bis dahin möglich sein; gegebenenfalls sollte eine Fernsperre veranlasst werden.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13460,7 +13460,7 @@ window.PS_EXTRAS = {
       "richtig": [
         2
       ],
-      "erklaerung": "Zeichen 250 ist ein Verbot für Fahrzeuge aller Art; Zeichen 267 ist ein Verbot der Einfahrt.",
+      "erklaerung": "Zeichen 250 verbietet grundsätzlich den Verkehr mit Fahrzeugen aller Art, mit gesetzlichen Ausnahmen etwa für Handfahrzeuge. Fahrräder und Krafträder dürfen geschoben werden. Zeichen 267 verbietet hingegen die Einfahrt aus der beschilderten Richtung.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13567,14 +13567,14 @@ window.PS_EXTRAS = {
       },
       "frage": "Ein weißes rundes Schild mit rotem Rand und schwarzem Fahrradsymbol steht an einer Straße ohne Zusatzzeichen. Was gilt?",
       "optionen": [
-        "Radfahrer müssen die Straße zwingend benutzen.",
-        "Radfahrer dürfen nur mit Schrittgeschwindigkeit weiterfahren.",
-        "Fahrender Radverkehr ist verboten."
+        "Radfahrer und E-Scooter-Fahrer müssen die Straße zwingend benutzen.",
+        "Radfahrer und E-Scooter-Fahrer dürfen mit Schrittgeschwindigkeit weiterfahren.",
+        "Fahrender Radverkehr und Elektrokleinstfahrzeuge sind verboten."
       ],
       "richtig": [
         2
       ],
-      "erklaerung": "Zeichen 254 verbietet Radverkehr; zu Fuß Schiebende sind davon nicht als fahrende Radfahrer erfasst.",
+      "erklaerung": "Zeichen 254 untersagt das Fahren mit Fahrrädern und Elektrokleinstfahrzeugen. Das Schieben eines Fahrrads ist davon nicht als fahrender Radverkehr erfasst.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13603,16 +13603,16 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Die ausgeschilderte Höchstgeschwindigkeit beträgt 70 km/h, dichter Nebel erfordert geringeres Tempo. Welche Aussage trifft zu?",
+      "frage": "Ein Fahrzeug mit Ladung ist tatsächlich 3,30 m hoch. Vor einer Unterführung steht Zeichen 265 mit der Angabe 3,2 m. Was gilt?",
       "optionen": [
-        "70 km/h bleiben die ausgeschilderte Obergrenze; die tatsächliche Geschwindigkeit muss den Verhältnissen angepasst sein.",
-        "70 km/h sind auch bei eingeschränkter Sicht die vorgeschriebene Mindestgeschwindigkeit.",
-        "Bei Nebel hat die ausgeschilderte Geschwindigkeitsgrenze keine rechtliche Bedeutung mehr."
+        "Es darf nicht durchfahren, weil die tatsächliche Höhe einschließlich Ladung die angegebene Grenze überschreitet.",
+        "Es darf durchfahren, sofern seine Höhe ohne Ladung unter 3,2 m liegt.",
+        "Es darf durchfahren, sofern es dabei Schrittgeschwindigkeit einhält."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Eine Höchstgeschwindigkeit ist keine Mindestgeschwindigkeit; Sicht und Verkehrslage sind zu beachten.",
+      "erklaerung": "Zeichen 265 begrenzt die tatsächliche Höhe des Fahrzeugs einschließlich Ladung. Die angegebene Grenze darf nicht überschritten werden.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13650,7 +13650,7 @@ window.PS_EXTRAS = {
       "richtig": [
         1
       ],
-      "erklaerung": "Zeichen 250 verbietet Fahrzeuge aller Art; das Schieben ist vom Fahren zu unterscheiden.",
+      "erklaerung": "Zeichen 250 verbietet grundsätzlich den Fahrzeugverkehr. Fahrräder und Krafträder dürfen nach Anlage 2 StVO ausdrücklich geschoben werden; für Handfahrzeuge gelten ebenfalls gesetzliche Ausnahmen.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
