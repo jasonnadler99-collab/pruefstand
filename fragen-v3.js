@@ -6458,7 +6458,7 @@ window.PS_TOPICS = [
         "richtig": [
           0
         ],
-        "erklaerung": "Tote Winkel und der Abbiegebereich großer Fahrzeuge bergen Gefahren.",
+        "erklaerung": "Tote Winkel und der Abbiegebereich großer Fahrzeuge bergen Gefahren. Bleibe bei einem möglicherweise rechts abbiegenden Lkw mit ausreichendem Abstand dahinter, statt rechts neben ihm vorzufahren. Blickkontakt allein garantiert keine sichere Vorbeifahrt.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -12184,19 +12184,19 @@ window.PS_EXTRAS = {
     {
       "id": "jugendschutz-v5-12",
       "quelle": {
-        "name": "Jugendschutzgesetz (JuSchG)",
-        "url": "https://www.gesetze-im-internet.de/juschg/"
+        "name": "JuSchG § 5",
+        "url": "https://www.gesetze-im-internet.de/juschg/__5.html"
       },
-      "frage": "Ein 15-Jähriger möchte mit einem erziehungsbeauftragten Erwachsenen eine FSK-16-Vorstellung besuchen. Was gilt?",
+      "frage": "Ein anerkannter Träger der Jugendhilfe veranstaltet eine öffentliche Tanzveranstaltung. Bis wann darf ein 15-Jähriger nach der besonderen Regelung des § 5 Abs. 2 JuSchG ohne Begleitung grundsätzlich bleiben?",
       "optionen": [
-        "Die FSK-16-Freigabe bleibt maßgeblich.",
-        "Die Erziehungsbeauftragung senkt die Altersfreigabe auf 14.",
-        "Die Vorstellung ist zulässig, wenn sie vor 22 Uhr endet."
+        "Bis 22 Uhr, weil alle Minderjährigen gleich behandelt werden.",
+        "Bis zum Ende der Veranstaltung unabhängig von der Uhrzeit.",
+        "Bis 24 Uhr, sofern keine strengere Vorgabe gilt."
       ],
       "richtig": [
-        0
+        2
       ],
-      "erklaerung": "Begleit- und Zeitregelungen ersetzen die Filmfreigabe nicht.",
+      "erklaerung": "Bei dieser besonderen Veranstaltungsart dürfen Jugendliche unter 16 Jahren bis 24 Uhr anwesend sein; strengere Bedingungen bleiben möglich.",
       "schwierigkeit": "vertiefung",
       "typ": "wahl"
     },
@@ -12910,19 +12910,19 @@ window.PS_EXTRAS = {
     {
       "id": "vapes-v5-13",
       "quelle": {
-        "name": "BIÖG – Vapes und E-Zigaretten",
-        "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
+        "name": "Umweltbundesamt – Elektroaltgeräte",
+        "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/wohin-dem-elektroschrott-alte-elektrogeraete"
       },
-      "frage": "Eine Einweg-E-Zigarette ist leer, der fest eingebaute Akku kann nicht gefahrlos entnommen werden. Welche Entsorgung ist richtig?",
+      "frage": "Eine Sammelstelle nimmt alte Elektrogeräte an. Weshalb ist es auch aus Ressourcensicht wichtig, ausgediente E-Zigaretten getrennt zu sammeln?",
       "optionen": [
-        "Den Akku selbst aus dem Gerät herausbrechen und den Rest in den Verpackungsmüll geben.",
-        "Das vollständige Gerät bei einer geeigneten Elektroaltgeräte-Sammelstelle abgeben.",
-        "Das vollständige Gerät im Restmüll entsorgen, sofern es nicht mehr funktioniert."
+        "Damit wertvolle Materialien zurückgewonnen und Schadstoffe kontrolliert behandelt werden können.",
+        "Weil verbrauchte Akkus keine verwertbaren Materialien mehr enthalten.",
+        "Damit die Geräte vor allem im üblichen Hausmüll leichter sortiert werden können."
       ],
       "richtig": [
-        1
+        0
       ],
-      "erklaerung": "Elektroaltgeräte mit fest eingebautem Akku sind über geeignete Sammelwege abzugeben.",
+      "erklaerung": "Getrennte Sammlung ermöglicht die Rückgewinnung von Rohstoffen und eine sachgerechte Behandlung problematischer Bestandteile.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13025,16 +13025,16 @@ window.PS_EXTRAS = {
     },
     {
       "id": "datenschutz-v4-tf-0",
-      "frage": "Ein angeblicher Support-Mitarbeiter verlangt telefonisch deinen aktuellen Anmeldecode, um dein Konto zu schützen. Welche Gefahr besteht?",
+      "frage": "Eine App fordert für eine optionale Funktion dauerhaft Zugriff auf dein Mikrofon. Du möchtest diese Funktion nicht verwenden. Welche Maßnahme ist sinnvoll?",
       "optionen": [
-        "Ein Anmeldecode dient nur der Identifikation gegenüber dem Support.",
-        "Der Code könnte zum Abschluss einer unberechtigten Anmeldung verwendet werden.",
-        "Ein Code ist ungefährlich, solange du das zugehörige Passwort nicht gleichzeitig nennst."
+        "Die Berechtigung vorsorglich erteilen, weil sie vom Anbieter angeboten wird.",
+        "Die Berechtigung verweigern oder entziehen und nur tatsächlich benötigte Zugriffe zulassen.",
+        "Die App nach jeder Nutzung schließen, ohne die Berechtigung zu ändern."
       ],
       "richtig": [
         1
       ],
-      "erklaerung": "Anmeldecodes sind vertrauliche Sicherheitsmerkmale.",
+      "erklaerung": "Nicht benötigte Berechtigungen zu verweigern oder zu entziehen reduziert unnötige Zugriffe auf persönliche Daten.",
       "quelle": {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
@@ -13257,16 +13257,16 @@ window.PS_EXTRAS = {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
       },
-      "frage": "Ein Passwortmanager erzeugt für jedes Konto ein anderes starkes Passwort. Welcher zusätzliche Sicherheitsvorteil entsteht?",
+      "frage": "Du wechselst dein Smartphone und möchtest es verkaufen. Wie schützt du deine persönlichen Daten vor dem neuen Besitzer?",
       "optionen": [
-        "Der Passwortmanager verhindert jedes zukünftige Datenleck beim jeweiligen Dienst.",
-        "Der Passwortmanager macht eine sichere Hauptanmeldung unnötig.",
-        "Ein einzelnes geleaktes Passwort gefährdet nicht unmittelbar alle anderen Konten durch Wiederverwendung."
+        "Nur Fotos und Nachrichten löschen und das Gerät ausschalten.",
+        "Die SIM-Karte entfernen; alle übrigen Daten bleiben dadurch geschützt.",
+        "Daten sichern, Konten und Gerätesperren gemäß Herstelleranleitung entfernen und das Gerät auf Werkseinstellungen zurücksetzen."
       ],
       "richtig": [
         2
       ],
-      "erklaerung": "Unterschiedliche Passwörter begrenzen die Folgen eines Lecks.",
+      "erklaerung": "Eine geordnete Rücksetzung nach Herstelleranleitung schützt gespeicherte Daten besser als das bloße Löschen einzelner Dateien.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13584,16 +13584,16 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Eine Straße ist als Einbahnstraße eingerichtet. Am gegenüberliegenden Ende steht ein rotes rundes Zeichen mit weißem Balken ohne Zusatzzeichen. Was ordnet dieses Zeichen an?",
+      "frage": "Ein durch Zeichen 240 gekennzeichneter gemeinsamer Geh- und Radweg ist stark belebt. Wie müssen sich Radfahrende gegenüber Fußgängern verhalten?",
       "optionen": [
-        "Verbot des gesamten Fahrzeugverkehrs auch in erlaubter Fahrtrichtung.",
-        "Verbot der Einfahrt aus dieser Richtung.",
-        "Vorgeschriebene Fahrtrichtung geradeaus für einfahrende Fahrzeuge."
+        "Fußgänger haben den Weg bei Annäherung eines Fahrrads grundsätzlich freizugeben.",
+        "Auf Fußgänger Rücksicht nehmen, sie weder gefährden noch behindern und nötigenfalls langsamer fahren.",
+        "Radfahrende dürfen den gemeinsamen Weg nur schiebend benutzen."
       ],
       "richtig": [
         1
       ],
-      "erklaerung": "Zeichen 267 verbietet die Einfahrt aus der beschilderten Richtung.",
+      "erklaerung": "Auf dem gemeinsamen Weg sind Fußgänger besonders zu berücksichtigen; die Geschwindigkeit ist nötigenfalls anzupassen.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13622,16 +13622,16 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Ein rundes blaues Schild mit weißem Pfeil nach rechts ordnet an einer Kreuzung eine Fahrtrichtung an. Du möchtest geradeaus fahren. Was gilt ohne Ausnahme?",
+      "frage": "Auf einem durch Zeichen 241 getrennten Geh- und Radweg befindet sich ein freier Gehweg neben einem belebten Radweg. Welche Fläche benutzt du als Radfahrer grundsätzlich?",
       "optionen": [
-        "Geradeausfahrt bleibt erlaubt, wenn kein Querverkehr vorhanden ist.",
-        "Die Anordnung gilt nur für Kraftfahrzeuge mit mehr als zwei Rädern.",
-        "Die vorgeschriebene Richtung ist zu beachten."
+        "Die dem Radverkehr zugewiesene Seite.",
+        "Beide Seiten nach freier Wahl, wenn du langsam fährst.",
+        "Die Gehwegseite, sobald die Radwegseite stärker befahren ist."
       ],
       "richtig": [
-        2
+        0
       ],
-      "erklaerung": "Vorgeschriebene Fahrtrichtungen gelten für die erfassten Verkehrsteilnehmer.",
+      "erklaerung": "Zeichen 241 teilt die Verkehrsfläche in einen Gehweg und einen Radweg; Radfahrende benutzen ihren Teil.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13657,19 +13657,19 @@ window.PS_EXTRAS = {
     {
       "id": "verkehrszeichen-v5-14",
       "quelle": {
-        "name": "StVO, Anlage 2",
-        "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
+        "name": "StVO § 8",
+        "url": "https://www.gesetze-im-internet.de/stvo_2013/__8.html"
       },
-      "frage": "Am Fahrbahnrand steht ein rundes blaues Zeichen mit rotem Rand und rotem Kreuz. Ein Fahrgast möchte kurz aussteigen. Was gilt ohne Ausnahme?",
+      "frage": "Ein Kreisverkehr ist an der Einfahrt mit Zeichen 205 und Zeichen 215 beschildert. Was gilt für dich beim Einfahren?",
       "optionen": [
-        "Auch freiwilliges kurzes Halten zum Aussteigen ist untersagt.",
-        "Aussteigen ist wie beim eingeschränkten Haltverbot zulässig.",
-        "Halten ist erlaubt, solange der Fahrer das Fahrzeug nicht verlässt."
+        "Du hast Vorrang, wenn du von rechts kommst.",
+        "Du hast Vorrang, sobald du den rechten Blinker setzt.",
+        "Du musst Fahrzeugen auf der Kreisfahrbahn Vorfahrt gewähren."
       ],
       "richtig": [
-        0
+        2
       ],
-      "erklaerung": "Zeichen 283 bedeutet absolutes Haltverbot.",
+      "erklaerung": "Bei dieser Zeichenkombination hat der Verkehr auf der Kreisfahrbahn Vorfahrt.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13679,16 +13679,16 @@ window.PS_EXTRAS = {
         "name": "StVO, Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Am Fahrbahnrand steht ein blaues rundes Zeichen mit rotem Rand und einem roten Schrägstrich. Du möchtest zwei Minuten im Fahrzeug freiwillig warten, ohne andere zu behindern. Was gilt grundsätzlich?",
+      "frage": "Ein Haltverbot nach Zeichen 283 steht ausschließlich auf der rechten Straßenseite. Wie weit reicht seine Wirkung grundsätzlich, sofern keine Zusatzzeichen etwas anderes anordnen?",
       "optionen": [
-        "Jedes freiwillige Halten ist wie beim absoluten Haltverbot untersagt.",
-        "Warten ist ohne zeitliche Grenze erlaubt, solange der Fahrer im Fahrzeug bleibt.",
-        "Halten bis drei Minuten ist dort grundsätzlich erlaubt, sofern keine andere Regel entgegensteht."
+        "Es gilt allein aufgrund dieses Schildes auf beiden Straßenseiten.",
+        "Es gilt auf der Straßenseite, auf der es angebracht ist.",
+        "Es gilt nur unmittelbar neben dem Schild, unabhängig vom weiteren Verlauf."
       ],
       "richtig": [
-        2
+        1
       ],
-      "erklaerung": "Zeichen 286 verbietet grundsätzlich Parken; Halten bis drei Minuten bleibt grundsätzlich möglich.",
+      "erklaerung": "Die Haltverbote durch Zeichen 283 und 286 betreffen grundsätzlich die jeweilige beschilderte Straßenseite.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     }
