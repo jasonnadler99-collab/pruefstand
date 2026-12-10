@@ -392,17 +392,17 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Eine Person stürzt im Park. Du kennst nur den Parknamen, nicht die genaue Adresse. Wie verbesserst du die Ortsangabe beim Notruf?",
+        "frage": "Eine ansprechbare Person hat sich mit heißem Wasser eine kleine Stelle am Finger verbrüht. Welche Erstmaßnahme ist bei dieser kleinflächigen Verbrennung sinnvoll?",
         "optionen": [
-          "Nur den Stadtteil nennen, damit die Leitstelle die Stelle selbst eingrenzt.",
-          "Den Notruf erst nach Ermittlung einer postalischen Hausnummer beginnen.",
-          "Eingang, Wegekreuzung oder Kartenposition nennen und Rückfragen beantworten."
+          "Die Stelle mit Eis direkt kühlen und anschließend abdecken.",
+          "Die Stelle zeitnah mit kühlem, nicht eiskaltem Leitungswasser kühlen.",
+          "Die Stelle mit einer fetthaltigen Salbe bedecken und fest verbinden."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Auch Orientierungspunkte können helfen; der Notruf sollte nicht unnötig verzögert werden.",
-        "schwierigkeit": "grundlagen",
+        "erklaerung": "Bei kleinflächigen Verbrennungen kann eine kurze Kühlung mit Leitungswasser Schmerzen lindern. Eis und großflächige Kühlung sind zu vermeiden.",
+        "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
       {
@@ -449,16 +449,16 @@ window.PS_TOPICS = [
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
         },
-        "frage": "Die Elektroden des AED sitzen korrekt. Das Gerät fordert alle auf, Abstand zu halten. Warum?",
+        "frage": "Eine Person ist ansprechbar, hat sich aber beim Essen verschluckt und kann noch kräftig husten. Welche Maßnahme ist zunächst angemessen?",
         "optionen": [
-          "Die Elektroden sollen sich durch Körperwärme selbst befestigen.",
-          "Der AED funktioniert nur, wenn die Helfenden mehrere Meter entfernt stehen.",
-          "Bei Analyse und Schockabgabe darf niemand die Person berühren."
+          "Sofort fünf Rückenschläge ausführen, auch wenn sie wirksam hustet.",
+          "Wasser anbieten, damit der Fremdkörper hinuntergespült wird.",
+          "Zum Weiterhusten ermutigen und beobachten, ob das Husten unwirksam wird."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Geräteanweisungen schützen vor Störungen und Risiken während der Schockabgabe.",
+        "erklaerung": "Wirksames Husten ist die wichtigste Selbsthilfemaßnahme. Bei unwirksamem Husten oder Verschlechterung sind unverzüglich weitere Erste-Hilfe-Maßnahmen und Hilfe erforderlich.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -1392,16 +1392,16 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "Eine Rechnung wurde per Lastschrift eingezogen und anschließend zurückgebucht. Welche Position solltest du im Budget berücksichtigen?",
+        "frage": "Ein Sparkonto bietet 2 % Jahreszins. Du legst 500 € für genau ein Jahr an. Wie hoch ist der Zinsbetrag vor Steuern, wenn keine Gebühren anfallen?",
         "optionen": [
-          "Nur die Gutschrift der Rückbuchung als freie Einnahme.",
-          "Den Rechnungsbetrag erst im nächsten Kalenderjahr.",
-          "Die weiterhin offene Forderung und gegebenenfalls berechtigte Zusatzkosten."
+          "10 €",
+          "25 €",
+          "100 €"
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Die Rückbuchung bedeutet nicht automatisch, dass die Forderung erledigt ist.",
+        "erklaerung": "500 € × 0,02 = 10 €.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -1487,16 +1487,16 @@ window.PS_TOPICS = [
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
         },
-        "frage": "In acht Monaten wird ein Jahresbeitrag von 192 € fällig. Bisher wurden keine Rücklagen gebildet. Welche Monatsrate ist nötig?",
+        "frage": "Ein Supermarkt bietet 750 g Reis für 2,10 € und 1 kg Reis für 2,95 € an. Welches Angebot hat den niedrigeren Kilopreis?",
         "optionen": [
-          "16 €",
-          "32 €",
-          "24 €"
+          "Die 1-kg-Packung, um 0,15 € pro kg.",
+          "Die 750-g-Packung, um 0,15 € pro kg.",
+          "Beide Packungen haben denselben Kilopreis."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "192 € geteilt durch acht Monate ergibt 24 €.",
+        "erklaerung": "2,10 € / 0,75 kg = 2,80 €/kg. Die größere Packung kostet 2,95 €/kg.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -2140,19 +2140,19 @@ window.PS_TOPICS = [
       {
         "id": "wohnung-v5-24",
         "quelle": {
-          "name": "BGB – Mietrecht",
-          "url": "https://www.gesetze-im-internet.de/bgb/"
+          "name": "BGB § 556",
+          "url": "https://www.gesetze-im-internet.de/bgb/__556.html"
         },
-        "frage": "Im Abfluss treten wiederholt Verstopfungen auf. Welche Gewohnheit kann das Risiko senken?",
+        "frage": "Ein Vermieter rechnet die Betriebskosten für das Kalenderjahr 2025 ab. Bis wann muss dir die Abrechnung grundsätzlich zugehen?",
         "optionen": [
-          "Feuchttücher zusammen mit besonders viel Toilettenpapier spülen.",
-          "Abfälle zunächst zerkleinern und danach über den Abfluss entsorgen.",
-          "Feuchttücher und andere Abfälle im geeigneten Müll statt in der Toilette entsorgen."
+          "Bis 30. Juni 2026.",
+          "Bis 31. Dezember 2027.",
+          "Bis 31. Dezember 2026."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Nicht ausreichend lösliche Abfälle können Leitungen belasten.",
+        "erklaerung": "Nach § 556 Abs. 3 BGB ist die Abrechnung grundsätzlich spätestens zwölf Monate nach Ende des Abrechnungszeitraums mitzuteilen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -2273,19 +2273,19 @@ window.PS_TOPICS = [
       {
         "id": "wohnung-v5-31",
         "quelle": {
-          "name": "BGB – Mietrecht",
-          "url": "https://www.gesetze-im-internet.de/bgb/"
+          "name": "BGB § 568",
+          "url": "https://www.gesetze-im-internet.de/bgb/__568.html"
         },
-        "frage": "Dein eigener Laptop wird durch einen vertraglich versicherten Einbruchdiebstahl aus deiner Wohnung gestohlen. Welche Versicherung ist typischerweise einschlägig?",
+        "frage": "Du willst die Wohnung kündigen. Welche Form ist für die Kündigung eines Wohnraummietvertrags grundsätzlich vorgeschrieben?",
         "optionen": [
-          "Privathaftpflichtversicherung",
-          "Hausratversicherung",
-          "Wohngebäudeversicherung"
+          "Schriftform, etwa ein eigenhändig unterschriebener Brief.",
+          "Textform, etwa eine gewöhnliche E-Mail ohne qualifizierte Signatur.",
+          "Mündliche Erklärung gegenüber der Hausverwaltung."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Eine Hausratversicherung kann den versicherten Verlust eigener beweglicher Haushaltsgegenstände durch Einbruchdiebstahl abdecken. Eine Privathaftpflicht betrifft dagegen Ansprüche Dritter.",
+        "erklaerung": "§ 568 Abs. 1 BGB verlangt Schriftform; eine gewöhnliche E-Mail genügt nicht.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -2851,19 +2851,19 @@ window.PS_TOPICS = [
       {
         "id": "rechte-v5-21",
         "quelle": {
-          "name": "BGB und allgemeines Zivilrecht",
-          "url": "https://www.gesetze-im-internet.de/bgb/"
+          "name": "BGB §§ 355, 356",
+          "url": "https://www.gesetze-im-internet.de/bgb/__356.html"
         },
-        "frage": "Zwei Webseiten nennen unterschiedliche Fassungen derselben Norm. Welche Vorgehensweise ist am zuverlässigsten?",
+        "frage": "Du bestellst als Verbraucher bei einem gewerblichen Onlineshop eine gewöhnliche, nicht personalisierte Jacke. Welche Widerrufsfrist gilt grundsätzlich ab Erhalt der Ware bei ordnungsgemäßer Belehrung?",
         "optionen": [
-          "Die Fassung auswählen, die öfter zitiert wird.",
-          "Die kürzere Fassung als aktuelle ansehen.",
-          "Amtlich bereitgestellten aktuellen Gesetzestext und Inkrafttreten prüfen."
+          "7 Tage",
+          "30 Tage",
+          "14 Tage"
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Häufigkeit und Textlänge belegen keine Aktualität.",
+        "erklaerung": "Für Fernabsatzverträge besteht grundsätzlich ein 14-tägiges Widerrufsrecht; bei Waren beginnt die Frist regelmäßig mit Erhalt.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -2946,20 +2946,20 @@ window.PS_TOPICS = [
       {
         "id": "rechte-v5-26",
         "quelle": {
-          "name": "BGB § 854 – Gesetze im Internet",
-          "url": "https://www.gesetze-im-internet.de/bgb/__854.html"
+          "name": "BGB § 110",
+          "url": "https://www.gesetze-im-internet.de/bgb/__110.html"
         },
-        "frage": "Du leihst dir ein Fahrrad für ein Wochenende und hast es in deiner Wohnung. Welche Stellung hast du während der Leihe grundsätzlich?",
+        "frage": "Ein 16-Jähriger bezahlt einen einmaligen Kauf vollständig mit Geld, das ihm seine Eltern ausdrücklich zur freien Verfügung überlassen haben. Welche Regel kann den Vertrag ohne gesonderte Zustimmung wirksam machen?",
         "optionen": [
-          "Besitzer, aber nicht Eigentümer",
-          "Eigentümer, aber nicht Besitzer",
-          "Besitzer und Eigentümer bis zur Rückgabe"
+          "§ 107 BGB, weil jeder Kauf lediglich rechtlich vorteilhaft ist.",
+          "§ 110 BGB, sofern dessen Voraussetzungen erfüllt sind.",
+          "§ 2 BGB, weil eigenes Geld die Volljährigkeit begründet."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Besitz ist die tatsächliche Sachherrschaft; Eigentum ist die rechtliche Zuordnung.",
-        "schwierigkeit": "grundlagen",
+        "erklaerung": "§ 110 BGB betrifft vollständig bewirkte Leistungen mit dafür oder zur freien Verfügung überlassenen Mitteln.",
+        "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
       {
@@ -3565,16 +3565,16 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Mehrere Konten veröffentlichen dasselbe Foto ohne Urheberangabe. Was hilft bei der Suche nach seiner ursprünglichen Herkunft?",
+        "frage": "Zwei Personen nutzen dieselbe Videoplattform, erhalten aber unterschiedliche Empfehlungen. Welche Erklärung ist plausibel?",
         "optionen": [
-          "Die Anzahl der Reaktionen unter allen Kopien addieren.",
-          "Bildrückwärtssuche und Vergleich datierter Veröffentlichungen.",
-          "Die Kopie mit dem größten Dateiumfang als Original bestimmen."
+          "Empfehlungssysteme können bisherige Interaktionen und weitere Signale unterschiedlich gewichten.",
+          "Empfehlungssysteme sortieren alle Inhalte ausschließlich nach Veröffentlichungszeit.",
+          "Unterschiedliche Vorschläge beweisen, dass eine Person falsche Angaben gemacht hat."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Datierte Funde können Hinweise auf frühere Veröffentlichungen liefern.",
+        "erklaerung": "Personalisierte Empfehlungssysteme können unterschiedliche Nutzungs- und Kontextsignale berücksichtigen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -3679,16 +3679,16 @@ window.PS_TOPICS = [
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
         },
-        "frage": "Eine reißerische Überschrift verspricht eine Überraschung, die im Artikel nicht vorkommt. Wie bewertest du die Überschrift?",
+        "frage": "Eine Grafik zeigt, dass zwei Größen gleichzeitig gestiegen sind. Welche Schlussfolgerung ist ohne weitere Untersuchungen zulässig?",
         "optionen": [
-          "Als Quellenangabe, die den Inhalt wissenschaftlich absichert.",
-          "Als möglicherweise irreführende, klickorientierte Aufmachung.",
-          "Als Beleg, dass der gesamte Artikel ohne Prüfung falsch ist."
+          "Die zuerst gestiegene Größe ist zwangsläufig die Ursache der anderen.",
+          "Ein statistischer Zusammenhang ist noch kein Beleg für eine Ursache-Wirkungs-Beziehung.",
+          "Wenn beide Größen steigen, muss eine dritte Größe die Ursache sein."
         ],
         "richtig": [
           1
         ],
-        "erklaerung": "Clickbait kann Erwartungen verzerren, ohne allein den gesamten Inhalt zu widerlegen.",
+        "erklaerung": "Korrelation allein belegt keine Kausalität. Weitere Erklärungen und Daten müssen geprüft werden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -4235,20 +4235,20 @@ window.PS_TOPICS = [
       {
         "id": "psyche-v5-13",
         "quelle": {
-          "name": "Gesund.bund.de – Depression",
-          "url": "https://gesund.bund.de/depression"
+          "name": "Gesund.bund.de – Angststörungen",
+          "url": "https://gesund.bund.de/angststoerungen"
         },
-        "frage": "Eine Person berichtet über anhaltende Niedergeschlagenheit, kann aber gelegentlich lachen. Welche Aussage ist fachlich angemessen?",
+        "frage": "Eine Person empfindet bei einer Panikattacke Herzklopfen und Atemnot. Sie kennt diese Beschwerden nicht und kann eine körperliche Ursache nicht ausschließen. Welche Einordnung ist angemessen?",
         "optionen": [
-          "Positive Momente können neben depressiven Beschwerden bestehen.",
-          "Gelegentliches Lachen schließt depressive Beschwerden zuverlässig aus.",
-          "Niedergeschlagenheit gilt nur bei vollständigem Verlust jeder positiven Emotion als relevant."
+          "Die Beschwerden beweisen eine Angststörung, wenn sie bei Stress auftreten.",
+          "Bei Herzklopfen kann eine körperliche Ursache anhand des Alters ausgeschlossen werden.",
+          "Die Beschwerden können bei Angst auftreten, müssen aber je nach Schwere auch medizinisch abgeklärt werden."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Symptome können schwanken.",
-        "schwierigkeit": "grundlagen",
+        "erklaerung": "Körperliche Symptome können unterschiedliche Ursachen haben. Bei akuten schweren oder bedrohlichen Beschwerden ist Notfallhilfe erforderlich.",
+        "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
       {
@@ -4352,16 +4352,16 @@ window.PS_TOPICS = [
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
         },
-        "frage": "Ein kurzer Blick auf ein Profilfoto soll den psychischen Zustand einer Person erkennen lassen. Was ist verlässlich?",
+        "frage": "Eine Person vereinbart mit ihrer Therapeutin ein realistisches Wochenziel. Warum kann es sinnvoll sein, das Ziel in kleine Schritte zu unterteilen?",
         "optionen": [
-          "Ein Foto allein ermöglicht keine sichere diagnostische Einschätzung.",
-          "Mimik genügt zur sicheren Unterscheidung verschiedener Erkrankungen.",
-          "Ein aktuelles Foto ersetzt eine fachliche Befragung."
+          "Die Schritte können Überforderung verringern und Fortschritte nachvollziehbar machen.",
+          "Die Schritte ermöglichen eine zuverlässige Diagnose anhand der Zielerreichung.",
+          "Die Schritte ersetzen weitere Behandlung, sobald das erste Ziel erreicht wurde."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Diagnosen erfordern geeignete fachliche Beurteilung.",
+        "erklaerung": "Kleine erreichbare Schritte können Selbstwirksamkeit und Orientierung fördern, ohne eine notwendige Behandlung zu ersetzen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5041,19 +5041,19 @@ window.PS_TOPICS = [
       {
         "id": "beziehungen-v5-15",
         "quelle": {
-          "name": "BIÖG – LIEBESLEBEN",
-          "url": "https://www.liebesleben.de/"
+          "name": "BIÖG – HPV-Impfung",
+          "url": "https://www.impfen-info.de/impfempfehlungen/fuer-kinder-0-12-jahre/hpv-humanes-papillomvirus/"
         },
-        "frage": "Eine Person ist eingeschlafen und reagiert nicht auf Ansprache. Welche Einordnung der Zustimmung ist korrekt?",
+        "frage": "Ein Paar möchte das Risiko einer HPV-Infektion und bestimmter HPV-bedingter Krebserkrankungen verringern. Welche zusätzliche Vorsorgemöglichkeit kommt infrage?",
         "optionen": [
-          "Die fehlende Reaktion gilt bei bestehender Partnerschaft als Zustimmung.",
-          "Eine fehlende Ablehnung genügt, wenn vorher Nähe bestand.",
-          "Die fehlende Reaktion ist keine Zustimmung."
+          "Eine Impfung gegen Hepatitis B schützt zugleich gezielt vor HPV.",
+          "Eine HPV-Impfung nach den geltenden Impfempfehlungen.",
+          "Ein einmaliger negativer STI-Test bietet dauerhaften Schutz vor HPV."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Einwilligung erfordert eine freiwillige, aktuelle Entscheidung.",
+        "erklaerung": "Die HPV-Impfung schützt vor bestimmten HPV-Typen und kann das Risiko damit verbundener Erkrankungen senken.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -5253,16 +5253,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
         },
-        "frage": "Zwei Personen haben einer Handlung zugestimmt. Eine sagt plötzlich, sie möchte aufhören. Welche Handlung ist erforderlich?",
+        "frage": "Eine Person möchte nach einer möglichen STI-Exposition einen Test durchführen lassen. Warum ist der Zeitpunkt der Untersuchung wichtig?",
         "optionen": [
-          "Sofort aufhören und die Entscheidung respektieren.",
-          "Erst nach einem zweiten ausdrücklichen Nein aufhören.",
-          "Die Handlung bis zu einer vorher vereinbarten Zeit fortsetzen."
+          "Ein Test kann jede STI unmittelbar nach der Übertragung zuverlässig ausschließen.",
+          "Ein Test ist nur aussagekräftig, wenn bereits Symptome vorhanden sind.",
+          "Je nach Erreger und Testverfahren kann eine Wartezeit bis zur zuverlässigen Nachweisbarkeit erforderlich sein."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Zustimmung kann jederzeit widerrufen werden.",
+        "erklaerung": "Das diagnostische Zeitfenster unterscheidet sich nach Infektion und Test. Bei zeitkritischen Risiken sollte Beratung sofort erfolgen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6001,19 +6001,19 @@ window.PS_TOPICS = [
       {
         "id": "arbeitswelt-v5-25",
         "quelle": {
-          "name": "Berufsbildungsgesetz (BBiG)",
-          "url": "https://www.gesetze-im-internet.de/bbig_2005/"
+          "name": "BBiG § 15",
+          "url": "https://www.gesetze-im-internet.de/bbig_2005/__15.html"
         },
-        "frage": "Ein Arbeitsgerät ist neu für dich, ein Kollege drängt auf schnellen Beginn. Was ist angemessen?",
+        "frage": "Ein Auszubildender muss für den Berufsschulunterricht den Betrieb verlassen. Welche Pflicht des Ausbildenden regelt § 15 BBiG?",
         "optionen": [
-          "Eine geeignete Einweisung abwarten und erst danach entsprechend den Sicherheitsvorgaben arbeiten.",
-          "Die Vorgehensweise des Kollegen aus der Ferne nachahmen.",
-          "Eine mündliche Freigabe des Kollegen als Ersatz jeder Unterweisung betrachten."
+          "Freistellung für den Berufsschulunterricht nach den gesetzlichen Voraussetzungen.",
+          "Freistellung nur bei ausdrücklicher Genehmigung der Berufsschule.",
+          "Freistellung nur, wenn der Unterricht außerhalb der Arbeitszeit stattfindet."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Sicherheitsrelevante Tätigkeiten erfordern ausreichende Anleitung.",
+        "erklaerung": "§ 15 BBiG regelt die Freistellung und Anrechnung unter anderem für Berufsschulunterricht.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6134,20 +6134,20 @@ window.PS_TOPICS = [
       {
         "id": "arbeitswelt-v5-32",
         "quelle": {
-          "name": "Berufsbildungsgesetz (BBiG)",
-          "url": "https://www.gesetze-im-internet.de/bbig_2005/"
+          "name": "BBiG § 22",
+          "url": "https://www.gesetze-im-internet.de/bbig_2005/__22.html"
         },
-        "frage": "Eine schulische Ausbildung und eine duale BBiG-Ausbildung haben unterschiedliche Vertragsbedingungen. Was solltest du bei einem rechtlichen Vergleich zuerst klären?",
+        "frage": "Eine Auszubildende möchte nach der Probezeit ihre Berufsausbildung aufgeben, um einen anderen Beruf zu erlernen. Welche Kündigungsfrist sieht § 22 BBiG grundsätzlich für diesen Fall vor?",
         "optionen": [
-          "Welche Rechtsgrundlagen für die jeweilige Ausbildungsform gelten",
-          "Welche Ausbildung mehr Wochenstunden hat",
-          "Welche Einrichtung den längeren Vertrag verwendet"
+          "Zwei Wochen",
+          "Vier Wochen",
+          "Drei Monate"
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Schulische und duale Ausbildungen können unterschiedlichen Rechtsvorschriften unterliegen.",
-        "schwierigkeit": "vertiefung",
+        "erklaerung": "Nach der Probezeit können Auszubildende bei Aufgabe der Berufsausbildung oder Wechsel des Ausbildungsberufs mit vier Wochen Frist kündigen.",
+        "schwierigkeit": "anwendung",
         "typ": "wahl"
       }
     ]
@@ -6449,16 +6449,16 @@ window.PS_TOPICS = [
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
         },
-        "frage": "Ein Lkw steht neben dir vor einer Kreuzung und kann rechts abbiegen. Welche Position ist sicherheitlich besonders kritisch?",
+        "frage": "Ein Lkw steht vor einer Kreuzung und blinkt rechts. Du näherst dich von hinten auf dem Radweg. Welche Handlung verringert das Risiko durch den toten Winkel am besten?",
         "optionen": [
-          "Seitlich neben dem Fahrzeug in einem möglicherweise nicht einsehbaren Bereich.",
-          "Mit ausreichendem Abstand hinter dem Fahrzeug außerhalb seines unmittelbaren Abbiegebereichs.",
-          "Abseits der Fahrbahn an einem sicheren Wartepunkt."
+          "Bis auf Höhe der Beifahrertür vorfahren und auf das Grünsignal warten.",
+          "Neben dem Lkw bleiben, solange du dessen Außenspiegel sehen kannst.",
+          "Mit ausreichendem Abstand hinter dem Lkw bleiben und das Abbiegen abwarten."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Tote Winkel und der Abbiegebereich großer Fahrzeuge bergen Gefahren. Bleibe bei einem möglicherweise rechts abbiegenden Lkw mit ausreichendem Abstand dahinter, statt rechts neben ihm vorzufahren. Blickkontakt allein garantiert keine sichere Vorbeifahrt.",
+        "erklaerung": "Der seitliche Bereich eines Lkw kann für den Fahrer nicht einsehbar sein. Blickkontakt allein garantiert keine sichere Vorbeifahrt.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -6636,19 +6636,19 @@ window.PS_TOPICS = [
       {
         "id": "fahrrad-v5-18",
         "quelle": {
-          "name": "Straßenverkehrs-Ordnung",
-          "url": "https://www.gesetze-im-internet.de/stvo_2013/"
+          "name": "StVO § 2",
+          "url": "https://www.gesetze-im-internet.de/stvo_2013/__2.html"
         },
-        "frage": "An einer Kreuzung gibt eine eigene Fahrradampel deine Fahrtrichtung noch nicht frei. Ein anderer Radfahrer fährt trotzdem los. Was gilt für dich?",
+        "frage": "Ein siebenjähriges Kind fährt Fahrrad und wird von seiner 20-jährigen Schwester begleitet. Welche Aussage zur Gehwegbenutzung gilt grundsätzlich?",
         "optionen": [
-          "Die Entscheidung des anderen Radfahrers als Freigabesignal übernehmen.",
-          "Bei fehlendem Autoverkehr ohne eigenes Freigabesignal losfahren.",
-          "Die für dich geltende Ampel beachten und warten."
+          "Das Kind muss grundsätzlich den Gehweg benutzen, sofern kein zulässiger baulich getrennter Radweg genutzt wird; die geeignete Begleitperson darf es dort begleiten.",
+          "Das Kind darf jeden markierten Radfahrstreifen benutzen; die Begleitperson muss immer auf der Fahrbahn fahren.",
+          "Das Kind darf den Gehweg nur benutzen, wenn eine erwachsene Begleitperson mitfährt."
         ],
         "richtig": [
-          2
+          0
         ],
-        "erklaerung": "Das Verhalten anderer ersetzt die Geltung eines Lichtzeichens nicht.",
+        "erklaerung": "§ 2 Abs. 5 StVO regelt die Gehwegpflicht unter acht Jahren, die Ausnahme für baulich getrennte Radwege und die Begleitung durch geeignete Aufsichtspersonen ab 16.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7520,19 +7520,19 @@ window.PS_TOPICS = [
       {
         "id": "demokratie-v5-24",
         "quelle": {
-          "name": "GG Art. 20 – Gesetze im Internet",
-          "url": "https://www.gesetze-im-internet.de/gg/art_20.html"
+          "name": "GG Art. 63",
+          "url": "https://www.gesetze-im-internet.de/gg/art_63.html"
         },
-        "frage": "Ein Landtag entscheidet über eine landesrechtliche Angelegenheit, der Bundestag über eine Bundesangelegenheit. Welche Struktur zeigt das?",
+        "frage": "Wer wählt nach Art. 63 GG grundsätzlich den Bundeskanzler oder die Bundeskanzlerin?",
         "optionen": [
-          "Verteilung von Zuständigkeiten im Bundesstaat.",
-          "Vollständige Unterordnung aller Landesparlamente unter den Bundestag.",
-          "Ausschließliche Zuständigkeit der Kommunen für Gesetzgebung."
+          "Die Bundesversammlung.",
+          "Der Deutsche Bundestag.",
+          "Der Bundesrat."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Bund und Länder haben verfassungsrechtlich bestimmte Kompetenzen.",
+        "erklaerung": "Der Bundeskanzler wird nach Art. 63 GG vom Bundestag gewählt.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -7615,19 +7615,19 @@ window.PS_TOPICS = [
       {
         "id": "demokratie-v5-29",
         "quelle": {
-          "name": "GG Art. 97 – Gesetze im Internet",
-          "url": "https://www.gesetze-im-internet.de/gg/art_97.html"
+          "name": "GG Art. 54",
+          "url": "https://www.gesetze-im-internet.de/gg/art_54.html"
         },
-        "frage": "Ein Gericht entscheidet entgegen dem Wunsch einer Regierungsmehrheit. Welche Eigenschaft schützt diese Entscheidungsfreiheit?",
+        "frage": "Welches Organ wählt nach Art. 54 GG den Bundespräsidenten oder die Bundespräsidentin?",
         "optionen": [
-          "Richterliche Unabhängigkeit und Bindung an das Gesetz.",
-          "Politische Weisungsbefugnis der Mehrheit.",
-          "Automatische Vorrangstellung aller Gerichte gegenüber dem Gesetzgeber."
+          "Der Bundesrat.",
+          "Das Bundesverfassungsgericht.",
+          "Die Bundesversammlung."
         ],
         "richtig": [
-          0
+          2
         ],
-        "erklaerung": "Richterliche Unabhängigkeit schützt vor politischen Einzelweisungen.",
+        "erklaerung": "Die Bundesversammlung besteht aus den Mitgliedern des Bundestages und einer gleichen Anzahl von durch die Landesvertretungen gewählten Mitgliedern.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8212,19 +8212,19 @@ window.PS_TOPICS = [
       {
         "id": "haushalt-v5-20",
         "quelle": {
-          "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
-          "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
+          "name": "BfR – Vergiftungen",
+          "url": "https://www.bfr.bund.de/"
         },
-        "frage": "Du bereitest rohes Geflügel und einen Salat vor, der nicht erhitzt wird. Welche Arbeitsweise ist geeignet?",
+        "frage": "Ein Reiniger enthält Chlor, ein anderer ist ein saurer Entkalker. Warum dürfen beide nicht miteinander vermischt werden?",
         "optionen": [
-          "Mit demselben Messer zuerst Geflügel und danach unmittelbar Salat schneiden.",
-          "Getrennte oder gründlich gereinigte Arbeitsmittel verwenden und Händehygiene beachten.",
-          "Nur das sichtbare Fleisch vom Brett entfernen und direkt weiterarbeiten."
+          "Es können gefährliche Gase entstehen.",
+          "Die Mischung verliert nur ihre Farbe, bleibt aber gesundheitlich unbedenklich.",
+          "Die Mischung wirkt lediglich schwächer als die Einzelprodukte."
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Getrennte oder gereinigte Arbeitsmittel reduzieren Übertragung.",
+        "erklaerung": "Chlorhaltige Reiniger können mit Säuren gefährliches Chlorgas freisetzen. Reinigungsmittel nur nach Anleitung einsetzen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -8421,19 +8421,19 @@ window.PS_TOPICS = [
       {
         "id": "haushalt-v5-31",
         "quelle": {
-          "name": "BfR – Lebensmittelinfektionen im Privathaushalt",
-          "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
+          "name": "Umweltbundesamt – Waschen und Reinigen",
+          "url": "https://www.umweltbundesamt.de/themen/chemikalien/wasch-reinigungsmittel"
         },
-        "frage": "Eine Tiefkühlpackung trägt den Hinweis, das Produkt vor dem Verzehr vollständig zu erhitzen. Was folgt daraus?",
+        "frage": "Eine Waschmaschine soll mit normal verschmutzter Alltagswäsche befüllt werden. Welche Angaben sind für die Waschmitteldosierung entscheidend?",
         "optionen": [
-          "Auftauen allein genügt nicht; die Zubereitungsanweisung ist zu beachten.",
-          "Nach dem vollständigen Auftauen gilt das Produkt als verzehrfertig.",
-          "Kurzes Erwärmen genügt grundsätzlich, wenn das Produkt zuvor tiefgekühlt war."
+          "Nur das gewählte Waschprogramm und die Schleuderdrehzahl.",
+          "Wasserhärte, Verschmutzungsgrad und Wäschemenge nach Dosierhinweisen.",
+          "Nur die Größe der Waschmittelflasche und die Waschtemperatur."
         ],
         "richtig": [
-          0
+          1
         ],
-        "erklaerung": "Tiefkühlung tötet nicht zuverlässig alle Krankheitserreger. Hinweise zur Erhitzung sind wichtig.",
+        "erklaerung": "Die richtige Dosierung richtet sich nach den Herstellerangaben, insbesondere Wasserhärte, Verschmutzung und Beladung.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9116,17 +9116,17 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "Neben einer brennenden Kerze steht ein Vorhang, der sich bei Luftzug bewegen kann. Welche Gefahr ist entscheidend?",
+        "frage": "Auf einem Feuerlöscher stehen die Brandklassen A und B. Für welche Brandstoffe ist er nach dieser Kennzeichnung geeignet?",
         "optionen": [
-          "Der Vorhang kann nur bei direktem Kontakt mit flüssigem Wachs brennen.",
-          "Ein ausreichender Abstand bei geschlossenem Fenster schließt jede Gefahr bei späterem Luftzug aus.",
-          "Der Vorhang kann durch Bewegung oder Wärmeeinwirkung entzündet werden."
+          "Für brennende Gase und Speiseöle.",
+          "Für Metallbrände und brennende Gase.",
+          "Für feste, glutbildende Stoffe und flüssige oder flüssig werdende Stoffe."
         ],
         "richtig": [
           2
         ],
-        "erklaerung": "Offene Flammen brauchen ausreichend Abstand zu brennbaren Gegenständen.",
-        "schwierigkeit": "grundlagen",
+        "erklaerung": "Brandklasse A betrifft feste, meist glutbildende Stoffe, B flüssige oder flüssig werdende Stoffe. Für Speisefett ist Klasse F vorgesehen.",
+        "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
       {
@@ -9154,16 +9154,16 @@ window.PS_TOPICS = [
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
         },
-        "frage": "An einem Elektrogerät ist die Kabelisolierung sichtbar beschädigt. Welche Entscheidung ist sicher?",
+        "frage": "Ein Mehrfachstecker hat eine maximale Leistungsangabe von 3.500 W. Du möchtest gleichzeitig Geräte mit 2.000 W und 1.800 W betreiben. Welche Bewertung ist richtig?",
         "optionen": [
-          "Gerät nicht weiter benutzen und fachgerecht prüfen oder ersetzen lassen.",
-          "Mit verringerter Leistung weiterverwenden, wenn keine Sicherung auslöst.",
-          "Die beschädigte Stelle bei laufendem Betrieb provisorisch abdecken."
+          "Die Gesamtleistung von 3.800 W überschreitet die Angabe; Geräte nicht gemeinsam daran betreiben.",
+          "Die Gesamtleistung beträgt 3.500 W, weil sich die Verbraucher den Strom teilen.",
+          "Die Belastung ist zulässig, sofern jedes Gerät einzeln weniger als 3.500 W benötigt."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Beschädigte Isolierung kann Stromschläge und Brände verursachen.",
+        "erklaerung": "2.000 W + 1.800 W = 3.800 W. Die zulässige Gesamtbelastung darf nicht überschritten werden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9884,16 +9884,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Dein Gesprächspartner sagt: „Ich werde bei Entscheidungen übergangen.“ Welche Antwort zeigt aktives Zuhören am besten?",
+        "frage": "Ein Team möchte zwischen zwei Vorschlägen entscheiden. Was unterscheidet einen Konsens von einer einfachen Mehrheitsentscheidung?",
         "optionen": [
-          "Du möchtest also unbedingt jede Entscheidung selbst treffen.",
-          "Du solltest einfach bei der nächsten Entscheidung lauter sprechen.",
-          "Du hast den Eindruck, dass deine Meinung nicht einbezogen wird. Habe ich dich richtig verstanden?"
+          "Ein Konsens erfordert stets eine geheime Abstimmung.",
+          "Beim Konsens wird eine für alle tragbare Lösung gesucht, bei der Mehrheit entscheidet die Stimmenzahl.",
+          "Beim Konsens entscheidet die Person mit der größten Erfahrung."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Aktives Zuhören spiegelt das Gehörte und überprüft das eigene Verständnis.",
+        "erklaerung": "Ein Konsens zielt auf eine von allen mittragbare Lösung; eine Mehrheitsentscheidung kann gegen Minderheitspositionen ausfallen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -9960,17 +9960,17 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Du verstehst, warum jemand eine Entscheidung getroffen hat, hältst sie aber weiterhin für falsch. Was zeigt das?",
+        "frage": "Eine Person hat eine Bitte, kann aber nicht selbst entscheiden, ob sie erfüllt wird. Welche Formulierung lässt dem Gegenüber am ehesten echte Wahlfreiheit?",
         "optionen": [
-          "Eine abweichende Meinung macht gegenseitiges Verständnis unmöglich.",
-          "Verständnis für eine Perspektive ist auch ohne Zustimmung möglich.",
-          "Verständnis setzt voraus, dass du deine eigene Meinung änderst."
+          "Du musst mir helfen, weil ich dir letztes Mal geholfen habe.",
+          "Wenn dir unsere Freundschaft wichtig ist, übernimmst du das.",
+          "Kannst du mir heute helfen? Wenn es nicht passt, suche ich eine andere Lösung."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Nachvollziehen und Zustimmen sind unterschiedliche Dinge.",
-        "schwierigkeit": "grundlagen",
+        "erklaerung": "Eine Bitte unterscheidet sich von einer Forderung dadurch, dass eine Ablehnung ohne Druck akzeptiert werden kann.",
+        "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
       {
@@ -10633,16 +10633,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Welche Notiz ist eine möglichst wertfreie pädagogische Beobachtung?",
+        "frage": "Ein Kind sagt beim Spielen: „Der Hund laufte weg.“ Welche Reaktion greift die sprachliche Äußerung entwicklungsfördernd auf?",
         "optionen": [
-          "Mila verlor wegen mangelnder Ausdauer das Interesse am Malen.",
-          "Mila legte den Stift ab und verließ nach drei Minuten den Maltisch.",
-          "Mila hatte keine Lust, sich länger zu konzentrieren."
+          "„Ja, der Hund lief weg. Wohin ist er gelaufen?“",
+          "„Das ist falsch. Wiederhole erst den Satz, bevor du weitererzählst.“",
+          "„Sag lieber nichts, wenn du das Wort noch nicht richtig kennst.“"
         ],
         "richtig": [
-          1
+          0
         ],
-        "erklaerung": "Die Notiz über das Ablegen des Stifts und Verlassen des Maltischs beschreibt sichtbares Verhalten. Die anderen Aussagen deuten Ursachen oder Eigenschaften.",
+        "erklaerung": "Ein korrektives Sprachmodell kann die richtige Form anbieten, ohne das Kind im Erzählen zu beschämen.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -10671,16 +10671,16 @@ window.PS_TOPICS = [
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
         },
-        "frage": "Ein Kind kann eine Bastelaufgabe noch nicht beginnen, möchte den Rest aber selbst schaffen. Welche Hilfe passt?",
+        "frage": "Ein Kind beobachtet, wie eine Fachkraft sorgfältig einen Konflikt löst, und übernimmt später eine ähnliche Gesprächsweise. Welches Lernprinzip wird besonders sichtbar?",
         "optionen": [
-          "Den gesamten Ablauf vollständig vormachen und anschließend selbst ausführen.",
-          "Die Aufgabe erst wieder anbieten, wenn das Kind sie ohne Hilfe beherrscht.",
-          "Einen ersten Schritt gemeinsam klären und den weiteren Versuch selbst ermöglichen."
+          "Lernen ausschließlich durch direkte Belohnung.",
+          "Lernen am Modell.",
+          "Lernen ausschließlich durch sprachliche Belehrung."
         ],
         "richtig": [
-          2
+          1
         ],
-        "erklaerung": "Passende Unterstützung setzt am konkreten Bedarf an und lässt Eigenaktivität zu.",
+        "erklaerung": "Beim Modelllernen können beobachtete Handlungsweisen anderer Personen übernommen werden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11287,16 +11287,16 @@ window.PS_TOPICS = [
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
         },
-        "frage": "Bei einer Bedrohung ist ein anderer Ausgang frei, als die aggressive Person erwartet. Welche Bedeutung hat diese Möglichkeit?",
+        "frage": "Du bemerkst nach einem Übergriff, dass du dir das Kennzeichen eines beteiligten Fahrzeugs nicht vollständig merken konntest. Welche Information ist für die Polizei sinnvoll?",
         "optionen": [
-          "Sie sollte genutzt werden, um die andere Person einzuschließen.",
-          "Sie kann einen sicheren Rückzug ermöglichen.",
-          "Sie macht eine Lagebeurteilung und mögliche Alarmierung grundsätzlich überflüssig."
+          "Ein plausibles vollständiges Kennzeichen aus den erinnerten Zeichen zusammensetzen.",
+          "Das Kennzeichen gar nicht erwähnen, weil es unvollständig ist.",
+          "Sicher erinnerte Zeichen und die Lücken ausdrücklich angeben."
         ],
         "richtig": [
-          1
+          2
         ],
-        "erklaerung": "Rückzugsmöglichkeiten dienen dem Eigenschutz.",
+        "erklaerung": "Auch unvollständige Angaben können hilfreich sein, wenn Beobachtung und Unsicherheit klar getrennt werden.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11474,19 +11474,19 @@ window.PS_TOPICS = [
       {
         "id": "selbstschutz-v5-30",
         "quelle": {
-          "name": "Polizeiliche Kriminalprävention – Zivilcourage",
-          "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
+          "name": "Polizeiliche Kriminalprävention – Betrug",
+          "url": "https://www.polizei-beratung.de/themen-und-tipps/betrug/"
         },
-        "frage": "Warum sollte bei einer Bedrohung ein erreichbarer sicherer Ausgang beachtet werden?",
+        "frage": "Eine Person gibt sich telefonisch als Polizeibeamter aus und fordert die Übergabe von Bargeld an einen Abholer. Wie überprüfst du die Behauptung?",
         "optionen": [
-          "Er ermöglicht einen Rückzug, ohne eine Konfrontation erzwingen zu müssen.",
-          "Er macht jeden möglicherweise notwendigen Notruf entbehrlich.",
-          "Er sollte erst genutzt werden, nachdem der Konflikt vor Ort geklärt ist."
+          "Gespräch beenden und die Polizei über eine selbst ermittelte offizielle Nummer kontaktieren.",
+          "Die vom Anrufer genannte Rückrufnummer nutzen und die Übergabe vorbereiten.",
+          "Den Abholer bitten, bei der Übergabe einen Dienstausweis zu zeigen."
         ],
         "richtig": [
           0
         ],
-        "erklaerung": "Ein sicherer Rückzugsweg kann Eskalation und Selbstgefährdung vermeiden.",
+        "erklaerung": "Eine unabhängige Kontaktaufnahme schützt vor vorgetäuschter Identität. Die Polizei fordert bei solchen Anrufen keine Bargeldübergabe.",
         "schwierigkeit": "anwendung",
         "typ": "wahl"
       },
@@ -11840,38 +11840,38 @@ window.PS_EXTRAS = {
     {
       "id": "escooter-v5-12",
       "quelle": {
-        "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
-        "url": "https://www.gesetze-im-internet.de/ekfv/"
+        "name": "eKFV § 11",
+        "url": "https://www.gesetze-im-internet.de/ekfv/__11.html"
       },
-      "frage": "Ein zugelassener E-Scooter hat ein großes Trittbrett. Zwei Personen möchten gemeinsam auf einem öffentlichen Radweg fahren. Welche Regel gilt?",
+      "frage": "Du fährst einen E-Scooter ohne Fahrtrichtungsanzeiger und möchtest abbiegen. Wie kündigst du deine Absicht nach § 11 eKFV an?",
       "optionen": [
-        "Personenbeförderung ist unabhängig von der Größe des Trittbretts nicht erlaubt.",
-        "Eine zweite Person ist erlaubt, sofern das zulässige Gesamtgewicht eingehalten wird.",
-        "Eine zweite Person ist erlaubt, wenn beide mindestens 14 Jahre alt sind."
+        "Durch rechtzeitiges Klingeln in Richtung der beabsichtigten Fahrt.",
+        "Durch rechtzeitige und deutliche Handzeichen.",
+        "Durch eine Änderung der Geschwindigkeit, wenn der Verkehr hinter dir frei ist."
       ],
       "richtig": [
-        0
+        1
       ],
-      "erklaerung": "Die eKFV erlaubt keine Personenbeförderung auf Elektrokleinstfahrzeugen.",
+      "erklaerung": "Fehlen Fahrtrichtungsanzeiger, verlangt § 11 Abs. 3 eKFV ein rechtzeitiges und deutliches Handzeichen.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
     {
       "id": "escooter-v5-13",
       "quelle": {
-        "name": "Elektrokleinstfahrzeuge-Verordnung (eKFV)",
-        "url": "https://www.gesetze-im-internet.de/ekfv/"
+        "name": "eKFV § 8",
+        "url": "https://www.gesetze-im-internet.de/ekfv/__8.html"
       },
-      "frage": "Vor der Fahrt zeigt der E-Scooter einen Reifendefekt. Die App bestätigt dennoch einen gültigen Mietvorgang. Wie ist das zu bewerten?",
+      "frage": "Du möchtest mit deinem E-Scooter einen kleinen Anhänger für Einkäufe ziehen. Der Anhänger ist leicht und sicher befestigt. Was gilt im öffentlichen Verkehr?",
       "optionen": [
-        "Ein Reifendefekt ist nur bei privaten E-Scootern relevant.",
-        "Mietberechtigung und tatsächliche Verkehrssicherheit sind getrennt zu beurteilen.",
-        "Der gültige Mietvorgang genügt für die Nutzung bis zur nächsten Abstellzone."
+        "Der Anhänger ist zulässig, wenn er keine Personen befördert.",
+        "Der Anhänger ist zulässig, wenn die Gesamtmasse unter 55 kg bleibt.",
+        "Anhängerbetrieb ist bei Elektrokleinstfahrzeugen nicht gestattet."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "Eine gültige Buchung ersetzt nicht die Pflicht, ein verkehrssicheres Fahrzeug zu nutzen.",
+      "erklaerung": "§ 8 eKFV untersagt sowohl Personenbeförderung als auch Anhängerbetrieb.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     }
@@ -12203,38 +12203,38 @@ window.PS_EXTRAS = {
     {
       "id": "jugendschutz-v5-13",
       "quelle": {
-        "name": "Jugendschutzgesetz (JuSchG)",
-        "url": "https://www.gesetze-im-internet.de/juschg/"
+        "name": "JuSchG § 4",
+        "url": "https://www.gesetze-im-internet.de/juschg/__4.html"
       },
-      "frage": "Ein Spiel ist mit USK 12 gekennzeichnet. Eine pädagogische Fachkraft beurteilt, ob es für eine bestimmte Gruppe geeignet ist. Was sagt die Kennzeichnung aus?",
+      "frage": "Ein 15-Jähriger möchte um 19 Uhr ohne Begleitung in einer gewöhnlichen Gaststätte eine Mahlzeit einnehmen. Welche Ausnahme sieht § 4 JuSchG grundsätzlich vor?",
       "optionen": [
-        "Sie ist eine Altersfreigabe, keine Garantie der pädagogischen Eignung.",
-        "Sie bestätigt die pädagogische Eignung für alle Kinder ab zwölf Jahren.",
-        "Sie ersetzt die individuelle Bewertung, sofern das Spiel im Handel erhältlich ist."
+        "Der Aufenthalt zur Einnahme einer Mahlzeit oder eines Getränks zwischen 5 und 23 Uhr kann zulässig sein.",
+        "Der Aufenthalt ist nur bis 18 Uhr und ausschließlich zur Einnahme einer Mahlzeit zulässig.",
+        "Der Aufenthalt ist unter 16 Jahren in jeder Gaststätte ohne Begleitung ausgeschlossen."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Altersfreigaben und pädagogische Empfehlungen verfolgen unterschiedliche Zwecke.",
+      "erklaerung": "§ 4 Abs. 1 JuSchG erlaubt Kindern und Jugendlichen unter 16 Jahren grundsätzlich den Aufenthalt zwischen 5 und 23 Uhr zur Einnahme einer Mahlzeit oder eines Getränks; Sonderfälle bleiben unberührt.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
     {
       "id": "jugendschutz-v5-14",
       "quelle": {
-        "name": "Jugendschutzgesetz (JuSchG)",
-        "url": "https://www.gesetze-im-internet.de/juschg/"
+        "name": "JuSchG § 11",
+        "url": "https://www.gesetze-im-internet.de/juschg/__11.html"
       },
-      "frage": "Eine 16-Jährige möchte mit Zustimmung ihrer Eltern eine nikotinfreie E-Zigarette kaufen. Was gilt?",
+      "frage": "Eine 16-Jährige möchte ohne Begleitung eine FSK-16-Kinovorstellung besuchen, die um 00:15 Uhr endet. Welche zusätzliche Regel gilt?",
       "optionen": [
-        "Die Abgabe im Geschäft ist nicht zulässig.",
-        "Die Abgabe ist wegen fehlenden Nikotins zulässig.",
-        "Die Abgabe ist bei anwesenden Eltern zulässig."
+        "Die Altersfreigabe erlaubt den Besuch unabhängig von der Endzeit.",
+        "Bei einer Endzeit nach 24 Uhr ist eine geeignete Begleitung erforderlich.",
+        "Die Vorstellung darf auch mit geeigneter Begleitung nicht besucht werden."
       ],
       "richtig": [
-        0
+        1
       ],
-      "erklaerung": "§ 10 JuSchG erfasst auch nikotinfreie E-Zigaretten.",
+      "erklaerung": "Jugendliche ab 16 Jahren benötigen bei einer Filmvorführung, die nach 24 Uhr endet, grundsätzlich eine personensorgeberechtigte oder erziehungsbeauftragte Begleitung.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     }
@@ -12452,19 +12452,19 @@ window.PS_EXTRAS = {
     {
       "id": "drogen-v5-07",
       "quelle": {
-        "name": "BIÖG – drugcom",
-        "url": "https://www.drugcom.de/"
+        "name": "KCanG § 5",
+        "url": "https://www.gesetze-im-internet.de/kcang/__5.html"
       },
-      "frage": "Eine Person fühlt sich nach Substanzkonsum wach und will ein Fahrzeug führen. Warum genügt Wachheit nicht?",
+      "frage": "Eine erwachsene Person möchte in unmittelbarer Gegenwart einer minderjährigen Person Cannabis konsumieren. Welche Regel gilt nach § 5 KCanG?",
       "optionen": [
-        "Reaktion, Wahrnehmung und Urteilsfähigkeit können trotz Wachheit beeinträchtigt sein.",
-        "Wachheit beweist normale Reaktionsfähigkeit bei verständlicher Sprache.",
-        "Fahrtüchtigkeit hängt ausschließlich vom Vorliegen von Müdigkeit ab."
+        "Der Konsum in unmittelbarer Gegenwart Minderjähriger ist verboten.",
+        "Der Konsum ist zulässig, wenn er nicht in der Öffentlichkeit stattfindet.",
+        "Der Konsum ist zulässig, wenn die minderjährige Person zustimmt."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Verschiedene Fähigkeiten können unabhängig vom Wachheitsgefühl beeinträchtigt sein.",
+      "erklaerung": "§ 5 Abs. 1 KCanG verbietet den Konsum in unmittelbarer Gegenwart von Personen unter 18 Jahren.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12550,16 +12550,16 @@ window.PS_EXTRAS = {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
       },
-      "frage": "Ein Produkt unbekannter Herkunft wird als besonders rein angepriesen. Was ist gerechtfertigt?",
+      "frage": "Eine Person möchte ein verschriebenes Beruhigungsmittel abrupt absetzen, nachdem sie es längere Zeit regelmäßig eingenommen hat. Welche Vorgehensweise ist angemessen?",
       "optionen": [
-        "Der Werbehinweis ist ein ausreichender Nachweis geprüfter Reinheit.",
-        "Die Behauptung allein erlaubt keine verlässliche Aussage über Reinheit oder Wirkstoffgehalt.",
-        "Eine bekannte Produktbezeichnung schließt Verunreinigungen aus."
+        "Die Dosis selbstständig halbieren und nach zwei Tagen ganz absetzen.",
+        "Die Einnahme durch Alkohol ersetzen, um mögliche Entzugsbeschwerden zu vermeiden.",
+        "Das Absetzen vorab ärztlich besprechen, weil bei bestimmten Mitteln gefährliche Entzugssymptome auftreten können."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "Ungeprüfte Angaben belegen keine Zusammensetzung.",
+      "erklaerung": "Insbesondere bestimmte Beruhigungsmittel können bei abruptem Absetzen gefährliche Entzugssymptome auslösen. Änderungen gehören in ärztliche Begleitung.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12929,19 +12929,19 @@ window.PS_EXTRAS = {
     {
       "id": "vapes-v5-14",
       "quelle": {
-        "name": "BIÖG – Vapes und E-Zigaretten",
-        "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
+        "name": "TabakerzG § 14",
+        "url": "https://www.gesetze-im-internet.de/tabakerzg/__14.html"
       },
-      "frage": "Beim Laden einer E-Zigarette treten ungewöhnliche Hitze und Verformung auf. Was ist sinnvoll, sofern gefahrlos möglich?",
+      "frage": "Ein Händler bietet nikotinhaltige Nachfüllbehälter mit jeweils 20 ml Inhalt an. Welche maximale Behältergröße gilt für solche Nachfüllbehälter grundsätzlich nach dem Tabakerzeugnisgesetz?",
       "optionen": [
-        "Laden und Nutzung beenden und fachgerechte Behandlung des beschädigten Geräts klären.",
-        "Nur den Ladestrom reduzieren und weiterladen.",
-        "Den Akku allein anhand der Ladestandsanzeige als sicher beurteilen."
+        "20 ml",
+        "10 ml",
+        "30 ml"
       ],
       "richtig": [
-        0
+        1
       ],
-      "erklaerung": "Ungewöhnliche Hitze und Verformung können auf einen gefährlichen Defekt hinweisen.",
+      "erklaerung": "§ 14 TabakerzG begrenzt das Volumen nikotinhaltiger Nachfüllbehälter auf 10 ml.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12951,16 +12951,16 @@ window.PS_EXTRAS = {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
       },
-      "frage": "Ein Hersteller nennt sämtliche Bestandteile eines Liquids. Welche Schlussfolgerung lässt sich daraus ziehen?",
+      "frage": "Eine Person hat versehentlich Liquid in ein Auge bekommen. Welche unmittelbare Maßnahme ist angemessen?",
       "optionen": [
-        "Die Angabe aller Zutaten ersetzt eine gesundheitliche Bewertung des Aerosols.",
-        "Die Liste ermöglicht eine bessere Information, beweist aber keine Unbedenklichkeit beim Inhalieren.",
-        "Die vollständige Liste bestätigt, dass beim Erhitzen keine weiteren Stoffe entstehen."
+        "Das Auge geschlossen halten und erst bei Schmerzen spülen.",
+        "Das Auge mit einem Tuch auswischen und anschließend reiben.",
+        "Das Auge sofort mit reichlich sauberem Wasser spülen und fachlichen Rat einholen."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "Inhaltsstoffe und entstehende Stoffe müssen im Zusammenhang mit der Inhalation bewertet werden.",
+      "erklaerung": "Bei Augenkontakt mit Liquid ist sofortiges Spülen wichtig; bei Beschwerden oder Unsicherheit Giftnotruf oder ärztliche Hilfe kontaktieren.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     }
@@ -13159,19 +13159,19 @@ window.PS_EXTRAS = {
     {
       "id": "datenschutz-v5-05",
       "quelle": {
-        "name": "BSI – Verbraucherschutz",
-        "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
+        "name": "DSGVO Art. 12",
+        "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
       },
-      "frage": "Ein Angreifer kennt dein Passwort, hat aber keinen Zugriff auf deinen zusätzlichen Anmeldefaktor. Welchen Vorteil bietet dieser Faktor?",
+      "frage": "Ein Unternehmen erhält deinen Antrag auf Auskunft nach Art. 15 DSGVO. Innerhalb welcher Frist muss es grundsätzlich über die ergriffenen Maßnahmen informieren?",
       "optionen": [
-        "Er erschwert die Anmeldung allein mit dem gestohlenen Passwort.",
-        "Er verhindert jede Form von Phishing und Kontodiebstahl.",
-        "Er macht Passwortänderungen bei bekannten Datenlecks überflüssig."
+        "Innerhalb eines Monats nach Eingang des Antrags.",
+        "Innerhalb von drei Monaten ohne weitere Voraussetzungen.",
+        "Innerhalb von 14 Tagen nach Eingang des Antrags."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Ein zusätzlicher Faktor bietet eine weitere Schutzschicht, aber keinen vollständigen Schutz.",
+      "erklaerung": "Art. 12 Abs. 3 DSGVO sieht grundsätzlich einen Monat vor; eine Verlängerung ist unter bestimmten Voraussetzungen möglich und mitzuteilen.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13273,19 +13273,19 @@ window.PS_EXTRAS = {
     {
       "id": "datenschutz-v5-11",
       "quelle": {
-        "name": "BSI – Verbraucherschutz",
-        "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
+        "name": "DSGVO Art. 6",
+        "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
       },
-      "frage": "Eine App wurde aktualisiert und eine bestimmte bekannte Sicherheitslücke behoben. Was lässt sich daraus ableiten?",
+      "frage": "Ein Onlinedienst benötigt zur Lieferung einer Bestellung deine Adresse. Welche Aussage zur Rechtsgrundlage der Verarbeitung ist richtig?",
       "optionen": [
-        "Die App ist nun gegen sämtliche bekannten und unbekannten Angriffe geschützt.",
-        "Das Risiko dieser konkreten Schwachstelle kann sinken, andere Risiken bleiben möglich.",
-        "Das Update macht alle anderen Schutzmaßnahmen dauerhaft überflüssig."
+        "Eine gesonderte Einwilligung ist auch für jede zur Vertragserfüllung notwendige Verarbeitung zwingend.",
+        "Die Verarbeitung kann zur Erfüllung des Vertrags erforderlich und nach Art. 6 Abs. 1 lit. b DSGVO zulässig sein.",
+        "Die Adresse darf aufgrund der Bestellung auch ohne weitere Prüfung für beliebige Werbezwecke genutzt werden."
       ],
       "richtig": [
         1
       ],
-      "erklaerung": "Sicherheitsupdates reduzieren konkrete Risiken, bieten aber keine umfassende Garantie.",
+      "erklaerung": "Die DSGVO kennt mehrere Rechtsgrundlagen. Vertragsnotwendige Datenverarbeitung kann auf Art. 6 Abs. 1 lit. b beruhen; andere Zwecke sind gesondert zu prüfen.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13467,38 +13467,38 @@ window.PS_EXTRAS = {
     {
       "id": "verkehrszeichen-v5-04",
       "quelle": {
-        "name": "StVO, Anlage 2",
-        "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
+        "name": "StVO Anlage 3",
+        "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_3.html"
       },
-      "frage": "Am Fahrbahnrand steht Zeichen 283: blaues rundes Schild mit rotem Rand und rotem Kreuz. Du möchtest freiwillig kurz halten, um jemanden aussteigen zu lassen. Was gilt ohne Ausnahme?",
+      "frage": "Am Beginn einer Straße steht Zeichen 325.1 für einen verkehrsberuhigten Bereich. Welche Geschwindigkeit gilt dort grundsätzlich für Fahrzeugführende?",
       "optionen": [
-        "Auch dieses freiwillige Halten ist dort untersagt.",
-        "Halten bis drei Minuten ist wie beim eingeschränkten Haltverbot erlaubt.",
-        "Halten ist erlaubt, sofern der Fahrer das Fahrzeug nicht verlässt."
+        "Höchstens 30 km/h.",
+        "Höchstens 20 km/h.",
+        "Schrittgeschwindigkeit."
       ],
       "richtig": [
-        0
+        2
       ],
-      "erklaerung": "Zeichen 283 ordnet ein absolutes Haltverbot an.",
+      "erklaerung": "In einem verkehrsberuhigten Bereich ist Schrittgeschwindigkeit vorgeschrieben.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
     {
       "id": "verkehrszeichen-v5-05",
       "quelle": {
-        "name": "StVO, Anlage 2",
+        "name": "StVO Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
       },
-      "frage": "Zeichen 286 hat einen roten Schrägstrich. Du möchtest vier Minuten im Fahrzeug auf jemanden warten, ohne ein- oder auszuladen. Was gilt?",
+      "frage": "Vor einer Brücke steht Zeichen 262 mit der Angabe 3,5 t. Welche Größe ist für dieses Verkehrsverbot maßgeblich?",
       "optionen": [
-        "Das ist erlaubt, weil das Fahrzeug nicht verlassen wird.",
-        "Das ist Parken und grundsätzlich untersagt.",
-        "Das ist Halten, solange du im Fahrzeug sitzt."
+        "Die tatsächliche Masse des Fahrzeugs einschließlich Ladung.",
+        "Die zulässige Gesamtmasse laut Fahrzeugpapieren, unabhängig von der Beladung.",
+        "Ausschließlich die tatsächliche Masse der transportierten Ladung."
       ],
       "richtig": [
-        1
+        0
       ],
-      "erklaerung": "Wer länger als drei Minuten hält, parkt. Ausnahmen bestehen insbesondere beim Ein- und Aussteigen sowie Be- und Entladen.",
+      "erklaerung": "Zeichen 262 beschränkt die tatsächliche Masse einschließlich Ladung.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
