@@ -126,12 +126,12 @@ window.PRUEFUNG = {
       "optionen": [
         "Ausschließlich Kraftfahrzeuge mit Verbrennungsmotor.",
         "Ausschließlich Fahrzeuge, die aus der Gegenrichtung kommen.",
-        "Fahrzeuge aller Art, einschließlich fahrender Radfahrer."
+        "Fahrzeuge aller Art, einschließlich fahrender Radfahrer, mit den gesetzlich geregelten Ausnahmen."
       ],
       "richtig": [
         2
       ],
-      "erklaerung": "Zeichen 250 verbietet den Verkehr mit Fahrzeugen aller Art.",
+      "erklaerung": "Zeichen 250 verbietet grundsätzlich den Verkehr mit Fahrzeugen aller Art. Handfahrzeuge sind ausgenommen; Fahrräder und Krafträder dürfen geschoben werden. Weitere gesetzliche Ausnahmen betreffen etwa Reiter.",
       "quelle": {
         "name": "StVO Anlage 2, Zeichen 250",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
