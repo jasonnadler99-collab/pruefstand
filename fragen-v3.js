@@ -12013,19 +12013,19 @@ window.PS_EXTRAS = {
     {
       "id": "jugendschutz-v5-03",
       "quelle": {
-        "name": "§ 11 JuSchG",
+        "name": "JuSchG § 11",
         "url": "https://www.gesetze-im-internet.de/juschg/__11.html"
       },
-      "frage": "Eine 15-jährige Person möchte mit ihrer Mutter eine öffentliche Kinovorstellung mit FSK 16 besuchen. Welche Regel gilt grundsätzlich?",
+      "frage": "Eine 14-jährige Person möchte ohne geeignete Begleitung einen FSK-12-Film im Kino sehen. Die Vorstellung endet um 22:30 Uhr. Was ist zu beachten?",
       "optionen": [
-        "Die Begleitung hebt die Altersfreigabe ab 16 nicht auf.",
-        "Die Begleitung erlaubt den Zutritt, wie bei FSK 12 für Kinder ab sechs Jahren.",
-        "Der Zutritt ist möglich, wenn die Vorstellung vor 20 Uhr endet."
+        "Die FSK-Freigabe reicht unabhängig von der Uhrzeit aus.",
+        "Die Vorstellung erfordert wegen der Endzeit eine personensorgeberechtigte oder erziehungsbeauftragte Begleitung.",
+        "Der Besuch ist wegen der Endzeit auch mit geeigneter Begleitung grundsätzlich ausgeschlossen."
       ],
       "richtig": [
-        0
+        1
       ],
-      "erklaerung": "Die Begleitregelung des § 11 JuSchG für FSK 12 gilt nicht für FSK 16.",
+      "erklaerung": "Für Jugendliche unter 16 Jahren ist bei einem Vorstellungsende nach 22 Uhr eine geeignete Begleitung erforderlich; die Altersfreigabe gilt zusätzlich.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12739,19 +12739,19 @@ window.PS_EXTRAS = {
     {
       "id": "vapes-v5-04",
       "quelle": {
-        "name": "BIÖG – Vapes und E-Zigaretten",
-        "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
+        "name": "TabakerzG § 16",
+        "url": "https://www.gesetze-im-internet.de/tabakerzg/__16.html"
       },
-      "frage": "Eine Einweg-E-Zigarette ist leer und enthält einen fest eingebauten Akku. Wo gehört sie hin?",
+      "frage": "Ein Hersteller meldet einen Sicherheitsrückruf für ein bestimmtes E-Zigaretten-Modell. Dein Gerät gehört zur betroffenen Serie, funktioniert aber noch normal. Was ist angemessen?",
       "optionen": [
-        "In die Wertstofftonne für gewöhnliche Kunststoffverpackungen",
-        "In den Restmüll, sofern der Akku vollständig entladen ist",
-        "Zu einer geeigneten Rückgabe- oder Sammelstelle für Elektroaltgeräte"
+        "Das Gerät weiterverwenden, solange kein Defekt erkennbar ist.",
+        "Die Nutzung beenden und die Rückrufhinweise des Herstellers beachten.",
+        "Nur das Ladegerät wechseln; ein Rückruf ist damit gegenstandslos."
       ],
       "richtig": [
-        2
+        1
       ],
-      "erklaerung": "E-Zigaretten sind Elektroaltgeräte; eingebaute Akkus erfordern eine sachgerechte Entsorgung.",
+      "erklaerung": "Ein Rückruf kann auch Risiken betreffen, die bei der Nutzung zunächst nicht sichtbar sind. Betroffene Geräte sollten nicht weiter benutzt werden.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -12910,19 +12910,19 @@ window.PS_EXTRAS = {
     {
       "id": "vapes-v5-13",
       "quelle": {
-        "name": "Umweltbundesamt – Elektroaltgeräte",
-        "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/wohin-dem-elektroschrott-alte-elektrogeraete"
+        "name": "ElektroG § 17 Abs. 1a",
+        "url": "https://www.gesetze-im-internet.de/elektrog_2015/__17.html"
       },
-      "frage": "Eine Sammelstelle nimmt alte Elektrogeräte an. Weshalb ist es auch aus Ressourcensicht wichtig, ausgediente E-Zigaretten getrennt zu sammeln?",
+      "frage": "Ein kleiner Kiosk führt E-Zigaretten im Sortiment. Du möchtest dort im Dezember 2026 ein verbrauchtes Gerät zurückgeben, ohne ein neues zu kaufen. Was gilt grundsätzlich?",
       "optionen": [
-        "Damit wertvolle Materialien zurückgewonnen und Schadstoffe kontrolliert behandelt werden können.",
-        "Weil verbrauchte Akkus keine verwertbaren Materialien mehr enthalten.",
-        "Damit die Geräte vor allem im üblichen Hausmüll leichter sortiert werden können."
+        "Der Kiosk muss das Altgerät kostenlos zurücknehmen.",
+        "Eine Rücknahme ist nur bei einem Neukauf vorgeschrieben.",
+        "Die Rücknahmepflicht gilt nur für Elektrofachmärkte mit mindestens 400 Quadratmetern Verkaufsfläche."
       ],
       "richtig": [
         0
       ],
-      "erklaerung": "Getrennte Sammlung ermöglicht die Rückgewinnung von Rohstoffen und eine sachgerechte Behandlung problematischer Bestandteile.",
+      "erklaerung": "Seit Juli 2026 müssen Händler, die E-Zigaretten im Sortiment führen, entsprechende Altgeräte kostenlos zurücknehmen; ein Neukauf ist nicht Voraussetzung.",
       "schwierigkeit": "anwendung",
       "typ": "wahl"
     },
@@ -13025,16 +13025,16 @@ window.PS_EXTRAS = {
     },
     {
       "id": "datenschutz-v4-tf-0",
-      "frage": "Eine App fordert für eine optionale Funktion dauerhaft Zugriff auf dein Mikrofon. Du möchtest diese Funktion nicht verwenden. Welche Maßnahme ist sinnvoll?",
+      "frage": "Ein Onlinedienst stellt nach Einrichtung der Zwei-Faktor-Anmeldung einmalig Wiederherstellungscodes bereit. Wie gehst du damit um?",
       "optionen": [
-        "Die Berechtigung vorsorglich erteilen, weil sie vom Anbieter angeboten wird.",
-        "Die Berechtigung verweigern oder entziehen und nur tatsächlich benötigte Zugriffe zulassen.",
-        "Die App nach jeder Nutzung schließen, ohne die Berechtigung zu ändern."
+        "Die Codes offen in einer Chatgruppe speichern, damit sie bei Geräteverlust schnell erreichbar sind.",
+        "Die Codes verwerfen, da eine Wiederherstellung immer über den Kundendienst möglich ist.",
+        "Die Codes vertraulich an einem sicheren Ort aufbewahren, der auch bei Verlust des zweiten Faktors erreichbar ist."
       ],
       "richtig": [
-        1
+        2
       ],
-      "erklaerung": "Nicht benötigte Berechtigungen zu verweigern oder zu entziehen reduziert unnötige Zugriffe auf persönliche Daten.",
+      "erklaerung": "Wiederherstellungscodes können den Zugang bei Verlust des zweiten Faktors ermöglichen. Sie sind deshalb ebenso vertraulich zu behandeln wie andere Anmeldedaten.",
       "quelle": {
         "name": "BSI – Verbraucherschutz",
         "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/verbraucherinnen-und-verbraucher_node.html"
