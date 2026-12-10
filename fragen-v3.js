@@ -387,7 +387,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "erste-hilfe-v5-13",
+        "id": "erste-hilfe-v5-13-r7",
         "quelle": {
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
@@ -444,7 +444,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "erste-hilfe-v5-16",
+        "id": "erste-hilfe-v5-16-r7",
         "quelle": {
           "name": "DRK – Erste Hilfe",
           "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/"
@@ -1387,7 +1387,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "finanzen-v5-12",
+        "id": "finanzen-v5-12-r7",
         "quelle": {
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
@@ -1482,7 +1482,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "finanzen-v5-17",
+        "id": "finanzen-v5-17-r7",
         "quelle": {
           "name": "Verbraucherzentrale – Geld und Versicherungen",
           "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen"
@@ -2138,7 +2138,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "wohnung-v5-24",
+        "id": "wohnung-v5-24-r7",
         "quelle": {
           "name": "BGB § 556",
           "url": "https://www.gesetze-im-internet.de/bgb/__556.html"
@@ -2271,7 +2271,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "wohnung-v5-31",
+        "id": "wohnung-v5-31-r7",
         "quelle": {
           "name": "BGB § 568",
           "url": "https://www.gesetze-im-internet.de/bgb/__568.html"
@@ -2849,7 +2849,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "rechte-v5-21",
+        "id": "rechte-v5-21-r7",
         "quelle": {
           "name": "BGB §§ 355, 356",
           "url": "https://www.gesetze-im-internet.de/bgb/__356.html"
@@ -2944,7 +2944,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "rechte-v5-26",
+        "id": "rechte-v5-26-r7",
         "quelle": {
           "name": "BGB § 110",
           "url": "https://www.gesetze-im-internet.de/bgb/__110.html"
@@ -3560,7 +3560,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "medien-v5-17",
+        "id": "medien-v5-17-r7",
         "quelle": {
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
@@ -3674,7 +3674,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "medien-v5-23",
+        "id": "medien-v5-23-r7",
         "quelle": {
           "name": "klicksafe – Medienkompetenz",
           "url": "https://www.klicksafe.de/"
@@ -4233,7 +4233,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "psyche-v5-13",
+        "id": "psyche-v5-13-r7",
         "quelle": {
           "name": "Gesund.bund.de – Angststörungen",
           "url": "https://gesund.bund.de/angststoerungen"
@@ -4347,7 +4347,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "psyche-v5-19",
+        "id": "psyche-v5-19-r7",
         "quelle": {
           "name": "Gesund.bund.de – Depression",
           "url": "https://gesund.bund.de/depression"
@@ -5039,7 +5039,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "beziehungen-v5-15",
+        "id": "beziehungen-v5-15-r7",
         "quelle": {
           "name": "BIÖG – HPV-Impfung",
           "url": "https://www.impfen-info.de/impfempfehlungen/fuer-kinder-0-12-jahre/hpv-humanes-papillomvirus/"
@@ -5248,7 +5248,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "beziehungen-v5-26",
+        "id": "beziehungen-v5-26-r7",
         "quelle": {
           "name": "BIÖG – LIEBESLEBEN",
           "url": "https://www.liebesleben.de/"
@@ -5999,7 +5999,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "arbeitswelt-v5-25",
+        "id": "arbeitswelt-v5-25-r7",
         "quelle": {
           "name": "BBiG § 15",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/__15.html"
@@ -6132,7 +6132,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "arbeitswelt-v5-32",
+        "id": "arbeitswelt-v5-32-r7",
         "quelle": {
           "name": "BBiG § 22",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/__22.html"
@@ -6444,7 +6444,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "fahrrad-v5-08",
+        "id": "fahrrad-v5-08-r7",
         "quelle": {
           "name": "Straßenverkehrs-Ordnung",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/"
@@ -6634,7 +6634,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "fahrrad-v5-18",
+        "id": "fahrrad-v5-18-r7",
         "quelle": {
           "name": "StVO § 2",
           "url": "https://www.gesetze-im-internet.de/stvo_2013/__2.html"
@@ -7518,7 +7518,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "demokratie-v5-24",
+        "id": "demokratie-v5-24-r7",
         "quelle": {
           "name": "GG Art. 63",
           "url": "https://www.gesetze-im-internet.de/gg/art_63.html"
@@ -7613,7 +7613,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "demokratie-v5-29",
+        "id": "demokratie-v5-29-r7",
         "quelle": {
           "name": "GG Art. 54",
           "url": "https://www.gesetze-im-internet.de/gg/art_54.html"
@@ -8210,7 +8210,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "haushalt-v5-20",
+        "id": "haushalt-v5-20-r7",
         "quelle": {
           "name": "BfR – Vergiftungen",
           "url": "https://www.bfr.bund.de/"
@@ -8419,7 +8419,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "haushalt-v5-31",
+        "id": "haushalt-v5-31-r7",
         "quelle": {
           "name": "Umweltbundesamt – Waschen und Reinigen",
           "url": "https://www.umweltbundesamt.de/themen/chemikalien/wasch-reinigungsmittel"
@@ -9111,7 +9111,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "brandschutz-v5-27",
+        "id": "brandschutz-v5-27-r7",
         "quelle": {
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
@@ -9149,7 +9149,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "brandschutz-v5-29",
+        "id": "brandschutz-v5-29-r7",
         "quelle": {
           "name": "BBK – Was tun, wenn es brennt?",
           "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html"
@@ -9879,7 +9879,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "sozial-v5-26",
+        "id": "sozial-v5-26-r7",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
@@ -9955,7 +9955,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "sozial-v5-30",
+        "id": "sozial-v5-30-r7",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
@@ -10628,7 +10628,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "paedagogik-v5-26",
+        "id": "paedagogik-v5-26-r7",
         "quelle": {
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
@@ -10666,7 +10666,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "paedagogik-v5-28",
+        "id": "paedagogik-v5-28-r7",
         "quelle": {
           "name": "BIÖG – Kindliche Entwicklung",
           "url": "https://www.kindergesundheit-info.de/themen/entwicklung/"
@@ -11282,7 +11282,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "selbstschutz-v5-20",
+        "id": "selbstschutz-v5-20-r7",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Zivilcourage",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/zivilcourage/"
@@ -11472,7 +11472,7 @@ window.PS_TOPICS = [
         "typ": "wahl"
       },
       {
-        "id": "selbstschutz-v5-30",
+        "id": "selbstschutz-v5-30-r7",
         "quelle": {
           "name": "Polizeiliche Kriminalprävention – Betrug",
           "url": "https://www.polizei-beratung.de/themen-und-tipps/betrug/"
@@ -11838,7 +11838,7 @@ window.PS_EXTRAS = {
       "typ": "wahl"
     },
     {
-      "id": "escooter-v5-12",
+      "id": "escooter-v5-12-r7",
       "quelle": {
         "name": "eKFV § 11",
         "url": "https://www.gesetze-im-internet.de/ekfv/__11.html"
@@ -11857,7 +11857,7 @@ window.PS_EXTRAS = {
       "typ": "wahl"
     },
     {
-      "id": "escooter-v5-13",
+      "id": "escooter-v5-13-r7",
       "quelle": {
         "name": "eKFV § 8",
         "url": "https://www.gesetze-im-internet.de/ekfv/__8.html"
@@ -12201,7 +12201,7 @@ window.PS_EXTRAS = {
       "typ": "wahl"
     },
     {
-      "id": "jugendschutz-v5-13",
+      "id": "jugendschutz-v5-13-r7",
       "quelle": {
         "name": "JuSchG § 4",
         "url": "https://www.gesetze-im-internet.de/juschg/__4.html"
@@ -12220,7 +12220,7 @@ window.PS_EXTRAS = {
       "typ": "wahl"
     },
     {
-      "id": "jugendschutz-v5-14",
+      "id": "jugendschutz-v5-14-r7",
       "quelle": {
         "name": "JuSchG § 11",
         "url": "https://www.gesetze-im-internet.de/juschg/__11.html"
@@ -12450,7 +12450,7 @@ window.PS_EXTRAS = {
       "typ": "wahl"
     },
     {
-      "id": "drogen-v5-07",
+      "id": "drogen-v5-07-r7",
       "quelle": {
         "name": "KCanG § 5",
         "url": "https://www.gesetze-im-internet.de/kcang/__5.html"
@@ -12545,7 +12545,7 @@ window.PS_EXTRAS = {
       "typ": "wahl"
     },
     {
-      "id": "drogen-v5-12",
+      "id": "drogen-v5-12-r7",
       "quelle": {
         "name": "BIÖG – drugcom",
         "url": "https://www.drugcom.de/"
@@ -12927,7 +12927,7 @@ window.PS_EXTRAS = {
       "typ": "wahl"
     },
     {
-      "id": "vapes-v5-14",
+      "id": "vapes-v5-14-r7",
       "quelle": {
         "name": "TabakerzG § 14",
         "url": "https://www.gesetze-im-internet.de/tabakerzg/__14.html"
@@ -12946,7 +12946,7 @@ window.PS_EXTRAS = {
       "typ": "wahl"
     },
     {
-      "id": "vapes-v5-15",
+      "id": "vapes-v5-15-r7",
       "quelle": {
         "name": "BIÖG – Vapes und E-Zigaretten",
         "url": "https://www.rauchfrei-info.de/infozentrum/fuer-jugendliche/vapes-e-zigaretten/"
@@ -13157,7 +13157,7 @@ window.PS_EXTRAS = {
       "typ": "wahl"
     },
     {
-      "id": "datenschutz-v5-05",
+      "id": "datenschutz-v5-05-r7",
       "quelle": {
         "name": "DSGVO Art. 12",
         "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
@@ -13271,7 +13271,7 @@ window.PS_EXTRAS = {
       "typ": "wahl"
     },
     {
-      "id": "datenschutz-v5-11",
+      "id": "datenschutz-v5-11-r7",
       "quelle": {
         "name": "DSGVO Art. 6",
         "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
@@ -13465,7 +13465,7 @@ window.PS_EXTRAS = {
       "typ": "wahl"
     },
     {
-      "id": "verkehrszeichen-v5-04",
+      "id": "verkehrszeichen-v5-04-r7",
       "quelle": {
         "name": "StVO Anlage 3",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_3.html"
@@ -13484,7 +13484,7 @@ window.PS_EXTRAS = {
       "typ": "wahl"
     },
     {
-      "id": "verkehrszeichen-v5-05",
+      "id": "verkehrszeichen-v5-05-r7",
       "quelle": {
         "name": "StVO Anlage 2",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
